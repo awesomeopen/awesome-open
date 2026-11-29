@@ -199,7 +199,7 @@ class SiteTests(unittest.TestCase):
         methods = [node for node in self.page.elements if node.has_class('about-colophon')][0]
         for qualification in ('Licenses: GitHub license metadata.',
                               'Repository dates refer to GitHub activity',
-                              'HN charts: possible title/URL matches; red foreground: matched stories. Shared cube-root scale / 2 years',
+                              'HN charts: possible title/URL matches; red foreground: matched stories. Cube-root scale / 2 years; shared maximum from projects with matched stories. Above-range zero-match charts label a separate scale',
                               'Specimen illustrations are original artwork'):
             self.assertIn(qualification, methods.text)
         self.assertIn('<title>Awesome Open* Catalog</title>', self.html)
@@ -216,7 +216,7 @@ class SiteTests(unittest.TestCase):
         self.assertTrue((self.output / 'spotlight/draws.json').is_file())
 
         self.assertIn('<a href="https://github.com/awesomeopen/awesome-open">GitHub repository</a>', self.html)
-        self.assertIn('Shared cube-root scale / 2 years</li><li>GitHub stars / past 2y: Stars per month that remained at last successful fetch.</li>', self.html)
+        self.assertIn('Cube-root scale / 2 years; shared maximum from projects with matched stories. Above-range zero-match charts label a separate scale</li><li>GitHub stars / past 2y: Stars per month that remained at last successful fetch.</li>', self.html)
 
     def test_ledger_starts_without_cover_and_retains_plain_controls(self):
         page = Page((self.output / 'index.html').read_text())
