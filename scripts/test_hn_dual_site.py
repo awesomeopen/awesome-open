@@ -31,7 +31,7 @@ class HNDualSiteTests(unittest.TestCase):
         self.assertIn('href="assets/hn/open-evidence.html#broad">34 possible</a>', html)
         self.assertIn('href="assets/hn/open-evidence.html#matched">8 matched</a>', html)
         self.assertIn('matched stories in narrow red foreground bars', html)
-        self.assertIn('0–160 stories/month, shared across HN charts and both series', html)
+        self.assertIn('0–160 stories/month for projects with matched stories and in-range zero-match charts. Above-range zero-match charts label their separate maximum', html)
         self.assertIn('Possible matches come from title and URL searches', html)
         self.assertIn('2024-11', html)
         self.assertIn('2026-10', html)
