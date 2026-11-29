@@ -173,6 +173,8 @@ class HistoryTests(unittest.TestCase):
             output = hn.svg(zero, derived, comparison=comparison)
             self.assertIn('Separate scale: 0–1101/month', output)
             root = ET.fromstring(output)
+            self.assertEqual(root.attrib['viewBox'], '0 0 120 24')
+            self.assertEqual(root.attrib['height'], '24')
             self.assertTrue(all(float(r.attrib['y']) >= 2 for r in root.findall('{http://www.w3.org/2000/svg}rect')))
             small = dict(zero, broad_story_count=2, broad_monthly_counts=[2]+[0]*23)
             self.assertIn('Shared cube-root scale: 0–608', hn.svg(small, derived, comparison=comparison))

@@ -843,16 +843,18 @@ def svg(project, evidence, *, comparison=False):
     if 'broad_monthly_counts' in project:
         desc += html.escape(' Broad title/URL candidates; possible matches. Matched counts: '
                             + ', '.join(map(str, project['monthly_counts'])) + '.')
+    plot_height = 12 if separate else 20
+    baseline = 14 if separate else 22
     bars = []
     for i, count in enumerate(counts):
-        height = (count / maximum) ** (1 / 3) * 20
-        bars.append(f'<rect x="{i*5}" y="{22-height:.3f}" width="4" height="{height:.3f}" fill="#64748b"/>')
+        height = (count / maximum) ** (1 / 3) * plot_height
+        bars.append(f'<rect x="{i*5}" y="{baseline-height:.3f}" width="4" height="{height:.3f}" fill="#64748b"/>')
     if comparison and 'broad_monthly_counts' in project:
         for i, count in enumerate(project['monthly_counts']):
-            height = (count / maximum) ** (1 / 3) * 20
-            bars.append(f'<rect x="{i*5+1}" y="{22-height:.3f}" width="2" height="{height:.3f}" fill="#B62420"/>')
-    label = (f'<text x="0" y="31" font-size="7" fill="#64748b">Separate scale: 0–{maximum}/month</text>' if separate else '')
-    svg_height = 34 if separate else 24
+            height = (count / maximum) ** (1 / 3) * plot_height
+            bars.append(f'<rect x="{i*5+1}" y="{baseline-height:.3f}" width="2" height="{height:.3f}" fill="#B62420"/>')
+    label = (f'<text x="0" y="23" font-size="7" fill="#64748b">Separate scale: 0–{maximum}/month</text>' if separate else '')
+    svg_height = 24
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="120" height="{svg_height}" viewBox="0 0 120 {svg_height}" role="img" aria-labelledby="title desc"><title id="title">{title}</title><desc id="desc">{desc}</desc>' + ''.join(bars) + label + '</svg>\n'
 
 
