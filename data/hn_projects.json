@@ -460,6 +460,30 @@
         "https://github.com/obsproject/obs-studio"
       ],
       "scope_note": "Reviewed 2026-11-11: official OBS domain/repository and full project names identify OBS Studio. Short OBS title matches require broadcasting, capture, streaming or associated software context. Broader exact-word title/URL search candidates are retained separately, including ambiguous name collisions."
+    },
+    {
+      "name": "OpenWorker",
+      "slug": "catalog-b120ebd626696256",
+      "readme_url": "https://github.com/andrewyng/openworker",
+      "repositories": [
+        "andrewyng/openworker"
+      ],
+      "domains": [
+        "openworker.com"
+      ],
+      "title_aliases": [
+        "OpenWorker"
+      ],
+      "title_context_pattern": "(?<!\\w)Andrew Ng(?!\\w)",
+      "queries": [
+        "github.com/andrewyng/openworker",
+        "openworker.com",
+        "OpenWorker Andrew Ng"
+      ],
+      "identity_sources": [
+        "https://github.com/andrewyng/openworker/blob/74e59b3c620e4fb75ed4e78b90211abd641473e3/README.md"
+      ],
+      "scope_note": "Matches the official repository and openworker.com domain (including subdomains). Title-only attribution requires the exact word OpenWorker and the phrase Andrew Ng, case-insensitively. Author name alone, unrelated OpenWorker projects and Twitter/X hosts alone do not qualify. Reviewed 2026-11-29 by Junge (AI); preserves broad candidates independently of matched attribution."
     }
   ]
 }
