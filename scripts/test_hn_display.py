@@ -73,7 +73,7 @@ class DisplayTests(unittest.TestCase):
         display = render_readme.display_hn_evidence(source, evidence)
         self.assertEqual({p['name'] for p in display['projects'] if hn.chart_displayable(p)},
                          {'Legacy', 'Candidates', 'Both'})
-        self.assertEqual(display['shared_monthly_maximum'], 7)
+        self.assertEqual(display['shared_monthly_maximum'], 4)
         self.assertEqual(hn.decorate_readme(source, display).count('HN:START'), 3)
         with tempfile.TemporaryDirectory() as folder:
             hn.render(display, Path(folder))

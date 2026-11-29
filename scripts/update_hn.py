@@ -824,7 +824,8 @@ def display_evidence(evidence):
                     or sum(broad) != project.get('broad_story_count', project['story_count'])
                     or any(a > b for a, b in zip(counts, broad))):
                 raise ValueError('Invalid broad HN counts or subset')
-            maximum = max(maximum, max(broad))
+            if project['story_count'] > 0:
+                maximum = max(maximum, max(broad))
     return {**evidence, 'shared_monthly_maximum': maximum}
 
 
@@ -833,8 +834,12 @@ def svg(project, evidence, *, comparison=False):
     if len(counts) != 24 or any(not isinstance(n, int) or n < 0 for n in counts):
         raise ValueError('Expected exactly 24 nonnegative monthly counts')
     maximum = max(1, evidence['shared_monthly_maximum'])
+    separate = project.get('story_count', sum(project['monthly_counts'])) == 0 and max(counts) > maximum
+    if separate:
+        maximum = max(counts)
+    scale_label = 'Separate' if separate else 'Shared'
     title = html.escape(project['name'] + ': HN discussions / 2y')
-    desc = html.escape(f"Monthly HN story submissions, {evidence['months'][0]} through {evidence['months'][-1]}; oldest at left. Shared cube-root scale: 0–{maximum} stories/month. Counts: " + ', '.join(map(str, counts)) + '. Attention includes praise, criticism, and controversy.')
+    desc = html.escape(f"Monthly HN story submissions, {evidence['months'][0]} through {evidence['months'][-1]}; oldest at left. {scale_label} cube-root scale: 0–{maximum} stories/month. Counts: " + ', '.join(map(str, counts)) + '. Attention includes praise, criticism, and controversy.')
     if 'broad_monthly_counts' in project:
         desc += html.escape(' Broad title/URL candidates; possible matches. Matched counts: '
                             + ', '.join(map(str, project['monthly_counts'])) + '.')
@@ -846,7 +851,9 @@ def svg(project, evidence, *, comparison=False):
         for i, count in enumerate(project['monthly_counts']):
             height = (count / maximum) ** (1 / 3) * 20
             bars.append(f'<rect x="{i*5+1}" y="{22-height:.3f}" width="2" height="{height:.3f}" fill="#B62420"/>')
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="120" height="24" viewBox="0 0 120 24" role="img" aria-labelledby="title desc"><title id="title">{title}</title><desc id="desc">{desc}</desc>' + ''.join(bars) + '</svg>\n'
+    label = (f'<text x="0" y="31" font-size="7" fill="#64748b">Separate scale: 0–{maximum}/month</text>' if separate else '')
+    svg_height = 34 if separate else 24
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="120" height="{svg_height}" viewBox="0 0 120 {svg_height}" role="img" aria-labelledby="title desc"><title id="title">{title}</title><desc id="desc">{desc}</desc>' + ''.join(bars) + label + '</svg>\n'
 
 
 def evidence_html(project, evidence):

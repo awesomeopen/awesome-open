@@ -158,6 +158,28 @@ class HistoryTests(unittest.TestCase):
         empty = dict(self.evidence, projects=[])
         self.assertEqual(hn.decorate_readme(result, empty), source)
 
+    def test_zero_match_scale_isolation(self):
+        import copy
+        matched = dict(self.project, story_count=2, monthly_counts=[2]+[0]*23,
+                       broad_story_count=608, broad_monthly_counts=[608]+[0]*23)
+        zero = dict(matched, story_count=0, monthly_counts=[0]*24,
+                    broad_story_count=1101, broad_monthly_counts=[1101]+[0]*23)
+        raw = dict(self.evidence, projects=[matched, zero])
+        saved = copy.deepcopy(raw)
+        derived = hn.display_evidence(raw)
+        self.assertEqual(derived['shared_monthly_maximum'], 608)
+        self.assertEqual(raw, saved)
+        for comparison in (False, True):
+            output = hn.svg(zero, derived, comparison=comparison)
+            self.assertIn('Separate scale: 0–1101/month', output)
+            root = ET.fromstring(output)
+            self.assertTrue(all(float(r.attrib['y']) >= 2 for r in root.findall('{http://www.w3.org/2000/svg}rect')))
+            small = dict(zero, broad_story_count=2, broad_monthly_counts=[2]+[0]*23)
+            self.assertIn('Shared cube-root scale: 0–608', hn.svg(small, derived, comparison=comparison))
+        fallback = hn.display_evidence(dict(raw, projects=[zero]))
+        self.assertEqual(fallback['shared_monthly_maximum'], 1)
+        self.assertIn('Separate scale', hn.svg(zero, fallback))
+
     def test_checked_in_evidence_invariants(self):
         evidence = json.loads(hn.EVIDENCE_PATH.read_text())
         self.assertEqual(len(evidence['months']), 24)
