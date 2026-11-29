@@ -404,6 +404,7 @@
 | [Openfire](https://github.com/igniterealtime/Openfire) | XMPP server for real-time messaging. |
 | [Open Grind](https://git.opengrind.org/open-grind/open-grind) | Cross-platform unofficial client for Grindr. |
 | [OpenIM](https://github.com/openimsdk/open-im-server) | Instant messaging server and infrastructure for chat applications. |
+| [Open Mailbox](https://github.com/SoluceTechnologies/openmailbox) | Email client for iOS and Android with a unified inbox and direct IMAP and SMTP connections to mail providers. |
 | [OpenMeet](https://openmeet.net/) | Community platform for creating groups, organizing events, and managing attendance. |
 | [OpenMeetings](https://openmeetings.apache.org) | Video conferencing, instant messaging, shared whiteboards, and document collaboration. |
 | [Open Mod](https://developers.reddit.com/apps/open-mod) | Reddit application that publishes configurable moderation-log extracts to another subreddit. |
