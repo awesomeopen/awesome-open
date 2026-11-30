@@ -402,3 +402,12 @@ and omits the opening explanation, count and bottom download link.
 It stays visible on mobile, pauses for interaction and reduced motion, and makes
 no sparse/stale judgments. Only four recent events travel in record HTML; the
 full chronology loads on demand. See [collection log](../site/COLLECTION-LOG.md).
+
+### HN scale eligibility
+
+The shared cube-root maximum uses broad monthly peaks only from displayable
+projects with at least one matched story. Its minimum is one, including when
+no project has matches. Zero-match charts within that range share the scale;
+above-range charts use their own broad peak and visibly label “Separate scale”
+with the maximum. Both normal and comparison SVGs use the same rule. Collected
+evidence and matched metrics remain unchanged.

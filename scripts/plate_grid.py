@@ -169,7 +169,7 @@ def hn_box(project, hn_window):
     else:
         body += foot(f'<a href="{esc(matched_url)}">{hn["total_stories"]:,} matched</a>', first, last)
         meaning = "Matched stories. Broader search has not been collected."
-    scale = (f"<p>Cube-root scale: 0–{esc(maximum)} stories/month, shared across HN charts and both series.</p>"
+    scale = (f"<p>Cube-root scale: 0–{esc(maximum)} stories/month for projects with matched stories and in-range zero-match charts. Above-range zero-match charts label their separate maximum; both series use the chart’s scale.</p>"
              if maximum is not None else "")
     period = f"{window(first, last)} · past 2y" if first and last else "Past 2y"
     popup = (f'<p>{period}.</p><p>{meaning}</p>{scale}'
