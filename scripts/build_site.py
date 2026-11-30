@@ -870,7 +870,7 @@ def render_html(catalog, script_url="catalog.js", root=ROOT):
  <script src="{escape(script_url)}" defer></script>
  <script src="{content_url("cabinet.js", root / "site/cabinet.js")}" defer></script>
  <script src="{content_url("app.js", root / "site/app.js")}" defer></script>
- <script src="{content_url("webmcplet/webmcplet.js", root / "webmcplet/webmcplet.js")}" data-webmcplet-src="webmcplet/list.json?v={hashlib.sha256(webmcplet_list(catalog).encode("utf-8")).hexdigest()}" data-webmcplet-title="Awesome Open*" data-webmcplet-assistant="on" data-webmcplet-assistant-tools="cabinet_arrange cabinet_compare cabinet_find cabinet_inspect" defer></script>
+ <script src="{content_url("webmcplet/webmcplet.js", root / "site/vendor/webmcplet/webmcplet.js")}" data-webmcplet-src="webmcplet/list.json?v={hashlib.sha256(webmcplet_list(catalog).encode("utf-8")).hexdigest()}" data-webmcplet-title="Awesome Open*" data-webmcplet-assistant="on" data-webmcplet-assistant-tools="cabinet_arrange cabinet_compare cabinet_find cabinet_inspect" defer></script>
 </head>
 <body class="app">
 <a class="skip-link" href="#rows">Skip to the project list</a>
@@ -1080,7 +1080,8 @@ def build(output, source_sha=None, root=ROOT, qr_cache=None, scoreboard_preview=
     (output / "search-text.json").write_text(search_text(catalog), encoding="utf-8")
     (output / "webmcplet").mkdir(exist_ok=True)
     (output / "webmcplet/list.json").write_text(webmcplet_list(catalog), encoding="utf-8")
-    shutil.copyfile(root / "webmcplet/webmcplet.js", output / "webmcplet/webmcplet.js")
+    for name in ("webmcplet.js", "LICENSE"):
+        shutil.copyfile(root / "site/vendor/webmcplet" / name, output / "webmcplet" / name)
     for name, content in assets.items():
         (output / name).write_text(content, encoding="utf-8")
     shutil.rmtree(output / "assets/hn", ignore_errors=True)

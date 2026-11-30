@@ -7,8 +7,8 @@ import { join } from 'node:path';
 import { REPO, logStage, readJson, sha256, sha256File, videoDir } from './lib.mjs';
 
 const require = createRequire(import.meta.url);
-const { importMarkdown } = require(join(REPO, 'webmcplet/markdown.js'));
-const { create } = require(join(REPO, 'webmcplet/webmcplet.js'));
+const { importMarkdown } = require(join(REPO, 'site/vendor/webmcplet/markdown.js'));
+const { create } = require(join(REPO, 'site/vendor/webmcplet/webmcplet.js'));
 const id = process.argv[2];
 const dir = videoDir(id);
 const pool = readJson(join(dir, '00-pool.json'));

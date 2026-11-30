@@ -5,7 +5,7 @@
 - **Agent:** a personal-assistant agent, such as Muse, working on the owner's behalf
 - **Related:** [WebMCPlet PRD](2026-11-04_WebMCP-for-Awesome-lists.md),
   [research notes](2026-11-06_WebMCPlet-research.md), [WebMCPlet README](../webmcplet/README.md),
-  [CHANGELOG](../webmcplet/CHANGELOG.md), [release 0.1.0](https://github.com/awesomeopen/awesome-open/releases/tag/webmcplet-v0.1.0)
+  [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/v0.3.0/CHANGELOG.md), [release 0.1.0](https://github.com/awesomeopen/awesome-open/releases/tag/webmcplet-v0.1.0)
 
 Your job is to get WebMCPlet and the Awesome Open\* Catalog listed in the directories
 and curated lists where people look for WebMCP tools, to keep those listings accurate,
@@ -21,7 +21,7 @@ tracking issue so the owner can read the state at any time.
 | Awesome Open\* Catalog | A catalog of software named Open; its page exposes WebMCP tools for searching, inspecting and comparing projects | [awesomeopen.github.io/awesome-open](https://awesomeopen.github.io/awesome-open/) | Directories of sites with live WebMCP tools; curated lists' demo sections |
 
 Take every claim from these sources, in this order: the [WebMCPlet README](../webmcplet/README.md),
-the [CHANGELOG](../webmcplet/CHANGELOG.md), the [Cabinet contract](../site/WEBMCP-CABINET.md)
+the [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/v0.3.0/CHANGELOG.md), the [Cabinet contract](../site/WEBMCP-CABINET.md)
 and the [research notes](2026-11-06_WebMCPlet-research.md). Re-read them before each
 submission or update, because they change.
 

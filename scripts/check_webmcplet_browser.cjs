@@ -19,7 +19,7 @@ const args = process.argv.slice(2);
 const AO_ONLY = args.includes('--awesome-open-only');
 const macList = args.find(a => !a.startsWith('--'));
 if (!AO_ONLY && !macList) { console.error('Usage: check_webmcplet_browser.cjs <mac list.json> | --awesome-open-only'); process.exit(1); }
-const SCRIPT = path.join(__dirname, '..', 'webmcplet', 'webmcplet.js');
+const SCRIPT = path.join(__dirname, '..', 'site', 'vendor', 'webmcplet', 'webmcplet.js');
 const AO = new URL(process.env.SITE_URL || 'http://127.0.0.1:8000/').href.replace(/\/?$/, '/');
 const MAC = process.env.MAC_URL || 'https://serhii-londar.github.io/open-source-mac-os-apps/';
 const PANEL = '[data-webmcplet-host]';
