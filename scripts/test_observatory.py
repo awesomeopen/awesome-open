@@ -295,7 +295,7 @@ class ObservatoryAccountingTests(unittest.TestCase):
         catalog=fixture();catalog['source_sha']=None;index=obs.project_index(catalog)
         html=obs.render(index,obs.aggregate(index),obs.coverage(catalog,{}))
         self.assertIn('https://github.com/awesomeopen/awesome-open/blob/main/data/github_metrics.json',html)
-        self.assertIn('Local preview; source revision not supplied',html)
+        self.assertIn('Local preview. Source revision unavailable.',html)
 
     def test_csv_and_html_escape_untrusted_names(self):
         catalog=fixture();catalog['projects'][0]['name']='=SUM(1,2)';index=obs.project_index(catalog)

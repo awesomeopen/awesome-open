@@ -875,7 +875,7 @@ def evidence_html(project, evidence):
         return f'<section id="{key}"><h2>{heading} ({len(records)})</h2><ol>' + ''.join(items) + '</ol></section>'
     matched = section('matched', 'Matched to project', project.get('stories', []))
     broad = (section('broad', 'Broader matches', project['broad_stories'])
-             if 'broad_stories' in project else '<p>Broader collection pending. This snapshot contains matched evidence only.</p>')
+             if 'broad_stories' in project else '<p>Broader collection pending. This snapshot contains matched evidence.</p>')
     dual = 'broad_stories' in project
     nav = '<a href="#matched">Matched to project</a>'
     if dual:

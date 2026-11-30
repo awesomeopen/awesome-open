@@ -476,7 +476,7 @@ class SupersessionTests(DecisionFixture):
         row = next(line for line in overview.splitlines() if line.startswith('| [B44]'))
         self.assertIn('| User-directed; implemented for review | legacy |', row)
         self.assertIn('B-PR100-01.md) (proposed)', row)
-        self.assertIn('does not automatically retire its target', overview)
+        self.assertIn('replacement leaves its target in force until review accepts it. Competing replacements need review.', overview)
 
 
 class OverviewTests(DecisionFixture):

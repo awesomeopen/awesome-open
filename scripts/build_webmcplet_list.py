@@ -61,7 +61,7 @@ def fields(catalog):
                          'meaning': 'Stargazer count of the GitHub repository.', **github},
         'license': {'label': 'Detected license', 'type': 'string', 'filter': True,
                     'meaning': 'SPDX license identifier from GitHub license metadata. '
-                               'Unknown means no SPDX license was detected, including NOASSERTION and OTHER.',
+                               'NOASSERTION and OTHER are recorded as Unknown.',
                     **github},
         'pushed_at': {'label': 'Last push', 'type': 'date',
                       'meaning': 'UTC timestamp of the latest push to the GitHub repository.', **github},
