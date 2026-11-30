@@ -194,6 +194,7 @@
 | [Open Cluster Management](https://github.com/open-cluster-management-io/ocm) | Manage applications and workloads across Kubernetes clusters. |
 | [open-compute](https://github.com/elliothux/open-compute) | Self-hosted platform for Cloudflare Workers-compatible applications with storage, queues, workflows, and scheduled tasks. |
 | [OpenCost](https://github.com/opencost/opencost) | Monitor Kubernetes workload and cloud costs. |
+| [open-daytona](https://github.com/andylizf/open-daytona) | Self-hosted gVisor sandbox pool on Slurm clusters for training AI agents. |
 | [OpenDocker](https://github.com/coastalwebdesigns/opendocker) | Read-only terminal interface for viewing Docker containers, streaming logs, and inspecting images and volumes. |
 | [OpenEBS](https://github.com/openebs/openebs) | Persistent storage for stateful applications on Kubernetes. |
 | [OpenELB](https://github.com/openelb/openelb) | Load balancer for Kubernetes in bare-metal, edge, and virtualized environments. |
@@ -264,6 +265,7 @@
 | [OpenVAS Scanner](https://github.com/greenbone/openvas-scanner) | Vulnerability scanning engine for Greenbone. |
 | [OpenVPN](https://github.com/OpenVPN/openvpn) | VPN daemon for encrypted network tunnels. |
 | [OpenWAAP](https://github.com/cveburak/OpenWAAP) | Self-hosted web application firewall with bot management, API request validation, rate limiting, and an admin console. |
+| [openxor](https://github.com/orlyjamie/openxor) | Experimental command-line tools and Go library for one-time-pad encryption, message authentication, and threshold secret sharing. |
 
 ## Networking
 
@@ -472,6 +474,7 @@
 | [OpenSkitch](https://github.com/shoemoney/OpenSkitch) | Native macOS screenshot and image-annotation application reconstructing Skitch 1.0.12. |
 | [OpenSong](https://opensong.org) | Song management and presentation software for chords and lyrics. |
 | [Open Stage Control](https://openstagecontrol.ammd.net) | Modular OSC and MIDI controller. |
+| [OpenStrand Studio](https://github.com/ysetbon/OpenStrandStudio) | Desktop editor for knot and weave diagrams with editable strands and over-under masking. |
 | [Open Streaming Platform](https://gitlab.com/osp-group/flask-nginx-rtmp-manager) | Self-hosted RTMP video streaming server with recording, on-demand playback, clips, and channel chat. |
 | [OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) | Subdivision surface library. |
 | [OpenSV](https://github.com/MetaMikuAI/OpenSV) | Command-line tools and a local interface for training singing-voice models and rendering songs. |
@@ -512,6 +515,7 @@
 | [OpenDungeons](https://github.com/OpenDungeons/OpenDungeons) | Dungeon management game inspired by Dungeon Keeper. |
 | [OpenEmu](https://github.com/OpenEmu/OpenEmu) | Retro game emulation for macOS. |
 | [OpenFront.io](https://github.com/openfrontio/OpenFrontIO) | Browser-based real-time strategy game with territorial control, structures, and alliances. |
+| [OpenGangsters](https://github.com/daleeb/OpenGangsters) | Windows reimplementation of Gangsters: Organised Crime that uses files from a copy of the original game. |
 | [Open Hexagon](https://github.com/vittorioromeo/SSVOpenHexagon) | Arcade survival game about dodging incoming walls, with customizable levels and Lua scripting. |
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
 | [OpenJazz](https://github.com/AlisterT/openjazz) | Engine for the original Jazz Jackrabbit games. |
@@ -532,6 +536,7 @@
 | [OpenSAGE](https://github.com/OpenSAGE/OpenSAGE) | Reimplementation of the SAGE real-time strategy engine. |
 | [OpenSpades](https://openspades.yvt.jp) | Voxel first-person shooter based on Ace of Spades 0.75, with destructible terrain and community game modes. |
 | [OpenSpeedy](https://github.com/game1024/OpenSpeedy) | Game speed controller for Windows. |
+| [OpenStrand](https://github.com/openstrand-mod/openstrand) | PC mod adding co-op and shared-world play to Death Stranding Director’s Cut. |
 | [OpenTomb](https://github.com/opentomb/OpenTomb) | Engine remake for Tomb Raider I–V. |
 | [OpenTricky](https://github.com/GiZcesi/OpenTricky) | Recompiled Windows port of SSX Tricky requiring the user's own Xbox game data. |
 | [OpenTTD](https://github.com/OpenTTD/OpenTTD) | Transport simulation based on Transport Tycoon Deluxe. |
@@ -711,6 +716,7 @@
 | [OpenTracker](https://github.com/sandlbn/polyend-tracker-re) | Firmware reimplementation for the original Polyend Tracker music workstation. |
 | [OpenTX](https://github.com/opentx/opentx) | Custom firmware for radio-control transmitters. |
 | [OpenWrt](https://github.com/openwrt/openwrt) | Linux operating system for routers and other embedded devices. |
+| [OpenWsa](https://github.com/Chanyouhi/OpenWsa) | Android 15 subsystem for running Android apps on Windows 11. |
 
 ## Home
 
