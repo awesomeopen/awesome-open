@@ -15597,6 +15597,33 @@
           "source_url": "https://ammd.net/Open-Stage-Control"
         }
       ]
+    },
+    "4586843bd2dc0857f5322ff77b2b84b0d93b4641fe5b5570e4cb0d15677c4c20": {
+      "project_url": "https://github.com/opencarlink-cmd/opencarlink",
+      "text": "OpenCarLink is an Android head-unit application project intended for developers, vehicle equipment manufacturers and end users. Its documented protocol scope covers CarPlay, Android Auto, ICCOA, CarLife, Carbit, HiCar, AirPlay and Miracast, targeting Android 4.4 through 17. The project remains in early development: source publication, a testable build and protocol compatibility verification are still listed as planned work.",
+      "sources": [
+        {
+          "url": "https://github.com/opencarlink-cmd/OpenCarLink/blob/c2859f657daf8aa26a8634f1702fffe1121f8919/README.md",
+          "title": "OpenCarLink README: project status, features and roadmap",
+          "revision": "c2859f657daf8aa26a8634f1702fffe1121f8919"
+        }
+      ],
+      "checked_at": "2026-11-30",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the pinned official README against each summary and feature claim. Describes intended deployment and documented protocol scope; preserves the explicit roadmap status of source publication, public test build and compatibility verification. Reviewed by Junge (AI); owner merge review remains separate.",
+      "features": [
+        {
+          "title": "Head-unit deployment target",
+          "text": "The documented deployment target is an Android vehicle head unit running Android 4.4 through 17; a testable public build remains on the roadmap.",
+          "source_url": "https://github.com/opencarlink-cmd/OpenCarLink/blob/c2859f657daf8aa26a8634f1702fffe1121f8919/README.md"
+        },
+        {
+          "title": "Eight-protocol scope",
+          "text": "The README lists CarPlay, Android Auto, ICCOA, CarLife, Carbit, HiCar, AirPlay and Miracast as protocol code scope, with compatibility verification still planned.",
+          "source_url": "https://github.com/opencarlink-cmd/OpenCarLink/blob/c2859f657daf8aa26a8634f1702fffe1121f8919/README.md"
+        }
+      ]
     }
   }
 }
