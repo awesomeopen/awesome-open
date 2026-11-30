@@ -20,7 +20,7 @@ from site_test_fixtures import baseline_site, copy_site_fixture
 
 
 RUNTIME_SCRIPTS = (content_url('search.js', ROOT / 'site/search.js'), 'catalog.js', content_url('cabinet.js', ROOT / 'site/cabinet.js'),
-                   content_url('app.js', ROOT / 'site/app.js'), content_url('webmcplet/webmcplet.js', ROOT / 'webmcplet/webmcplet.js'))
+                   content_url('app.js', ROOT / 'site/app.js'), content_url('webmcplet/webmcplet.js', ROOT / 'site/vendor/webmcplet/webmcplet.js'))
 # Hash routes the one-screen Catalog handles in app.js rather than element anchors.
 APP_ROUTES = {'about', 'observatory', 'scoreboard', 'spotlight'}
 VOID_TAGS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'}
@@ -281,7 +281,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(json.loads(self.page.by_id['catalog-data'].text), search_index(self.catalog))
         for name in RUNTIME_SCRIPTS:
             name = name.split('?')[0]
-            source = ROOT / name if name.startswith('webmcplet/') else ROOT / 'site' / name
+            source = ROOT / 'site/vendor' / name if name.startswith('webmcplet/') else ROOT / 'site' / name
             self.assertEqual((self.output / name).read_bytes(), source.read_bytes())
 
     def test_search_text_is_published_separately_and_addressed_by_content(self):

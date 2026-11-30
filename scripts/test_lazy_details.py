@@ -35,7 +35,7 @@ class LazyDetailSiteTests(unittest.TestCase):
                 expected_scripts = [content_url('search.js', ROOT / 'site/search.js'), expected,
                                     content_url('cabinet.js', ROOT / 'site/cabinet.js'),
                                     content_url('app.js', ROOT / 'site/app.js'),
-                                    content_url('webmcplet/webmcplet.js', ROOT / 'webmcplet/webmcplet.js')]
+                                    content_url('webmcplet/webmcplet.js', ROOT / 'site/vendor/webmcplet/webmcplet.js')]
             self.assertEqual(scripts, expected_scripts, path.name)
         # A metadata-only revision keeps the same runtime identity; raw renderer
         # callers remain compatible with historical preview tooling.

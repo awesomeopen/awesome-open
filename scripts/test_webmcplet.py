@@ -1,8 +1,8 @@
+import hashlib
 import json
 import os
 import subprocess
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -36,13 +36,14 @@ CATALOG = {
 
 
 class WebMCPletTest(unittest.TestCase):
-    def test_javascript_suites(self):
-        result = subprocess.run(['node', '--test', *sorted(map(str, (ROOT / 'webmcplet/test').glob('*.test.js')))],
-                                cwd=ROOT, capture_output=True, text=True, timeout=60)
-        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+    def test_vendored_file_checksums(self):
+        directory = ROOT / 'site/vendor/webmcplet'
+        for line in (directory / 'SHA256SUMS').read_text().splitlines():
+            digest, name = line.split()
+            self.assertEqual(hashlib.sha256((directory / name).read_bytes()).hexdigest(), digest, name)
 
     def test_url_identity_matches_the_script(self):
-        script = 'const W=require("./webmcplet/webmcplet.js");console.log(JSON.stringify(%s.map(W.normalizeUrl)))'
+        script = 'const W=require("./site/vendor/webmcplet/webmcplet.js");console.log(JSON.stringify(%s.map(W.normalizeUrl)))'
         result = subprocess.run(['node', '-e', script % json.dumps(URLS)], cwd=ROOT, capture_output=True, text=True, check=True)
         self.assertEqual(json.loads(result.stdout), [adapter.normalize_url(url) for url in URLS])
 
@@ -59,11 +60,10 @@ class WebMCPletTest(unittest.TestCase):
         self.assertEqual(document['fields']['github_stars']['observed_at'], '2026-11-09')
 
     def test_adapter_output_passes_the_schema_check(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            path = Path(tmp) / 'list.json'
-            path.write_text(json.dumps(adapter.build(CATALOG, 'https://example.org/list/')), encoding='utf-8')
-            result = subprocess.run(['node', 'webmcplet/build.cjs', 'check', str(path)], cwd=ROOT, capture_output=True, text=True)
-            self.assertEqual(result.returncode, 0, result.stderr)
+        script = 'const w=require("./site/vendor/webmcplet/webmcplet.js");console.log(JSON.stringify(w.validate(JSON.parse(require("fs").readFileSync(0,"utf8")))))'
+        result = subprocess.run(['node', '-e', script], cwd=ROOT, text=True, capture_output=True,
+                                input=json.dumps(adapter.build(CATALOG, 'https://example.org/list/')), check=True)
+        self.assertEqual(json.loads(result.stdout), [])
 
     def test_origin_trial_token_is_emitted_only_when_set(self):
         import build_site

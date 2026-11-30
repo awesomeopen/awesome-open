@@ -21,7 +21,7 @@ const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Conte
 const AO = new URL(process.env.SITE_URL || 'http://127.0.0.1:8000/').href;
 const MAC = process.env.MAC_URL || 'https://serhii-londar.github.io/open-source-mac-os-apps/';
 const RUNS = Number(argv.runs || 20), CDP = 9336, PANEL = '[data-webmcplet-host]';
-const SCRIPT = path.join(__dirname, '..', 'webmcplet', 'webmcplet.js');
+const SCRIPT = path.join(__dirname, '..', 'site', 'vendor', 'webmcplet', 'webmcplet.js');
 
 const JOURNEYS = [
   { id: 'video-compare', page: 'ao', request: 'Find a video editor and compare two.', expected: ['cabinet_find', 'video edit', 'projects'] },
