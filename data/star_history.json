@@ -2,8 +2,8 @@
   "budget": {
     "limit": 400,
     "paused_reason": "GitHub history HTTP 403",
-    "requests_used": 4,
-    "utc_date": "2026-11-26"
+    "requests_used": 10,
+    "utc_date": "2026-11-30"
   },
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
   "metric": "Stars retained on the repository at fetch time, grouped by the month their stars were created. Removed stars are absent and past buckets can change.",
@@ -12185,16 +12185,16 @@
       "status": "ok"
     },
     "academysoftwarefoundation/openshadinglanguage": {
-      "checked_at": "2026-11-13T04:20:32.236788+00:00",
+      "checked_at": "2026-11-27T05:57:54.929763+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2011-03-10T02:44:05+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-13T04:20:32.236788+00:00",
+        "fetched_at": "2026-11-27T05:57:54.929763+00:00",
         "monthly_counts": [
           12,
           16,
@@ -12248,7 +12248,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+        "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
         "source_urls": [
           "https://api.github.com/repos/academysoftwarefoundation/openshadinglanguage/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/academysoftwarefoundation/openshadinglanguage/stargazers/history?per_page=30&page=2",
@@ -12256,6 +12256,32 @@
           "https://api.github.com/repos/academysoftwarefoundation/openshadinglanguage/stargazers/history?per_page=30&page=4"
         ],
         "weeks": [
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1794700800
+          },
           {
             "days": [
               0,
@@ -13740,7 +13766,7 @@
           },
           {
             "days": [
-              0,
+              1,
               1,
               1,
               0,
@@ -13748,7 +13774,7 @@
               0,
               0
             ],
-            "total": 2,
+            "total": 3,
             "week": 1725148800
           },
           {
@@ -13789,32 +13815,6 @@
             ],
             "total": 6,
             "week": 1723334400
-          },
-          {
-            "days": [
-              1,
-              1,
-              0,
-              0,
-              0,
-              1,
-              1
-            ],
-            "total": 4,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              0,
-              1,
-              1,
-              0,
-              1,
-              0
-            ],
-            "total": 3,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -13823,7 +13823,7 @@
       "name": "Open Shading Language",
       "readme_url": "https://github.com/academysoftwarefoundation/openshadinglanguage",
       "repo": "academysoftwarefoundation/openshadinglanguage",
-      "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+      "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
       "source_url": "https://api.github.com/repos/academysoftwarefoundation/openshadinglanguage/stargazers/history",
       "status": "ok"
     },
@@ -18928,16 +18928,16 @@
       "status": "ok"
     },
     "agnitas-org/openemm": {
-      "checked_at": "2026-11-15T04:01:47.988791+00:00",
+      "checked_at": "2026-11-29T04:46:03.630871+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2019-08-08T07:24:15+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-15T04:01:47.988791+00:00",
+        "fetched_at": "2026-11-29T04:46:03.630871+00:00",
         "monthly_counts": [
           2,
           1,
@@ -18991,7 +18991,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+        "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
         "source_urls": [
           "https://api.github.com/repos/agnitas-org/openemm/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/agnitas-org/openemm/stargazers/history?per_page=30&page=2",
@@ -18999,6 +18999,32 @@
           "https://api.github.com/repos/agnitas-org/openemm/stargazers/history?per_page=30&page=4"
         ],
         "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1794700800
+          },
           {
             "days": [
               0,
@@ -20532,32 +20558,6 @@
             ],
             "total": 0,
             "week": 1723334400
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 0,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 0,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -20566,7 +20566,7 @@
       "name": "OpenEMM",
       "readme_url": "https://github.com/agnitas-org/openemm",
       "repo": "agnitas-org/openemm",
-      "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+      "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
       "source_url": "https://api.github.com/repos/agnitas-org/openemm/stargazers/history",
       "status": "ok"
     },
@@ -22071,7 +22071,7 @@
       "status": "ok"
     },
     "airwan-dev/opensport": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -22186,7 +22186,7 @@
       "name": "OpenSport",
       "readme_url": "https://github.com/airwan-dev/opensport",
       "repo": "airwan-dev/opensport",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/airwan-dev/opensport/stargazers/history",
       "status": "unavailable"
     },
@@ -29003,7 +29003,7 @@
       "status": "ok"
     },
     "anichikage/open-typora": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -29105,12 +29105,12 @@
       "name": "Open Typora",
       "readme_url": "https://github.com/anichikage/open-typora",
       "repo": "anichikage/open-typora",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/anichikage/open-typora/stargazers/history",
       "status": "unavailable"
     },
     "anil-matcha/open-duet": {
-      "checked_at": "2026-11-26T06:07:21.443923+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -30749,7 +30749,7 @@
       "name": "Open Duet",
       "readme_url": "https://github.com/anil-matcha/open-duet",
       "repo": "anil-matcha/open-duet",
-      "source_sha": "1ec5d1b5e6706a0af2e0c7a37e8e9fbc959dfd73",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/anil-matcha/open-duet/stargazers/history",
       "status": "unavailable"
     },
@@ -47661,7 +47661,7 @@
       "status": "ok"
     },
     "calesthio/openmontage": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-29T04:46:03.630871+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -48141,7 +48141,7 @@
       "name": "OpenMontage",
       "readme_url": "https://github.com/calesthio/openmontage",
       "repo": "calesthio/openmontage",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
       "source_url": "https://api.github.com/repos/calesthio/openmontage/stargazers/history",
       "status": "unavailable"
     },
@@ -61674,7 +61674,7 @@
       "status": "ok"
     },
     "copilotkit/openmuse": {
-      "checked_at": "2026-11-26T06:07:21.443923+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -61815,7 +61815,7 @@
       "name": "OpenMuse",
       "readme_url": "https://github.com/copilotkit/openmuse",
       "repo": "copilotkit/openmuse",
-      "source_sha": "1ec5d1b5e6706a0af2e0c7a37e8e9fbc959dfd73",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/copilotkit/openmuse/stargazers/history",
       "status": "unavailable"
     },
@@ -87372,7 +87372,7 @@
       "status": "ok"
     },
     "facebook/openzl": {
-      "checked_at": "2026-11-26T06:07:21.443923+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -88164,7 +88164,7 @@
       "name": "OpenZL",
       "readme_url": "https://github.com/facebook/openzl",
       "repo": "facebook/openzl",
-      "source_sha": "1ec5d1b5e6706a0af2e0c7a37e8e9fbc959dfd73",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/facebook/openzl/stargazers/history",
       "status": "unavailable"
     },
@@ -96745,16 +96745,16 @@
       "status": "ok"
     },
     "getopenpost/openpost": {
-      "checked_at": "2026-11-14T04:17:20.767821+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1794096000,
+          "newest_week": 1795305600,
           "oldest_week": 1773532800,
           "repository_created_at": "2026-03-21T11:12:13+00:00",
           "terminal_page": 2
         },
-        "fetched_at": "2026-11-14T04:17:20.767821+00:00",
+        "fetched_at": "2026-11-28T05:32:30.221360+00:00",
         "monthly_counts": [
           0,
           0,
@@ -96777,9 +96777,9 @@
           2,
           1,
           8,
-          39,
+          38,
           576,
-          211
+          210
         ],
         "months": [
           "2024-11",
@@ -96808,7 +96808,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+        "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
         "source_urls": [
           "https://api.github.com/repos/getopenpost/openpost/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/getopenpost/openpost/stargazers/history?per_page=30&page=2"
@@ -96816,15 +96816,41 @@
         "weeks": [
           {
             "days": [
+              2,
+              3,
+              1,
+              11,
+              5,
+              3,
+              0
+            ],
+            "total": 25,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              2,
+              1,
+              2,
+              5,
+              9,
+              5,
+              9
+            ],
+            "total": 33,
+            "week": 1794700800
+          },
+          {
+            "days": [
               4,
               9,
-              6,
+              5,
               0,
               3,
               0,
-              0
+              8
             ],
-            "total": 22,
+            "total": 29,
             "week": 1794096000
           },
           {
@@ -96868,7 +96894,7 @@
           },
           {
             "days": [
-              41,
+              40,
               26,
               7,
               4,
@@ -96876,7 +96902,7 @@
               3,
               0
             ],
-            "total": 85,
+            "total": 84,
             "week": 1791676800
           },
           {
@@ -96947,14 +96973,14 @@
           {
             "days": [
               0,
-              24,
+              23,
               4,
               4,
               3,
               2,
               0
             ],
-            "total": 37,
+            "total": 36,
             "week": 1788048000
           },
           {
@@ -97276,7 +97302,7 @@
       "name": "OpenPost",
       "readme_url": "https://github.com/getopenpost/openpost",
       "repo": "getopenpost/openpost",
-      "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/getopenpost/openpost/stargazers/history",
       "status": "ok"
     },
@@ -160945,7 +160971,7 @@
       "status": "ok"
     },
     "multi-applications/opentunes": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -161060,7 +161086,7 @@
       "name": "OpenTunes",
       "readme_url": "https://github.com/multi-applications/opentunes",
       "repo": "multi-applications/opentunes",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/multi-applications/opentunes/stargazers/history",
       "status": "unavailable"
     },
@@ -168507,7 +168533,7 @@
       "status": "ok"
     },
     "noemauser/openfeed": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -168609,7 +168635,7 @@
       "name": "OpenFeed",
       "readme_url": "https://github.com/noemauser/openfeed",
       "repo": "noemauser/openfeed",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/noemauser/openfeed/stargazers/history",
       "status": "unavailable"
     },
@@ -201517,16 +201543,16 @@
       "status": "ok"
     },
     "open-watcom/open-watcom-v2": {
-      "checked_at": "2026-11-14T04:17:20.767821+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2012-08-12T18:20:28+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-14T04:17:20.767821+00:00",
+        "fetched_at": "2026-11-28T05:32:30.221360+00:00",
         "monthly_counts": [
           17,
           10,
@@ -201580,7 +201606,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+        "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
         "source_urls": [
           "https://api.github.com/repos/open-watcom/open-watcom-v2/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/open-watcom/open-watcom-v2/stargazers/history?per_page=30&page=2",
@@ -201591,12 +201617,38 @@
           {
             "days": [
               1,
+              1,
+              0,
+              0,
+              0,
               2,
+              0
+            ],
+            "total": 4,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              1,
               0,
               0,
               0,
               0,
               0
+            ],
+            "total": 1,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
             ],
             "total": 3,
             "week": 1794096000
@@ -203121,32 +203173,6 @@
             ],
             "total": 3,
             "week": 1723334400
-          },
-          {
-            "days": [
-              0,
-              0,
-              1,
-              0,
-              1,
-              1,
-              0
-            ],
-            "total": 3,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0
-            ],
-            "total": 2,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -203155,7 +203181,7 @@
       "name": "Open Watcom v2",
       "readme_url": "https://github.com/open-watcom/open-watcom-v2",
       "repo": "open-watcom/open-watcom-v2",
-      "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/open-watcom/open-watcom-v2/stargazers/history",
       "status": "ok"
     },
@@ -292347,7 +292373,7 @@
       "status": "ok"
     },
     "opengamma/og-platform": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -293986,7 +294012,7 @@
       "name": "OpenGamma Platform",
       "readme_url": "https://github.com/opengamma/og-platform",
       "repo": "opengamma/og-platform",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/opengamma/og-platform/stargazers/history",
       "status": "unavailable"
     },
@@ -300487,16 +300513,16 @@
       "status": "ok"
     },
     "openhmd/openhmd": {
-      "checked_at": "2026-11-14T04:17:20.767821+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2013-05-14T23:37:05+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-14T04:17:20.767821+00:00",
+        "fetched_at": "2026-11-28T05:32:30.221360+00:00",
         "monthly_counts": [
           6,
           5,
@@ -300550,7 +300576,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+        "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
         "source_urls": [
           "https://api.github.com/repos/openhmd/openhmd/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/openhmd/openhmd/stargazers/history?per_page=30&page=2",
@@ -300569,6 +300595,32 @@
               0
             ],
             "total": 0,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
             "week": 1794096000
           },
           {
@@ -302091,32 +302143,6 @@
             ],
             "total": 0,
             "week": 1723334400
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 0,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              0
-            ],
-            "total": 1,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -302125,7 +302151,7 @@
       "name": "OpenHMD",
       "readme_url": "https://github.com/openhmd/openhmd",
       "repo": "openhmd/openhmd",
-      "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/openhmd/openhmd/stargazers/history",
       "status": "ok"
     },
@@ -313631,7 +313657,7 @@
       "status": "ok"
     },
     "openkuasa/openkuasaos": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -313733,7 +313759,7 @@
       "name": "OpenKuasa OS",
       "readme_url": "https://github.com/openkuasa/openkuasaos",
       "repo": "openkuasa/openkuasaos",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/openkuasa/openkuasaos/stargazers/history",
       "status": "unavailable"
     },
@@ -377926,7 +377952,7 @@
       "status": "ok"
     },
     "openpipe/openpipe": {
-      "checked_at": "2026-11-26T06:07:21.443923+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 403",
       "last_good": {
         "coverage": {
@@ -379565,7 +379591,7 @@
       "name": "OpenPipe",
       "readme_url": "https://github.com/openpipe/openpipe",
       "repo": "openpipe/openpipe",
-      "source_sha": "1ec5d1b5e6706a0af2e0c7a37e8e9fbc959dfd73",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/openpipe/openpipe/stargazers/history",
       "status": "unavailable"
     },
@@ -384880,16 +384906,16 @@
       "status": "ok"
     },
     "openrc/openrc": {
-      "checked_at": "2026-11-13T04:20:32.236788+00:00",
+      "checked_at": "2026-11-27T05:57:54.929763+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2013-04-13T23:21:59+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-13T04:20:32.236788+00:00",
+        "fetched_at": "2026-11-27T05:57:54.929763+00:00",
         "monthly_counts": [
           15,
           14,
@@ -384907,7 +384933,7 @@
           15,
           17,
           18,
-          65,
+          64,
           41,
           28,
           31,
@@ -384943,7 +384969,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+        "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
         "source_urls": [
           "https://api.github.com/repos/openrc/openrc/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/openrc/openrc/stargazers/history?per_page=30&page=2",
@@ -384953,15 +384979,41 @@
         "weeks": [
           {
             "days": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              2,
+              1
+            ],
+            "total": 6,
+            "week": 1794700800
+          },
+          {
+            "days": [
               0,
               2,
               0,
               1,
               1,
               0,
-              0
+              4
             ],
-            "total": 4,
+            "total": 8,
             "week": 1794096000
           },
           {
@@ -385384,13 +385436,13 @@
             "days": [
               5,
               5,
-              4,
+              3,
               2,
               2,
               4,
               1
             ],
-            "total": 23,
+            "total": 22,
             "week": 1774137600
           },
           {
@@ -386484,32 +386536,6 @@
             ],
             "total": 5,
             "week": 1723334400
-          },
-          {
-            "days": [
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0
-            ],
-            "total": 2,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              1,
-              1,
-              0,
-              1,
-              3,
-              0,
-              2
-            ],
-            "total": 8,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -386518,7 +386544,7 @@
       "name": "OpenRC",
       "readme_url": "https://github.com/openrc/openrc",
       "repo": "openrc/openrc",
-      "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+      "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
       "source_url": "https://api.github.com/repos/openrc/openrc/stargazers/history",
       "status": "ok"
     },
@@ -431148,16 +431174,16 @@
       "status": "ok"
     },
     "opensmalltalk/opensmalltalk-vm": {
-      "checked_at": "2026-11-14T04:17:20.767821+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2016-05-23T12:40:27+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-14T04:17:20.767821+00:00",
+        "fetched_at": "2026-11-28T05:32:30.221360+00:00",
         "monthly_counts": [
           3,
           9,
@@ -431211,7 +431237,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+        "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
         "source_urls": [
           "https://api.github.com/repos/opensmalltalk/opensmalltalk-vm/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/opensmalltalk/opensmalltalk-vm/stargazers/history?per_page=30&page=2",
@@ -431230,6 +431256,32 @@
               0
             ],
             "total": 0,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
             "week": 1794096000
           },
           {
@@ -432752,32 +432804,6 @@
             ],
             "total": 2,
             "week": 1723334400
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 0,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 1,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -432786,7 +432812,7 @@
       "name": "OpenSmalltalk",
       "readme_url": "https://github.com/opensmalltalk/opensmalltalk-vm",
       "repo": "opensmalltalk/opensmalltalk-vm",
-      "source_sha": "0478c7e9cc13045e64648c99894aaa8c73922542",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/opensmalltalk/opensmalltalk-vm/stargazers/history",
       "status": "ok"
     },
@@ -453566,16 +453592,16 @@
       "status": "ok"
     },
     "opentabletdriver/opentabletdriver": {
-      "checked_at": "2026-11-13T04:20:32.236788+00:00",
+      "checked_at": "2026-11-27T05:57:54.929763+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2019-09-30T02:58:36+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-13T04:20:32.236788+00:00",
+        "fetched_at": "2026-11-27T05:57:54.929763+00:00",
         "monthly_counts": [
           52,
           46,
@@ -453587,12 +453613,12 @@
           51,
           61,
           45,
-          73,
+          72,
           89,
           63,
           79,
           76,
-          60,
+          59,
           67,
           71,
           84,
@@ -453600,7 +453626,7 @@
           71,
           78,
           106,
-          98
+          97
         ],
         "months": [
           "2024-11",
@@ -453629,7 +453655,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+        "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
         "source_urls": [
           "https://api.github.com/repos/opentabletdriver/opentabletdriver/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/opentabletdriver/opentabletdriver/stargazers/history?per_page=30&page=2",
@@ -453639,15 +453665,41 @@
         "weeks": [
           {
             "days": [
-              4,
               3,
+              2,
+              2,
               4,
-              0,
-              3,
+              6,
               0,
               0
             ],
-            "total": 14,
+            "total": 17,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              4,
+              2,
+              4,
+              4,
+              0,
+              0,
+              4
+            ],
+            "total": 18,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              4,
+              3,
+              3,
+              0,
+              3,
+              1,
+              1
+            ],
+            "total": 15,
             "week": 1794096000
           },
           {
@@ -453666,14 +453718,14 @@
           {
             "days": [
               5,
-              3,
+              2,
               0,
-              7,
+              6,
               3,
               7,
               5
             ],
-            "total": 30,
+            "total": 28,
             "week": 1792886400
           },
           {
@@ -453694,12 +453746,12 @@
               5,
               1,
               5,
-              2,
+              3,
               3,
               4,
               3
             ],
-            "total": 23,
+            "total": 24,
             "week": 1791676800
           },
           {
@@ -454139,9 +454191,9 @@
               1,
               3,
               2,
-              3
+              2
             ],
-            "total": 13,
+            "total": 12,
             "week": 1771113600
           },
           {
@@ -454422,12 +454474,12 @@
               2,
               3,
               5,
-              4,
+              3,
               8,
               1,
               1
             ],
-            "total": 24,
+            "total": 23,
             "week": 1757808000
           },
           {
@@ -455170,32 +455222,6 @@
             ],
             "total": 10,
             "week": 1723334400
-          },
-          {
-            "days": [
-              2,
-              2,
-              1,
-              3,
-              1,
-              0,
-              1
-            ],
-            "total": 10,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              0,
-              1,
-              1,
-              1,
-              1,
-              1
-            ],
-            "total": 5,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -455204,7 +455230,7 @@
       "name": "OpenTabletDriver",
       "readme_url": "https://github.com/opentabletdriver/opentabletdriver",
       "repo": "opentabletdriver/opentabletdriver",
-      "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+      "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
       "source_url": "https://api.github.com/repos/opentabletdriver/opentabletdriver/stargazers/history",
       "status": "ok"
     },
@@ -477457,41 +477483,41 @@
       "status": "ok"
     },
     "openvla/openvla": {
-      "checked_at": "2026-11-13T04:20:32.236788+00:00",
+      "checked_at": "2026-11-27T05:57:54.929763+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2024-06-13T21:47:02+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-13T04:20:32.236788+00:00",
+        "fetched_at": "2026-11-27T05:57:54.929763+00:00",
         "monthly_counts": [
           188,
           186,
           197,
           238,
-          368,
-          252,
+          367,
+          251,
           214,
-          271,
+          270,
           262,
           251,
           288,
           284,
           336,
           278,
-          294,
+          293,
           204,
           384,
           310,
           281,
           228,
-          221,
+          220,
           185,
           191,
-          154
+          153
         ],
         "months": [
           "2024-11",
@@ -477520,7 +477546,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+        "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
         "source_urls": [
           "https://api.github.com/repos/openvla/openvla/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/openvla/openvla/stargazers/history?per_page=30&page=2",
@@ -477530,15 +477556,41 @@
         "weeks": [
           {
             "days": [
+              6,
+              3,
+              8,
+              4,
+              4,
+              0,
+              0
+            ],
+            "total": 25,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              4,
+              2,
+              8,
+              3,
+              6,
+              1,
+              6
+            ],
+            "total": 30,
+            "week": 1794700800
+          },
+          {
+            "days": [
               2,
               9,
               6,
               6,
-              3,
-              0,
-              0
+              4,
+              2,
+              3
             ],
-            "total": 26,
+            "total": 32,
             "week": 1794096000
           },
           {
@@ -477601,9 +477653,9 @@
               6,
               4,
               6,
-              6
+              5
             ],
-            "total": 28,
+            "total": 27,
             "week": 1791072000
           },
           {
@@ -477768,11 +477820,11 @@
               10,
               10,
               6,
-              3,
+              2,
               4,
               6
             ],
-            "total": 47,
+            "total": 46,
             "week": 1783209600
           },
           {
@@ -478066,12 +478118,12 @@
               9,
               10,
               17,
-              12,
+              11,
               11,
               8,
               1
             ],
-            "total": 68,
+            "total": 67,
             "week": 1769299200
           },
           {
@@ -478453,7 +478505,7 @@
           },
           {
             "days": [
-              12,
+              11,
               9,
               7,
               15,
@@ -478461,7 +478513,7 @@
               8,
               3
             ],
-            "total": 65,
+            "total": 64,
             "week": 1751155200
           },
           {
@@ -478612,12 +478664,12 @@
               10,
               13,
               7,
-              12,
+              11,
               14,
               8,
               8
             ],
-            "total": 72,
+            "total": 71,
             "week": 1743897600
           },
           {
@@ -478667,9 +478719,9 @@
               12,
               14,
               8,
-              8
+              7
             ],
-            "total": 78,
+            "total": 77,
             "week": 1741478400
           },
           {
@@ -479061,32 +479113,6 @@
             ],
             "total": 30,
             "week": 1723334400
-          },
-          {
-            "days": [
-              7,
-              6,
-              7,
-              5,
-              9,
-              2,
-              3
-            ],
-            "total": 39,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              6,
-              5,
-              7,
-              7,
-              5,
-              2,
-              1
-            ],
-            "total": 33,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -479095,7 +479121,7 @@
       "name": "OpenVLA",
       "readme_url": "https://github.com/openvla/openvla",
       "repo": "openvla/openvla",
-      "source_sha": "7160882a7d42ced8c6000f5329a741f37bb9a51d",
+      "source_sha": "be5953bc9a3f10ba4f848027d8f11edf81b6c4ca",
       "source_url": "https://api.github.com/repos/openvla/openvla/stargazers/history",
       "status": "ok"
     },
@@ -524371,16 +524397,16 @@
       "status": "ok"
     },
     "prophesee-ai/openeb": {
-      "checked_at": "2026-11-15T04:01:47.988791+00:00",
+      "checked_at": "2026-11-29T04:46:03.630871+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": false,
-          "newest_week": 1794096000,
-          "oldest_week": 1722124800,
+          "newest_week": 1795305600,
+          "oldest_week": 1723334400,
           "repository_created_at": "2021-03-23T09:31:38+00:00",
           "terminal_page": null
         },
-        "fetched_at": "2026-11-15T04:01:47.988791+00:00",
+        "fetched_at": "2026-11-29T04:46:03.630871+00:00",
         "monthly_counts": [
           3,
           6,
@@ -524434,7 +524460,7 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+        "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
         "source_urls": [
           "https://api.github.com/repos/prophesee-ai/openeb/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/prophesee-ai/openeb/stargazers/history?per_page=30&page=2",
@@ -524445,14 +524471,40 @@
           {
             "days": [
               0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              1,
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              0,
               1,
               0,
               0,
               0,
               0,
-              1
+              0
             ],
-            "total": 2,
+            "total": 1,
             "week": 1794096000
           },
           {
@@ -525975,32 +526027,6 @@
             ],
             "total": 0,
             "week": 1723334400
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 0,
-            "week": 1722729600
-          },
-          {
-            "days": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ],
-            "total": 0,
-            "week": 1722124800
           }
         ],
         "window_end_exclusive": "2026-11-01T00:00:00+00:00",
@@ -526009,7 +526035,7 @@
       "name": "OpenEB",
       "readme_url": "https://github.com/prophesee-ai/openeb",
       "repo": "prophesee-ai/openeb",
-      "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+      "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
       "source_url": "https://api.github.com/repos/prophesee-ai/openeb/stargazers/history",
       "status": "ok"
     },
@@ -540141,7 +540167,7 @@
       "status": "ok"
     },
     "shadowwalker2014/open-sunsama": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-28T05:32:30.221360+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -540712,7 +540738,7 @@
       "name": "Open Sunsama",
       "readme_url": "https://github.com/shadowwalker2014/open-sunsama",
       "repo": "shadowwalker2014/open-sunsama",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "582e00ae4deaf9c3eba67d213559ec378abb4b67",
       "source_url": "https://api.github.com/repos/shadowwalker2014/open-sunsama/stargazers/history",
       "status": "unavailable"
     },
@@ -575160,7 +575186,7 @@
       "status": "ok"
     },
     "wandb/openui": {
-      "checked_at": "2026-11-25T06:14:28.346815+00:00",
+      "checked_at": "2026-11-29T04:46:03.630871+00:00",
       "error": "GitHub history HTTP 403",
       "last_good": {
         "coverage": {
@@ -576799,7 +576825,7 @@
       "name": "OpenUI",
       "readme_url": "https://github.com/wandb/openui",
       "repo": "wandb/openui",
-      "source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+      "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
       "source_url": "https://api.github.com/repos/wandb/openui/stargazers/history",
       "status": "unavailable"
     },
@@ -579035,16 +579061,16 @@
       "status": "ok"
     },
     "wingedpanther/openshelf": {
-      "checked_at": "2026-11-15T04:01:47.988791+00:00",
+      "checked_at": "2026-11-29T04:46:03.630871+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1794096000,
+          "newest_week": 1795305600,
           "oldest_week": 1793491200,
           "repository_created_at": "2026-11-06T16:43:38+00:00",
           "terminal_page": 1
         },
-        "fetched_at": "2026-11-15T04:01:47.988791+00:00",
+        "fetched_at": "2026-11-29T04:46:03.630871+00:00",
         "monthly_counts": [
           0,
           0,
@@ -579098,22 +579124,48 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+        "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
         "source_urls": [
           "https://api.github.com/repos/wingedpanther/openshelf/stargazers/history?per_page=30&page=1"
         ],
         "weeks": [
           {
             "days": [
+              26,
+              12,
+              5,
+              75,
+              285,
+              149,
+              65
+            ],
+            "total": 617,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              18,
+              13,
+              86,
+              20,
+              6,
+              15,
+              11
+            ],
+            "total": 169,
+            "week": 1794700800
+          },
+          {
+            "days": [
               1,
               56,
               39,
               47,
-              109,
+              108,
               20,
-              21
+              29
             ],
-            "total": 293,
+            "total": 300,
             "week": 1794096000
           },
           {
@@ -579136,7 +579188,7 @@
       "name": "Open Shelf",
       "readme_url": "https://github.com/wingedpanther/openshelf",
       "repo": "wingedpanther/openshelf",
-      "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+      "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
       "source_url": "https://api.github.com/repos/wingedpanther/openshelf/stargazers/history",
       "status": "ok"
     },
@@ -585656,16 +585708,16 @@
       "status": "ok"
     },
     "zeekk0/openamika": {
-      "checked_at": "2026-11-15T04:01:47.988791+00:00",
+      "checked_at": "2026-11-29T04:46:03.630871+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1794096000,
+          "newest_week": 1795305600,
           "oldest_week": 1793491200,
           "repository_created_at": "2026-11-03T17:47:08+00:00",
           "terminal_page": 1
         },
-        "fetched_at": "2026-11-15T04:01:47.988791+00:00",
+        "fetched_at": "2026-11-29T04:46:03.630871+00:00",
         "monthly_counts": [
           0,
           0,
@@ -585719,11 +585771,37 @@
           "2026-10"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+        "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
         "source_urls": [
           "https://api.github.com/repos/zeekk0/openamika/stargazers/history?per_page=30&page=1"
         ],
         "weeks": [
+          {
+            "days": [
+              1,
+              1,
+              8,
+              6,
+              1,
+              2,
+              1
+            ],
+            "total": 20,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              19,
+              9,
+              5,
+              4,
+              1,
+              4,
+              1
+            ],
+            "total": 43,
+            "week": 1794700800
+          },
           {
             "days": [
               35,
@@ -585744,10 +585822,10 @@
               0,
               0,
               345,
-              108,
+              106,
               60
             ],
-            "total": 513,
+            "total": 511,
             "week": 1793491200
           }
         ],
@@ -585757,7 +585835,7 @@
       "name": "OpenAmika",
       "readme_url": "https://github.com/zeekk0/openamika",
       "repo": "zeekk0/openamika",
-      "source_sha": "110ff40c108d51c980deca9af2c8ff7c93e34b5b",
+      "source_sha": "151b19a677ffcfbd5bee367531ec8aeccd8a5c33",
       "source_url": "https://api.github.com/repos/zeekk0/openamika/stargazers/history",
       "status": "ok"
     },
@@ -587437,12 +587515,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 4,
-    "due_repositories": 13,
-    "eligible_repositories": 537,
-    "unattempted_repositories": 0
+    "attempted_repositories": 0,
+    "due_repositories": 27,
+    "eligible_repositories": 539,
+    "unattempted_repositories": 2
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "1ec5d1b5e6706a0af2e0c7a37e8e9fbc959dfd73",
-  "updated_at": "2026-11-26T06:07:21.443923+00:00"
+  "source_sha": "e512625564575e0806f1a0f38f85fc889f92c4ca",
+  "updated_at": "2026-11-30T02:40:54.015345+00:00"
 }
