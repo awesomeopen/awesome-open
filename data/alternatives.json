@@ -667,6 +667,36 @@
           "scope": "Cloud or self-hosted AI coding agents used by teams through Slack. The official README explicitly positions OpenComputer as a Devin alternative."
         }
       ]
+    },
+    {
+      "readme_url": "https://github.com/copilotkit/openbot",
+      "alternatives": [
+        {
+          "name": "Grok Bot",
+          "source_url": "https://www.copilotkit.ai/blog/openbot-whats-new",
+          "checked_utc_date": "2026-11-30",
+          "scope": "Persistent AI coworkers in a self-hostable agent workspace. The vendor release headline explicitly positions OpenBot as a Grok Bot alternative.",
+          "confidence": "high",
+          "claimant": "CopilotKit",
+          "source_quote": "the open-source alternative to Grok Bot, OpenAI dots, Muse and Duet"
+        },
+        {
+          "name": "OpenAI dots",
+          "source_url": "https://www.copilotkit.ai/blog/openbot-whats-new",
+          "checked_utc_date": "2026-11-30",
+          "scope": "AI coworker workspace with the documented OpenDots interface skin for users familiar with OpenAI dots. The vendor explicitly names it as an alternative; this does not establish feature parity or migration support.",
+          "confidence": "high",
+          "claimant": "CopilotKit"
+        },
+        {
+          "name": "Meta Muse",
+          "source_url": "https://www.copilotkit.ai/blog/openbot-whats-new",
+          "checked_utc_date": "2026-11-30",
+          "scope": "AI coworker workspace with the documented OpenFuse interface skin for users familiar with Meta Muse. The vendor explicitly names Muse as an alternative and identifies the skin as Meta Muse; this does not establish feature parity or migration support.",
+          "confidence": "high",
+          "claimant": "CopilotKit"
+        }
+      ]
     }
   ]
 }
