@@ -38,7 +38,7 @@ repeat the handover's rules.
 ## Sources of truth
 
 Re-read before each submission or update, in this order, as the handover sets:
-[WebMCPlet README](../webmcplet/README.md), [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/v0.3.0/CHANGELOG.md),
+[WebMCPlet README](../webmcplet/README.md), [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/v0.3.1/CHANGELOG.md),
 [Cabinet contract](../site/WEBMCP-CABINET.md),
 [research notes](../PRD/2026-11-06_WebMCPlet-research.md) and
 [LICENSE.md](../LICENSE.md). Facts that a listing states (release, tool names,

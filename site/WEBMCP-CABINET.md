@@ -46,9 +46,10 @@ cabinet_find and its revision, then call cabinet_compare." In the
 with that message and not with "Select at least one project first.", which the page's
 own Compare button still shows.
 
-The page also hands the four tools to [WebMCPlet](../webmcplet/README.md) through
-`window.webmcpletTools`, so its assistant can operate the same selection; its
-calls appear as "Assistant" in the activity log. The Catalog turns the assistant on as an
+The on-device assistant can search, inspect a project and compare the visitor’s current
+selection. Visitors choose projects in the Cabinet. Native WebMCP clients can also call
+`cabinet_arrange`. Assistant calls appear as “Assistant” in the activity log.
+The Catalog enables the assistant as an
 experiment ([B-PR335-02](../brand/decisions/B-PR335-02.md)); it appears where Chrome offers
 its on-device model. The page registers WebMCPlet's
 `list_sections`, `list_find` and `list_get` beside these tools, from the same catalog.
