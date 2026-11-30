@@ -28,7 +28,7 @@
     "2026-09",
     "2026-10"
   ],
-  "refreshed_utc_date": "2026-11-29",
+  "refreshed_utc_date": "2026-11-30",
   "metric": "Deduplicated HN story submissions per UTC month. Search coverage is best-effort and depends on the HN Algolia index.",
   "eligibility": {
     "minimum_stories": 6,
@@ -423391,6 +423391,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenRAR",
+        "Open Record and Replay",
         "github.com/Scoheart/OpenRAR"
       ],
       "monthly_counts": [
@@ -423423,14 +423424,37 @@
       "story_count": 0,
       "active_months": 0,
       "stories": [],
-      "excluded_candidates": [],
+      "excluded_candidates": [
+        {
+          "id": "48857109",
+          "title": "Record and Replay, teach AI agents desktop workflows by showing them once",
+          "url": "https://github.com/video-db/open-record-replay",
+          "created_at": "2026-07-10T08:04:05+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48857109",
+          "source_url": "https://hn.algolia.com/api/v1/items/48857109",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Record+and+Replay&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FScoheart%2FOpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2FScoheart%2FOpenRAR&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
+      "broad_stories": [
+        {
+          "id": "48857109",
+          "title": "Record and Replay, teach AI agents desktop workflows by showing them once",
+          "url": "https://github.com/video-db/open-record-replay",
+          "created_at": "2026-07-10T08:04:05+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48857109",
+          "source_url": "https://hn.algolia.com/api/v1/items/48857109",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 1,
       "broad_monthly_counts": [
         0,
         0,
@@ -423452,12 +423476,13 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Record+and+Replay&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FScoheart%2FOpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -465229,6 +465254,140 @@
       "broad_search_url": "https://hn.algolia.com/?query=Open+Semantic+Search&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
     },
     {
+      "name": "Opensidian",
+      "slug": "catalog-0753853a07aebabc",
+      "readme_url": "https://github.com/jpzk/opensidian",
+      "repositories": [
+        "jpzk/opensidian"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/jpzk/opensidian"
+      ],
+      "identity_sources": [
+        "https://github.com/jpzk/opensidian"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "Opensidian",
+        "github.com/jpzk/opensidian"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "id": "47676461",
+          "title": "Show HN: Opensidian: Local-first notes in the browser with POSIX shell and sync",
+          "url": "https://opensidian.com",
+          "created_at": "2026-04-07T14:59:59+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47676461",
+          "source_url": "https://hn.algolia.com/api/v1/items/47676461",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50070286",
+          "title": "Show HN: Opensidian",
+          "url": "https://opensidian.org/",
+          "created_at": "2026-10-13T12:00:00+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50070286",
+          "source_url": "https://hn.algolia.com/api/v1/items/50070286",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Opensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fjpzk%2Fopensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fjpzk%2Fopensidian&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "47676461",
+          "title": "Show HN: Opensidian: Local-first notes in the browser with POSIX shell and sync",
+          "url": "https://opensidian.com",
+          "created_at": "2026-04-07T14:59:59+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47676461",
+          "source_url": "https://hn.algolia.com/api/v1/items/47676461",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50070286",
+          "title": "Show HN: Opensidian",
+          "url": "https://opensidian.org/",
+          "created_at": "2026-10-13T12:00:00+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50070286",
+          "source_url": "https://hn.algolia.com/api/v1/items/50070286",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 2,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Opensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fjpzk%2Fopensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=Opensidian&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+    },
+    {
       "active_months": 0,
       "broad_monthly_counts": [
         0,
@@ -488296,6 +488455,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenComputers&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
     },
     {
+      "name": "OpenComputers: Rebooted",
+      "slug": "catalog-9f99bc2a691939f4",
+      "readme_url": "https://github.com/PC-Logix/OpenComputers",
+      "repositories": [
+        "PC-Logix/OpenComputers"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/PC-Logix/OpenComputers"
+      ],
+      "identity_sources": [
+        "https://github.com/PC-Logix/OpenComputers"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenComputers: Rebooted",
+        "github.com/PC-Logix/OpenComputers"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Rebooted&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FPC-Logix%2FOpenComputers&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FPC-Logix%2FOpenComputers&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Rebooted&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FPC-Logix%2FOpenComputers&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenComputers%3A+Rebooted&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+    },
+    {
       "name": "OpenController",
       "slug": "catalog-84147736b7bcc291",
       "readme_url": "https://github.com/Brunovncs/OpenController",
@@ -503400,49 +503651,27 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenSfM&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
     },
     {
-      "active_months": 0,
-      "broad_monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1,
-        0
+      "name": "OpenStreetMap website",
+      "slug": "catalog-3479839df741f43c",
+      "readme_url": "https://github.com/openstreetmap/openstreetmap-website",
+      "repositories": [
+        "openstreetmap/openstreetmap-website"
       ],
-      "broad_queries": [
-        "OpenStreetMap website",
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
         "github.com/openstreetmap/openstreetmap-website"
       ],
-      "broad_query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "broad_search_url": "https://hn.algolia.com/?query=OpenStreetMap+website&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-      "broad_story_count": 1,
-      "coverage": "catalog-url-only",
-      "domains": [],
-      "eligible": false,
-      "exact_urls": [],
       "identity_sources": [
         "https://github.com/openstreetmap/openstreetmap-website"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenStreetMap website",
+        "openstreetmap-website",
+        "github.com/openstreetmap/openstreetmap-website"
       ],
       "monthly_counts": [
         0,
@@ -503470,48 +503699,73 @@
         0,
         0
       ],
-      "name": "OpenStreetMap website",
-      "queries": [
-        "github.com/openstreetmap/openstreetmap-website"
-      ],
-      "query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "readme_url": "https://github.com/openstreetmap/openstreetmap-website",
-      "repositories": [
-        "openstreetmap/openstreetmap-website"
-      ],
-      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenstreetmap%2Fopenstreetmap-website&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-      "slug": "catalog-3479839df741f43c",
+      "eligible": false,
       "story_count": 0,
-      "title_aliases": [],
+      "active_months": 0,
       "stories": [],
       "excluded_candidates": [
         {
-          "created_at": "2026-09-12T16:25:08+00:00",
-          "hn_url": "https://news.ycombinator.com/item?id=49674050",
           "id": "49674050",
-          "month": "2026-09",
-          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-          "source_url": "https://hn.algolia.com/api/v1/items/49674050",
           "title": "Make your first edit to OpenStreetMap",
-          "url": "https://high5apps.github.io/josm-plugin-website-wizard/"
+          "url": "https://high5apps.github.io/josm-plugin-website-wizard/",
+          "created_at": "2026-09-12T16:25:08+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49674050",
+          "source_url": "https://hn.algolia.com/api/v1/items/49674050",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
         }
       ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenstreetmap%2Fopenstreetmap-website&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
       "broad_stories": [
         {
-          "created_at": "2026-09-12T16:25:08+00:00",
-          "hn_url": "https://news.ycombinator.com/item?id=49674050",
           "id": "49674050",
-          "month": "2026-09",
-          "reason": "Candidate: exact-word title/URL search",
-          "source_url": "https://hn.algolia.com/api/v1/items/49674050",
           "title": "Make your first edit to OpenStreetMap",
-          "url": "https://high5apps.github.io/josm-plugin-website-wizard/"
+          "url": "https://high5apps.github.io/josm-plugin-website-wizard/",
+          "created_at": "2026-09-12T16:25:08+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49674050",
+          "source_url": "https://hn.algolia.com/api/v1/items/49674050",
+          "reason": "Candidate: exact-word title/URL search"
         }
-      ]
+      ],
+      "broad_story_count": 1,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenStreetMap+website&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
     },
     {
       "name": "OpenTripPlanner",
@@ -648984,9 +649238,8 @@
     },
     "https://github.com/openstreetmap/openstreetmap-website": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-11-30T01:30:40.424875+00:00",
       "last_good": {
-        "identity_key": "29a7dc33d6477e06ce02636ef12468e7016b4b0d25d6be1183058bfd92d46c70",
         "months": [
           "2024-11",
           "2024-12",
@@ -649013,50 +649266,29 @@
           "2026-09",
           "2026-10"
         ],
+        "identity_key": "85597597c37cf59ad338cef952ae3fc4a0d638b28ed2f187d248ff3c9f444668",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0
+          "name": "OpenStreetMap website",
+          "slug": "catalog-3479839df741f43c",
+          "readme_url": "https://github.com/openstreetmap/openstreetmap-website",
+          "repositories": [
+            "openstreetmap/openstreetmap-website"
           ],
-          "broad_queries": [
-            "OpenStreetMap website",
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
             "github.com/openstreetmap/openstreetmap-website"
           ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenStreetMap+website&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 1,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
           "identity_sources": [
             "https://github.com/openstreetmap/openstreetmap-website"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenStreetMap website",
+            "openstreetmap-website",
+            "github.com/openstreetmap/openstreetmap-website"
           ],
           "monthly_counts": [
             0,
@@ -649084,52 +649316,104 @@
             0,
             0
           ],
-          "name": "OpenStreetMap website",
-          "queries": [
-            "github.com/openstreetmap/openstreetmap-website"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/openstreetmap/openstreetmap-website",
-          "repositories": [
-            "openstreetmap/openstreetmap-website"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenstreetmap%2Fopenstreetmap-website&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-3479839df741f43c",
+          "eligible": false,
           "story_count": 0,
-          "title_aliases": [],
+          "active_months": 0,
           "stories": [],
           "excluded_candidates": [
             {
-              "created_at": "2026-09-12T16:25:08+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49674050",
               "id": "49674050",
-              "month": "2026-09",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/49674050",
               "title": "Make your first edit to OpenStreetMap",
-              "url": "https://high5apps.github.io/josm-plugin-website-wizard/"
+              "url": "https://high5apps.github.io/josm-plugin-website-wizard/",
+              "created_at": "2026-09-12T16:25:08+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49674050",
+              "source_url": "https://hn.algolia.com/api/v1/items/49674050",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             }
           ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenstreetmap%2Fopenstreetmap-website&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
           "broad_stories": [
             {
-              "created_at": "2026-09-12T16:25:08+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49674050",
               "id": "49674050",
-              "month": "2026-09",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/49674050",
               "title": "Make your first edit to OpenStreetMap",
-              "url": "https://high5apps.github.io/josm-plugin-website-wizard/"
+              "url": "https://high5apps.github.io/josm-plugin-website-wizard/",
+              "created_at": "2026-09-12T16:25:08+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49674050",
+              "source_url": "https://hn.algolia.com/api/v1/items/49674050",
+              "reason": "Candidate: exact-word title/URL search"
             }
-          ]
+          ],
+          "broad_story_count": 1,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenStreetMap+website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenstreetmap%2Fopenstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openstreetmap-website&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenStreetMap+website&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-11-30T01:30:40.424875+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "85597597c37cf59ad338cef952ae3fc4a0d638b28ed2f187d248ff3c9f444668",
+      "pending_months": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
     },
     "https://github.com/dscripka/openwakeword": {
       "status": "ok",
@@ -731015,7 +731299,7 @@
     },
     "https://github.com/scoheart/openrar": {
       "status": "ok",
-      "checked_at": "2026-11-23T01:42:52.329122+00:00",
+      "checked_at": "2026-11-30T01:30:40.424875+00:00",
       "last_good": {
         "months": [
           "2024-11",
@@ -731043,7 +731327,7 @@
           "2026-09",
           "2026-10"
         ],
-        "identity_key": "527862faa09fad3c081c2a81f0912f7ef38ef19ad6ff8c476cd796fdaea9aedf",
+        "identity_key": "2473782854b1368f03109f30e0a7ffca89fc7196f0e11dc697671934a7531d57",
         "project": {
           "name": "OpenRAR",
           "slug": "catalog-30d76d1fe3350d3f",
@@ -731064,6 +731348,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenRAR",
+            "Open Record and Replay",
             "github.com/Scoheart/OpenRAR"
           ],
           "monthly_counts": [
@@ -731096,14 +731381,37 @@
           "story_count": 0,
           "active_months": 0,
           "stories": [],
-          "excluded_candidates": [],
+          "excluded_candidates": [
+            {
+              "id": "48857109",
+              "title": "Record and Replay, teach AI agents desktop workflows by showing them once",
+              "url": "https://github.com/video-db/open-record-replay",
+              "created_at": "2026-07-10T08:04:05+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48857109",
+              "source_url": "https://hn.algolia.com/api/v1/items/48857109",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Record+and+Replay&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FScoheart%2FOpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2FScoheart%2FOpenRAR&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_stories": [],
-          "broad_story_count": 0,
+          "broad_stories": [
+            {
+              "id": "48857109",
+              "title": "Record and Replay, teach AI agents desktop workflows by showing them once",
+              "url": "https://github.com/video-db/open-record-replay",
+              "created_at": "2026-07-10T08:04:05+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48857109",
+              "source_url": "https://hn.algolia.com/api/v1/items/48857109",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 1,
           "broad_monthly_counts": [
             0,
             0,
@@ -731125,21 +731433,22 @@
             0,
             0,
             0,
-            0,
+            1,
             0,
             0,
             0
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Record+and+Replay&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FScoheart%2FOpenRAR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenRAR&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
         },
-        "collected_at": "2026-11-23T01:42:52.329122+00:00"
+        "collected_at": "2026-11-30T01:30:40.424875+00:00"
       },
       "pending": {},
-      "pending_identity_key": "527862faa09fad3c081c2a81f0912f7ef38ef19ad6ff8c476cd796fdaea9aedf",
+      "pending_identity_key": "2473782854b1368f03109f30e0a7ffca89fc7196f0e11dc697671934a7531d57",
       "pending_months": [
         "2024-11",
         "2024-12",
@@ -1112750,34 +1113059,387 @@
         "collected_at": "2026-11-23T12:10:28.540497+00:00"
       },
       "status": "ok"
+    },
+    "https://github.com/jpzk/opensidian": {
+      "pending": {},
+      "pending_identity_key": "ef43872578c3c65d888719fbb6a6ddd8adc83b02daf171a55f7a0a2edee2aad0",
+      "pending_months": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "checked_at": "2026-11-30T01:30:40.424875+00:00",
+      "last_good": {
+        "months": [
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10"
+        ],
+        "identity_key": "ef43872578c3c65d888719fbb6a6ddd8adc83b02daf171a55f7a0a2edee2aad0",
+        "project": {
+          "name": "Opensidian",
+          "slug": "catalog-0753853a07aebabc",
+          "readme_url": "https://github.com/jpzk/opensidian",
+          "repositories": [
+            "jpzk/opensidian"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/jpzk/opensidian"
+          ],
+          "identity_sources": [
+            "https://github.com/jpzk/opensidian"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "Opensidian",
+            "github.com/jpzk/opensidian"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [
+            {
+              "id": "47676461",
+              "title": "Show HN: Opensidian: Local-first notes in the browser with POSIX shell and sync",
+              "url": "https://opensidian.com",
+              "created_at": "2026-04-07T14:59:59+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47676461",
+              "source_url": "https://hn.algolia.com/api/v1/items/47676461",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50070286",
+              "title": "Show HN: Opensidian",
+              "url": "https://opensidian.org/",
+              "created_at": "2026-10-13T12:00:00+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50070286",
+              "source_url": "https://hn.algolia.com/api/v1/items/50070286",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Opensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fjpzk%2Fopensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fjpzk%2Fopensidian&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "broad_stories": [
+            {
+              "id": "47676461",
+              "title": "Show HN: Opensidian: Local-first notes in the browser with POSIX shell and sync",
+              "url": "https://opensidian.com",
+              "created_at": "2026-04-07T14:59:59+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47676461",
+              "source_url": "https://hn.algolia.com/api/v1/items/47676461",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50070286",
+              "title": "Show HN: Opensidian",
+              "url": "https://opensidian.org/",
+              "created_at": "2026-10-13T12:00:00+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50070286",
+              "source_url": "https://hn.algolia.com/api/v1/items/50070286",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 2,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Opensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fjpzk%2Fopensidian&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=Opensidian&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+        },
+        "collected_at": "2026-11-30T01:30:40.424875+00:00"
+      },
+      "status": "ok"
+    },
+    "https://github.com/pc-logix/opencomputers": {
+      "pending": {},
+      "pending_identity_key": "27298c3ea960d3a8d41f64d23e81da237c3ca4f424295f9beef317dd6aa52f6d",
+      "pending_months": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "checked_at": "2026-11-30T01:30:40.424875+00:00",
+      "last_good": {
+        "months": [
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10"
+        ],
+        "identity_key": "27298c3ea960d3a8d41f64d23e81da237c3ca4f424295f9beef317dd6aa52f6d",
+        "project": {
+          "name": "OpenComputers: Rebooted",
+          "slug": "catalog-9f99bc2a691939f4",
+          "readme_url": "https://github.com/PC-Logix/OpenComputers",
+          "repositories": [
+            "PC-Logix/OpenComputers"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/PC-Logix/OpenComputers"
+          ],
+          "identity_sources": [
+            "https://github.com/PC-Logix/OpenComputers"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenComputers: Rebooted",
+            "github.com/PC-Logix/OpenComputers"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Rebooted&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FPC-Logix%2FOpenComputers&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2FPC-Logix%2FOpenComputers&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Rebooted&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FPC-Logix%2FOpenComputers&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenComputers%3A+Rebooted&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+        },
+        "collected_at": "2026-11-30T01:30:40.424875+00:00"
+      },
+      "status": "ok"
     }
   },
   "budget": {
-    "utc_date": "2026-11-29",
-    "requests_used": 16,
+    "utc_date": "2026-11-30",
+    "requests_used": 10,
     "limit": 160,
     "paused": false,
-    "projects_used": 1,
+    "projects_used": 4,
     "project_limit": 50,
     "attempted_urls": [
-      "https://github.com/sindresorhus/open"
+      "https://github.com/jpzk/opensidian",
+      "https://github.com/openstreetmap/openstreetmap-website",
+      "https://github.com/scoheart/openrar",
+      "https://github.com/pc-logix/opencomputers"
     ],
     "lane_projects": {
-      "new": 0,
-      "refresh": 0,
-      "continuation": 1
+      "new": 2,
+      "refresh": 2,
+      "continuation": 0
     },
     "lane_requests": {
-      "new": 0,
-      "refresh": 0,
-      "continuation": 16
+      "new": 4,
+      "refresh": 6,
+      "continuation": 0
     }
   },
   "selection_report": {
-    "catalog_projects": 591,
-    "due_projects": 1,
-    "attempted_projects": 1,
-    "current_window_projects": 591,
+    "catalog_projects": 593,
+    "due_projects": 4,
+    "attempted_projects": 4,
+    "current_window_projects": 593,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
