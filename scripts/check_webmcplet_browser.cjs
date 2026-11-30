@@ -255,7 +255,7 @@ async function panelChecks(browser, label, open, report) {
     await page.locator('#specimen-cabinet > summary').click();
     assert.deepEqual(await page.evaluate(() => window.webmcpletTools.map(t => t.name).sort()), ['cabinet_compare', 'cabinet_find', 'cabinet_inspect']);
     await page.locator(PANEL).locator('button.trigger').click();
-    await page.locator(PANEL).getByLabel('Question').fill('Compare the two video editors I selected.');
+    await page.locator(PANEL).getByLabel('Question').fill('Compare my selected video editors.');
     await page.locator(PANEL).getByRole('button', { name: 'Send', exact: true }).click();
     const answered = page.locator(PANEL).locator('ol[aria-label="Items in the answer"] li');
     await answered.nth(1).waitFor();
