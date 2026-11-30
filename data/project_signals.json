@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T02:39:20Z",
+  "collected_at": "2026-11-30T02:52:56Z",
   "method_version": "1",
   "provider_retry_after": {
     "languages": "2026-11-30T03:39:20Z",
@@ -9263,6 +9263,45 @@
         "last_success_at": null,
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/greendelta/olca-app",
+        "status": "unavailable"
+      }
+    },
+    "habzg/opencomputers-modernized": {
+      "languages": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/habzg/opencomputers-modernized/languages",
+        "status": "pending"
+      },
+      "release": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/habzg/opencomputers-modernized/releases/latest",
+        "status": "pending"
+      },
+      "scorecard": {
+        "check_time_precision": "second",
+        "checked_at": "2026-11-30T02:52:56Z",
+        "error": "not_found",
+        "etag": null,
+        "fetch_status": "not_found",
+        "http_status": 404,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.scorecard.dev/projects/github.com/habzg/opencomputers-modernized",
         "status": "unavailable"
       }
     },
@@ -43956,5 +43995,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "e512625564575e0806f1a0f38f85fc889f92c4ca"
+  "source_sha": "4c883d4cfb4d02e9e1f3da9a2cfa1130e167eeed"
 }

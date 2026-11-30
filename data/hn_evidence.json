@@ -488455,6 +488455,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenComputers&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
     },
     {
+      "name": "OpenComputers: Modernized",
+      "slug": "catalog-192a0cf06e090beb",
+      "readme_url": "https://github.com/habzg/OpenComputers-Modernized",
+      "repositories": [
+        "habzg/OpenComputers-Modernized"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/habzg/OpenComputers-Modernized"
+      ],
+      "identity_sources": [
+        "https://github.com/habzg/OpenComputers-Modernized"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenComputers: Modernized",
+        "github.com/habzg/OpenComputers-Modernized"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fhabzg%2FOpenComputers-Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fhabzg%2FOpenComputers-Modernized&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fhabzg%2FOpenComputers-Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenComputers%3A+Modernized&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+    },
+    {
       "name": "OpenComputers: Rebooted",
       "slug": "catalog-9f99bc2a691939f4",
       "readme_url": "https://github.com/PC-Logix/OpenComputers",
@@ -1113409,37 +1113501,192 @@
         "collected_at": "2026-11-30T01:30:40.424875+00:00"
       },
       "status": "ok"
+    },
+    "https://github.com/habzg/opencomputers-modernized": {
+      "pending": {},
+      "pending_identity_key": "6593f4082584a21c7d52b7392e403d51ac8849731f3376972b8b39f11b61d796",
+      "pending_months": [
+        "2024-11",
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "checked_at": "2026-11-30T02:52:45.616934+00:00",
+      "last_good": {
+        "months": [
+          "2024-11",
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10"
+        ],
+        "identity_key": "6593f4082584a21c7d52b7392e403d51ac8849731f3376972b8b39f11b61d796",
+        "project": {
+          "name": "OpenComputers: Modernized",
+          "slug": "catalog-192a0cf06e090beb",
+          "readme_url": "https://github.com/habzg/OpenComputers-Modernized",
+          "repositories": [
+            "habzg/OpenComputers-Modernized"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/habzg/OpenComputers-Modernized"
+          ],
+          "identity_sources": [
+            "https://github.com/habzg/OpenComputers-Modernized"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenComputers: Modernized",
+            "github.com/habzg/OpenComputers-Modernized"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fhabzg%2FOpenComputers-Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fhabzg%2FOpenComputers-Modernized&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComputers%3A+Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fhabzg%2FOpenComputers-Modernized&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenComputers%3A+Modernized&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+        },
+        "collected_at": "2026-11-30T02:52:45.616934+00:00"
+      },
+      "status": "ok"
     }
   },
   "budget": {
     "utc_date": "2026-11-30",
-    "requests_used": 10,
+    "requests_used": 12,
     "limit": 160,
     "paused": false,
-    "projects_used": 4,
+    "projects_used": 5,
     "project_limit": 50,
     "attempted_urls": [
       "https://github.com/jpzk/opensidian",
       "https://github.com/openstreetmap/openstreetmap-website",
       "https://github.com/pc-logix/opencomputers",
-      "https://github.com/scoheart/openrar"
+      "https://github.com/scoheart/openrar",
+      "https://github.com/habzg/opencomputers-modernized"
     ],
     "lane_projects": {
-      "new": 2,
+      "new": 3,
       "refresh": 2,
       "continuation": 0
     },
     "lane_requests": {
-      "new": 4,
+      "new": 6,
       "refresh": 6,
       "continuation": 0
     }
   },
   "selection_report": {
-    "catalog_projects": 593,
-    "due_projects": 0,
-    "attempted_projects": 0,
-    "current_window_projects": 593,
+    "catalog_projects": 594,
+    "due_projects": 1,
+    "attempted_projects": 1,
+    "current_window_projects": 594,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
