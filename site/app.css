@@ -220,7 +220,6 @@ body.app {height:100dvh;overflow:hidden;font:14px/1.5 var(--rs-font);}
 @container plate (max-width:759px) {
   /* The evidence grid's own breakpoints follow the window; in a narrow pane it takes four columns. */
   .pane .pg-row {grid-template-columns:repeat(4,minmax(0,1fr));}
-  .pane .pg-reserved.pg-wide {grid-column:span 2;}
   /* Where it runs takes the whole row so its setup popup has room. */
   .pane .pg-runs {grid-column:1 / -1;margin-top:calc(var(--pg-lane) - var(--pg-gap));}
   .pane .pg-alts {grid-template-columns:repeat(2,minmax(0,1fr));}
@@ -237,7 +236,7 @@ body.app {height:100dvh;overflow:hidden;font:14px/1.5 var(--rs-font);}
 /* On a phone the plate covers the screen and keeps the one-column evidence grid. */
 @media(max-width:720px) {
   .pane .pg-row,.pane .pg-alts {grid-template-columns:minmax(0,1fr);}
-  .pane .pg-box,.pane .pg-reserved.pg-wide,.pane .pg-runs,.pane .pg-alt {grid-column:1 / -1;}
+  .pane .pg-box,.pane .pg-runs,.pane .pg-alt {grid-column:1 / -1;}
   .pane .pg-runs {margin-top:0;}
 }
 

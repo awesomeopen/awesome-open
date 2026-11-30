@@ -170,9 +170,8 @@
     url.hash = SHEETS.test(id || "") ? id : id ? "project-" + id : "";
     try { window.history.replaceState(null, "", url); } catch (_) {}
   }
-  function open(id, options) {
+  function open(id) {
     if (!byId.has(id)) return;
-    options = options || {};
     var mine = ++sequence;
     if (request) request.abort();
     request = typeof AbortController === "function" ? new AbortController() : { abort: function () {} };
@@ -235,7 +234,6 @@
     else if (row && !row.hidden) row.firstElementChild.focus({ preventScroll: true });
   }
 
-  /* About: everything that is not the catalog, shown in the plate's place. */
   // catalog.js picks one footer panorama per load for the About sheet's closing image.
   /* Sheets: About and the three field-guide pages share the About pane; a rider picks one.
      The pages load in a frame and hide their own navigation there; their catalog links act here. */
@@ -439,7 +437,6 @@
     if (plate && plate.plateLayout) plate.plateLayout();
   }).observe(scroll);
 
-  // Search and filters need this script; without it the page is a static list of record links.
   $("filters").hidden = false; $("search-form").hidden = false;
   setControls();
   render();
