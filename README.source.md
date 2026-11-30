@@ -44,7 +44,7 @@
 | [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) | Chat assistant that handles tasks, interacts with external systems, and retrieves information.<br>Alternative to: [ChatGPT](https://projects.laion.ai/Open-Assistant/blog/we-need-your-help) |
 | [OpenAttention](https://github.com/hyunwoo137/OpenAttention) | Sparse-attention implementation that combines selected key-value tokens with cluster proxies during language-model inference. |
 | [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | AI models and framework for phone automation. |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Self-hostable workspace for AI coworkers with browsers, files, tools, and interactive results. |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Self-hostable workspace for AI coworkers with browsers, files, tools, and interactive results.<br>Alternative to: [Grok Bot](https://www.copilotkit.ai/blog/openbot-whats-new), [OpenAI dots](https://www.copilotkit.ai/blog/openbot-whats-new), [Meta Muse](https://www.copilotkit.ai/blog/openbot-whats-new) |
 | [OpenBot](https://github.com/regnull/openbot) | Self-hosted platform for persistent AI bots with shared conversations, tools, memory, and workflows. |
 | [Open Canvas](https://github.com/langchain-ai/open-canvas) | Web application for writing documents and editing code collaboratively with AI agents. |
 | [OpenCharm](https://github.com/opencharm-labs/opencharm) | macOS desktop companion for AI agents with animated status faces, push-to-talk input, and spoken replies. |
