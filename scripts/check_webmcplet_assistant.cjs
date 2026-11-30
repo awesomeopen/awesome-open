@@ -24,27 +24,29 @@ const RUNS = Number(argv.runs || 20), CDP = 9336, PANEL = '[data-webmcplet-host]
 const SCRIPT = path.join(__dirname, '..', 'site', 'vendor', 'webmcplet', 'webmcplet.js');
 
 const JOURNEYS = [
-  { id: 'video-compare', page: 'ao', request: 'Find a video editor and compare two.', expected: ['cabinet_find', 'video edit', 'projects'] },
+  { id: 'video-compare', page: 'ao', request: 'Compare the two video editors I selected in the Cabinet.', expected: ['cabinet_find', 'video edit', 'items'] },
   { id: 'markdown-editor', page: 'mac', request: 'Find a Markdown editor.', expected: ['list_find', 'markdown edit', 'items'] },
   { id: 'family-photos', page: 'ao', request: 'Manage family photos on my own server.' },
   // Owner's question, 2026-11-15: the whole phrase matches nothing; "NotebookLM" alone does.
-  { id: 'notebooklm', page: 'ao', request: 'Find a NotebookLM alternative.', expected: ['cabinet_find', 'notebooklm', 'projects'] },
+  { id: 'notebooklm', page: 'ao', request: 'Find a NotebookLM alternative.', expected: ['cabinet_find', 'notebooklm', 'items'] },
   // Follow-ups: the second request refers to the first answer.
-  { id: 'video-mit', page: 'ao', request: ['Find a video editor.', 'Which of those has an MIT license?'], expected: ['cabinet_find', 'video edit', 'projects'] },
+  { id: 'video-mit', page: 'ao', request: ['Find a video editor.', 'Which of those has an MIT license?'], expected: ['cabinet_find', 'video edit', 'items'] },
   { id: 'markdown-first', page: 'mac', request: ['Find a Markdown editor.', 'Tell me more about the first one.'] }
 ];
 
 async function open(context, journey) {
   const page = await context.newPage();
-  // The Catalog enables the assistant with the Cabinet's tools; the same attributes keep
-  // older builds comparable (the first of duplicate attributes wins, with equal values).
   if (journey.page === 'ao') {
-    await page.route(AO, async route => {
-      const response = await route.fetch();
-      route.fulfill({ response, body: (await response.text()).replace('data-webmcplet-title=',
-        'data-webmcplet-assistant="on" data-webmcplet-assistant-tools="cabinet_arrange cabinet_compare cabinet_find cabinet_inspect" data-webmcplet-title=') });
-    });
     await page.goto(AO);
+    if (journey.id === 'video-compare') {
+      await page.locator('#specimen-cabinet > summary').click();
+      await page.locator('#cabinet-query').fill('video edit');
+      await page.locator('#cabinet-query').press('Enter');
+      const add = page.locator('#cabinet-results button:enabled');
+      await add.first().click();
+      await add.first().click();
+      await page.locator('#specimen-cabinet > summary').click();
+    }
   }
   else {
     await page.route(MAC + 'webmcplet/**', route => route.fulfill({ path: route.request().url().endsWith('.js') ? SCRIPT : argv['mac-list'] }));

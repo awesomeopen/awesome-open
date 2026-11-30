@@ -240,18 +240,22 @@ async function panelChecks(browser, label, open, report) {
     assert.equal(await plainPage.locator(PANEL).locator('section[aria-labelledby="wm-ask-title"]').isHidden(), true);
     await plain.close();
 
-    // The Catalog opts in: the assistant operates the shared Cabinet selection; rows come from tool results.
+    // The Catalog opts in: the assistant reads the shared Cabinet selection; rows come from tool results.
     const assisted = await browser.newContext(), page = await assisted.newPage();
     await assisted.addInitScript(stubModel('available', `input => {
-      const revision = (/"revision":(\\d+)/.exec(input) || [])[1];
+      if (input.startsWith('Unsupported action')) return { action: 'call', tool: 'cabinet_compare', args: {} };
       if (!input.startsWith('Result of')) return { action: 'call', tool: 'cabinet_find', args: { query: 'video editor' } };
-      if (input.startsWith('Result of cabinet_find')) return { action: 'call', tool: 'cabinet_arrange', args: { ids: ['r1', 'r2'], revision: Number(revision) } };
-      if (input.startsWith('Result of cabinet_arrange')) return { action: 'call', tool: 'cabinet_compare', args: {} };
+      if (input.startsWith('Result of cabinet_find')) return { action: 'call', tool: 'cabinet_arrange', args: { ids: [], revision: 1 } };
       return { action: 'answer', text: 'r1 and r2 edit video.', ids: ['r1', 'r2', 'r40'] };
     }`));
     await openAwesome(assisted, page);
+    const found = await call(page, 'cabinet_find', { query: 'video editor' });
+    const ids = found.projects.slice(0, 2).map(project => project.id);
+    assert.equal((await call(page, 'cabinet_arrange', { ids, revision: found.revision })).ok, true);
+    await page.locator('#specimen-cabinet > summary').click();
+    assert.deepEqual(await page.evaluate(() => window.webmcpletTools.map(t => t.name).sort()), ['cabinet_compare', 'cabinet_find', 'cabinet_inspect']);
     await page.locator(PANEL).locator('button.trigger').click();
-    await page.locator(PANEL).getByLabel('Question').fill('Find a video editor and compare two.');
+    await page.locator(PANEL).getByLabel('Question').fill('Compare my selected video editors.');
     await page.locator(PANEL).getByRole('button', { name: 'Send', exact: true }).click();
     const answered = page.locator(PANEL).locator('ol[aria-label="Items in the answer"] li');
     await answered.nth(1).waitFor();
@@ -265,12 +269,14 @@ async function panelChecks(browser, label, open, report) {
     await page.waitForFunction(() => document.getElementById('specimen-cabinet').open);
     assert.equal(await dialogOpen(page), false, 'the link closes the panel');
     assert.equal(await page.evaluate(() => document.activeElement.closest('#specimen-cabinet') !== null), true);
-    assert.equal(await page.locator('#cabinet-selection li').count(), 2, 'the assistant arranged the shared selection');
+    assert.deepEqual(await page.locator('#cabinet-selection li > a').allTextContents(), found.projects.slice(0, 2).map(p => p.name));
+    assert.doesNotMatch(await page.locator('#cabinet-activity').textContent(), /Assistant · cabinet_arrange/);
     assert.match(await page.locator('#cabinet-activity').textContent(), /Assistant · cabinet_compare · completed/);
     await assisted.close();
 
     // A follow-up sees the earlier turn and may answer with its refs; New conversation starts over.
     const followed = await browser.newContext(), chat = await followed.newPage();
+    await withAttributes(followed, 'data-webmcplet-diagnostics="on"');
     await followed.addInitScript(stubModel('available', `input => input.startsWith('Earlier in this conversation')
       ? { action: 'answer', text: '**R1** again.\\n- Details.', ids: ['r1'] }
       : input === 'Use the earlier ref.' ? { action: 'answer', text: '', ids: ['r1'] }
@@ -316,7 +322,7 @@ async function panelChecks(browser, label, open, report) {
     assert.deepEqual(await typed.locator(PANEL).locator('#wm-query').evaluate(el => [el.selectionStart, el.selectionEnd]), [1, 2]);
     assert.equal(await typed.evaluate(() => location.hash), '#project-' + first, 'the plate stays');
     await typing.close();
-    report.awesomeOpen.assistant = 'stand-in model: find, arrange, compare; 2 rows shown, 1 unreturned ID omitted';
+    report.awesomeOpen.assistant = 'stand-in model: find and compare a preserved selection, 2 rows shown, 1 unreturned ID omitted';
 
     if (!AO_ONLY) {
       // Mac list: the live page, with the list imported from its README.

@@ -1,6 +1,25 @@
 /* Imports a list README into a WebMCPlet document. MIT License; see LICENSE. */
 "use strict";
-const { normalizeUrl, VERSION } = require("./webmcplet.js");
+const { normalizeUrl, safeUrl, SOURCE_BYTES, VERSION } = require("./webmcplet.js");
+
+// Read from a single regular-file descriptor and enforce the allocation limit even if the file grows.
+function readSource(filename) {
+  const fs = require("node:fs");
+  const fd = fs.openSync(filename, fs.constants.O_RDONLY | fs.constants.O_NONBLOCK);
+  try {
+    const stat = fs.fstatSync(fd);
+    if (!stat.isFile() || stat.size > SOURCE_BYTES) throw Error("Expected a regular file of at most 8 MiB.");
+    const bytes = Buffer.alloc(stat.size + 1);
+    let used = 0;
+    while (used < bytes.length) {
+      const count = fs.readSync(fd, bytes, used, bytes.length - used, null);
+      if (!count) break;
+      used += count;
+    }
+    if (used > stat.size) throw Error("Source changed during import.");
+    return bytes.toString("utf8", 0, used);
+  } finally { fs.closeSync(fd); }
+}
 
 // Plain text from inline Markdown: images and HTML go, links keep their text.
 function plain(text) {
@@ -36,12 +55,14 @@ function leadingLink(text) {
   if (end === -1 || start[end + 1] !== "(") return null;
   const close = start.indexOf(")", end + 2);
   if (close === -1) return null;
-  const url = start.slice(end + 2, close).trim().split(/\s+/)[0].replace(/^<|>$/g, "");
+  const destination = start.slice(end + 2, close);
+  const parsed = /^<?([^<>\s]+)>?(?: +"[^"]*"| +'[^']*')?$/.exec(destination);
+  const url = parsed ? parsed[1] : "";
   return { name: plain(start.slice(1, end)), url, rest: start.slice(close + 1).replace(/^(\*\*|__)/, ""), length: offset + close + 1 };
 }
 
 function isWebUrl(url) {
-  return /^https?:\/\//i.test(url);
+  return safeUrl(url) !== null;
 }
 
 // Entries are top-level list items, "- [name](url) - description", and table
@@ -49,10 +70,12 @@ function isWebUrl(url) {
 // belongs to the deepest heading above it. Relative and anchor links, such as a
 // table of contents, are skipped.
 function importMarkdown(markdown, list) {
-  const sections = [], items = new Map(), stack = [];
+  if (Buffer.byteLength(markdown) > SOURCE_BYTES) throw Error("README exceeds 8 MiB.");
+  const sections = [], items = new Map(), stack = [], headingCounts = new Map();
   const counts = { entries: 0, skipped: 0 };
   let fenced = false;
   for (const line of markdown.split(/\r?\n/)) {
+    if (line.length > 32768) throw Error("README line exceeds 32768 characters.");
     if (/^\s*(```|~~~)/.test(line)) { fenced = !fenced; continue; }
     if (fenced) continue;
     const heading = /^(#{1,6})\s+(.+?)\s*#*\s*$/.exec(line);
@@ -62,7 +85,10 @@ function importMarkdown(markdown, list) {
       if (!title) continue;
       const parent = stack.length ? stack[stack.length - 1].section : null;
       let id = (parent ? parent.id + "/" : "") + slug(title);
-      for (let n = 2; sections.some(s => s.id === id); n++) id = id.replace(/~\d+$/, "") + "~" + n;
+      const occurrence = (headingCounts.get(id) || 0) + 1;
+      headingCounts.set(id, occurrence);
+      if (occurrence > 1) id += "~" + occurrence;
+      if (sections.length >= 4096) throw Error("README exceeds 4096 headings.");
       const section = { id, title, parent, used: false };
       sections.push(section);
       stack.push({ level, section });
@@ -116,4 +142,4 @@ function importMarkdown(markdown, list) {
   };
 }
 
-module.exports = { importMarkdown, leadingLink, headingTitle, plain };
+module.exports = { readSource, importMarkdown, leadingLink, headingTitle, plain };
