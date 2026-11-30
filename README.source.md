@@ -500,6 +500,7 @@
 | [OpenClonk](https://github.com/openclonk/openclonk) | Multiplayer action game featuring small, nimble humanoids. |
 | [Open Codenames](https://github.com/attilatorda/open-codenames) | Picture-based Codenames game for Windows and browsers with language-model teammates and opponents. |
 | [OpenComputers](https://github.com/MightyPirates/OpenComputers) | Minecraft mod adding programmable computers and robots, with Lua programs that persist across reloads. |
+| [OpenComputers II](https://github.com/fnuecke/oc2) | Minecraft mod adding virtual RISC-V and Z80 computers with operating systems and APIs for in-game devices. |
 | [OpenComputers: Modernized](https://github.com/habzg/OpenComputers-Modernized) | Minecraft 1.21.1 port of OpenComputers for Fabric and NeoForge, with modular computers, robots, drones, and tablets. |
 | [OpenComputers: Rebooted](https://github.com/PC-Logix/OpenComputers) | NeoForge port of OpenComputers for Minecraft 1.21.1, with Lua-programmable computers, robots, drones, and networks. |
 | [OpenController](https://github.com/Brunovncs/OpenController) | Game-controller mapping with virtual Xbox controllers, button remapping, macros, and profiles. |
