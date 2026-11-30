@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T03:13:33Z",
+  "collected_at": "2026-11-30T03:25:59Z",
   "method_version": "1",
   "provider_retry_after": {
     "languages": "2026-11-30T03:39:20Z",
@@ -5677,6 +5677,45 @@
         "status": "unavailable"
       }
     },
+    "david-cabeza/opencovers": {
+      "languages": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/david-cabeza/opencovers/languages",
+        "status": "pending"
+      },
+      "release": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/david-cabeza/opencovers/releases/latest",
+        "status": "pending"
+      },
+      "scorecard": {
+        "check_time_precision": "second",
+        "checked_at": "2026-11-30T03:25:59Z",
+        "error": "not_found",
+        "etag": null,
+        "fetch_status": "not_found",
+        "http_status": 404,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.scorecard.dev/projects/github.com/david-cabeza/opencovers",
+        "status": "unavailable"
+      }
+    },
     "dcurrent/openbor": {
       "languages": {
         "check_time_precision": "second",
@@ -7913,6 +7952,45 @@
         "last_success_at": null,
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/fission-ai/openspec",
+        "status": "unavailable"
+      }
+    },
+    "fnuecke/oc2": {
+      "languages": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/fnuecke/oc2/languages",
+        "status": "pending"
+      },
+      "release": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/fnuecke/oc2/releases/latest",
+        "status": "pending"
+      },
+      "scorecard": {
+        "check_time_precision": "second",
+        "checked_at": "2026-11-30T03:25:59Z",
+        "error": "not_found",
+        "etag": null,
+        "fetch_status": "not_found",
+        "http_status": 404,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.scorecard.dev/projects/github.com/fnuecke/oc2",
         "status": "unavailable"
       }
     },
@@ -29335,6 +29413,45 @@
         "status": "unavailable"
       }
     },
+    "openpcc/openpcc": {
+      "languages": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/openpcc/openpcc/languages",
+        "status": "pending"
+      },
+      "release": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/openpcc/openpcc/releases/latest",
+        "status": "pending"
+      },
+      "scorecard": {
+        "check_time_precision": "second",
+        "checked_at": "2026-11-30T03:25:59Z",
+        "error": "not_found",
+        "etag": null,
+        "fetch_status": "not_found",
+        "http_status": 404,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.scorecard.dev/projects/github.com/openpcc/openpcc",
+        "status": "unavailable"
+      }
+    },
     "openpgpjs/openpgpjs": {
       "languages": {
         "check_time_precision": "second",
@@ -40663,6 +40780,45 @@
         "success_time_precision": "second"
       }
     },
+    "solucetechnologies/openmailbox": {
+      "languages": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/solucetechnologies/openmailbox/languages",
+        "status": "pending"
+      },
+      "release": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/solucetechnologies/openmailbox/releases/latest",
+        "status": "pending"
+      },
+      "scorecard": {
+        "check_time_precision": "second",
+        "checked_at": "2026-11-30T03:25:59Z",
+        "error": "not_found",
+        "etag": null,
+        "fetch_status": "not_found",
+        "http_status": 404,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.scorecard.dev/projects/github.com/solucetechnologies/openmailbox",
+        "status": "unavailable"
+      }
+    },
     "sophontrace/opennex": {
       "languages": {
         "check_time_precision": "second",
@@ -43290,6 +43446,45 @@
         "status": "unavailable"
       }
     },
+    "xenetdev/openaeo": {
+      "languages": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/xenetdev/openaeo/languages",
+        "status": "pending"
+      },
+      "release": {
+        "checked_at": null,
+        "error": null,
+        "etag": null,
+        "fetch_status": "not_checked",
+        "http_status": null,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.github.com/repos/xenetdev/openaeo/releases/latest",
+        "status": "pending"
+      },
+      "scorecard": {
+        "check_time_precision": "second",
+        "checked_at": "2026-11-30T03:25:59Z",
+        "error": "not_found",
+        "etag": null,
+        "fetch_status": "not_found",
+        "http_status": 404,
+        "last_good": null,
+        "last_success_at": null,
+        "retry_after": null,
+        "source_url": "https://api.scorecard.dev/projects/github.com/xenetdev/openaeo",
+        "status": "unavailable"
+      }
+    },
     "xitanggg/open-resume": {
       "languages": {
         "check_time_precision": "second",
@@ -43995,5 +44190,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "c3b8a4120299e17abd83596b5c45b19b53d9e963"
+  "source_sha": "c5c567ddc4602c4bf288b06bfcf5dd8d3a3b02b6"
 }
