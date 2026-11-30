@@ -456671,127 +456671,7 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenWork&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
     },
     {
-      "name": "OpenWorker",
-      "slug": "catalog-b120ebd626696256",
-      "readme_url": "https://github.com/andrewyng/openworker",
-      "repositories": [
-        "andrewyng/openworker"
-      ],
-      "domains": [],
-      "title_aliases": [],
-      "exact_urls": [],
-      "queries": [
-        "github.com/andrewyng/openworker"
-      ],
-      "identity_sources": [
-        "https://github.com/andrewyng/openworker"
-      ],
-      "coverage": "catalog-url-only",
-      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-      "broad_queries": [
-        "OpenWorker",
-        "github.com/andrewyng/openworker"
-      ],
-      "monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "eligible": false,
-      "story_count": 0,
-      "active_months": 0,
-      "stories": [],
-      "excluded_candidates": [
-        {
-          "id": "49027225",
-          "title": "Andrew Ng Launches OpenWorker",
-          "url": "https://twitter.com/andrewyng/status/2080333504446108104",
-          "created_at": "2026-07-23T19:59:21+00:00",
-          "month": "2026-07",
-          "hn_url": "https://news.ycombinator.com/item?id=49027225",
-          "source_url": "https://hn.algolia.com/api/v1/items/49027225",
-          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-        },
-        {
-          "id": "49027382",
-          "title": "OpenWorker",
-          "url": "https://openworker.com/",
-          "created_at": "2026-07-23T20:12:17+00:00",
-          "month": "2026-07",
-          "hn_url": "https://news.ycombinator.com/item?id=49027382",
-          "source_url": "https://hn.algolia.com/api/v1/items/49027382",
-          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-        },
-        {
-          "id": "49032886",
-          "title": "Andrew Ng made an open source agent",
-          "url": "https://openworker.com/",
-          "created_at": "2026-07-24T08:47:31+00:00",
-          "month": "2026-07",
-          "hn_url": "https://news.ycombinator.com/item?id=49032886",
-          "source_url": "https://hn.algolia.com/api/v1/items/49032886",
-          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-        }
-      ],
-      "query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "search_url": "https://hn.algolia.com/?q=github.com%2Fandrewyng%2Fopenworker&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-      "broad_stories": [
-        {
-          "id": "49027225",
-          "title": "Andrew Ng Launches OpenWorker",
-          "url": "https://twitter.com/andrewyng/status/2080333504446108104",
-          "created_at": "2026-07-23T19:59:21+00:00",
-          "month": "2026-07",
-          "hn_url": "https://news.ycombinator.com/item?id=49027225",
-          "source_url": "https://hn.algolia.com/api/v1/items/49027225",
-          "reason": "Candidate: exact-word title/URL search"
-        },
-        {
-          "id": "49027382",
-          "title": "OpenWorker",
-          "url": "https://openworker.com/",
-          "created_at": "2026-07-23T20:12:17+00:00",
-          "month": "2026-07",
-          "hn_url": "https://news.ycombinator.com/item?id=49027382",
-          "source_url": "https://hn.algolia.com/api/v1/items/49027382",
-          "reason": "Candidate: exact-word title/URL search"
-        },
-        {
-          "id": "49032886",
-          "title": "Andrew Ng made an open source agent",
-          "url": "https://openworker.com/",
-          "created_at": "2026-07-24T08:47:31+00:00",
-          "month": "2026-07",
-          "hn_url": "https://news.ycombinator.com/item?id=49032886",
-          "source_url": "https://hn.algolia.com/api/v1/items/49032886",
-          "reason": "Candidate: exact-word title/URL search"
-        }
-      ],
-      "broad_story_count": 3,
+      "active_months": 1,
       "broad_monthly_counts": [
         0,
         0,
@@ -456818,11 +456698,142 @@
         0,
         0
       ],
+      "broad_queries": [
+        "OpenWorker",
+        "github.com/andrewyng/openworker",
+        "openworker.com",
+        "OpenWorker Andrew Ng"
+      ],
       "broad_query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker+Andrew+Ng&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openworker.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
-      "broad_search_url": "https://hn.algolia.com/?query=OpenWorker&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+      "broad_search_url": "https://hn.algolia.com/?query=OpenWorker&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+      "broad_story_count": 3,
+      "domains": [
+        "openworker.com"
+      ],
+      "eligible": false,
+      "identity_sources": [
+        "https://github.com/andrewyng/openworker/blob/74e59b3c620e4fb75ed4e78b90211abd641473e3/README.md"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "name": "OpenWorker",
+      "queries": [
+        "github.com/andrewyng/openworker",
+        "openworker.com",
+        "OpenWorker Andrew Ng"
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker+Andrew+Ng&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openworker.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "readme_url": "https://github.com/andrewyng/openworker",
+      "repositories": [
+        "andrewyng/openworker"
+      ],
+      "scope_note": "Matches the official repository and openworker.com domain (including subdomains). Title-only attribution requires the exact word OpenWorker and the phrase Andrew Ng, case-insensitively. Author name alone, unrelated OpenWorker projects and Twitter/X hosts alone do not qualify. Reviewed 2026-11-29 by Junge (AI); preserves broad candidates independently of matched attribution.",
+      "search_url": "https://hn.algolia.com/?q=OpenWorker&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+      "slug": "catalog-b120ebd626696256",
+      "story_count": 3,
+      "title_aliases": [
+        "OpenWorker"
+      ],
+      "title_context_pattern": "(?<!\\w)Andrew Ng(?!\\w)",
+      "stories": [
+        {
+          "created_at": "2026-07-23T19:59:21+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49027225",
+          "id": "49027225",
+          "month": "2026-07",
+          "reason": "title alias: OpenWorker; required context matched",
+          "source_url": "https://hn.algolia.com/api/v1/items/49027225",
+          "title": "Andrew Ng Launches OpenWorker",
+          "url": "https://twitter.com/andrewyng/status/2080333504446108104"
+        },
+        {
+          "created_at": "2026-07-23T20:12:17+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49027382",
+          "id": "49027382",
+          "month": "2026-07",
+          "reason": "official domain: openworker.com",
+          "source_url": "https://hn.algolia.com/api/v1/items/49027382",
+          "title": "OpenWorker",
+          "url": "https://openworker.com/"
+        },
+        {
+          "created_at": "2026-07-24T08:47:31+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49032886",
+          "id": "49032886",
+          "month": "2026-07",
+          "reason": "official domain: openworker.com",
+          "source_url": "https://hn.algolia.com/api/v1/items/49032886",
+          "title": "Andrew Ng made an open source agent",
+          "url": "https://openworker.com/"
+        }
+      ],
+      "excluded_candidates": [],
+      "broad_stories": [
+        {
+          "created_at": "2026-07-23T19:59:21+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49027225",
+          "id": "49027225",
+          "month": "2026-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49027225",
+          "title": "Andrew Ng Launches OpenWorker",
+          "url": "https://twitter.com/andrewyng/status/2080333504446108104"
+        },
+        {
+          "created_at": "2026-07-23T20:12:17+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49027382",
+          "id": "49027382",
+          "month": "2026-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49027382",
+          "title": "OpenWorker",
+          "url": "https://openworker.com/"
+        },
+        {
+          "created_at": "2026-07-24T08:47:31+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49032886",
+          "id": "49032886",
+          "month": "2026-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49032886",
+          "title": "Andrew Ng made an open source agent",
+          "url": "https://openworker.com/"
+        }
+      ]
     },
     {
       "name": "OpenAEO",
@@ -725236,8 +725247,9 @@
     },
     "https://github.com/andrewyng/openworker": {
       "status": "ok",
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-11-30T03:44:05.938622+00:00",
       "last_good": {
+        "identity_key": "3e8b9d9aaeca98e774d63a764f9e83c21a21877bd71b69c563e5667b4f1057dc",
         "months": [
           "2024-11",
           "2024-12",
@@ -725264,129 +725276,8 @@
           "2026-09",
           "2026-10"
         ],
-        "identity_key": "7c8dd411cdc902ffba51d5e83731c86fc9da7e79cec0112fb06e332a9a24c4d7",
         "project": {
-          "name": "OpenWorker",
-          "slug": "catalog-b120ebd626696256",
-          "readme_url": "https://github.com/andrewyng/openworker",
-          "repositories": [
-            "andrewyng/openworker"
-          ],
-          "domains": [],
-          "title_aliases": [],
-          "exact_urls": [],
-          "queries": [
-            "github.com/andrewyng/openworker"
-          ],
-          "identity_sources": [
-            "https://github.com/andrewyng/openworker"
-          ],
-          "coverage": "catalog-url-only",
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "broad_queries": [
-            "OpenWorker",
-            "github.com/andrewyng/openworker"
-          ],
-          "monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "eligible": false,
-          "story_count": 0,
-          "active_months": 0,
-          "stories": [],
-          "excluded_candidates": [
-            {
-              "id": "49027225",
-              "title": "Andrew Ng Launches OpenWorker",
-              "url": "https://twitter.com/andrewyng/status/2080333504446108104",
-              "created_at": "2026-07-23T19:59:21+00:00",
-              "month": "2026-07",
-              "hn_url": "https://news.ycombinator.com/item?id=49027225",
-              "source_url": "https://hn.algolia.com/api/v1/items/49027225",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-            },
-            {
-              "id": "49027382",
-              "title": "OpenWorker",
-              "url": "https://openworker.com/",
-              "created_at": "2026-07-23T20:12:17+00:00",
-              "month": "2026-07",
-              "hn_url": "https://news.ycombinator.com/item?id=49027382",
-              "source_url": "https://hn.algolia.com/api/v1/items/49027382",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-            },
-            {
-              "id": "49032886",
-              "title": "Andrew Ng made an open source agent",
-              "url": "https://openworker.com/",
-              "created_at": "2026-07-24T08:47:31+00:00",
-              "month": "2026-07",
-              "hn_url": "https://news.ycombinator.com/item?id=49032886",
-              "source_url": "https://hn.algolia.com/api/v1/items/49032886",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-            }
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fandrewyng%2Fopenworker&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_stories": [
-            {
-              "id": "49027225",
-              "title": "Andrew Ng Launches OpenWorker",
-              "url": "https://twitter.com/andrewyng/status/2080333504446108104",
-              "created_at": "2026-07-23T19:59:21+00:00",
-              "month": "2026-07",
-              "hn_url": "https://news.ycombinator.com/item?id=49027225",
-              "source_url": "https://hn.algolia.com/api/v1/items/49027225",
-              "reason": "Candidate: exact-word title/URL search"
-            },
-            {
-              "id": "49027382",
-              "title": "OpenWorker",
-              "url": "https://openworker.com/",
-              "created_at": "2026-07-23T20:12:17+00:00",
-              "month": "2026-07",
-              "hn_url": "https://news.ycombinator.com/item?id=49027382",
-              "source_url": "https://hn.algolia.com/api/v1/items/49027382",
-              "reason": "Candidate: exact-word title/URL search"
-            },
-            {
-              "id": "49032886",
-              "title": "Andrew Ng made an open source agent",
-              "url": "https://openworker.com/",
-              "created_at": "2026-07-24T08:47:31+00:00",
-              "month": "2026-07",
-              "hn_url": "https://news.ycombinator.com/item?id=49032886",
-              "source_url": "https://hn.algolia.com/api/v1/items/49032886",
-              "reason": "Candidate: exact-word title/URL search"
-            }
-          ],
-          "broad_story_count": 3,
+          "active_months": 1,
           "broad_monthly_counts": [
             0,
             0,
@@ -725413,42 +725304,146 @@
             0,
             0
           ],
+          "broad_queries": [
+            "OpenWorker",
+            "github.com/andrewyng/openworker",
+            "openworker.com",
+            "OpenWorker Andrew Ng"
+          ],
           "broad_query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker+Andrew+Ng&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openworker.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenWorker&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenWorker&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "broad_story_count": 3,
+          "domains": [
+            "openworker.com"
+          ],
+          "eligible": false,
+          "identity_sources": [
+            "https://github.com/andrewyng/openworker/blob/74e59b3c620e4fb75ed4e78b90211abd641473e3/README.md"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "name": "OpenWorker",
+          "queries": [
+            "github.com/andrewyng/openworker",
+            "openworker.com",
+            "OpenWorker Andrew Ng"
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenWorker+Andrew+Ng&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fandrewyng%2Fopenworker&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openworker.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "readme_url": "https://github.com/andrewyng/openworker",
+          "repositories": [
+            "andrewyng/openworker"
+          ],
+          "scope_note": "Matches the official repository and openworker.com domain (including subdomains). Title-only attribution requires the exact word OpenWorker and the phrase Andrew Ng, case-insensitively. Author name alone, unrelated OpenWorker projects and Twitter/X hosts alone do not qualify. Reviewed 2026-11-29 by Junge (AI); preserves broad candidates independently of matched attribution.",
+          "search_url": "https://hn.algolia.com/?q=OpenWorker&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "slug": "catalog-b120ebd626696256",
+          "story_count": 3,
+          "title_aliases": [
+            "OpenWorker"
+          ],
+          "title_context_pattern": "(?<!\\w)Andrew Ng(?!\\w)",
+          "stories": [
+            {
+              "created_at": "2026-07-23T19:59:21+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49027225",
+              "id": "49027225",
+              "month": "2026-07",
+              "reason": "title alias: OpenWorker; required context matched",
+              "source_url": "https://hn.algolia.com/api/v1/items/49027225",
+              "title": "Andrew Ng Launches OpenWorker",
+              "url": "https://twitter.com/andrewyng/status/2080333504446108104"
+            },
+            {
+              "created_at": "2026-07-23T20:12:17+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49027382",
+              "id": "49027382",
+              "month": "2026-07",
+              "reason": "official domain: openworker.com",
+              "source_url": "https://hn.algolia.com/api/v1/items/49027382",
+              "title": "OpenWorker",
+              "url": "https://openworker.com/"
+            },
+            {
+              "created_at": "2026-07-24T08:47:31+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49032886",
+              "id": "49032886",
+              "month": "2026-07",
+              "reason": "official domain: openworker.com",
+              "source_url": "https://hn.algolia.com/api/v1/items/49032886",
+              "title": "Andrew Ng made an open source agent",
+              "url": "https://openworker.com/"
+            }
+          ],
+          "excluded_candidates": [],
+          "broad_stories": [
+            {
+              "created_at": "2026-07-23T19:59:21+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49027225",
+              "id": "49027225",
+              "month": "2026-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49027225",
+              "title": "Andrew Ng Launches OpenWorker",
+              "url": "https://twitter.com/andrewyng/status/2080333504446108104"
+            },
+            {
+              "created_at": "2026-07-23T20:12:17+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49027382",
+              "id": "49027382",
+              "month": "2026-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49027382",
+              "title": "OpenWorker",
+              "url": "https://openworker.com/"
+            },
+            {
+              "created_at": "2026-07-24T08:47:31+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49032886",
+              "id": "49032886",
+              "month": "2026-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49032886",
+              "title": "Andrew Ng made an open source agent",
+              "url": "https://openworker.com/"
+            }
+          ]
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-11-30T03:44:05.938622+00:00"
       },
-      "pending": {},
-      "pending_identity_key": "7c8dd411cdc902ffba51d5e83731c86fc9da7e79cec0112fb06e332a9a24c4d7",
-      "pending_months": [
-        "2024-11",
-        "2024-12",
-        "2025-01",
-        "2025-02",
-        "2025-03",
-        "2025-04",
-        "2025-05",
-        "2025-06",
-        "2025-07",
-        "2025-08",
-        "2025-09",
-        "2025-10",
-        "2025-11",
-        "2025-12",
-        "2026-01",
-        "2026-02",
-        "2026-03",
-        "2026-04",
-        "2026-05",
-        "2026-06",
-        "2026-07",
-        "2026-08",
-        "2026-09",
-        "2026-10"
-      ]
+      "pending": {}
     },
     "https://github.com/theanam/openlaser.app": {
       "status": "ok",
@@ -1114852,12 +1114847,13 @@
   },
   "budget": {
     "utc_date": "2026-11-30",
-    "requests_used": 22,
+    "requests_used": 26,
     "limit": 160,
     "paused": false,
-    "projects_used": 10,
+    "projects_used": 11,
     "project_limit": 50,
     "attempted_urls": [
+      "https://github.com/andrewyng/openworker",
       "https://github.com/david-cabeza/opencovers",
       "https://github.com/fnuecke/oc2",
       "https://github.com/habzg/opencomputers-modernized",
@@ -1114871,12 +1114867,12 @@
     ],
     "lane_projects": {
       "new": 8,
-      "refresh": 2,
+      "refresh": 3,
       "continuation": 0
     },
     "lane_requests": {
       "new": 16,
-      "refresh": 6,
+      "refresh": 10,
       "continuation": 0
     }
   },
