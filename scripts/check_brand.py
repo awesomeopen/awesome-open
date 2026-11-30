@@ -86,7 +86,10 @@ def advisory(base):
         cwd=ROOT, text=True).splitlines()
     design = any(p.startswith(('site/', '.agents/skills/')) or p in (
         'scripts/build_site.py', 'scripts/build_jar_preview.py',
-        'scripts/build_exhibition_preview.py', 'scripts/star_history.py') for p in paths)
+        'scripts/build_exhibition_preview.py', 'scripts/star_history.py',
+        'scripts/build_observatory.py', 'scripts/build_draw_archive.py',
+        'scripts/qr.py', 'scripts/history_view.py',
+        'scripts/plate_grid.py', 'scripts/build_scoreboard.py') for p in paths)
     docs = any(p.startswith('brand/') and p.endswith('.md') or
                p.startswith('site/') and p.endswith('.md') for p in paths)
     if design and not docs:
