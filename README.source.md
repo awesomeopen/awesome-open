@@ -342,6 +342,7 @@
 
 | Project | Description |
 | --- | --- |
+| [OpenAEO](https://github.com/XenetDev/openaeo) | Tracks brand mentions and citations across AI-generated answers and audits websites for AI crawler visibility. |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | Warehouse inventory and stock movement management for healthcare facilities. |
 | [OpenCadence](https://github.com/krunalcodes/OpenCadence) | Web and API scaffolds for a self-hosted email marketing and outreach application; sending features are planned. |
 | [OpenCart](https://github.com/opencart/opencart) | PHP shopping cart and online store platform. |
