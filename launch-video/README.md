@@ -88,3 +88,7 @@ git-ignored.
 
 Remotion is free for individuals and companies of up to three people
 ([licence](https://www.remotion.dev/license)).
+
+The [LinkedIn launch film](../PRD/2026-11-30_WebMCPlet-LinkedIn-launch.md) has a
+56-second Composio cut, two standalone graphics, and a separate Remotion entry
+point at `linkedin/index.jsx`.
