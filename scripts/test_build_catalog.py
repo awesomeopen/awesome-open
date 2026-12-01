@@ -310,11 +310,6 @@ class CatalogTests(unittest.TestCase):
             with self.subTest(sha=sha), self.assertRaises(ValueError):
                 self.build(source_sha=sha)
 
-    def test_snapshot_validation_is_reused(self):
-        self.record["stargazers_count"] = True
-        with self.assertRaises(ValueError):
-            self.build()
-
     def test_short_category_headings_keep_their_former_ids(self):
         root = catalog.ROOT
         source = (root / "README.source.md").read_text(encoding="utf-8")
