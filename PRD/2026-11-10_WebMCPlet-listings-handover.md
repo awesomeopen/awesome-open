@@ -4,8 +4,8 @@
 - **Owner:** Project owner, GitHub [@snlr308](https://github.com/snlr308)
 - **Agent:** a personal-assistant agent, such as Muse, working on the owner's behalf
 - **Related:** [WebMCPlet PRD](2026-11-04_WebMCP-for-Awesome-lists.md),
-  [research notes](2026-11-06_WebMCPlet-research.md), [WebMCPlet README](../webmcplet/README.md),
-  [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/v0.3.0/CHANGELOG.md), [release 0.1.0](https://github.com/awesomeopen/awesome-open/releases/tag/webmcplet-v0.1.0)
+  [research notes](2026-11-06_WebMCPlet-research.md), [WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme),
+  [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/main/CHANGELOG.md), [standalone releases](https://github.com/JumperMCP/webmcplet/releases)
 
 Your job is to get WebMCPlet and the Awesome Open\* Catalog listed in the directories
 and curated lists where people look for WebMCP tools, to keep those listings accurate,
@@ -17,24 +17,22 @@ tracking issue so the owner can read the state at any time.
 
 | Subject | What it is | Link | Where it fits |
 | --- | --- | --- | --- |
-| WebMCPlet | An MIT-licensed, dependency-free script that gives a curated list read-only WebMCP tools and a search panel on the list's own page, from one generated JSON file | [webmcplet/](https://github.com/awesomeopen/awesome-open/tree/main/webmcplet) | Curated lists of WebMCP libraries and tools |
+| WebMCPlet | An MIT-licensed, dependency-free script that gives a curated list read-only WebMCP tools and a search panel on the list's own page, from one generated JSON file | [JumperMCP/webmcplet](https://github.com/JumperMCP/webmcplet) | Curated lists of WebMCP libraries and tools |
 | Awesome Open\* Catalog | A catalog of software named Open; its page exposes WebMCP tools for searching, inspecting and comparing projects | [awesomeopen.github.io/awesome-open](https://awesomeopen.github.io/awesome-open/) | Directories of sites with live WebMCP tools; curated lists' demo sections |
 
-Take every claim from these sources, in this order: the [WebMCPlet README](../webmcplet/README.md),
-the [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/v0.3.0/CHANGELOG.md), the [Cabinet contract](../site/WEBMCP-CABINET.md)
+Take every claim from these sources, in this order: the [WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme),
+the [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/main/CHANGELOG.md), the [Cabinet contract](../site/WEBMCP-CABINET.md)
 and the [research notes](2026-11-06_WebMCPlet-research.md). Re-read them before each
 submission or update, because they change.
 
-Facts as of 2026-11-10, for orientation:
+For WebMCPlet, verify version-specific claims against the published standalone
+release and its tagged README and CHANGELOG. For the Catalog, use the
+[vendored-package record](../webmcplet/README.md), the Cabinet contract and the
+live page to verify its runtime, tools, assistant and origin-trial state.
 
-- Latest release: 0.1.0, tag `webmcplet-v0.1.0`. Adopters copy the files; nothing is
-  hosted or published to a package registry.
-- Tools on the Catalog page: `cabinet_find`, `cabinet_inspect`, `cabinet_arrange`,
-  `cabinet_compare`, plus WebMCPlet's `list_sections`, `list_find` and `list_get`.
-- Client tested by this project: ChatGPT's web UI cloud browser, which called the Catalog's
-  tools on 2026-11-06 and 2026-11-10. Other clients are untested; the research notes say which.
-- The built-in assistant on Chrome's on-device model is opt-in and off on the Catalog.
-- The page carries a WebMCP origin-trial token for `awesomeopen.github.io`.
+The [research notes](2026-11-06_WebMCPlet-research.md) retain the Catalog's
+ChatGPT web UI tool checks from 2026-11-06 and 2026-11-10. Keep those dates with
+any claim based on that testing; verify other clients separately.
 
 ## How to write a listing
 
@@ -75,8 +73,8 @@ months) before spending effort on it.
 
 ## The tracking issue
 
-Open one issue in [awesomeopen/awesome-open](https://github.com/awesomeopen/awesome-open/issues)
-titled "WebMCPlet listings", and keep its first comment as the current table:
+Use [issue #316, "WebMCPlet listings"](https://github.com/awesomeopen/awesome-open/issues/316),
+and keep its top post as the current table:
 
 | Venue | Subject | State | Link | Last checked | Next action |
 | --- | --- | --- | --- | --- | --- |
@@ -90,12 +88,14 @@ memory between runs; read it first every time.
 
 - **Weekly:** check every `submitted` and `changes requested` entry. Answer reviewer
   questions and make requested edits within these rules.
-- **On a new release** (a new `webmcplet-v*` tag): update listings that name a version,
-  and recheck facts against the CHANGELOG.
+- **Release follow-up:** during the existing routine, check for new published
+  [standalone releases](https://github.com/JumperMCP/webmcplet/releases) (`v*` tags),
+  update listings that name a version, and recheck facts against that release's CHANGELOG.
 - **Monthly:** confirm each `listed` entry is still present, links resolve and the text
   still matches the sources; fix drift. Then search for new venues.
-- **When WebMCPlet moves** to [JumperMCP/webmcplet](https://github.com/JumperMCP/webmcplet),
-  as the PRD plans once someone outside adopts it: update every listing's link.
+- **Repository links:** use [JumperMCP/webmcplet](https://github.com/JumperMCP/webmcplet)
+  for WebMCPlet and correct old in-catalog links under the existing venue and
+  approval rules. Issue #316 tracks outstanding updates.
 
 ## Finding new venues
 
@@ -130,7 +130,7 @@ Comment in the tracking issue and mention @snlr308, then wait, when a venue or r
 ## Getting started
 
 1. Read this document, the WebMCPlet README and the research notes' alternatives section.
-2. Open the tracking issue with every venue above in its starting state.
+2. Read issue #316 for current venue state and outstanding approvals.
 3. Verify each venue: active, open to submissions, AI policy, and whether the subject is
    already listed.
 4. Submit to the active venues, one pull request or form per venue, and record each.

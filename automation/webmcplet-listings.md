@@ -14,7 +14,7 @@ the assistant.
 
 ## The job in one paragraph
 
-List [WebMCPlet](../webmcplet/README.md) and the
+List [WebMCPlet](https://github.com/JumperMCP/webmcplet) and the
 [Awesome Open\* Catalog](https://awesomeopen.github.io/awesome-open/) in the
 directories and curated lists where people look for WebMCP tools, keep those
 listings accurate, answer reviewers, and find new venues. The
@@ -38,12 +38,14 @@ repeat the handover's rules.
 ## Sources of truth
 
 Re-read before each submission or update, in this order, as the handover sets:
-[WebMCPlet README](../webmcplet/README.md), [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/c597f703d8d73ebfefbb17e838490c7b75171584/CHANGELOG.md),
+[WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme), [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/main/CHANGELOG.md),
 [Cabinet contract](../site/WEBMCP-CABINET.md),
 [research notes](../PRD/2026-11-06_WebMCPlet-research.md) and
 [LICENSE.md](../LICENSE.md). Facts that a listing states (release, tool names,
-tested client, licenses) come from these files on fresh `main`, never from an
-earlier listing or from chat history.
+tested client, licenses) come from the current sources. Check version-specific
+WebMCPlet claims against the [published release](https://github.com/JumperMCP/webmcplet/releases)
+and its tagged documents. Check Catalog claims against its
+[vendored-package record](../webmcplet/README.md), Cabinet contract and live page.
 
 ## State
 
@@ -59,13 +61,13 @@ are recorded there with the reason, so they are not reconsidered each month.
 | Trigger | Work |
 | --- | --- |
 | Weekly | Check every `submitted` and `changes requested` entry; answer reviewers and make requested edits within the handover's rules. At most one follow-up per venue per week |
-| New `webmcplet-v*` tag | Recheck facts against the CHANGELOG; update listings that name a version or a tool |
+| Published standalone release (`v*` tag), checked during the existing routine | Recheck facts against that release's CHANGELOG; update listings that name a version or a tool |
 | Monthly | Confirm each `listed` entry is present, its links resolve and its text matches the sources; fix drift. Recheck `skipped` venues for activity. Then search for new venues |
-| WebMCPlet moves to [JumperMCP/webmcplet](https://github.com/JumperMCP/webmcplet) | Update every listing's link |
+| Repository-link drift | Use [JumperMCP/webmcplet](https://github.com/JumperMCP/webmcplet); correct old in-catalog links under the existing venue and approval rules, tracking follow-up in #316 |
 
 ## Run
 
-1. Read issue #316, then the sources of truth on fresh `main`.
+1. Read issue #316, then the current sources of truth and published release.
 2. Verify each venue in scope for this run: active (a push to the default
    branch or a merged pull request in the last six months), how it accepts
    submissions, any rule on AI-generated contributions, and whether the
