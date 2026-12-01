@@ -590128,5 +590128,1187 @@
     "max_seconds_per_project_when_queued": 90,
     "selection": "interleaved reserved lanes; new backlog stars descending, unknown last; retries/refreshes and continuations oldest attempt; once per project per UTC day",
     "coverage": "exact-word title/URL candidates plus reviewed identity matches; legacy matched-only cache retained until refreshed"
+  },
+  "display_contexts": {
+    "https://github.com/bsamud/openfoundry-agentic-framework": {
+      "observation": "c3f3d7514bfec9021e243d975e5133e9247759e068f7b315d542752f0038062e",
+      "monthly_maximum": 5
+    },
+    "https://openrouter.ai/docs/quickstart": {
+      "observation": "e2f6779fba5ae613bd8127a2b5e80db46509478da54969ae7f9ab17b1cd47b79",
+      "monthly_maximum": 5
+    },
+    "https://openwants.com": {
+      "observation": "9408ba33e6ddfec153de368baa64d269d4e0b99055b68410504e39abdf5276a1",
+      "monthly_maximum": 5
+    },
+    "https://opencal.link": {
+      "observation": "8594ff57d32578659546ba21f8a7cc0e46343aca0a94c30769bdbb5e40c52e50",
+      "monthly_maximum": 5
+    },
+    "https://github.com/theopen-institute/opendesk": {
+      "observation": "e844aa52f21fd886ca5994164b98a2a7668be379d98c3737698e2bc0829ba0d3",
+      "monthly_maximum": 5
+    },
+    "https://openloc.com": {
+      "observation": "5df1bce142a219115646732d5353dec36db317ae57aa9a63d35acef7705c7075",
+      "monthly_maximum": 5
+    },
+    "https://github.com/markusbegerow/opensidian": {
+      "observation": "7b04a177317fddf753990374bda360a45184926043123bdbe968c66c79c453fd",
+      "monthly_maximum": 5
+    },
+    "https://opentalk.eu/en": {
+      "observation": "2f4163cc3c17f61431573460f5b6723d8a85e2aace5effd2179004383f37659b",
+      "monthly_maximum": 5
+    },
+    "https://github.com/obsproject/obs-studio": {
+      "observation": "61a0d5f26d117d85b439edf77ce4631811605e89a7d97cb05aea65edf667f79d",
+      "monthly_maximum": 5
+    },
+    "https://opencamera.org.uk": {
+      "observation": "d2a14ef8e7bf0daccfffd5df0db5bc8e5080fbea0daf5ce7944536860a7000fc",
+      "monthly_maximum": 5
+    },
+    "https://openrgb.org": {
+      "observation": "e97d8769be9fdc3d3a33353afd4058e2a82d8cad1ec96c27dc891a89fb69833b",
+      "monthly_maximum": 5
+    },
+    "https://github.com/open-rmf/rmf": {
+      "observation": "551c7ddc5fda78e9c76acbf2ffc932b832d8fdfe4fffd9308f7c1822c6544532",
+      "monthly_maximum": 5
+    },
+    "https://github.com/hakanseven12/opencadstudio": {
+      "observation": "2336c095d7890c04a2790325c626bb21ffc47d0dc0e8f9b9983bd2b50e653083",
+      "monthly_maximum": 5
+    },
+    "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906": {
+      "observation": "27402ddf2714bf6cba7258203bd5cfe2489fac0061572ebafc560a436341945f",
+      "monthly_maximum": 5
+    },
+    "https://opencagedata.com": {
+      "observation": "5af817e7d69efadd41a89b0f7a316ab67cec7eaca45c6ae4b7608be8d88d4c5b",
+      "monthly_maximum": 5
+    },
+    "https://osdoc.cogsci.nl": {
+      "observation": "cd056c232e1a473367b3cb2fe4f4751ae3766050ec5de2faf9f670378b0a8eeb",
+      "monthly_maximum": 5
+    },
+    "https://opentaxsolver.sourceforge.net": {
+      "observation": "1dbc19e4f2a8e2d6a4bff3d62a21495171ad67fa11415f7bcbb3e7764ec16f52",
+      "monthly_maximum": 5
+    },
+    "https://github.com/opentofu/opentofu": {
+      "observation": "560d61238035301ca6c9b3cb76850b2f89b31042c50ba525f16091617e5d7636",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openzfs/zfs": {
+      "observation": "436a4c2fcf4ec36e35f63ba6a8c2e8b5095709e920770f91d0ae017563a5485d",
+      "monthly_maximum": 608
+    },
+    "https://www.openbsd.org": {
+      "observation": "87de00f54f65a824fc7c485ac7827a2a9daa97b3a4c6cc7b973d8a5f35197232",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openwrt/openwrt": {
+      "observation": "569b46a9d4642406572296497f212a0543117f84402ee592c1e18f7a6f2ccb63",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openssl/openssl": {
+      "observation": "5f0392dc46afb0d17090b934fed1e99a4b1188797dbce58acaf93af039c176a3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openssh/openssh-portable": {
+      "observation": "d62941486ace60f86b5a0beb0edb2059aa6c0390c1c894f6bf24bf8f8d272866",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-telemetry/opentelemetry-collector": {
+      "observation": "e51dc54985ef8fd06c8f1046a78b97c4ed6c656567c448292aa25170d5752368",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openscad/openscad": {
+      "observation": "810ca5d5e3369aef4e8829b46acaa289350386efe59b7c9a9a9c7a596b3719af",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openttd/openttd": {
+      "observation": "504a3a1401c400d607a125ae45d8719767fa6e725f353b81858f6bfda73f8979",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openra/openra": {
+      "observation": "af71c22f9126daa267020771c26f1a59fe07495a6dfbc85f7fb52a30ac61b4c5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openmw/openmw": {
+      "observation": "007b22096b8e56f355130db76a005909d3d0023d7a622c1fc1ffce44ee5170c0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-webui/open-webui": {
+      "observation": "bf39f1de108adda9901d24b2cd7d4eeb68c4a3524074a3be2747482733cda7b5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openhands/openhands": {
+      "observation": "6c8a3d5b79b9a53942ee83dfbf9f173b9ea52114e83591a4eb97ae95cf80c5f6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openbao/openbao": {
+      "observation": "044886775f55bfd4f91b06e0fe9d0a4a3841913ada6ea2bfc28614779982903c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openobserve/openobserve": {
+      "observation": "dd5aad06c164f5e20786b4ba30a4007aaa39d1f86dfc8f74c282c72ac99d527e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/anomalyco/opencode": {
+      "observation": "5bd50f1c35d71569dafcb09c7652fee598c05878e1d1ab976423ecc7b77d461f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openclaw/openclaw": {
+      "observation": "6a3e8fc386e1c9ac9c4761267eda4df2210e262c2664ad7a022b22d14cc08096",
+      "monthly_maximum": 608
+    },
+    "https://github.com/nexu-io/open-design": {
+      "observation": "da2806849ba2363c5c074a95768507b2958602f2a9974e03c440bacef30b461a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opencut-app/opencut": {
+      "observation": "ce2df1f757cc2c3b5428bf99a38cae21640f97007512990809f2c476281a5eaa",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opencv/opencv": {
+      "observation": "1ddb3609e5dad1a5bc7b43f1609cfc9629afb1d72821ef52825a35db23cac0aa",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openbq-org/openbb": {
+      "observation": "1f75f8fe5cd0922e723a7beb8a656fc395af1c38fb91bfc4973b0c6ac651eb9c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/fission-ai/openspec": {
+      "observation": "6f43a22e5e4fc449b6553285089da2d22df51f46eb063df7908a6f7d3a7fbe1e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openinterpreter/openinterpreter": {
+      "observation": "99ba9451ca82695964d3613b26ddfe1ca626318fe25d01296a5de05713e49230",
+      "monthly_maximum": 608
+    },
+    "https://github.com/calesthio/openmontage": {
+      "observation": "94b77015374c91bd6e0de12771c90c880052c4ad786df23e4d0c0f7a4b4cd911",
+      "monthly_maximum": 608
+    },
+    "https://github.com/commaai/openpilot": {
+      "observation": "5b417771aea604439f165ce384c7b65a2708fb940b975f09ac6cddda8871cef5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/foundationagents/openmanus": {
+      "observation": "c67e125225c1000cf4384ad323374439fa873f8e7bf7073e703152d0901e56c7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/tinyhumansai/openhuman": {
+      "observation": "7321bd72ae8dc3792bf81470f6937fb161ff5417bcd5115efc482bca3039b6b2",
+      "monthly_maximum": 608
+    },
+    "https://github.com/thu-maic/openmaic": {
+      "observation": "aa5d73371d9cc175fbac3462d8e605fab946377ec477c8da059c69f3b8dcab40",
+      "monthly_maximum": 608
+    },
+    "https://github.com/lfnovo/open-notebook": {
+      "observation": "ca51f1520cd2688428acad96d5a41e8bf9b75bb6131dc0dff916013f7b8e5283",
+      "monthly_maximum": 608
+    },
+    "https://github.com/volcengine/openviking": {
+      "observation": "6629204390ae07fe8ba2c51c4465ce9994a6549f39bd1335448bf4720191ed81",
+      "monthly_maximum": 608
+    },
+    "https://github.com/myshell-ai/openvoice": {
+      "observation": "289100effb6fab7fd2449a2660d85c68eeb6cb322af0842126e75a7b7948f313",
+      "monthly_maximum": 608
+    },
+    "https://github.com/laion-ai/open-assistant": {
+      "observation": "eb875349246394bb7d3ab7431b0e6ec20f5b48265507a36839754ac5bbceb045",
+      "monthly_maximum": 608
+    },
+    "https://github.com/jackwener/opencli": {
+      "observation": "3dfa72d7dbcac20ac831cda6c7adfdf8b371683593bbe9403008cdf70788706a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/hpcaitech/open-sora": {
+      "observation": "34b8dc9dd133b0a84967e780ac6a33f28fa8821b5661b0e00c13d5d86da523c8",
+      "monthly_maximum": 608
+    },
+    "https://github.com/firecrawl/open-lovable": {
+      "observation": "d0da5a2813ce4c01b01224a57d87b09604ddb2cd4409a2a471fd6cb9c9fc9e03",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openapitools/openapi-generator": {
+      "observation": "21beb4e5901f37ecbb716e834732b060eb38d5f67ae3283eccee457334be640d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/zai-org/open-autoglm": {
+      "observation": "63cf54f70635e7a937b63e1857bac15c39600b2b27a6c1f6c9eb2360bd3d73ae",
+      "monthly_maximum": 608
+    },
+    "https://github.com/different-ai/openwork": {
+      "observation": "8c39e35bba9d8c0e6c86cd91c1579efa6a9c512a96729c65860accf333e07880",
+      "monthly_maximum": 608
+    },
+    "https://github.com/every-app/open-seo": {
+      "observation": "b250d48a16ddc331eeae05fee3bdb4e9f91634823ce994eb430379d192125bf6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openjdk/jdk": {
+      "observation": "f16a178203836dc83eddf63ca0c7965794965ac1de9ea347a7379a978499a688",
+      "monthly_maximum": 608
+    },
+    "https://github.com/wandb/openui": {
+      "observation": "be74f7c41b502cf0800ca57f51cd28ed2246761962d4b945644701349a31c25f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/rightnow-ai/openfang": {
+      "observation": "07901f872388fb00edaedba5d03e37348a5c2f1384abdc63e774d5c77f465f3a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/langchain-ai/openwiki": {
+      "observation": "fccff509d550c0761f248478ea80de69cf8f2be350621eac0389558727028f3e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openrct2/openrct2": {
+      "observation": "c7e15d2c948ac23bad039fb77609cfb203ca093c810f199883b97b903a6bea41",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opf/openproject": {
+      "observation": "e5036aec6bc4093916366d1fd2f1f435ffcef3c2603db01f6f9408662e9b56e0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/nvidia/openshell": {
+      "observation": "24550e0ceebfa1aff09c3ef6109036efc59d41f1603ca06c1fcff43437fc5e49",
+      "monthly_maximum": 608
+    },
+    "https://github.com/wasp-lang/open-saas": {
+      "observation": "f408e6fb844bfad7d8ca410385a7b785910acea8631e25994ada520c009464dd",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensandbox-group/opensandbox": {
+      "observation": "f6e4aa3bfa28c9521db3edde463d12f809250077ae4b2cd192ca3bee29a53d33",
+      "monthly_maximum": 608
+    },
+    "https://github.com/acidanthera/opencorepkg": {
+      "observation": "d01fae24b00c4a4885940cf2e51e2560f6c4282dd7cd616dabede760113263d0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openvpn/openvpn": {
+      "observation": "8d245f3b302834791b87e9b8f52bc1a686d64eab4251efc9c0128c79eecee89d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/sfttech/openage": {
+      "observation": "fc36f23eec5297f3d1f3a600e3c66c5427fbc8e799cabbe8cc48fc2338d95808",
+      "monthly_maximum": 608
+    },
+    "https://github.com/mlfoundations/open_clip": {
+      "observation": "6ce73f1f0007ae8605ebaf080167b7761512a76f72057815366b28cf79b4d640",
+      "monthly_maximum": 608
+    },
+    "https://github.com/evilsocket/opensnitch": {
+      "observation": "8d60af7ae35d97a3a80f6c791c6e21d64ce9c13b2d9d0788435a5f6b511cfe14",
+      "monthly_maximum": 608
+    },
+    "https://github.com/isl-org/open3d": {
+      "observation": "a69fb5ac1a512fc022c37c01e40d6ba337295e79feffe93752dc35b94bf130de",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openresty/openresty": {
+      "observation": "e2ea3c7b027fdc22cfc65d63656681fa87ed3c035a22a7ae7b8047820fa2d1f9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opennhp/opennhp": {
+      "observation": "b83261595fa88987989f42fc270225902f101f782652793556c54b6f299caa9c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensearch-project/opensearch": {
+      "observation": "56212770eaee9ba94007aa3a51c9dd5f21d20bd25eee5810c1ee554eb70d0b65",
+      "monthly_maximum": 608
+    },
+    "https://github.com/seemoo-lab/openhaystack": {
+      "observation": "25aa3f53d16fff4a539456bac543bed777a4c10bce92dfd54ecc628409d3d011",
+      "monthly_maximum": 608
+    },
+    "https://github.com/anomalyco/opentui": {
+      "observation": "2811f5db428285cd5918b0e49874a6fa1a1fa8b6855f4b3d455b5beae3bf62d6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/krillinai/opencreator": {
+      "observation": "b83a87d314ff1aeac7e10a0d449d316d4c326b0a9cab512a4f99426d254b8301",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openreplay/openreplay": {
+      "observation": "9726c1761697373292461ba2900345ad6c82c6fab60c33b0ce3e3b9575ae36cb",
+      "monthly_maximum": 608
+    },
+    "https://github.com/langchain-ai/open_deep_research": {
+      "observation": "52c78acdf40fd1d9812a288ca1a1da448079be6160f5080db3b8bcc033bac490",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openlayers/openlayers": {
+      "observation": "7c96c6c6d9329907de5f6a2fee955b49fa69525da3efc2f958498523324eae8f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/duartesantos8/opengym": {
+      "observation": "2f9da22f4600b090cdb6af092021b55a2a6189dfc325f15013ab72f6e3d12305",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-policy-agent/opa": {
+      "observation": "e21f3931f8c5966f8f6407ffe783b89ac3e7bc192479f129e8cffec64b705f35",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openrefine/openrefine": {
+      "observation": "5d05fa9e60befd1a300cdb32ed877e16907158c345281653888204b7b7fdf204",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openchamber/openchamber": {
+      "observation": "3cda830398708a17d69014d27391285b090cc85fc3eb1e0e1402ff6e4afc0b68",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-jarvis/openjarvis": {
+      "observation": "4b19e7a72ebff9baa4560a2bfdf4930ffad7eabaa72b6ca6c8a11405abcb43da",
+      "monthly_maximum": 608
+    },
+    "https://github.com/thesysdev/openui": {
+      "observation": "6156f32dd7a3691b25836403f56caf78f5e825bc6da7e7d1e1e7317f6ea1c226",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openvinotoolkit/openvino": {
+      "observation": "c96564139a77776a50340a81f6af1d718fef4406b2a2691a6c0380cc3dbb8864",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openframeworks/openframeworks": {
+      "observation": "19cc6c82f08cc106362f50551e58d747f63064441a8e4646c8331d66b99aeb05",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openwhispr/openwhispr": {
+      "observation": "7c0f5bb29b26c92407c194582b46823fda85f8086b4c8efe0c7d7b1d3b5208aa",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openstatushq/openstatus": {
+      "observation": "f8bdd381c4c39d6353783fc8f28ca2a4791d6cfc1379a47276b20d2e7a29a08e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-pencil/open-pencil": {
+      "observation": "8437bc1bb640e2c94811e42335e637444d133dd1d53d64e03cbdc65694a61096",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openapi-ts/openapi-typescript": {
+      "observation": "92d1798f53bd36ae840711c8cc7484e39b46ababb40184833736b65a5ee3fa01",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openedx/openedx-platform": {
+      "observation": "8c13926e03f7acf767aff6123eadde67dd5296507bce3368f4cee1885a115c55",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opentoonz/opentoonz": {
+      "observation": "1a9ea5b52525b9d134c57775c7d61fbd567033b79f348aac341cd99df5bc9fcc",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openmathlib/openblas": {
+      "observation": "6898a5abb2a7db3163a514817b7e079c60206d0744fb3d0bafaea4d0f1c3037c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/pixaranimationstudios/openusd": {
+      "observation": "eaa9fc3ff5254312df5227331c6eeb49e927884c3fa7b779269e65dfd0beb0f3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openpanel-dev/openpanel": {
+      "observation": "5bbd3b887b7965e27ad421a37104f14162db7fb1537f1b5f27ecba08481d6ba7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensignlabs/opensign": {
+      "observation": "267aeaabaac4365cf78515bd5f92d6ffa77d36cffe7044afa7f19128280e62ef",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openmediavault/openmediavault": {
+      "observation": "45694c0afa5057a5d6be703e57b136be76a5dc0e6387fa7942af0aca5e1adfb3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/internetarchive/openlibrary": {
+      "observation": "dd381a88afaef70491affbb7af90cf750fcada902b3661f9208ecad567142f42",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openshot/openshot-qt": {
+      "observation": "291f0879da9ab6d070a8d399f60892feffdcc2afb466b886fa9a2ca38da5db3b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opendronemap/odm": {
+      "observation": "aa97602e19adcd9f300aa671da9079e88efd8b75ca6c7e1fc0362307362a177e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-meteo/open-meteo": {
+      "observation": "142db67fe8abbbb402bd54d4fd5f0d46badeec1b721f1b61419c8e2bafea0bc7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opencloud-eu/opencloud": {
+      "observation": "921b46f8a3bbb8ac0483ab7689ebf64028bb8329ab7270b71a0a279dff6c406b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/zseven-w/openpencil": {
+      "observation": "90dafa9d73dd92ae3106ff7e2b87f8a9afc97e68406c4ff4d8194a87fd8566fd",
+      "monthly_maximum": 608
+    },
+    "https://github.com/huggingface/open-r1": {
+      "observation": "c5a462f30a6fb46bae68a8b87e5efd6eb0e48c4565a6638e5c19baadfd47f07d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/cisco/openh264": {
+      "observation": "1f28521d59258fbe1426a15fc97a73b76518a8353c42406beba457efc31ec686",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openfga/openfga": {
+      "observation": "56c9269313c6638eb9c5586758ac5a9d959527bd08af85945862447e7b0712cc",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openpgpjs/openpgpjs": {
+      "observation": "61d33dfe6f48c371d14229ef50fb7ac39637220fcf7420a139a4cf067ff83054",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openemr/openemr": {
+      "observation": "1e763ff35872e88a04d179ec2bcefe94f16429ea8c57274e808e55da44a06078",
+      "monthly_maximum": 608
+    },
+    "https://github.com/copilotkit/opendots": {
+      "observation": "a5c518f447fd828e97cfb7c853f727f11b0e658c23387f30577afe7a10ed5deb",
+      "monthly_maximum": 608
+    },
+    "https://github.com/imoneoi/openchat": {
+      "observation": "71a49500d66d926fd482545710f00ffaef8be0d0e9d993e91aeac868853fb4b7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/langchain-ai/open-canvas": {
+      "observation": "d7b7b4c95f340fe8c512b27d1dba9a17479758119a33999b4ee14bc5cffc4e8f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/apache/opendal": {
+      "observation": "9594fa2bc845d99cc431789d809f3fe9d13a8a26a941228a88f979d7e618fd80",
+      "monthly_maximum": 608
+    },
+    "https://github.com/copilotkit/openmuse": {
+      "observation": "98828e8be92ed07f8f4fa29f1035fd1edbd52a7cb6260ae1ade375f73d3b45ad",
+      "monthly_maximum": 608
+    },
+    "https://github.com/xproger/openlara": {
+      "observation": "4025cec4067c9d1fc307fb2ef0fcbedba994eddae549e364f02a6c9fc70bd013",
+      "monthly_maximum": 608
+    },
+    "https://github.com/diggerhq/digger": {
+      "observation": "e13e155858af39ddcbc8c2d96debc2e56e4a0cb1dc05db61b1af27cbe7c33b5d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/oracle/opengrok": {
+      "observation": "7f9f925828a2244087471870c729322c78b48988396d4f49dcac7b312aab7320",
+      "monthly_maximum": 608
+    },
+    "https://github.com/inkeep/open-knowledge": {
+      "observation": "046e826bfde0a3db3b05526e8d95918e0af71cf83fd35f9d47fdfd2906df1a93",
+      "monthly_maximum": 608
+    },
+    "https://github.com/muhammedkalkan/openlens": {
+      "observation": "53df995afab8797089fb6c93912b7bd218d056c38b1439e8464b9e0363f81fdf",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openziti/ziti": {
+      "observation": "ef258faa4e0760e7c6d2b195d4f6776e4e26c6f61c67c7d72bd0e8b6c15da5b1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/getopenscreen/openscreen": {
+      "observation": "dc49701904166a38b8e7c45c0579b766c23b05cb8a27e5eae4ee0e388b5999bb",
+      "monthly_maximum": 608
+    },
+    "https://github.com/cdcseacave/openmvs": {
+      "observation": "f5a29c8e0e9000538cf1241c24c07128832a19c8053bc339bbe6659d7b89188e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openrewrite/rewrite": {
+      "observation": "ec65029c5172cfa6e3c021ea91a3a2732009d73350bec13fa75c1f94281a28b6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ob-f/openbot": {
+      "observation": "bb5663ed0edeebd8df497d2b7d157fecbfea165f4660f52377a7114e28fa1d07",
+      "monthly_maximum": 608
+    },
+    "https://github.com/thomiceli/opengist": {
+      "observation": "037c322ed4bed1c56cb5d6bc439a5061cf7d646cc01219bed456cd0b5076ac43",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-webui/open-terminal": {
+      "observation": "df612f4902624e86e7a6e4d5ce6b3b17ccf397b54eda052405e8395a90c3a1e2",
+      "monthly_maximum": 608
+    },
+    "https://github.com/facebook/openzl": {
+      "observation": "4ef712d286cdaee9db8489ed12572150986ad2bcbc4da47d700f4b5c08d68297",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opengrep/opengrep": {
+      "observation": "8d0aa88983b47ba98a8387a6c05b6e0b6ee4dfb90f688ce82f2b7c83978f1535",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openrocket/openrocket": {
+      "observation": "0395411af03554cd85de53cac9b27e8d88c8f440c237dad1a3c00d077227cfad",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openboard-org/openboard": {
+      "observation": "e1d71f5f9ec6d946815216837ffd512d3463f3ba762b17791c76e09dccd75fb5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/igniterealtime/openfire": {
+      "observation": "707a777accadd1c31c85ebddba9aeccf2cca7763bb697c7ecedf8dbd662b97c4",
+      "monthly_maximum": 608
+    },
+    "https://github.com/thinkst/opencanary": {
+      "observation": "b18540a72c6a94cbc4c0c80091c680d032fe18aa932f990f06491891e3b39e1a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openstreetmap/openstreetmap-website": {
+      "observation": "cc8a89dd5d0d668d8025fd3a5d034be3553339eedc714f32a75e1f062d8752c9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openpipe/openpipe": {
+      "observation": "c8769bfcb594f2beedcfe394eec6c96c714c872b0c31dca8673ba3748ae6b8ce",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openfrontio/openfrontio": {
+      "observation": "5bb714b6503616edf4d38aa25f498d8efce492d8d0da75a1eb2b3a889b672797",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openstack/swift": {
+      "observation": "b19dd13c9ba7b284bfd1cfc6ce1eae553685467af258c974af72f57c653ce1d5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open5gs/open5gs": {
+      "observation": "42d0b0e2bcef0145e929ba604fec7825ea26ab69e7b7926a6f6131fe3f042035",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opentripplanner/opentripplanner": {
+      "observation": "204b2a85452e37719f83e58afce980559f8a66f394e224f4148d8f7a5e62c593",
+      "monthly_maximum": 608
+    },
+    "https://github.com/cristianolivera1/openvid": {
+      "observation": "5896a8d735d1f82836635f2dc182510a4f750690b644c434b61a2a6cbded5814",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openlineage/openlineage": {
+      "observation": "51f8f2dace92c0dbf7e7536a3b8bea9359614a2f0085b1c737a6f2c806f481e3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openbmc/openbmc": {
+      "observation": "025c54dcd809ef5aafb9f7c2e3b0d8d7a4619de0cc3a26a05e90368b02dced02",
+      "monthly_maximum": 608
+    },
+    "https://github.com/logiclabs-ou/openarchiver": {
+      "observation": "c334bc1c046653fcb926f57abaa3c897799e24f40e81502bf0b306b77fcd015b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openocd-org/openocd": {
+      "observation": "819e3da621d3ad9d2cb5ea9f36af07f21fbb76f37f2aa0ab47329e851ebfbdab",
+      "monthly_maximum": 608
+    },
+    "https://github.com/andremichelle/opendaw": {
+      "observation": "ea511d469ce8de31abab9827a68c109dd738e1eb82d5dc0e820629fc8c6509ca",
+      "monthly_maximum": 608
+    },
+    "https://github.com/nekename/opendeck": {
+      "observation": "89383d4f174adc13b52e7a2531b9c052c9b0b2a773edd32dbef365001aadfed5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openfoam/openfoam-dev": {
+      "observation": "430a77c21f69344088c07ce50017eea33c42e2bdcf46f8177739ac13bf62399c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openpnp/openpnp": {
+      "observation": "10344dc128277c635498e75617e788e6d514a375b3dd893ad9e5030a29c07901",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openipc/firmware": {
+      "observation": "7202dd04926860f3c1b69dbd98b5392fde88c22d040389827bbe1610ba55ef7f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openxcom/openxcom": {
+      "observation": "b1ef6f17072200ab77702b09ac4719a1d1c0a0f298987174dd4be7038d17e063",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensearch-project/opensearch-dashboards": {
+      "observation": "92fe79e521cc912e75c847657f72b88c8db1898637cf9b289e605724dc40dc1b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/academysoftwarefoundation/opentimelineio": {
+      "observation": "ec55b2ce2d8938e53cadff0cac5f95ec6d9c87538c3edcf110397a3947e34d1e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/giscience/openrouteservice": {
+      "observation": "a09396cc382984e49fd25a2d3bab612c57a8bcb9717682d953909a5e664fa861",
+      "monthly_maximum": 608
+    },
+    "https://github.com/elliothux/open-compute": {
+      "observation": "1da7811fb3023a86c312c7bb5ad40a03d2a3788d11f3a9093629163d11190401",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openloco/openloco": {
+      "observation": "2ef0c6d657684ac6d840e7a37a1d1103851f79a562a916678d733920c627f11b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/academysoftwarefoundation/openexr": {
+      "observation": "3f1d850cadede72679480da454d430a77c0c789f266c82b72bb41eb7d7e64130",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-mercato/open-mercato": {
+      "observation": "255ed1836f0402f624972415f001315b2b5e24775ac12e3ed02162938a2c1f4d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ethereal-developers/openscan": {
+      "observation": "779052de5a3a6b2c6e9146bec03b484db4bb0a2c66a626f33667b8f4f5098029",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opennebula/one": {
+      "observation": "883e583a5fefccc63b03ffcf93cea19f26f5f1bfbfabe9b87d0f6fc6b98f42c2",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openbankproject/obp-api": {
+      "observation": "cf45dd3814d7a68e5ba3e4836008aaae998bd572f285effad96222e05a008960",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opendune/opendune": {
+      "observation": "069660e3f931fa840d968c36be08dce18eb1512717bd367283ecf4d9583aab29",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openchoreo/openchoreo": {
+      "observation": "a7b65f2e37b09603a88049cc4a2a98ccec8bd2395d30289e0d2cbdb3299634a0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensage/opensage": {
+      "observation": "fd6b4e14883d63724b0ff3c2354ceb18cfd89a8d523bc918def3e7844fcf15da",
+      "monthly_maximum": 608
+    },
+    "https://github.com/hydra-db/open-glean": {
+      "observation": "accd173a745eeb702ad4f604444015b528aeed7d12b44d5420d02e888d69f3ce",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensips/opensips": {
+      "observation": "1fe229af56b0596edee49188a995462af244e7ab5787f85c19fb5bdf08e03199",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opencpn/opencpn": {
+      "observation": "6033cd0d4d23c6dc782cce451f5d9c31d54577d001065b32010aec898e4e2304",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openmodelica/openmodelica": {
+      "observation": "1d88bb3fa7f7329c9d3b2b8996d714e950720b368f667fe5cc059e7f3daa40b6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/jketterl/openwebrx": {
+      "observation": "c264a86ed4a439e966319b87fe5e64c0e6a101f5ba7aa8f53dd8a48fd3e0bad3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openspace/openspace": {
+      "observation": "321b7c7bed165a0af53b650dce78ae9cfc55b1b390e87d4983c7056be1169e7e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensilver/opensilver": {
+      "observation": "249264c0763fac31e09b38b27bea1e4d072c517b508a28d4615a7e1b5f9d02fc",
+      "monthly_maximum": 608
+    },
+    "https://github.com/arize-ai/openinference": {
+      "observation": "4450d6657931be55d1ba434e332c02309716404c049e70736f83213765a379f0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensemanticsearch/open-semantic-search": {
+      "observation": "9a2145256bbbf65324a1e75e1b475ec127b9684d1de9fb602757903112717729",
+      "monthly_maximum": 608
+    },
+    "https://github.com/icosa-foundation/open-brush": {
+      "observation": "f3c35cd6b1c7eaf1546302cafa82bf89b516ec0ea445c3626a5f84949a22b225",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensim-org/opensim-core": {
+      "observation": "84419b5c00781467d42d0d885cc580966fac438401dd4ad77fc68d8aa3ab084a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-cluster-management-io/ocm": {
+      "observation": "14d9649f3bbae7d01a8ba67e84dcc989aeb32eed238a2dc44f6336005174e7fa",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openwam-official/openwam": {
+      "observation": "b9dbd97c7ad9bf556ece6a64fa1dfc19f2a332d3259272bfc1d12fc12075812a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openfilm/openfilm": {
+      "observation": "69d1bf07617faa16dcc0c1221da7914edc7e018b501baf5e79ece48827a7799d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/maanhimself/opendlss-nr": {
+      "observation": "0bfc49b91bce3c4a1251ec91f2d78ed70a627b8b0165dabb301fa918753d1e26",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openmoh/openmohaa": {
+      "observation": "ed417f7cd3fd2ce47164cf2ab517cf5e4f87d5184737f3869bfeb301a5c84df5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openswarm-ai/openswarm": {
+      "observation": "6e7f84f2d7690e95023ad920753506bcf884757691220883efcce2cca1a1abc9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensourcerisk/engine": {
+      "observation": "22be64d8022f608bdec2c2c8433f6ba827a19596a791d194bcb80b860c4f1fd0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/fesens/opentpu": {
+      "observation": "29dd6ba7b0208772f075c37c14fe96deb085c20adc6a1dae2d63939809c7c0ba",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opengauss-mirror/opengauss-server": {
+      "observation": "225fe446b73020e09b9ef701cef2c4e1a96c0b5ad667c267e48327084acd3003",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openwisp/openwisp-controller": {
+      "observation": "2d198c1e5c924ab88ccf247fabf37990298e716e2d543209e38ddab6d044a0b9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openlightingproject/ola": {
+      "observation": "371b4c205102ee28c703eedc1cb90554e311fa46177c6c2f3a6487cead3a2613",
+      "monthly_maximum": 608
+    },
+    "https://github.com/devhyper/open-video-editor": {
+      "observation": "3f7307c1e40fa4b180fe67a0883f7d1dc48dc92c689ed28f31bfa1eb98e07162",
+      "monthly_maximum": 608
+    },
+    "https://github.com/codingmoh/open-codex": {
+      "observation": "cea73d56bf2b36f6bfd8e01c02af863409b3711b0e5c81d1fbfb9baff97e472b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ganeshmshetty/openclip": {
+      "observation": "b8467e77c660f88329a30c4149e3caad432e53ebf068ee29ac99f4679b2566c9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openstack/cinder": {
+      "observation": "455ae9a9bae619a6d9032c49485a7a229b8171867369561566e4556d3be8805c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/composio-community/open-dot": {
+      "observation": "6ee9739abf2e1b01e31cefb24f8217a1b497d9e4838c847c8d4c399526864ce3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/vittorioromeo/ssvopenhexagon": {
+      "observation": "26ab4d27563fd0acc21c9fb6cf7f6d45db5f1ebefeb26300baca8072198d70d3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openomsi-project/openomsi": {
+      "observation": "ebb3964b3b53279c774d602320463b59296551e09cd543678430eaf30e4bd9ea",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openslides/openslides": {
+      "observation": "12edbfd5d4b8a96b916936e4fce890b0ffbb2035e91fcf6db89c3e9ab251c872",
+      "monthly_maximum": 608
+    },
+    "https://github.com/informatici/openhospital": {
+      "observation": "9063827e6705ea5ca5284b50ee2af4b4cbd61a398c84e5aa54d67442a8326916",
+      "monthly_maximum": 608
+    },
+    "https://github.com/tover0314-w/opentypeless": {
+      "observation": "0e6401601e8d974a0f00705f735aed99b3273bb7bbc054ea46b9bf770c2dec44",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensil/opensil": {
+      "observation": "3f928a3ab2648510e693e5e0eea19af9ce0664e1ded82c025af3dd17df4d091f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensmtpd/opensmtpd": {
+      "observation": "cb462d91bc4d62801edece09b2c746624a2a589211d238b7f1138d176bb272c9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensprinkler/opensprinkler-firmware": {
+      "observation": "b82480597eea05162935b8fbb40a92f6e296a314c78fc42b6f401a4cec286199",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openrailwaymap/openrailwaymap": {
+      "observation": "6197af830f4bc726bda8ddfe8ff851bb486ae58e3df9e836ea33c5534a477a3f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/alistert/openjazz": {
+      "observation": "8825c88ff20ab4f2d6b7e0b32340661e64672f9007ac178c21e4db5340e1b07f",
+      "monthly_maximum": 608
+    },
+    "https://github.com/mariagorskikh/open-instinct": {
+      "observation": "36534ec2793191e7cdc37406550f08a71ed035410f3e9e0399d56ee782ce2dd0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/anomalyco/opentunnel": {
+      "observation": "2986da124464f97c4f64f7bdc0198a30f3baf1a6f79200dd1188f72e9cf1502d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openlierox/openlierox": {
+      "observation": "2743d91b2df73c4780a724c49d042ad33fddabba4108939c95a0ce29f2321f06",
+      "monthly_maximum": 608
+    },
+    "https://github.com/jinjinov/openhabittracker": {
+      "observation": "48412d6ef53c4bade7c72d6a4a5efe13fce9b2b97b75d1cb8fd93cccba4776e1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/longsurf-ai/openchart": {
+      "observation": "5e3898f828a01ce65ac8d3fcadf937047ee00f7a17bd78a6c9c145f2829102c8",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openarena/engine": {
+      "observation": "1ba4a16cc2093455189484b0ecdd90364f7a750329d5e9a55401c648641bba48",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openworkers/openworkers-runner": {
+      "observation": "f31e4506750c06020c4ce7110f2eefbcd1675d420ff6a9be7535fd3f99e65ca5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-chat-labs/open-chat": {
+      "observation": "2f159f25b803690da4c33d93e81ccc571eb25e1505b44fb117e1df48a134aadf",
+      "monthly_maximum": 608
+    },
+    "https://github.com/cloudgeni-ai/opengeni": {
+      "observation": "2f0ac6b44ef268d78657168501fa7eae6be4ed640910aaa564813f9500108460",
+      "monthly_maximum": 608
+    },
+    "https://github.com/cpc/openasip": {
+      "observation": "59bc18a5bd97e49178a8a760dec2732378af3dfa8235259f9af32b86e28ae04b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/goalgorilla/open_social": {
+      "observation": "a675a3e0270f680f0034a2dfa2c4ee11f1bfceebf26550b45f4761e0eea4364b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/shayekhbinislam/openrag": {
+      "observation": "990ee426a787c6f7bf83f8c2d7854b60002095386714f9fc1f4eecab6122e7c1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/elyosh/openxw": {
+      "observation": "cf75b484ac7804506115b5caa568e1014a14ad412b78c1c2a37c817ed83c60fa",
+      "monthly_maximum": 608
+    },
+    "https://github.com/simonliu-ai-product/open-doc": {
+      "observation": "f2bd733bf35b86000c534b90ce768d3beeb922457e2f155bf536ab520ec80f82",
+      "monthly_maximum": 608
+    },
+    "https://github.com/tinyhumansai/openscion": {
+      "observation": "89f7497524d6aac4feae8a5d37ff14e4a856770d46951c220a471cf0ae6699a7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensfm/opensfm": {
+      "observation": "a51f6844cf14fd13482cc21b1242fe4d5bac372704ae03c30ca197813c45befa",
+      "monthly_maximum": 608
+    },
+    "https://github.com/mem0ai/openmemory": {
+      "observation": "aa0a9b64b6b8b6aac41137ed5cdf038c8453c4908dc363d5920804af18cc68d9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openchemistry/openchemistry": {
+      "observation": "b7508f669088572eaa2f33280827e95129f25dd5afda685ac6499ee38dde7371",
+      "monthly_maximum": 608
+    },
+    "https://github.com/andykr1k/opencomputer": {
+      "observation": "5fe8510573852245956e7de64ed8f60001a4f17bf79160af6b22750d46af68e9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/anichikage/open-typora": {
+      "observation": "08423ba2be8c39507b95171eb9a9cb469774547133515902834b9ad64f09a3be",
+      "monthly_maximum": 608
+    },
+    "https://github.com/bks-lab/open-bridge": {
+      "observation": "e3367fa05eaae1759f46d128768121f7e71b60913b79c5887616ade50a9a60ae",
+      "monthly_maximum": 608
+    },
+    "https://github.com/chrisglaske/opendeck": {
+      "observation": "dfb973053b9d3ecc3ca2ebb83c8927b75d16790af1daecfcd6dc06cb8f9505cf",
+      "monthly_maximum": 608
+    },
+    "https://github.com/dogmastr/opendex": {
+      "observation": "a89cba1e23b02eda07de82df2a9feba537febed3a82c9d159358816578402497",
+      "monthly_maximum": 608
+    },
+    "https://github.com/google-research/openfst": {
+      "observation": "c03fa830506fa29a3ac069af3cd36db10c980480bca54797d72d97769756c049",
+      "monthly_maximum": 608
+    },
+    "https://github.com/iamjsd/opencomputeruse": {
+      "observation": "84e2306c367ed692956cee1fa19eb3f5cce56e5de4d9b3dca3dea87cb9d02818",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ibmshaikh/openpilot": {
+      "observation": "e5e08d45dfc2694065e041a46c891c5a912c7e74a28dfed74b8faa85b0bc7201",
+      "monthly_maximum": 608
+    },
+    "https://github.com/kevinbadi/open-edits": {
+      "observation": "89fd026ad8aa48037bcee752602458ed67e85641fbd25c7371d99335ab1e4763",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opendisplay/firmware": {
+      "observation": "bf9eea772298b2afe1d590369a10d88fc7258f17e6131e403c0888d5594b2497",
+      "monthly_maximum": 608
+    },
+    "https://github.com/panarastudios/opensend.cc": {
+      "observation": "3ea338cf5a1eb4c29a50b82442601f8e283ba4c649a6aa846c586168808431e7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/patlf/open-inspector": {
+      "observation": "aec80ac818328f7aa922686402a90118d5a798813c5292c38319561c0bc46cc0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/pkp/ops": {
+      "observation": "e21fc65b629421730e4bb644a56c88f2044fa4f248bdc0afe622957276ca377e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/prasanthsasikumar/openclicky": {
+      "observation": "247746fbb122cf09f33545ad049847cedc6058679f2a3123cdb4054fc599eff1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/regnull/openbot": {
+      "observation": "2e049b82fa9b4a28f7315125a8eeaf1774d4611ddd7fa539eadcfb3aa81961e9",
+      "monthly_maximum": 608
+    },
+    "https://github.com/sandlbn/polyend-tracker-re": {
+      "observation": "f5f28557ed638760ff9f4cd2abf46634b54e4e95ebc426259ba4930878568e74",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ultimabear/openchaos": {
+      "observation": "badcfb241ffcd175f5bd86f8ea3a185dbd727c645acf5e85a0580d8fdba59dac",
+      "monthly_maximum": 608
+    },
+    "https://github.com/uxfront-com/open-components": {
+      "observation": "67082de56a7614d21d9ac68f3f5f162b4d910c582a9b7fde746d1a728ef9c63e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/yuanzhixiang/openphoto": {
+      "observation": "c51361632f32d5588e2c1b0fa9b02a4902325448a5d8863fb24ecb9a175991e0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/fabio-rovai/open-ontologies": {
+      "observation": "c01b605bd78a5cc3c648c926ff99835cb58ffd0321ed072b0dfe5e0f4a9d4d9d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openmachinelabs/openmachine": {
+      "observation": "c6f2388c938e32d37b8bb2638acbec2cb812ffe85a0a607d3f9e8a0c1e496933",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openswoole/openswoole": {
+      "observation": "a2153b54a0cf1139d639aa1a0dc6d9eb96e12e4eb2b6b4b937359134704b6854",
+      "monthly_maximum": 608
+    },
+    "https://github.com/andrewyng/openworker": {
+      "observation": "4e7830e8de12608e9cfab8dac7ba905417aab3a3a6f60d88586ae2920b1e3e8a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-industry-project/open-industry-project": {
+      "observation": "f188d88cd4b01d563e439a696b79d1c392b7cd144e4a0c4235998bd99986f057",
+      "monthly_maximum": 608
+    },
+    "https://github.com/attilatorda/open-codenames": {
+      "observation": "5db77cb3d11271ae11a3227f4ea49dffd038599aa58ad5be1eda3665672d09c0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/widingmarcus-cyber/opengym": {
+      "observation": "5a6d123463e11960d153605e25e64958155082cab951f282e02d46044cfb910c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/codexemmzy/openledger": {
+      "observation": "2229bc825589fb344b7ad552a7b9be0c041375f8c776f6e072349e6c75c9df64",
+      "monthly_maximum": 608
+    },
+    "https://github.com/corentinravoux/opendeck": {
+      "observation": "4be2e7812a34a6513f82915af3da5106b94416a230e0a598eaf62f310524c3a0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/cypherstack/openalias": {
+      "observation": "aceac10fbc36b9c056da62062cbe35e16ee96b3b680d240c0895d4ffdc11cbd0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ej3mpl0/openpdf": {
+      "observation": "15ee81bcb719b7a655f7a4541501b7acdfb9a19932257d62d35aad3fd1c7c984",
+      "monthly_maximum": 608
+    },
+    "https://github.com/janpetr93/opentrainer": {
+      "observation": "b3491fa53072a8eb8190df209e12f0b2731809d75ac6280cccbf567bb78531b0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/noemauser/openfeed": {
+      "observation": "8b8a720cc93b5f24c212d1f92a908fc09198c0e0eb7699bf49f991c74b7dc0fd",
+      "monthly_maximum": 608
+    },
+    "https://github.com/scoheart/openrar": {
+      "observation": "c7b050af36a1b55eb97cbe1a2c06b78745144521e006135ec2120fac6a624d08",
+      "monthly_maximum": 608
+    },
+    "https://github.com/twilightduck/openwhisper": {
+      "observation": "dc37855969d1a665208b0b3093f49c103147c12bc6e1afe975c2fc934e8e4d25",
+      "monthly_maximum": 608
+    },
+    "https://git.opengrind.org/open-grind/open-grind": {
+      "observation": "73c12879ae9a625bf2d82ab0e661bb574f123dc480870b8955ef7d2819fd996e",
+      "monthly_maximum": 608
+    },
+    "https://gitlab.com/osp-group/flask-nginx-rtmp-manager": {
+      "observation": "46497527c264d441fdea6eb7f0182a8cea3e01241e59ac4957eee2006370cd98",
+      "monthly_maximum": 608
+    },
+    "https://gitlab.opengeosys.org/ogs/ogs": {
+      "observation": "a53e5e568e863263f94dbde82707a1f8262d26d9fdbdd99023e217e2928a98c1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/mvschwarz/openrig": {
+      "observation": "548943df50cdfa1b9ea6567cd7d49759a8e37b8d71b22ee477714e2b00dad1da",
+      "monthly_maximum": 608
+    },
+    "https://www.infradead.org/openconnect": {
+      "observation": "a4f8f9819c2a9608f61a029cc82f5c5f454165166b4c8c0a4893d9d089ade1d9",
+      "monthly_maximum": 608
+    },
+    "https://www.openbox.ai": {
+      "observation": "149715c5704ba0ec982e0140222ef3bcbfb34a49725620298d423a6c9034372b",
+      "monthly_maximum": 608
+    },
+    "https://www.opendocrouter.ai": {
+      "observation": "0fe114c9d14605411abb9295bbf447f0ca204c0528f5bb93ec7b0d6906fb3990",
+      "monthly_maximum": 608
+    },
+    "https://www.openeuler.org/en": {
+      "observation": "1041125e386367196b76b15394b5f6874efcd1d2d8028d73d3d8e62c48d1810b",
+      "monthly_maximum": 608
+    },
+    "https://www.openhab.org": {
+      "observation": "4f8268548a6f32723282c44e708ea1424b13abadad6fed60bf6c4bbf46978b36",
+      "monthly_maximum": 608
+    },
+    "https://www.openindiana.org": {
+      "observation": "0f5d498dadeeb0670e926ad2d8c3b28eca84a5ef37c4cb605b5cd1217006bae0",
+      "monthly_maximum": 608
+    },
+    "https://www.openldap.org/software": {
+      "observation": "6d42301051129e61bed258c28bdc656073ad2b396fffcfb4b7dff4b9ae84f570",
+      "monthly_maximum": 608
+    },
+    "https://www.openmandriva.org": {
+      "observation": "a6681b93cf99db962237af81ff0804bafa6895155e2637d86e8edfb36673f2b5",
+      "monthly_maximum": 608
+    },
+    "https://www.openoffice.org": {
+      "observation": "17cb41af607a3fa92cbce16dc5327d792cd12b4a39a48a9a221d9b822b58f87c",
+      "monthly_maximum": 608
+    },
+    "https://www.openstack.org/software": {
+      "observation": "9b830156114a4ff70e17ed9a29350127dbd2ba3c15f992523d8d22dfec1737fd",
+      "monthly_maximum": 608
+    },
+    "https://www.opensuse.org": {
+      "observation": "5741140cc11a4acf479d7a88781a17d94b28ff995c51f02299ac490b08a90bc2",
+      "monthly_maximum": 608
+    },
+    "https://www.opentext.com/products/content-manager": {
+      "observation": "09dfeee6dfcda358a43169611bbff26b2a6f6543a0f50fc550966fb8c9325cce",
+      "monthly_maximum": 608
+    },
+    "https://www.redhat.com/en/technologies/cloud-computing/openshift": {
+      "observation": "8eb03422551e18bd5ea9ca5997e1cda804d6d3366742ee7925fca95a19d78cc7",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openaec-foundation/open-pdf-studio": {
+      "observation": "7d28240b18edd52ec4982a3a648cd152aec5f128927620ff98cf49e53995f0da",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opentodoapp/opentodo": {
+      "observation": "ce8984ea7033669b5286c264fbe326c538b7d9904ab17a6ae3b4d8996876ad33",
+      "monthly_maximum": 608
+    },
+    "https://github.com/evanzhang008/open-walnut": {
+      "observation": "3c805eef5c7495149fe795e1b57492d3afb2efb3ae22f2e15da3ed2851ec80b9",
+      "monthly_maximum": 608
+    },
+    "https://developers.reddit.com/apps/open-mod": {
+      "observation": "406689ae8fb24bc477efe061ed038e3f37f3a9acc04594d6c3024cdeb38538b5",
+      "monthly_maximum": 608
+    },
+    "https://www.graphics.rwth-aachen.de/software/openflipper/": {
+      "observation": "9558c40655aa5aa92cfc88dbc874df17bf800ce6be25f72a0a8a6848e18a340a",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openenv/openenv": {
+      "observation": "c14e8c6b07021f5cfd7c3b604ba506d6cf0a4c1b27c70097148f475a1a5ee3bd",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openresponses/openresponses": {
+      "observation": "cc87f6e7c4241e35ecb53292cd6bf1eb9762b0f98396ec956058ff0d5a80c748",
+      "monthly_maximum": 608
+    },
+    "https://github.com/diggerhq/opencomputer": {
+      "observation": "68c8a7b84ecb90ba13b386e53a1b514a08aef4c3d36345f79101324743a99a71",
+      "monthly_maximum": 608
+    },
+    "https://openart.ai": {
+      "observation": "731ea3534a91d40eb9934acad0b50a360dbb3c5ee4363fe1f55782c275901c25",
+      "monthly_maximum": 608
+    },
+    "https://openpanel.com": {
+      "observation": "e6fbcd49900d24973e3da1e9838c78fa4566e1f59415f6c00d6bffd6ea9c94d3",
+      "monthly_maximum": 608
+    },
+    "https://github.com/aprilnea/openlogi": {
+      "observation": "2c7dd6965b49e55df834c91b0ee8fbad9e06042d7954cdee6c9e71e8cbfe1d12",
+      "monthly_maximum": 608
+    },
+    "https://github.com/anil-matcha/open-duet": {
+      "observation": "5eeeb55e6a029da43ff91890cb0b9707e44cb0e09b8e065df4361016f3210dcb",
+      "monthly_maximum": 608
+    },
+    "https://github.com/academysoftwarefoundation/openshadinglanguage": {
+      "observation": "def7e1362653b80d3199939ec652caabc01f5b0588d3d2d276a2a30e6528df9c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/sindresorhus/open": {
+      "observation": "09d7377095ac223fa8837906208ab08b26128857b8558a1183ec5609b3a147a1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/l-forster/open-jet": {
+      "observation": "73343a054a4486ebd1bf0dea71db6737399d7426d71f6d440f08c5df10da37b6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/vaquill-ai/open-us-law": {
+      "observation": "0624a234ee348662c18a94fc0919b8487a33cc6c29150e7c223ceef35a0fd7f0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/getopenpost/openpost": {
+      "observation": "a09b69c5c9b47e70a36bea937c1e98378c25d041f253700aad74f544e1adb98b",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openrc/openrc": {
+      "observation": "2b8fabe5cec8d8d369100709285f069c2d14efc0d11cb5a0d1d4b12e0d1ecfe0",
+      "monthly_maximum": 608
+    },
+    "https://github.com/yuno3311/openeditor": {
+      "observation": "e30f9a192593838ec05a6bd08ae3ca21edb2b5abfd8b0a8d2ac815a1906322ec",
+      "monthly_maximum": 608
+    },
+    "https://github.com/zmeyer44/openvitals": {
+      "observation": "9545f97179ab389289de56d46aa2bc19fe3bd591631519894519237889e39313",
+      "monthly_maximum": 608
+    },
+    "https://github.com/wingedpanther/openshelf": {
+      "observation": "a4b2c1297b5985715d805da4287d9c088e7b2f171fdadba1db4e9c00b380fa49",
+      "monthly_maximum": 608
+    },
+    "https://github.com/zhijiewong/openharness": {
+      "observation": "59b8224b2fdb1729cdff2c8a74b86f48e73a2a17e92a1507a86e08f8094b4401",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openpbs/openpbs": {
+      "observation": "816f7fc69c03ae84f2a9e0c4462a8419f269dbbe0ea20f282e24e486646be80e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/copilotkit/openbot": {
+      "observation": "19ad8b6be3f6284127759e2053ac307a0d5ccf3542303a496a391f6ce35af441",
+      "monthly_maximum": 608
+    },
+    "https://github.com/jpzk/opensidian": {
+      "observation": "b10c2e9f0ad05c72b433f9ccf4b6dd0c84ba24c1512fde8a0e13ecd81aba8786",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openpcc/openpcc": {
+      "observation": "b3b72a688e9b871981038baac4a7ba2dcc3a456b32e369410a60f6c2c2c46ca7",
+      "monthly_maximum": 608
+    }
   }
 }
