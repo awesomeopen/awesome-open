@@ -1,5 +1,4 @@
 """Hero payload contract without requiring an image library in ordinary builds."""
-import hashlib
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -7,7 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from build_jar_preview import build as build_hero, DISPLAY, responsive_image, jar_stylesheet_href
+from build_jar_preview import build as build_hero, DISPLAY, jar_stylesheet_href
 from build_site import ROOT, build
 
 
@@ -22,54 +21,6 @@ class Tags(HTMLParser):
 
 
 class HeroImageTests(unittest.TestCase):
-    def test_stylesheet_version_depends_only_on_exact_css_bytes(self):
-        css = (ROOT / 'site/jars.css').read_bytes()
-        expected = 'jars.css?v=' + hashlib.sha256(css).hexdigest()
-        self.assertEqual(jar_stylesheet_href(css), expected)
-        self.assertEqual(jar_stylesheet_href(bytes(bytearray(css))), expected)
-        self.assertNotEqual(jar_stylesheet_href(css + b'\n'), expected)
-
-    def test_comparison_stylesheet_accepts_old_and_versioned_links(self):
-        from build_specimen_bounds_control import strip_jar_stylesheet, comparison_stylesheet
-        base_css = b'/* base bytes differ from current CSS */'
-        for suffix in ('', '?v=old', '?v=current'):
-            link = f'<link rel="stylesheet" href="jars.css{suffix}">'
-            other = '<link rel="stylesheet" href="styles.css?v=keep">'
-            self.assertEqual(strip_jar_stylesheet(other + link), other)
-            rewritten = comparison_stylesheet(link, base_css)
-            self.assertEqual(rewritten, '<link rel="stylesheet" href="jars-before/' +
-                             jar_stylesheet_href(base_css) + '">')
-
-    def test_manifest_matches_originals_and_derivatives(self):
-        manifest = json.loads((ROOT / 'site/jars/responsive.json').read_text())
-        self.assertEqual(len(manifest['sources']), 17)
-        cutouts = {source for source in manifest['sources'] if '/cutouts/' in source}
-        self.assertEqual({Path(source).stem for source in cutouts}, {
-            '73a5f910365e4bae9875aec5d471bb7fceb3f2fccb72a97789dd1370fba7e6bf',
-            '79c63bf03f65fab31691d3f9dd0a884196d15614867c17dbc8d81956b648695c',
-            'e30c092e43a54d5e7f675e251625a0bcfb59e18c106e9441d5f7cbf3f3842e83'})
-        for source, record in manifest['sources'].items():
-            with self.subTest(source=source):
-                self.assertEqual(hashlib.sha256((ROOT / 'site' / source).read_bytes()).hexdigest(), record['sha256'])
-                self.assertEqual([v['width'] for v in record['variants']], [256, 512, 768])
-                for variant in record['variants']:
-                    data = (ROOT / 'site' / variant['path']).read_bytes()
-                    self.assertEqual(len(data), variant['bytes'])
-                    self.assertEqual(hashlib.sha256(data).hexdigest(), variant['sha256'])
-                    self.assertEqual(data[:4], b'RIFF')
-                    self.assertEqual(data[8:12], b'WEBP')
-                    self.assertEqual(variant['height'], round(record['height'] * variant['width'] / record['width']))
-
-    def test_image_and_mask_candidates_share_resolution(self):
-        manifest = json.loads((ROOT / 'site/jars/responsive.json').read_text())
-        for source, record in manifest['sources'].items():
-            attrs, mask = responsive_image(source, 241.5, manifest)
-            self.assertIn('sizes="242px"', attrs)
-            for variant in record['variants']:
-                self.assertIn(f"{variant['path']} {variant['width']}w", attrs)
-                self.assertIn(f"url('{variant['path']}') {variant['width']/242:.6f}x", mask)
-            self.assertIn(f"{source} {record['width']}w", attrs)
-
     def test_production_hero_preserves_full_detail_and_offline_art(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)

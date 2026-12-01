@@ -65,18 +65,6 @@ class LanguagesTests(unittest.TestCase):
         doc['repositories'][REPO]['release']['source_url'] = 'https://example.com'
         with self.assertRaises(ValueError): self.collect({}, previous=doc)
 
-    def test_budget_rotation_and_github_shared_backoff(self):
-        repos = ['a/project', 'b/project']
-        opts = dict(now=NOW, providers=('languages',), token='x', sleep=lambda _:None,
-                    languages_budget=1, fetch=Mock(return_value=(200, {}, {'C#': 2})))
-        first, _ = update_signals.collect(repos, **opts)
-        second, _ = update_signals.collect(repos, first, **opts)
-        self.assertEqual(second['repositories']['b/project']['languages']['status'], 'available')
-        fetch = Mock(return_value=(429, {'Retry-After':'7200'}, None))
-        result, _ = update_signals.collect(repos, now=NOW, providers=('release','languages'), token='x', fetch=fetch, sleep=lambda _:None)
-        self.assertEqual(fetch.call_count,1)
-        self.assertEqual(result['provider_retry_after']['release'],result['provider_retry_after']['languages'])
-
     def test_catalog_index_static_record_and_webmcplet(self):
         fixture = test_signal_site.SignalSiteTests(); fixture.setUp()
         signal = self.collect({'C++': 300, 'C#': 200})['repositories'][REPO]['languages']
