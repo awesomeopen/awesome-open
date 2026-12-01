@@ -296,7 +296,7 @@ def render(decisions, source_ref):
     prefix = f'https://github.com/awesomeopen/awesome-open/blob/{source_ref}/'
     lines = ['# Brand decision overview', '',
              'Generated from the legacy register and individual records. Do not edit or commit this output.',
-             f'Source revision: `{source_ref}`. Status is recorded evidence, not inferred approval.', '',
+             f'Source revision: `{source_ref}`. Status is the status written on each record.', '',
              '| ID | Date | Status | Type | Decision | Supersession declared by |',
              '| --- | --- | --- | --- | --- | --- |']
     for identifier in sorted(decisions, key=id_key):
@@ -319,7 +319,7 @@ def render(decisions, source_ref):
         lines.append(f'| [{identifier}]({prefix}{decision.path}) | {decision.date} | '
                      f'{decision.status} | {decision.type} | {title} | {links} |')
     lines += ['', 'Supersession declarations retain the replacement record’s status. A proposed',
-              'replacement does not automatically retire its target; competing replacements need review.', '']
+              'replacement leaves its target in force until review accepts it. Competing replacements need review.', '']
     return '\n'.join(lines)
 
 

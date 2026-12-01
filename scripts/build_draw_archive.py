@@ -87,7 +87,7 @@ def build(catalog, doc, output, root):
     revision = catalog.get('source_sha')
     stamp = (
         f'<a href="{REPOSITORY}/commit/{revision}">{revision[:12]}</a>'
-        if revision else 'Local preview; source revision not supplied'
+        if revision else 'Local preview. Source revision unavailable.'
     )
     page = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><script>if(window.top!==window)document.documentElement.classList.add("is-embedded")</script><title>Awesome Open* Spotlight</title><meta name="description" content="{DESCRIPTION}"><link rel="icon" href="../brand/favicon.ico"><link rel="stylesheet" href="../{font_asset_url('vendor/fonts.css', root)}"><link rel="stylesheet" href="../{font_asset_url('tokens.css', root)}"><link rel="stylesheet" href="../{content_url('observatory/observatory.css', root / 'site/observatory.css')}"><link rel="stylesheet" href="{content_url('draws.css', root / 'site/draws.css')}"></head>

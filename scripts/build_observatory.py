@@ -747,7 +747,7 @@ def render(index, counts, covered, category_art=None, root=None):
     stamp = (
         f'<a href="{REPOSITORY}/commit/{revision}">{revision[:12]}</a>'
         if revision
-        else "Local preview; source revision not supplied"
+        else "Local preview. Source revision unavailable."
     )
     art = '<img class="obs-logo" src="../brand/fruit-96.png" width="96" height="96" alt="">'
     options = "".join(

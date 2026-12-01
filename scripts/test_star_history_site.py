@@ -60,9 +60,9 @@ class StarSiteTests(unittest.TestCase):
         self.assertIn('Monthly stars retained at fetch',page)
         self.assertIn('Stars created in each month that remained at the last successful fetch. Independent square-root scale: 0–31 stars/month.</p>',page)
         self.assertNotIn('Not historical totals',page)
-        self.assertNotIn('not guaranteed UTC',page)
+        self.assertNotIn('Month-edge counts can differ from UTC months.',page)
         self.assertNotIn('HN stories and GitHub stars are independent measurements',page)
-        self.assertIn('not guaranteed UTC',svg)
+        self.assertIn('Month-edge counts can differ from UTC months.',svg)
         self.assertNotIn('<script src="https://',page)
         self.assertGreater(card.index('star-history'),card.index('<div class="specimen-interior'))
     def test_unavailable_partial_and_window_mismatch_never_zero(self):

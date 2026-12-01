@@ -103,10 +103,10 @@ def build(catalog, doc, output, root, preview=False):
     target = output / 'scoreboard'
     target.mkdir(exist_ok=True)
     revision = catalog.get('source_sha')
-    stamp = safe_link(f'{REPOSITORY}/commit/{revision}', revision[:12]) if revision else 'Local preview; source revision not supplied'
+    stamp = safe_link(f'{REPOSITORY}/commit/{revision}', revision[:12]) if revision else 'Local preview. Source revision unavailable.'
     if doc:
         view = history_view(doc)
-        lead = ('<strong>Provisional preview.</strong> Computed from this checkout’s cached evidence; not yet published.' if preview else
+        lead = ('<strong>Provisional preview.</strong> Computed from this checkout’s cached evidence.' if preview else
                 f'Metrics dated {doc["metrics_as_of"]} · refreshed weekly.')
         edition = f'<div class="score-scope"><p class="score-updated">Updated {doc["recorded_on"]}</p><p>{lead}</p><p>{doc["catalog_count"]:,} catalog projects · six measurements</p></div>'
         jumps = '<nav class="obs-jump score-jump" aria-label="Rankings">' + ''.join(f'<a href="#{m["id"]}">{SHORT[m["id"]]}</a>' for m in doc['metrics']) + '</nav>'
