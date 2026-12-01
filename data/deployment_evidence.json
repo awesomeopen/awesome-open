@@ -19714,6 +19714,1918 @@
           ]
         }
       ]
+    },
+    "9eae2a03a5997b8c57b0bdee0df9e5e0181bf50fc18f1ea0c0ba762782498695": {
+      "project_url": "https://github.com/opentx/opentx",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README and the OpenTX website installation paragraph. Companion is the documented installer for radio firmware. Supported radio models are not copied here.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/opentx/opentx/blob/fb8622ddad710fb49908879bca96bfe1ba22f23e/README.md",
+          "title": "OpenTX README.md",
+          "kind": "upstream_repository",
+          "revision": "fb8622ddad710fb49908879bca96bfe1ba22f23e"
+        },
+        "site": {
+          "url": "https://www.open-tx.org/",
+          "title": "Welcome to OpenTX",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "firmware",
+          "scope": "OpenTX is firmware for RC radio transmitters.",
+          "source_ids": [
+            "site"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "OpenTX Companion loads firmware, backs up models, edits settings, and runs simulators.",
+          "source_ids": [
+            "site"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Install Companion, then let it download and install the selected firmware on the radio.",
+          "source_ids": [
+            "site"
+          ]
+        },
+        {
+          "value": "firmware_image",
+          "scope": "Companion downloads the firmware configuration and writes it to the radio.",
+          "source_ids": [
+            "site"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The README points to the project wiki for toolchain setup to build OpenTX and Companion.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows, Apple OS X, and Linux",
+          "scope": "Documented OpenTX Companion downloads.",
+          "source_ids": [
+            "site"
+          ]
+        }
+      ]
+    },
+    "f4a3ac1bbad0e9d8cfb08a3f5b1f41e6878927761fbf1f1376c0af5b373e069a": {
+      "project_url": "https://github.com/akariasai/openscholar",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README installation and inference sections. The hosted demo is a separate site and is not a local run mode.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/AkariAsai/OpenScholar/blob/0e9b8fb912273d3dae39e593da86e4f6d3bf8de1/README.md",
+          "title": "OpenScholar README.md",
+          "kind": "upstream_repository",
+          "revision": "0e9b8fb912273d3dae39e593da86e4f6d3bf8de1"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Inference is started with python run.py against a named model and an input file.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Create the documented conda environment and pip install -r requirements.txt, then download the spaCy English model.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Semantic Scholar API",
+          "requirement": "required",
+          "scope": "The install section says to export S2_API_KEY before running inference.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "you.com web API",
+          "requirement": "optional",
+          "scope": "Set YOUR_API_KEY only if web search is also used.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The documented conda environment uses Python 3.10.0.",
+          "scope": "That pin is the environment in the install section, not a stated minimum or maximum.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ad8397b3aa45e758ce3f5a459b51201db2e3654149bef8eb655e7e972e67b79a": {
+      "project_url": "https://github.com/openaec-foundation/open-pdf-studio",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README download table. The Python wheel is listed without a package coordinate, so no package row is recorded for it.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/blob/2b58b0a346e5f72a366b3c57e4320564d0e3f85e/README.md",
+          "title": "Open PDF Studio README.md",
+          "kind": "upstream_repository",
+          "revision": "2b58b0a346e5f72a366b3c57e4320564d0e3f85e"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The desktop app runs on Windows, macOS, and Linux.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "The browser version opens a PDF locally; the README says the document is not uploaded.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows setup executables and a macOS universal DMG are on the GitHub release.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows portable zip, Linux AppImage, and a 64-bit ARM Android APK are on the release.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Linux .deb and .snap, plus winget manifests, are documented on the release table.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows x64; macOS 10.15 or later universal; Linux x86_64",
+          "scope": "Desktop files in the README download table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Android 64-bit ARM",
+          "scope": "The release APK named in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "The macOS DMG requires macOS 10.15 or later.",
+          "scope": "Scoped to the universal DMG in the download table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The all-users Windows setup needs an administrator.",
+          "scope": "The current-user setup and the portable zip are separate files.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "482c1631f35cd2f633c6b37d3c2748ef600c2af7f4e2978c10c26d7fccacb9a3": {
+      "project_url": "https://github.com/opentodoapp/opentodo",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README install section. iOS and Android apps are documented as clients of this server and have no separate run mode here.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenTodoApp/OpenTodo/blob/4ba2c5d5672083725a48a3e7a2f917c031f63233/README.md",
+          "title": "OpenTodo README.md",
+          "kind": "upstream_repository",
+          "revision": "4ba2c5d5672083725a48a3e7a2f917c031f63233"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "One container or one binary serves the app on port 8080.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "The first visit to http://localhost:8080 creates the account.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker run ghcr.io/opentodoapp/opentodo:stable, or docker compose up -d.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Download opentodo-<os>-<arch> for Linux, macOS, or Windows and run it.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "make run from a git checkout.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "linux/amd64 and linux/arm64",
+          "scope": "The published container image.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux, macOS, and Windows, amd64 or arm64",
+          "scope": "The single-binary downloads.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "container image",
+          "coordinate": "ghcr.io/opentodoapp/opentodo",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The README publishes :stable as the latest release image.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Building from source needs Go 1.27 or newer, Node 22 or newer, and GNU make.",
+          "scope": "Scoped to the from-source section, not the container or binary.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "24af095b5c53b4af51066f8a783a935e876f69311ed47b81d39fa17ef9736d96": {
+      "project_url": "https://github.com/vittorioromeo/ssvopenhexagon",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README link SuperV1234/SSVOpenHexagon wiki redirects to vittorioromeo/SSVOpenHexagon. The wiki page says contributors can edit it. openhexagon.org was not used; the fetched page is not the game's install documentation. macOS build instructions on the wiki say coming soon, so macOS is not recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/vittorioromeo/SSVOpenHexagon/blob/1e2cba71242ab149d548abdb54d3bceb92c33922/README.md",
+          "title": "Open Hexagon README.md",
+          "kind": "upstream_repository",
+          "revision": "1e2cba71242ab149d548abdb54d3bceb92c33922"
+        },
+        "wiki": {
+          "url": "https://github.com/vittorioromeo/SSVOpenHexagon/wiki/Building-Instructions",
+          "title": "Open Hexagon building instructions",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Open Hexagon is a local arcade game.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The README says the game is available on its Steam store page.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The wiki documents an MSYS2 build on Windows and a CMake build on Linux, and names the unofficial AUR package open-hexagon-git.",
+          "source_ids": [
+            "wiki"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "The wiki's MSYS2 and MinGW 64-bit build.",
+          "source_ids": [
+            "wiki"
+          ]
+        },
+        {
+          "value": "Linux",
+          "scope": "The wiki's build was tested on Linux Mint 20, Manjaro 21.1.6, and Ubuntu 20.04 LTS.",
+          "source_ids": [
+            "wiki"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "AUR",
+          "coordinate": "open-hexagon-git",
+          "channel": "git",
+          "status": "documented",
+          "upstream_relationship": "community",
+          "scope": "The wiki calls this package unofficial.",
+          "source_ids": [
+            "wiki"
+          ]
+        }
+      ]
+    },
+    "788ab9382462ef370cfd9b78510872f0e45b4d0b0c14bb06ad145e356f78b1c1": {
+      "project_url": "https://github.com/opentyrian/opentyrian",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README downloads and building sections.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/opentyrian/opentyrian/blob/26e40a2012903812f16aae5dd6af2be50b96b5cb/README.md",
+          "title": "OpenTyrian README.md",
+          "kind": "upstream_repository",
+          "revision": "26e40a2012903812f16aae5dd6af2be50b96b5cb"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Release archives are run locally as opentyrian.exe, OpenTyrian.app, or ./opentyrian.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the zip or tar.gz for Windows, macOS, or Linux from the latest GitHub release and extract it.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Build with a C99 compiler, GNU make, pkg-config, and SDL2.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows, macOS, and Linux",
+          "scope": "The README download table. The macOS build is a universal app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Release builds include the freeware Tyrian 2.1 data files.",
+          "scope": "A build that is not a release build needs those data files separately.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The macOS app is not notarized.",
+          "scope": "The README says to right-click the app, choose Open, and confirm once if Gatekeeper refuses it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "2e067b6f772098b4eab863cdd66e4fe15d4f6788751c76a42eaffc1b6416c27c": {
+      "project_url": "https://github.com/richardr1126/openreader",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README download table and the self-host sentence.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/richardr1126/openreader/blob/8ffcd472ee37a74574fef995654741197cbe514f/README.md",
+          "title": "OpenReader README.md",
+          "kind": "upstream_repository",
+          "revision": "8ffcd472ee37a74574fef995654741197cbe514f"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The desktop app is the documented full reader for macOS, Windows, and Linux.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "The README describes a self-hosted Docker deployment with built-in auth and session support.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "macOS DMG, Windows exe, Linux AppImage, and Linux deb are listed for the desktop app.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Docker images are documented for amd64 and arm64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 12 or later, Apple silicon",
+          "scope": "The desktop DMG in the README table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Windows 10 or later, x64 and Arm",
+          "scope": "The desktop exe in the README table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux x86-64 and ARM64",
+          "scope": "AppImage and deb for the desktop app; Docker images for amd64 and arm64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "6abc977287ff51dda5e368085aab79b3d5cd450b6e523cf69cf4bd5f4daaa41e": {
+      "project_url": "https://github.com/openswoole/openswoole",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Install facts are from the OpenSwoole installation page. Source builds use openswoole/ext-openswoole.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openswoole/openswoole/blob/80dbc46298453602c2b6cfa6c5cee518c4c294c2/README.md",
+          "title": "OpenSwoole README.md",
+          "kind": "upstream_repository",
+          "revision": "80dbc46298453602c2b6cfa6c5cee518c4c294c2"
+        },
+        "install": {
+          "url": "https://openswoole.com/docs/get-started/installation",
+          "title": "How to install OpenSwoole",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "OpenSwoole is a PHP extension loaded from php.ini.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "PECL, PIE, Sury apt packages, Remi RPM packages, Homebrew plus PECL, and MacPorts are documented.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "docker pull openswoole/openswoole.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "phpize, configure, and make from the ext-openswoole checkout.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Ubuntu 22.04, 24.04, and 26.04, amd64 and arm64",
+          "scope": "Sury packages for PHP 8.3, 8.4, 8.5, and 8.6.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "macOS",
+          "scope": "Homebrew PHP followed by PECL, or MacPorts php-openswoole.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "Windows 10 version 2004 or later, or Windows 11",
+          "scope": "The page recommends Ubuntu on WSL, not a native build.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PECL",
+          "coordinate": "openswoole",
+          "channel": "26.11.1",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The installation page gives pecl install openswoole-26.11.1 as the latest version.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "ecosystem": "Docker Hub",
+          "coordinate": "openswoole/openswoole",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "docker pull openswoole/openswoole with no tag. Also composer require openswoole/core:26.11.1.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "e54045a2f57827959f557f78bfc6307712e6b703289b674a2f09b4382febada5": {
+      "project_url": "https://github.com/openlierox/openlierox",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README installing and compilation sections.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openlierox/openlierox/blob/ba4eed1888501c8c5aa3df79f502c46cd7e63737/README.md",
+          "title": "OpenLieroX README.md",
+          "kind": "upstream_repository",
+          "revision": "ba4eed1888501c8c5aa3df79f502c46cd7e63737"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Prebuilt builds are the game client for Windows, macOS, Linux, and Android.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Prebuilt builds for Windows, macOS, Linux, and Android are on the GitHub releases page.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The README has Linux, Mac OS X, and Windows compilation sections.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows, macOS, Linux, and Android",
+          "scope": "Platforms named for the prebuilt release builds.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The macOS build is not signed with an Apple Developer ID.",
+          "scope": "The README says macOS warns that it is from an unidentified developer and documents allowing it once.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "e93d8855c21779fa7cfcd729c8dafb766c19f67b96ec6fa28dcdfd6d6882dcc6": {
+      "project_url": "https://github.com/open-industry-project/open-industry-project",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The public editor is hosted; the local run is npm run dev. Breaking changes can land in any update.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Open-Industry-Project/Open-Industry-Project/blob/69f40e81fa2327f6e209cb395a0c84cacce7e199/README.md",
+          "title": "Open Industry Project README.md",
+          "kind": "upstream_repository",
+          "revision": "69f40e81fa2327f6e209cb395a0c84cacce7e199"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "npm run dev serves the landing page at / and the editor at /app/.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "A desktop app is required to connect the simulation to an external PLC.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "A signed Windows installer is linked from the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Linux amd64 .deb for Ubuntu or Debian, and an AppImage.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "npm ci and npm run dev from the repository.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "The signed desktop installer.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux amd64",
+          "scope": "The .deb is described for Ubuntu and Debian. The AppImage needs libfuse2.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "MQTT broker",
+          "requirement": "optional",
+          "scope": "The desktop app or the browser can publish program variables for an MQTT client.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "External PLC",
+          "requirement": "optional",
+          "scope": "Desktop connections include Modbus TCP, OPC UA, EtherNet/IP, S7, SLMP, and ADS. No PLC is required to start.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node 24 or newer is required to run the repository locally.",
+          "scope": "Scoped to the Running Locally section.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The AppImage needs libfuse2.",
+          "scope": "Scoped to the Linux AppImage link in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "06d30a3e4c183c1f877debce4e5de2025034ce680d2eeca83bfdff9aa47978b2": {
+      "project_url": "https://github.com/tinyhumansai/openscion",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README quick start and the crates.io metadata fetched the same day. The GitHub homepage points at an Anthropic engineering article about a different internal system; that article is not an install source.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/tinyhumansai/openscion/blob/00e92ab9c2a9985f39a64636b4b6c5c4bb583916/README.md",
+          "title": "OpenScion README.md",
+          "kind": "upstream_repository",
+          "revision": "00e92ab9c2a9985f39a64636b4b6c5c4bb583916"
+        },
+        "crates": {
+          "url": "https://crates.io/api/v1/crates/openscion",
+          "title": "crates.io openscion crate metadata",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "cargo install openscion provides the opnscn binary.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "cargo run -p openscion-server serves http://127.0.0.1:7878.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "The web GUI is apps/web via pnpm dev on http://localhost:3000.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "cargo install openscion installs the client from crates.io.",
+          "source_ids": [
+            "readme",
+            "crates"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The server, client, and web GUI commands in the quick start run from a checkout.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "crates.io",
+          "coordinate": "openscion",
+          "channel": "0.2.1",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The crate repository field is https://github.com/tinyhumansai/openscion.",
+          "source_ids": [
+            "readme",
+            "crates"
+          ]
+        }
+      ]
+    },
+    "c3cdcfdd208b07c7bb4c5b1d7f3c1e931d7979c657c5261cc479bebb35d7eee2": {
+      "project_url": "https://github.com/opennumismat/open-numismat",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Download facts are for 1.11.4. The older 1.8.22 line is not recorded as the current minimum.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenNumismat/open-numismat/blob/43fb9d3827bae09b60f14f5fa868beeb6a3c11e4/README.md",
+          "title": "OpenNumismat README.md",
+          "kind": "upstream_repository",
+          "revision": "43fb9d3827bae09b60f14f5fa868beeb6a3c11e4"
+        },
+        "download": {
+          "url": "https://opennumismat.github.io/open-numismat/",
+          "title": "OpenNumismat download page",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The download page publishes desktop installers for Windows, macOS, and Linux.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "OpenNumismat Web views a collection in the browser, including a self-hosted server mode for local files.",
+          "source_ids": [
+            "download"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows installer, Microsoft Store package, macOS builds, Debian/Ubuntu packages, Flatpak, and Snap.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows portable builds are listed beside the installer.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The README runs the app from a virtualenv with pip install -r requirements.txt.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10 and later",
+          "scope": "Latest stable installers and portable builds on the download page.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "macOS 15 and later, Apple Silicon and Intel",
+          "scope": "The two latest macOS downloads.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "Debian or Ubuntu",
+          "scope": "Packages are listed for Python 3.14, 3.12, and 3.10, plus Flatpak and Snap.",
+          "source_ids": [
+            "download"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Running from source uses the requirements file. The README lists Python 3.10 through 3.14.",
+          "scope": "Scoped to the source stack, not the downloaded installers.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "dc5a991b611e1a5dcc82d46a7d4e1c849e5abf848098a83f71f1ab0c6acbc537": {
+      "project_url": "https://github.com/evanzhang008/open-walnut",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README quick start and the npm registry entry.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/EvanZhang008/open-walnut/blob/92731a03d3d879d343dd306c6cfe814f2f5f9eb1/README.md",
+          "title": "Open Walnut README.md",
+          "kind": "upstream_repository",
+          "revision": "92731a03d3d879d343dd306c6cfe814f2f5f9eb1"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/open-walnut",
+          "title": "npm open-walnut metadata",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The install script links a walnut command on macOS or Linux.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "The Mac app is a DMG for Apple silicon or Intel, or the cask evanzhang008/tap/walnut.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "walnut web opens the workspace at http://localhost:3456.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The README install script, or a Mac DMG.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Homebrew formula evanzhang008/tap/open-walnut, cask evanzhang008/tap/walnut, or npm install -g open-walnut.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 12 or newer, or Linux with glibc 2.28 or newer, arm64 or x64",
+          "scope": "The quick-start requirements for the installer and Homebrew.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Claude Code",
+          "requirement": "required",
+          "scope": "The quick start requires the claude CLI, signed in once. An API key, Bedrock, or Vertex credential is optional.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "open-walnut",
+          "channel": "0.6.40",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Registry repository: github.com/EvanZhang008/open-walnut. npm needs Node 22 or newer.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ]
+    },
+    "10d69f0daa625d430823f0f96fe4a54501756699271de233b676a41c1fdc2576": {
+      "project_url": "https://github.com/simonliu-ai-product/open-doc",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README get-started section and the npm registry entry fetched the same day.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/simonliu-ai-product/open-doc/blob/266a84c3d3e586f2e056f08195e61d10c5c24ade/README.md",
+          "title": "open-doc README.md",
+          "kind": "upstream_repository",
+          "revision": "266a84c3d3e586f2e056f08195e61d10c5c24ade"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/@open-document/cli",
+          "title": "npm @open-document/cli metadata",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "open-doc dev, build, check, export, and import are documented commands.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "pnpm dev or open-doc dev serves the viewer at http://localhost:5273.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "@open-document/core is the runtime imported by a document file.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "npx @open-document/cli init my-docs, then pnpm dev.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "@open-document/cli",
+          "channel": "0.2.2",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The registry repository field points at simonliu-ai-product/open-doc, directory packages/cli.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ]
+    },
+    "2adc6806f7bb3286c4dc6a8fb5efa74e0137cc5c039f9519512c38a7fd8f926a": {
+      "project_url": "https://github.com/anichikage/open-typora",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. github.com/anichikage/open-typora resolves to AniChikage/open-markdown-lane, the same owner. The pinned rename note keeps the Open Markdown Lane name and existing Open Typora application data. The browser demo is hosted and is not a local run mode.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/AniChikage/open-markdown-lane/blob/a1a04ae776cf1e2d9f52ee839c36954d8ba74017/README.md",
+          "title": "Open Typora README.md",
+          "kind": "upstream_repository",
+          "revision": "a1a04ae776cf1e2d9f52ee839c36954d8ba74017"
+        },
+        "rename": {
+          "url": "https://github.com/AniChikage/open-markdown-lane/blob/a1a04ae776cf1e2d9f52ee839c36954d8ba74017/docs/renaming.md",
+          "title": "Open Markdown Lane rename note",
+          "kind": "upstream_docs",
+          "revision": "a1a04ae776cf1e2d9f52ee839c36954d8ba74017"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Release builds are a desktop Markdown editor.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows Setup.exe, macOS DMG, and Linux DEB for the 0.26.3 release named in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows and macOS ZIP archives, and a Linux AppImage, are the documented alternatives.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10/11 x64",
+          "scope": "Setup.exe and ZIP in the README download table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "macOS 14 or later on Apple Silicon",
+          "scope": "The DMG in the README download table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux x64",
+          "scope": "DEB and AppImage. Ubuntu 22.04 is the tested DEB baseline.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "The macOS DMG requires macOS 14 or later on Apple Silicon.",
+          "scope": "A ZIP alternative is in the same release.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Additional document conversion on Windows and Linux requires Pandoc.",
+          "scope": "ODT imports with Pandoc 2.x, and legacy DOC or RTF imports, also require LibreOffice.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "0b51a9b4e9a7c395c92bdfcb8ae8ddfdb0a59ee68f67d6eb505963e8233ac453": {
+      "project_url": "https://github.com/opensfm/opensfm",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Install facts are from the pinned building document. Intel Macs are not supported; the building document says there is no osx-64 lock file.",
+      "sources": {
+        "building": {
+          "url": "https://github.com/OpenSfM/OpenSfM/blob/cab2e0fad52ed45ab726b9ab6116ea84d29e816d/doc/building.md",
+          "title": "Building OpenSfM",
+          "kind": "upstream_docs",
+          "revision": "cab2e0fad52ed45ab726b9ab6116ea84d29e816d"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Pipeline commands run as ./bin/opensfm or bin\\opensfm.bat inside the conda environment.",
+          "source_ids": [
+            "building"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "A web-based 3D viewer is included under viewer/.",
+          "source_ids": [
+            "building"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "conda create from conda-linux-64.lock, conda-osx-arm64.lock, or conda-win-64.lock, then pip install -e .",
+          "source_ids": [
+            "building"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Example Dockerfiles are provided for Ubuntu 20.04 and 24.04.",
+          "source_ids": [
+            "building"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux",
+          "scope": "conda-linux-64.lock.",
+          "source_ids": [
+            "building"
+          ]
+        },
+        {
+          "value": "macOS Apple Silicon (arm64)",
+          "scope": "Only arm64 is supported. Intel Macs have no lock file.",
+          "source_ids": [
+            "building"
+          ]
+        },
+        {
+          "value": "Windows",
+          "scope": "conda-win-64.lock from the Anaconda Prompt. The lock file supplies the MSVC compiler.",
+          "source_ids": [
+            "building"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Conda or Miniconda is the only prerequisite on all platforms.",
+          "scope": "The building document says the environment installs the compiler, CMake, Ninja, and libraries.",
+          "source_ids": [
+            "building"
+          ]
+        }
+      ]
+    },
+    "a610d283510b474201b8553d572ed377952e3cd3772b6b0b8c2f7ca18af569d0": {
+      "project_url": "https://github.com/sandlbn/polyend-tracker-re",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README install section for the 2.2.8 image. This is firmware for the Polyend Tracker, not a desktop application.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/sandlbn/polyend-tracker-re/blob/7b81c62418cefd5300e93b59e5d85ff28cc529d3/README.md",
+          "title": "OpenTracker README.md",
+          "kind": "upstream_repository",
+          "revision": "7b81c62418cefd5300e93b59e5d85ff28cc529d3"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "firmware",
+          "scope": "OpenTracker is replacement firmware for the original Polyend Tracker.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "firmware_image",
+          "scope": "Copy PolyendTrackerOTv228.ptf to /Firmware on the SD card, then choose it under Config > Firmware update.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Polyend Tracker",
+          "scope": "The install steps use the Tracker's SD card and on-device firmware menu.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The bootloader only accepts 24-character firmware file names, so the .ptf name must be kept.",
+          "scope": "The README also says to keep the stock PolyendTracker_1.9.2.ptf available to go back.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "b9ee5361ea6e35c1c0d2a4438763e1503f710d45f7c7cff72724cf1c5c4dad64": {
+      "project_url": "https://github.com/opensilver/opensilver",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README create-an-app section. OpenSilver is a framework; the platform list is the documented application targets.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenSilver/OpenSilver/blob/38977eab1ad1dcbff59a47c47d78bd8c2b910587/README.md",
+          "title": "OpenSilver README.md",
+          "kind": "upstream_repository",
+          "revision": "38977eab1ad1dcbff59a47c47d78bd8c2b910587"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "Applications are written in C#, VB.NET, or F# with XAML.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "The CLI sample runs MyApp.Browser with dotnet run.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "dotnet new install OpenSilver.Templates, a Visual Studio VSIX, or the VS Code extension.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "The Visual Studio path installs Visual Studio 2022 or newer and the OpenSilver VSIX.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Web, Android, iOS, Windows, macOS, and Linux",
+          "scope": "Documented targets of an OpenSilver application, not one host binary.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "NuGet",
+          "coordinate": "OpenSilver.Templates",
+          "channel": "dotnet new",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The README gives dotnet new install OpenSilver.Templates. Package ownership was not checked on NuGet.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "The Visual Studio instructions require Visual Studio 2022 or newer, the ASP.NET and web development and .NET desktop development workloads, and the .NET 8.0 SDK.",
+          "scope": "Scoped to that path. The CLI path is dotnet new and dotnet run.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "d7079dae873170cd3b1d01e28d81a0974d74a92371677110080ad459556f16a5": {
+      "project_url": "https://github.com/openliberty/open-liberty",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README downloads link redirects to https://openliberty.io/start/, which was fetched. Java 17 or 21 is the documented requirement for building this repository, not a runtime minimum for a downloaded server.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenLiberty/open-liberty/blob/1640808fb5b46fe21104d927f2ebf99c80e43afb/README.md",
+          "title": "Open Liberty README.md",
+          "kind": "upstream_repository",
+          "revision": "1640808fb5b46fe21104d927f2ebf99c80e43afb"
+        },
+        "start": {
+          "url": "https://openliberty.io/start/",
+          "title": "Get started with Open Liberty",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "The Maven sample runs a Liberty server and serves http://localhost:9080/.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "The get-started page offers release, beta, and nightly runtime packages.",
+          "source_ids": [
+            "start"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Maven and Gradle plugins install and run the runtime. The sample is mvn liberty:run.",
+          "source_ids": [
+            "readme",
+            "start"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "The get-started page uses FROM icr.io/appcafe/open-liberty.",
+          "source_ids": [
+            "start"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Maven",
+          "coordinate": "io.openliberty:openliberty-runtime",
+          "channel": "Maven Central",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The README badge links this Maven Central artifact.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "container image",
+          "coordinate": "icr.io/appcafe/open-liberty",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The get-started page says this pull is the latest release from the IBM Container Registry.",
+          "source_ids": [
+            "start"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Building this repository requires JAVA_HOME on a Java 17 or Java 21 SDK.",
+          "scope": "If JAVA_HOME is Java 17, JAVA_21_HOME must point at a Java 21 SDK.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "9793abe40508d5c857a0cb14ec1e2afcc13d1b5568cf2c1d71f2937c5d3e2b3c": {
+      "project_url": "https://github.com/opensemanticsearch/open-semantic-search",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Server and desktop facts are from the pinned admin docs.",
+      "sources": {
+        "server": {
+          "url": "https://github.com/opensemanticsearch/open-semantic-search/blob/cd1412754c3f11c8db22b65bea797ba0420f54fc/docs/doc/admin/install/search_server/README.md",
+          "title": "Open Semantic Search server install",
+          "kind": "upstream_docs",
+          "revision": "cd1412754c3f11c8db22b65bea797ba0420f54fc"
+        },
+        "desktop": {
+          "url": "https://github.com/opensemanticsearch/open-semantic-search/blob/cd1412754c3f11c8db22b65bea797ba0420f54fc/docs/doc/desktop_search/README.md",
+          "title": "Open Semantic Desktop Search",
+          "kind": "upstream_docs",
+          "revision": "cd1412754c3f11c8db22b65bea797ba0420f54fc"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "The deb installs a search engine on Debian or Ubuntu. Open http://localhost/search.",
+          "source_ids": [
+            "server"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Install the downloaded open-semantic-search-server deb with dpkg or apt.",
+          "source_ids": [
+            "server"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Import the Open Semantic Desktop Search VirtualBox appliance.",
+          "source_ids": [
+            "desktop"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Debian GNU/Linux or Ubuntu",
+          "scope": "The server install page.",
+          "source_ids": [
+            "server"
+          ]
+        },
+        {
+          "value": "Linux, Windows, or Mac",
+          "scope": "The desktop appliance runs in VirtualBox. The page calls the Mac host iOS (Mac).",
+          "source_ids": [
+            "desktop"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Debian package",
+          "coordinate": "open-semantic-search-server",
+          "channel": "project download",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The server page installs open-semantic-search-server*.deb.",
+          "source_ids": [
+            "server"
+          ]
+        }
+      ]
+    },
+    "aa78453a3cdbb8302b0d8eb46027754e7fdddbea2e9f7e6d60610157cf579f86": {
+      "project_url": "https://github.com/openqodex/openqodex",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README install and requirements sections and the npm registry entry fetched the same day. The README says this version has no Homebrew formula, install script, or Docker image.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openqodex/openqodex/blob/2229bece473214508e9481b0f875143dadc6e17b/README.md",
+          "title": "OpenQodex README.md",
+          "kind": "upstream_repository",
+          "revision": "2229bece473214508e9481b0f875143dadc6e17b"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/openqodex",
+          "title": "npm openqodex metadata",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "npx openqodex init installs it, and openqodex review runs from ~/.openqodex/bin.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "npx openqodex init. An npx install does not put openqodex on PATH.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS or Linux",
+          "scope": "The requirements section. CI runs on macOS and Ubuntu. No test runs on Windows or WSL.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Claude Code or Codex",
+          "requirement": "configuration-dependent",
+          "scope": "A full review needs one of them installed and logged in. OpenQodex has no account of its own.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "openqodex",
+          "channel": "0.26.0",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The registry repository field is git+https://github.com/openqodex/openqodex.git.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node 22 or newer, and git.",
+          "scope": "The requirements section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "24d8010c73e60d504a17c089d72faf313f4ed4eb9ecf570b79184e414f767d4d": {
+      "project_url": "https://github.com/openfheorg/openfhe-development",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Install facts are from the OpenFHE 1.6.1 installation page fetched the same day. The page's user-reported systems are not recorded as tested platforms.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openfheorg/openfhe-development/blob/b59e1f291965f14fbee5172cd83a20f5b856204f/README.md",
+          "title": "OpenFHE README.md",
+          "kind": "upstream_repository",
+          "revision": "b59e1f291965f14fbee5172cd83a20f5b856204f"
+        },
+        "install": {
+          "url": "https://openfhe-development.readthedocs.io/en/latest/sphinx_rsts/intro/installation/installation.html",
+          "title": "OpenFHE installation",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "The build produces OpenFHE library files and example binaries.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "CMake, then make, with an optional make install.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Ubuntu 18.04 and 20.04, macOS Mojave, CentOS 7, NVIDIA Xavier, and MinGW 64-bit on Windows 10",
+          "scope": "Operating systems the installation page says OpenFHE CI tests.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "GNU C++ 9 or newer, or clang 10 or newer, plus CMake and make.",
+          "scope": "The default build has no external libraries.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "a95c87bc19639b2bbbe2c2919ff845697e233a1f7228d7251119d3eb33e9d59e": {
+      "project_url": "https://github.com/openwam-official/openwam",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the pinned README installation section. The Docker guide is linked from that section; host requirements stated in the README are recorded, and the linked guide was not fetched.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenWAM-Official/OpenWAM/blob/74457862cd39f4f0147e99eced627931a5617ed1/README.md",
+          "title": "OpenWAM README.md",
+          "kind": "upstream_repository",
+          "revision": "74457862cd39f4f0147e99eced627931a5617ed1"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "The native route installs the Python package with pip install -e .",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "The Docker route includes running a CUDA policy server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "conda or venv with Python 3.10 or newer, then the pinned PyTorch wheel and pip install -e .",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "The Docker route runs a CUDA policy server, training, or an offline GPU host.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Hugging Face",
+          "requirement": "optional",
+          "scope": "The README links released checkpoints and datasets on Hugging Face for the asset downloaders.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.10 or newer.",
+          "scope": "The native conda and venv instructions.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "PyTorch 2.7.1 with CUDA 12.8.",
+          "scope": "The README also requires PyTorch >= 2.7.1 and < 3.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "A GPU Docker host needs an NVIDIA driver and the NVIDIA Container Toolkit.",
+          "scope": "deepspeed also needs gcc on PATH during pip install.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "8b4b70badba773beb0e4ff4bdaca1cf0042b13d57ede2b3adeaf34ad49c7abac": {
+      "project_url": "https://github.com/openresponses/openresponses",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The repository is the Open Responses specification. The documented local programs are the docs site and the compliance CLI. The hosted compliance page is not a local run mode.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openresponses/openresponses/blob/dce9ddb91921427c2ba06901c7dfaf0cc7056799/README.md",
+          "title": "Open Responses README.md",
+          "kind": "upstream_repository",
+          "revision": "dce9ddb91921427c2ba06901c7dfaf0cc7056799"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "bun run test:compliance runs the compliance suite against a base URL.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "bun run dev generates the schema and starts the docs site.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "bun install, then bun run spec or bun run dev, from the repository.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Bun, Node 22 or newer, and Python 3.",
+          "scope": "Python is for the schema tests. The docs site and compliance CLI use Bun.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "36f9dcf37e722ae88c534dc0b95483133073d5199ad94c8315e51b3723b1a5c6": {
+      "project_url": "https://github.com/feimacode/open-design-agent-kit",
+      "review_status": "approved",
+      "checked_at": "2026-11-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README says this kit is not a desktop app and has no daemon. The hosted Claude and ChatGPT connector is a hosted path and is not given a run mode. Marketplace ownership was not opened, so the package relationship is unknown.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/feimacode/open-design-agent-kit/blob/a5b69fdc57ef7841511472bb6b8ebf1de20f894e/README.md",
+          "title": "Open Design Agent Kit README.md",
+          "kind": "upstream_repository",
+          "revision": "a5b69fdc57ef7841511472bb6b8ebf1de20f894e"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "Skills, templates, and an MCP server are loaded by the host coding agent.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "npx @feimacode/open-design-agent-kit install chatgpt installs the ChatGPT desktop plugin.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "VS Code Marketplace extension, a Claude Code plugin, or the npx command.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "VS Code, Claude Code, and Claude Desktop",
+          "scope": "Documented local installs. One Claude Desktop extension needs no Node.js.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "ChatGPT desktop on macOS and Windows",
+          "scope": "Installed with the npx command in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "VS Code Marketplace",
+          "coordinate": "feima.open-design-agent-kit",
+          "channel": "Marketplace",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The repository homepage and the README point at this Marketplace item. Publisher ownership was not checked on the Marketplace page.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
     }
   }
 }
