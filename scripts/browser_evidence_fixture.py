@@ -23,7 +23,7 @@ NOW = datetime(2026, 10, 13, tzinfo=timezone.utc)
 
 
 def fixture(state='complete', *, language_state=None):
-    if state not in ('complete', 'empty', 'partial', 'unavailable', 'rollover'):
+    if state not in ('complete', 'empty', 'partial', 'unavailable', 'rollover', 'hn-rollover'):
         raise ValueError('Unknown browser evidence state')
     curated = json.loads((ROOT / 'fixtures/browser_layout.json').read_text())
     source = ('## Infrastructure & DevOps\n\n| Project | Description |\n| --- | --- |\n'
@@ -69,6 +69,15 @@ def fixture(state='complete', *, language_state=None):
         record.update(status=state, last_good=None)
         if state == 'unavailable':
             evidence['projects'] = []
+    elif state == 'hn-rollover':
+        evidence['queue'] = {}
+        for p in projects:
+            identity = {k: v for k, v in p.items() if k not in hn.COLLECTED_KEYS}
+            evidence['queue'][hn.canonical_url(p['readme_url'])] = {'last_good': {
+                'months': list(months), 'identity_key': hn.identity_key(identity), 'project': deepcopy(p)}}
+        evidence['display_contexts'] = hn.published_contexts(evidence)
+        start, end, months = hn.window(datetime(2026, 11, 1, tzinfo=timezone.utc))
+        evidence.update(projects=[], months=months, window_start=start.isoformat(), window_end_exclusive=end.isoformat())
     elif state == 'rollover':
         start, end, months = hn.window(datetime(2026, 11, 1, tzinfo=timezone.utc))
         evidence.update(projects=[], months=months, window_start=start.isoformat(), window_end_exclusive=end.isoformat())
@@ -119,4 +128,4 @@ if __name__ == '__main__':
             item['responses']['search-text.json'] = json.dumps({'source_sha': 'a'*40, 'projects': {}})
         print(json.dumps(fixtures))
     else:
-        print(json.dumps({state: fixture(state) for state in ('complete', 'empty', 'partial', 'unavailable', 'rollover')}))
+        print(json.dumps({state: fixture(state) for state in ('complete', 'empty', 'partial', 'unavailable', 'rollover', 'hn-rollover')}))

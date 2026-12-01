@@ -17,7 +17,7 @@ from urllib.parse import quote
 import shutil
 
 from build_catalog import build_catalog, category_id, load_function_summaries
-from render_readme import display_hn_evidence
+from render_readme import display_hn_evidence, load_hn_identities
 import published_hn
 import project_aliases
 import project_history
@@ -654,8 +654,17 @@ def metrics_freshness(github, as_of):
     return ""
 
 
+def hn_period(attention):
+    context = attention.get('window', {})
+    if context.get('refresh_pending'):
+        return escape(f"{context['first']}–{context['last']} · refresh pending")
+    return 'past 2y'
+
+
 def hn_window(catalog, project):
-    """The shared HN chart window; older catalogs fall back to the paired star window."""
+    """Prefer the chart’s own retained period and scale over the current cohort."""
+    if (project.get("hn") or {}).get("window"):
+        return project["hn"]["window"]
     if catalog.get("hn_window"):
         return catalog["hn_window"]
     paired = project.get("star_history") or {}
@@ -719,8 +728,9 @@ def project_html(project, categories, catalog, number=0, cutouts=None, position=
         broad = "broad_total_stories" in attention
         count = attention["broad_total_stories"] if broad else attention["total_stories"]
         label = "possible matches" if broad else "matched stories"
+        period = hn_period(attention)
         inline_chart = (f'<img class="name-sparkline" src="{escape(attention["chart_url"])}" width="80" height="16" '
-                        f'alt="HN {label} / past 2y" title="HN: {count} {label} / past 2y" loading="lazy">')
+                        f'alt="HN {label} / {period}" title="HN: {count} {label} / {period}" loading="lazy">')
     leader_categories = project.get("leader_categories", [])
     interior = plate_html(project, categories, catalog, number, cutouts, variants)
     return f'''<article class="project-card" data-leader="{"true" if leader_categories else "false"}" id="project-{pid}" data-project-id="{pid}">
@@ -803,8 +813,9 @@ def render_html(catalog, script_url="catalog.js", root=ROOT):
             broad = "broad_total_stories" in attention
             total = attention["broad_total_stories"] if broad else attention["total_stories"]
             label = "possible matches" if broad else "matched stories"
+            period = hn_period(attention)
             spark = (f'<img class="row-spark" src="{escape(attention["chart_url"])}" width="80" height="16" '
-                     f'alt="HN {label} / past 2y" title="HN: {total} {label} / past 2y" loading="lazy">')
+                     f'alt="HN {label} / {period}" title="HN: {total} {label} / {period}" loading="lazy">')
         leader = "true" if project.get("leader_categories") else "false"
         return (f'<li class="row" data-id="{pid}" data-leader="{leader}"><a href="records/{pid}.html">'
                 f'<span class="row-n" aria-hidden="true">{position:03d}</span>'
@@ -992,8 +1003,9 @@ def build(output, source_sha=None, root=ROOT, qr_cache=None, scoreboard_preview=
         star_evidence=star_history.load_optional(root / "data/star_history.json"),
         aliases=project_aliases.load_optional(root / project_aliases.PATH),
         history=project_history.load_optional(root / project_history.PATH),
+        hn_identities=load_hn_identities(source, root),
     )
-    display = display_hn_evidence(source, evidence)
+    display = display_hn_evidence(source, evidence, load_hn_identities(source, root))
     if evidence.get("months"):
         catalog["hn_window"] = {
             "first": evidence["months"][0],

@@ -2,8 +2,8 @@
 
 `data/chart_observations.json` is a versioned, append/deduplicate archive of
 completed HN and aggregate GitHub-star observations. The existing
-`hn_evidence.json` and `star_history.json` caches still supply the same last
-24 completed months to the renderer. The website download uses a
+`hn_evidence.json` and `star_history.json` caches supply complete 24-month windows to the renderer; HN retains a proven
+prior published window while a replacement is pending. The website download uses a
 [lossless published HN representation](HN-PUBLISHED-EVIDENCE.md) for identical
 recovery copies.
 
@@ -154,3 +154,45 @@ queue reuse can verify that original hash and compare all identity fields except
 the display name; matching/query changes still invalidate reuse. See the
 [alias and rename contract](PROJECT-ALIASES.md). Current chart labels may use the
 new catalog name without rewriting archived names, collection dates or hashes.
+
+## HN charts during window rollover
+
+A project keeps its last complete published chart until its current-window
+replacement is complete. The chart, counts, evidence list, month range and
+published scale travel together. An older window is labeled **refresh pending**.
+Its scale stays fixed even as other projects finish refreshing. Current-window
+charts use their current cohort's scale; compare heights only within the same
+labeled period and scale. A complete result with no displayable stories retires
+the old chart. Failed or partial requests retain compatible prior evidence.
+Identity or matching/query-rule changes withhold that fallback.
+
+The collector's `projects` remains current-window-only for Scoreboard rankings.
+A separate display projection selects at most one complete snapshot per project.
+`display_contexts` in the HN cache binds the published maximum to a SHA-256 of
+that exact queue observation. It adds no story copy, request or quota change.
+Observation payloads in this archive stay immutable; publication context is
+retained alongside the cache in Git. Old observations without a proven published
+scale remain archived until that context can be verified.
+
+### Recovering an already-started rollover
+
+The first deployment needs a reviewed, offline context recovery for charts that
+rolled over before scale checkpoints existed. This is separate from code review
+and does not dispatch collection. Use a Git revision verified to have been
+published, export its `data/hn_evidence.json` and `assets/hn/`, then run:
+
+```sh
+python3 scripts/recover_hn_display_context.py \
+  --published-cache /path/to/verified/hn_evidence.json \
+  --published-assets /path/to/verified/assets/hn \
+  --output tmp/hn-context-recovery.json
+```
+
+The command accepts only current retained observations whose payloads match the
+published snapshot and whose identity/rules still match today's catalog. It
+re-renders and compares each published SVG byte-for-byte to prove its scale.
+It changes only presentation metadata, preserving collector checkpoints, quota,
+collection dates and stories. Review the reported URLs, recheck fresh main, and
+validate the resulting mixed-window README/site, strict size/file budgets and
+navigation before separately authorized publication. Never replace a newer cache
+with the prepared file. No December observation is inferred from November data.

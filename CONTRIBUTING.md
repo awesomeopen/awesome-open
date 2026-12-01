@@ -265,6 +265,11 @@ Only completed project collections replace last-good evidence. Ordinary upstream
 
 The publisher never force-pushes. If another contributor or automation updates main during collection, it regenerates against the new branch tip rather than overwriting concurrent edits. Completed observations carry forward in the archive; validated, dated HN results from the same invocation can rejoin fresh main’s cache when identity and window still match. Newer main records and quota charges are preserved. See the [retry handoff and partial-page limits](site/CHART-OBSERVATIONS.md#collection-and-publication).
 
+At HN month rollover, compatible prior published charts retain their actual range,
+counts, evidence links and scale with “refresh pending” until a complete
+replacement arrives. Current-window Scoreboard counts exclude those retained
+windows. See [continuity and offline recovery](site/CHART-OBSERVATIONS.md#hn-charts-during-window-rollover).
+
 ## Reviewed Function summaries
 
 After the owner merges a discovery catalog PR, follow [the Function summary handoff](site/FUNCTION-SUMMARIES.md) to propose a sourced 40–80-word explanation in a `data/function_summaries.json`-only draft PR, separate from the catalog and artwork PRs. The independently registered [Function-summary job](automation/backfill-function-summaries.md) owns missing existing-project summaries; discovery retains new-project summaries. See the [inventory](automation/README.md#enrichment-jobs) for cadence and ownership, and the job contract for bounds and review gates. Keep the short description in `README.source.md`. Only approved summaries render; missing or unverified entries use the short-description fallback. The existing website build consumes this curated file offline. Do not scrape or generate prose during publishing.

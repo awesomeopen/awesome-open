@@ -392,7 +392,7 @@ const path = require('node:path');
     // Real renderers supply fixed evidence only to this page's intercepted requests.
     const installEvidence = require('./browser_evidence_fixture.cjs');
     report.evidenceFixtures = { synthetic: true, fixedWindowEnd: '2026-10-01',
-      states: ['complete', 'empty', 'partial', 'unavailable', 'rollover'] };
+      states: ['complete', 'empty', 'partial', 'unavailable', 'rollover', 'hn-rollover'] };
     {
       const fixture = await installEvidence(page, url, 'complete');
       const data = fixture.data;
@@ -504,6 +504,29 @@ const path = require('node:path');
       } finally {
         await fixture.dispose();
       }
+    }
+    const retained = await installEvidence(page, url, 'hn-rollover');
+    try {
+      const project = retained.data.projects.find(p => p.name === 'OpenTofu');
+      for (const width of [390, 1440]) {
+        await page.setViewportSize({ width, height: 1000 });
+        await page.goto(url + '?q=OpenTofu#project-' + project.id);
+        await waitForState();
+        await waitForPlate();
+        const box = page.locator('#pane-scroll [data-signal="hn"]');
+        assert.ok((await box.innerText()).includes('2024-10–2026-09 · refresh pending'));
+        await box.locator('.pg-info > summary').click();
+        assert.ok((await box.innerText()).includes('0–5 stories/month'));
+        await box.locator('.pg-info > summary').click();
+        await box.locator('.pg-hn-matched').click();
+        await page.waitForURL('**/fixture-tofu-evidence.html#matched');
+        assert.ok((await page.locator('body').innerText()).includes('2024-10 through 2026-09 · refresh pending'));
+        await page.goto(new URL('records/' + project.id + '.html', url + '/').href);
+        assert.ok((await page.locator('[data-signal="hn"]').innerText()).includes('refresh pending'));
+        await capture(`hn-retained-${width}.png`);
+      }
+    } finally {
+      await retained.dispose();
     }
     // Continue the production-preview checks after removing all fixture routes.
     await page.setViewportSize({ width: 1440, height: 1000 });
