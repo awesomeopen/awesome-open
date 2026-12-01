@@ -39,6 +39,12 @@ class RolloverTests(unittest.TestCase):
         self.assertIn(self.first['months'][0], hn.evidence_html(retained, shown))
         self.assertIn('refresh pending', hn.decorate_readme('| [OpenThing](https://github.com/org/openthing) | Tool. |', shown))
         self.assertEqual(later['queue'][self.key]['last_good'], self.first['queue'][self.key]['last_good'])
+        import chart_observations
+        archive = chart_observations.empty()
+        chart_observations.add_hn(archive, self.first)
+        before = copy.deepcopy(archive)
+        chart_observations.add_hn(archive, later)
+        self.assertEqual(archive, before, 'Presentation context must not duplicate archived observations')
 
     def test_scoreboard_ignores_retained_display_projection(self):
         import weekly_scoreboard

@@ -133,7 +133,7 @@ const path = require('node:path');
       const response = await context.request.get(new URL(evidenceLink, page.url()).href);
       assert.ok(response.ok(), 'HN evidence download is available');
       const published = await response.json();
-      const source = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../data/hn_evidence.json'), 'utf8'));
+      const source = JSON.parse(fs.readFileSync(process.env.HN_EVIDENCE_SOURCE || path.resolve(__dirname, '../data/hn_evidence.json'), 'utf8'));
       assert.equal(published.schema_version, 3);
       assert.equal(published.source_schema_version, source.schema_version);
       assert.deepEqual(published.projects, source.projects, 'Browser consumers retain complete HN projects');
