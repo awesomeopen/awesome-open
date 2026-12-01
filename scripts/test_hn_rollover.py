@@ -98,6 +98,13 @@ class RolloverTests(unittest.TestCase):
             self.assertEqual(hn.display_evidence(later, {self.key: changed})['projects'], [])
             self.assertEqual(hn.display_evidence(self.later(), {self.key: changed})['projects'], [])
 
+    def test_captured_scale_survives_cached_projection_and_next_rollover(self):
+        self.first['display_contexts'][self.key]['monthly_maximum'] = 608
+        shown = hn.display_evidence(self.first, self.identities)['projects'][0]
+        self.assertEqual(shown['display_window']['monthly_maximum'], 608)
+        later = self.later()
+        self.assertEqual(hn.display_evidence(later)['projects'][0]['display_window']['monthly_maximum'], 608)
+
     def test_scale_is_frozen_not_recomputed_from_fallback_cohort(self):
         later = self.later()
         later['display_contexts'][self.key]['monthly_maximum'] = 608

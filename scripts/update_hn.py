@@ -710,7 +710,7 @@ def refresh(now=None, *, existing=None, projects=None, metadata=None, getter=Non
                                    'max_seconds_per_project_when_queued': min(90, seconds / 3),
                                    'selection': 'interleaved reserved lanes; new backlog stars descending, unknown last; retries/refreshes and continuations oldest attempt; once per project per UTC day',
                                    'coverage': 'exact-word title/URL candidates plus reviewed identity matches; legacy matched-only cache retained until refreshed'}}
-        result['display_contexts'] = published_contexts(result, prior_contexts, identities)
+        result['display_contexts'] = published_contexts(result, prior_contexts, identities, capture_current=True)
         return result
     for lane, project in selected_projects():
         started = monotonic()
@@ -800,9 +800,9 @@ def refresh(now=None, *, existing=None, projects=None, metadata=None, getter=Non
 
 
 def chart_displayable(project):
-    """Display any completed current-window collection with a verified story.
+    """Display a completed collection with a matched story or broad candidate.
 
-    Callers use the collector's current projects view, never partial queue pages.
+    Callers select complete current or compatible prior snapshots, never partial pages.
     The stored eligible flag retains its original historical meaning.
     """
     count = project.get('story_count')
@@ -816,7 +816,7 @@ def observation_key(good):
     return hashlib.sha256(json.dumps(good, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
 
 
-def published_contexts(evidence, previous=None, identities=None):
+def published_contexts(evidence, previous=None, identities=None, *, capture_current=False):
     """Checkpoint scales for complete current charts; carry older exact snapshots.
 
     Called before replacement as well as after collection. No provider observation,
@@ -838,7 +838,8 @@ def published_contexts(evidence, previous=None, identities=None):
         good = queue.get(key, {}).get('last_good')
         if (good and good['months'] == evidence['months'] and chart_displayable(project)
                 and identity_matches(good, project)):
-            contexts[key] = {'observation': observation_key(good), 'monthly_maximum': maximum}
+            if capture_current or key not in contexts:
+                contexts[key] = {'observation': observation_key(good), 'monthly_maximum': maximum}
     return contexts
 
 
@@ -866,9 +867,11 @@ def display_evidence(evidence, identities=None):
     if 'months' not in evidence:
         return {**evidence, 'shared_monthly_maximum': maximum}
     current = {canonical_url(p['readme_url']) for p in evidence['projects']}
-    projects = [dict(p, display_window={'months': evidence['months'], 'monthly_maximum': maximum,
-                                      'refresh_pending': False}) for p in evidence['projects']]
-    for key, context in published_contexts(evidence).items():
+    contexts = published_contexts(evidence)
+    projects = [dict(p, display_window={'months': evidence['months'],
+                'monthly_maximum': contexts.get(canonical_url(p['readme_url']), {}).get('monthly_maximum', maximum),
+                'refresh_pending': False}) for p in evidence['projects']]
+    for key, context in contexts.items():
         if key in current:
             continue  # A complete zero result retires the preceding chart too.
         good = evidence.get('queue', {}).get(key, {}).get('last_good')
