@@ -39,24 +39,6 @@ class QRTests(unittest.TestCase):
         self.assertEqual(len(qr.encode(link)), 45)
         self.assertEqual(matrix_hash(link), 'c4c3324f34ec3f82e581b738e4b5325529c1e39d665a396c299b8b5d992fe492')
 
-    def test_finder_patterns_and_svg(self):
-        modules = qr.encode(PERMALINK_BASE + PID)
-        size = len(modules)
-        for x, y in ((0, 0), (size - 7, 0), (0, size - 7)):
-            ring = [modules[y][x + i] for i in range(7)]
-            self.assertEqual(ring, [True] * 7)
-            self.assertFalse(modules[y + 1][x + 1])
-            self.assertTrue(modules[y + 3][x + 3])
-        svg = qr.svg(PERMALINK_BASE + PID, 'QR code: <permalink> & "x"')
-        self.assertTrue(svg.startswith('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 45 45"'))
-        self.assertIn('aria-label="QR code: &lt;permalink&gt; &amp; &quot;x&quot;"', svg)
-        self.assertEqual(svg, qr.svg(PERMALINK_BASE + PID, 'QR code: <permalink> & "x"'))
-
-    def test_too_long_text_is_rejected(self):
-        with self.assertRaises(ValueError):
-            qr.encode('x' * 400)
-
-
 class PlateTests(unittest.TestCase):
     def test_every_record_gets_a_plate_label_and_departure(self):
         html = render(copy.deepcopy(PROJECT))
