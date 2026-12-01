@@ -75,6 +75,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HISTORY_BACKFILL: ${{ github.event_name == 'workflow_dispatch' && inputs.history_backfill }}
+          # The daily cron changes data, not code; run the data checks only (see publish_readme.DATA_CHECK_MODULES).
+          PUBLISH_DATA_CHECKS_ONLY: ${{ github.event_name == 'schedule' }}
       - name: Preserve unpublished chart observations on failure
         if: failure() || cancelled()
         uses: actions/upload-artifact@v4
