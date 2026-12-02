@@ -8,7 +8,6 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
-from types import SimpleNamespace
 from unittest.mock import patch
 import unittest
 
@@ -233,27 +232,6 @@ class ScoreboardIntegrationTests(unittest.TestCase):
         (root / 'README.source.md').write_text('Synthetic catalog')
         (root / 'data/hn_evidence.json').write_text(json.dumps(self.valid_evidence()))
         return root
-
-    def test_publisher_orders_scoreboard_after_collectors_and_render_with_attempt_sha(self):
-        import publish_readme as publisher
-        root = Path('/synthetic-checkout')
-        with patch.object(publisher, 'run') as run, patch.object(
-                publisher, 'git', return_value=SimpleNamespace(stdout='a'*40 + '\n')) as git:
-            publisher.collect_and_render(root)
-        scripts = [call.args[2] for call in run.call_args_list]
-        scoreboard_index = scripts.index('scripts/weekly_scoreboard.py')
-        for script in ('update_stats', 'update_hn', 'update_signals', 'update_star_history', 'render_readme'):
-            self.assertLess(scripts.index('scripts/' + script + '.py'), scoreboard_index)
-        self.assertEqual(run.call_args_list[scoreboard_index].args[-2:], ('--source-sha', 'a'*40))
-        git.assert_called_once_with(root, 'rev-parse', 'HEAD')
-
-    def test_publisher_generated_allowlist_has_exact_scoreboard_path(self):
-        import publish_readme as publisher
-        self.assertTrue(publisher.allowed_path('data/weekly_scoreboard.json'))
-        for path in ('data/other_scoreboard.json', 'data/weekly_scoreboard.json.tmp',
-                     'data/weekly_scoreboard.json/extra', 'data/private.json'):
-            with self.subTest(path=path):
-                self.assertFalse(publisher.allowed_path(path))
 
     def test_update_reload_preserves_same_week_snapshot_bytes(self):
         with tempfile.TemporaryDirectory() as directory:

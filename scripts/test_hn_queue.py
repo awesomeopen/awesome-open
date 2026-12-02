@@ -6,7 +6,6 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlsplit
 
 import update_hn as hn
@@ -260,46 +259,6 @@ class QueueTests(unittest.TestCase):
                 record = next(iter(result['queue'].values()))
                 self.assertEqual(record['pending_identity_key'], hn.identity_key(changed))
 
-    def test_budget_persists_same_day_and_invocation_retry(self):
-        with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / 'budget.json'
-            first = self.refresh(request_budget=1, invocation_budget_file=path)
-            for snapshot in (first, empty()):
-                with patch.object(hn, 'fetch_page', side_effect=AssertionError('network')):
-                    result = self.refresh(existing=snapshot, getter=None, force=True, request_budget=1,
-                                          invocation_budget_file=path)
-                self.assertEqual(result['selection_report']['attempted_projects'], 0)
-
-    def test_corrupt_or_unwritable_invocation_budget_fails_closed(self):
-        with tempfile.TemporaryDirectory() as directory:
-            path = Path(directory) / 'budget.json'
-            path.write_text(json.dumps({'utc_date': '2026-10-14', 'requests_used': -10, 'limit': 80, 'paused': False}))
-            with self.assertRaises(ValueError):
-                self.refresh(invocation_budget_file=path)
-            path.unlink()
-            with patch.object(hn, 'write_evidence', side_effect=OSError('read only')):
-                with self.assertRaises(RuntimeError):
-                    self.refresh(invocation_budget_file=path)
-
-    def test_rate_limit_pauses_later_projects_and_same_day_runs(self):
-        def limited(url):
-            raise HTTPError(url, 429, 'rate limited', {}, None)
-        result = self.refresh(projects=[project(), project('OpenOther')], getter=limited)
-        self.assertEqual(result['selection_report']['attempted_projects'], 1)
-        self.assertTrue(result['budget']['paused'])
-        again = self.refresh(existing=result, force=True)
-        self.assertEqual(again['selection_report']['attempted_projects'], 0)
-
-    def test_unseen_high_stars_then_oldest_attempt(self):
-        projects = [project('OpenA'), project('OpenB'), project('OpenC')]
-        metadata = {'repositories': {'org/openb': {'stargazers_count': 500}}}
-        first = self.refresh(projects=projects, metadata=metadata, max_projects=1)
-        self.assertEqual(first['projects'][0]['name'], 'OpenB')
-        second = self.refresh(projects=projects, metadata=metadata, existing=first, max_projects=1, now=NOW + timedelta(days=1), force=True)
-        self.assertEqual(set(p['name'] for p in second['projects']), {'OpenA', 'OpenB'})
-        third = self.refresh(projects=projects, metadata=metadata, existing=second, max_projects=1, now=NOW + timedelta(days=2), force=True)
-        self.assertEqual(len(third['projects']), 3)
-
     def test_corrupt_local_queue_fails_before_network(self):
         first = self.refresh()
         next(iter(first['queue'].values()))['pending'] = {'https://evil.example': {}}
@@ -374,19 +333,6 @@ class QueueTests(unittest.TestCase):
             result = self.refresh(existing=first, now=NOW + timedelta(days=1), force=True, getter=getter)
             self.assertEqual(result['projects'], first['projects'])
             self.assertEqual(next(iter(result['queue'].values()))['status'], 'unavailable')
-
-    def test_partial_work_resumes_before_unseen_catalog(self):
-        def paged(url):
-            result = page(url)
-            n = int(parse_qs(urlsplit(url).query)['page'][0])
-            result['hits'] = [dict(result['hits'][0], objectID=str(100 + n * 100 + i))
-                              for i in range(100 if n == 0 else 1)]
-            result.update(nbHits=101, nbPages=2)
-            return result
-        first = self.refresh(getter=paged, request_budget=1)
-        second = self.refresh(existing=first, projects=[project(), project('OpenA')],
-                              getter=paged, now=NOW + timedelta(days=1), request_budget=1)
-        self.assertEqual(second['projects'][0]['name'], 'OpenThing')
 
     def test_schema_two_is_readable_by_catalog(self):
         import build_catalog

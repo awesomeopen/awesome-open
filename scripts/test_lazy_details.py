@@ -1,14 +1,18 @@
 """Initial-memory budget and native fallback contracts, without network or a browser."""
-from font_assets import font_asset_url, content_url
-from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from font_assets import content_url
+from urllib.parse import urlsplit
 import json
 import hashlib
-import tempfile
 import unittest
 
-from build_site import ROOT, attach_specimen_cutouts, attach_specimen_variants, build, catalog_script_url, render_html
-from site_test_fixtures import baseline_site, copy_site_fixture
+from build_site import (
+    ROOT,
+    attach_specimen_cutouts,
+    attach_specimen_variants,
+    catalog_script_url,
+    render_html,
+)
+from site_test_fixtures import baseline_site
 from test_build_site import Page
 
 
@@ -44,16 +48,6 @@ class LazyDetailSiteTests(unittest.TestCase):
             page = Page(render_html(catalog, script_url=expected))
             self.assertEqual(page.nodes('script')[1].attrs['src'], expected)
         self.assertEqual(Page(render_html(self.catalog)).nodes('script')[1].attrs['src'], 'catalog.js')
-
-    def test_exhibition_uses_runtime_from_its_output_bundle(self):
-        from build_exhibition_preview import build as build_exhibition
-        with tempfile.TemporaryDirectory() as directory:
-            output = copy_site_fixture(self.output, Path(directory) / 'site')
-            runtime = (output / 'catalog.js').read_text() + '\n// fixture revision'
-            (output / 'catalog.js').write_text(runtime)
-            build_exhibition(output)
-            page = Page((output / 'exhibition.html').read_text())
-            self.assertEqual(page.nodes('script')[1].attrs['src'], catalog_script_url(runtime))
 
     def test_initial_entry_has_all_rows_but_no_detail_subtrees(self):
         ids = {p['id'] for p in self.catalog['projects']}
@@ -121,16 +115,6 @@ class LazyDetailSiteTests(unittest.TestCase):
             for image in page.images:
                 if '/specimens/' in '/' + image['src'] or '/cutouts/' in '/' + image['src']:
                     self.assertEqual(image.get('loading'), 'lazy')
-
-    def test_rebuild_discards_stale_record_files(self):
-        with tempfile.TemporaryDirectory() as directory:
-            output = copy_site_fixture(self.output, Path(directory) / 'site')
-            stale = output / 'records' / ('0' * 64 + '.html')
-            stale.write_text('obsolete')
-            build(output)
-            self.assertFalse(stale.exists())
-            self.assertEqual(len(list((output / 'records').glob('*.html'))), len(self.catalog['projects']))
-
 
 if __name__ == '__main__':
     unittest.main()

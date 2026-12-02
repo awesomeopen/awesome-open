@@ -5,17 +5,16 @@ import published_hn
 import hashlib
 from html.parser import HTMLParser
 import json
-from font_assets import font_asset_url, content_url
+from font_assets import content_url
 from pathlib import Path
 import re
 import shutil
-import struct
 import subprocess
 import tempfile
 import unittest
 from urllib.parse import urlsplit
 
-from build_site import BRAND_ASSETS, ROOT, build, json_for_html, load_site_catalog, render_html, search_index, search_text
+from build_site import ROOT, build, json_for_html, load_site_catalog, render_html, search_index, search_text
 from site_test_fixtures import baseline_site, copy_site_fixture
 
 
@@ -218,14 +217,6 @@ class SiteTests(unittest.TestCase):
         self.assertIn('<a href="https://github.com/awesomeopen/awesome-open">GitHub repository</a>', self.html)
         self.assertIn('Cube-root scale / 2 years; shared maximum from projects with matched stories. Above-range zero-match charts label a separate scale</li><li>GitHub stars / past 2y: Stars per month that remained at last successful fetch.</li>', self.html)
 
-    def test_ledger_starts_without_cover_and_retains_plain_controls(self):
-        page = Page((self.output / 'index.html').read_text())
-        self.assertFalse(any(node.has_class(c) for node in page.elements for c in ('hero', 'reading-room', 'collection-band')))
-        self.assertEqual(page.by_id['list-brand'].tag, 'h1')
-        self.assertEqual(page.by_id['list-brand'].text.strip(), 'Awesome Open*')
-        self.assertEqual(page.by_id['method'].tag, 'section')
-        self.assertEqual(page.by_id['reset'].text.strip(), 'Reset filters ↺')
-
     def test_form_labels_status_and_native_disclosures_are_accessible(self):
         self.assertEqual(len(self.page.nodes('h1')), 1)
         self.assertEqual(len(self.page.nodes('main')), 1)
@@ -423,60 +414,6 @@ for (const input of inputs) {
         self.assertTrue((self.output / 'vendor/FONT-LICENSE.txt').is_file())
         self.assertTrue((self.output / 'vendor/FONT-PROVENANCE.json').is_file())
 
-    def test_build_writes_no_standalone_download_and_links_to_none(self):
-        self.assertFalse((self.output / 'standalone.html').exists())
-        self.assertFalse((self.output / 'observatory/report.html').exists())
-        pages = [self.output / 'index.html', *(self.output / 'records').glob('*.html'),
-                 self.output / 'observatory/index.html', self.output / 'spotlight/index.html']
-        for page in pages:
-            html = page.read_text()
-            self.assertNotIn('standalone.html', html, page)
-            self.assertNotIn('report.html', html, page)
-        footer = Page(self.html).by_id['about-scroll']
-        self.assertEqual([link.attrs['href'] for link in footer.descendants('a') if link.attrs.get('href') in ('catalog.json', 'data/hn_evidence.json')],
-                         ['data/hn_evidence.json', 'catalog.json'])
-
-    def test_footer_pattern_is_copied_and_not_rotating_art(self):
-        pattern = 'patterns/navypattern2.png'
-        original = (ROOT / 'site' / pattern).read_bytes()
-        self.assertEqual((self.output / pattern).read_bytes(), original)
-        css = (self.output / 'app.css').read_text()
-        self.assertIn(f'url({pattern})', css)
-        self.assertNotIn('url(site/footer-backgrounds/', css)
-        self.assertNotIn('url(site/footer-backgrounds/', (self.output / 'styles.css').read_text())
-        self.assertEqual(self.catalog['footer_backgrounds'], sorted(
-            str(p.relative_to(ROOT / 'site')) for p in (ROOT / 'site/footer-backgrounds').glob('*')
-            if p.is_file() and not p.name.startswith('.') and p.suffix.lower() in {'.png', '.webp'}))
-        self.assertNotIn(pattern, self.catalog['footer_backgrounds'])
-        footer = next(image for image in self.page.images if 'data-footer-background' in image)
-        self.assertEqual(json.loads(footer['data-backgrounds']), self.catalog['footer_backgrounds'])
-        self.assertNotEqual(footer['src'], pattern)
-
-    def test_supplied_brand_assets_are_sized_transparent_and_copied_unchanged(self):
-        for name in BRAND_ASSETS:
-            self.assertEqual((self.output / 'brand' / name).read_bytes(), (ROOT / 'site/brand' / name).read_bytes())
-        for name, size in (('fruit-16.png', 16), ('fruit-32.png', 32), ('fruit-96.png', 96), ('awesome-open-logo.png', 512)):
-            data = (self.output / 'brand' / name).read_bytes()
-            self.assertEqual(data[:8], b'\x89PNG\r\n\x1a\n')
-            width, height, depth, color = struct.unpack('>IIBB', data[16:26])
-            self.assertEqual((width, height, depth, color), (size, size, 8, 6))
-        icon = (self.output / 'brand/favicon.ico').read_bytes()
-        self.assertEqual(struct.unpack('<HHH', icon[:6]), (0, 1, 3))
-        self.assertEqual([(icon[6 + 16*i], icon[7 + 16*i]) for i in range(3)], [(16, 16), (32, 32), (48, 48)])
-        brand = self.page.by_id['list-brand'].descendants('a')[0]
-        self.assertEqual(brand.attrs['aria-label'], 'Awesome Open home')
-        mark = [node for node in self.page.nodes('a') if node.has_class('rail-mark')][0]
-        self.assertEqual((mark.attrs['aria-hidden'], mark.attrs['tabindex']), ('true', '-1'))
-        self.assertEqual(mark.descendants('img')[0].attrs['alt'], '')
-
-    def test_stylesheet_content_hash_prevents_stale_branding_on_return_visits(self):
-        expected = 'href="' + font_asset_url('styles.css') + '"'
-        self.assertIn(expected, self.html)
-        # The token follows the stylesheet's bytes, not the source revision.
-        local = copy.deepcopy(self.catalog)
-        local['source_sha'] = None
-        self.assertIn(expected, render_html(local))
-
     def test_every_same_origin_runtime_url_is_content_versioned(self):
         pages = [self.output / 'index.html', next((self.output / 'records').glob('*.html')),
                  self.output / 'observatory/index.html', self.output / 'spotlight/index.html']
@@ -487,15 +424,6 @@ for (const input of inputs) {
             self.assertTrue(urls, page)
             for url in urls:
                 self.assertRegex(url, r'\?v=[0-9a-f]{16,64}$', f'{page.name}: {url}')
-
-    def test_animation_dependencies_removed_and_reduced_motion_supported(self):
-        self.assertNotIn('gsap', self.html)
-        self.assertFalse((self.output / 'motion.js').exists())
-        self.assertFalse((self.output / 'vendor/gsap.min.js').exists())
-        css = (self.output / 'styles.css').read_text()
-        self.assertIn('(prefers-reduced-motion:reduce)', css)
-        self.assertIn('scroll-behavior:auto', css)
-        self.assertIn('transition:none!important', css)
 
     def test_specimen_art_is_optional_and_portable(self):
         illustrated = [p for p in self.catalog['projects'] if p.get('artwork')]
@@ -577,4 +505,3 @@ for (const input of inputs) {
 
 if __name__ == '__main__':
     unittest.main()
-

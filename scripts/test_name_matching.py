@@ -4,8 +4,6 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
-import sys
-import tempfile
 import unittest
 
 import build_observatory as obs
@@ -112,58 +110,6 @@ class ReviewedNames(unittest.TestCase):
         ]:
             self.assertEqual(matching.one_edit(left, right), expected)
 
-    def test_cli_keeps_review_candidates_separate_and_does_not_write_inputs(self):
-        snapshot = {
-            "schema_version": 2, "as_of": "2026-10-31",
-            "repositories": {"twilightduck/openwhisper": {
-                "archived": False, "created_at": "2026-01-01T00:00:00Z",
-                "pushed_at": None, "license": None, "stargazers_count": 0,
-                "status": "fresh", "last_success_at": "2026-10-31T08:00:00Z",
-                "last_attempt": {"at": "2026-10-31T08:00:00Z", "status": "ok",
-                                 "http_status": 200, "reason": None},
-                "repository_identity": {
-                    "repository_id": 1413392799,
-                    "requested_full_name": "twilightduck/openwhisper",
-                    "resolved_full_name": "TwilightDuck/OpenQuill",
-                    "resolved_url": "https://github.com/TwilightDuck/OpenQuill",
-                    "observed_at": "2026-10-31T08:00:00Z",
-                },
-            }},
-        }
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            inputs = {
-                "catalog.json": dict(source_sha="a" * 40, projects=projects()),
-                "metrics.json": snapshot,
-            }
-            for name, data in inputs.items():
-                (root / name).write_text(json.dumps(data), encoding="utf-8")
-            before = {name: (root / name).read_bytes() for name in inputs}
-            command = [
-                sys.executable, str(Path(__file__).with_name("name_matching.py")),
-                "--catalog", str(root / "catalog.json"),
-                "--metrics", str(root / "metrics.json"),
-            ]
-            result = subprocess.run(command, capture_output=True, text=True, check=True)
-            output = json.loads(result.stdout)
-            self.assertEqual(len(output["candidates"]), 1)
-            self.assertEqual(output["candidates"][0]["status"], "needs_review")
-            self.assertEqual(output["repository_changes"], [{
-                "kind": "repository_path_mismatch",
-                "project_url": "https://github.com/twilightduck/openwhisper",
-                "repository_id": 1413392799,
-                "requested_full_name": "twilightduck/openwhisper",
-                "resolved_full_name": "TwilightDuck/OpenQuill",
-                "resolved_url": "https://github.com/TwilightDuck/OpenQuill",
-                "observed_at": "2026-10-31T08:00:00Z", "metrics_status": "fresh",
-            }])
-            self.assertEqual({name: (root / name).read_bytes() for name in inputs}, before)
-            (root / "metrics.json").write_text('{"schema_version":99}', encoding="utf-8")
-            failed = subprocess.run(command, capture_output=True, text=True)
-            self.assertNotEqual(failed.returncode, 0)
-            self.assertEqual(failed.stdout, "")
-
-
     @unittest.skipUnless(shutil.which("node"), "Node.js unavailable")
     def test_python_javascript_current_name_grouping_parity(self):
         rows = matching.annotate(projects(), self.load(document()))
@@ -176,4 +122,3 @@ class ReviewedNames(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

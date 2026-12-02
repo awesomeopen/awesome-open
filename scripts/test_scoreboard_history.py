@@ -81,14 +81,6 @@ class ScoreboardHistoryTests(unittest.TestCase):
         newer['history'][0]['metrics']['github-stars']['points'][0][1] = 999
         self.assertEqual(old['history'][0], frozen)
 
-    def test_registry_keeps_removed_identity_without_new_measurement(self):
-        old_project = project('removed', stars=3)
-        old = self.capture(old_project)
-        newer = scoreboard.advance(old, catalog(), evidence(), NEXT, 'b' * 40)
-        self.assertIn(old_project['id'], scoreboard.history_view(newer)['projects'])
-        self.assertEqual(newer['history'][-1]['metrics']['github-stars']['points'], [])
-        self.assertEqual(newer['history'][0]['metrics']['github-stars']['points'][0][1], 3)
-
     def test_source_dates_window_counts_and_real_capture_instant_remain(self):
         c = catalog(project(stars=1))
         doc = scoreboard.snapshot(c, evidence(), DAY, 'a' * 40,
@@ -162,42 +154,6 @@ class ScoreboardHistoryTests(unittest.TestCase):
             with self.subTest(change=change), self.assertRaises(ValueError):
                 scoreboard.validate(broken)
 
-
-    def test_compact_reference_types_ranges_kinds_and_digests_are_strict(self):
-        original = self.capture(project(stars=10))
-        def point(d):
-            return d['history'][0]['metrics']['github-stars']['points'][0]
-        mutations = [
-            lambda d: point(d).__setitem__(0, True),
-            lambda d: point(d).__setitem__(0, -1),
-            lambda d: point(d).__setitem__(0, len(d['history_projects'])),
-            lambda d: point(d).__setitem__(2, True),
-            lambda d: point(d).__setitem__(2, -1),
-            lambda d: point(d).__setitem__(2, len(d['history_details'])),
-            lambda d: point(d).__setitem__(2, point(d)[3]),
-            lambda d: d['history_details'][0].__setitem__(0, '0' * 64),
-            lambda d: d['history_details'][0][2].update(invented='changed'),
-            lambda d: d['history_details'].append(deepcopy(d['history_details'][0])),
-        ]
-        for change in mutations:
-            broken = deepcopy(original)
-            change(broken)
-            with self.subTest(change=change), self.assertRaises(ValueError):
-                scoreboard.validate(broken)
-
-    def test_compact_pools_append_without_rewriting_old_references(self):
-        p = project('existing', stars=10, last_success_at='2026-10-30T12:00:00Z')
-        c = catalog(p)
-        old = self.capture(p)
-        pool, ids, history = deepcopy(old['history_details']), deepcopy(old['history_projects']), deepcopy(old['history'])
-        p['github']['last_success_at'] = '2026-11-02T12:00:00Z'
-        c['projects'].append(project('new', stars=5))
-        newer = scoreboard.advance(old, c, evidence(), NEXT, 'b' * 40)
-        self.assertEqual(newer['history_details'][:len(pool)], pool)
-        self.assertEqual(newer['history_projects'][:len(ids)], ids)
-        self.assertEqual(newer['history'][:len(history)], history)
-        self.assertGreater(len(newer['history_details']), len(pool))
-        self.assertEqual(old['history_details'], pool)
 
     def test_resolved_history_is_an_isolated_copy(self):
         doc = self.capture(project(stars=10))

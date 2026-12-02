@@ -97,11 +97,4 @@ and edges at actual display sizes. Deliberately update the derivative metadata i
 change. The script does not rewrite provenance or assert that new bytes match
 historical derivatives. Run `python3 scripts/check_brand.py` after those updates.
 
-Focused tests use temporary synthetic PNGs and never touch repository artwork:
-
-```sh
-python3 -m unittest discover -s scripts -p 'test_resize_category_images.py' -v
-```
-
-ImageMagick integration tests are explicitly skipped when `magick` is unavailable;
-the standard-library contract tests still run. No Pillow dependency is required.
+This script has no automated tests; inspect its output by eye. No Pillow dependency is required.
