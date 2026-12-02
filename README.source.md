@@ -133,6 +133,7 @@
 | [OpenChamber](https://github.com/openchamber/openchamber) | Desktop, web, mobile, and VS Code workspace for running and reviewing AI coding sessions powered by OpenCode. |
 | [OpenCLI](https://github.com/jackwener/OpenCLI) | Turn websites into command-line tools using an authenticated browser. |
 | [OpenCode](https://github.com/anomalyco/opencode) | AI coding agent for the terminal. |
+| [OpenCode Subagent Router](https://github.com/JacobNWolf/opencode-subagent-router) | OpenCode plugin that routes subagent tasks between configured models and uses recorded outcomes to adjust routing. |
 | [Open Codex](https://github.com/codingmoh/open-codex) | Terminal AI assistant that generates shell commands from natural-language requests using local models and Ollama. |
 | [OpenCompare](https://github.com/chaxiu/OpenCompare) | Desktop tool for directory and structured-data comparison, file synchronization, and three-way code merging. |
 | [Open Components](https://github.com/uxfront-com/open-components) | MCP server and reference implementations for building and reviewing UI components against documented rules and contracts. |
@@ -344,6 +345,7 @@
 
 | Project | Description |
 | --- | --- |
+| [OpenAEO](https://github.com/wespreadjam/openaeo) | Coding-agent plugin with audit workflows and helper scripts for measuring AI answer recommendations and checking website visibility. |
 | [OpenAEO](https://github.com/XenetDev/openaeo) | Tracks brand mentions and citations across AI-generated answers and audits websites for AI crawler visibility. |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | Warehouse inventory and stock movement management for healthcare facilities. |
 | [OpenCadence](https://github.com/krunalcodes/OpenCadence) | Web and API scaffolds for a self-hosted email marketing and outreach application; sending features are planned. |

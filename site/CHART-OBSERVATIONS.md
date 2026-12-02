@@ -178,9 +178,9 @@ scale remain archived until that context can be verified.
 
 Charts that rolled over before scale checkpoints existed need a reviewed, offline
 context recovery. PR #431 includes that metadata-only recovery from the verified
-November publication `d36d570af62a75d9266b49cbda87091417283901`: 278 exact retained
-charts keep their published maximum of 608; 17 complete December charts supersede
-their predecessors. Collector observations and checkpoints remain unchanged.
+November publication `d36d570af62a75d9266b49cbda87091417283901`: 248 exact retained
+charts keep their published maximum of 608; 48 complete December charts supersede
+their predecessors on cache revision `1b37da5430aef61a0a84d28b0a82cac65c47fc3e`. Collector observations and checkpoints remain unchanged.
 This recovery does not dispatch collection. Use a Git revision verified to have been
 published, export its `data/hn_evidence.json` and `assets/hn/`, then run:
 
