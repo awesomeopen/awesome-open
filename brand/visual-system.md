@@ -411,3 +411,12 @@ no project has matches. Zero-match charts within that range share the scale;
 above-range charts use their own broad peak and visibly label “Separate scale”
 with the maximum. Both normal and comparison SVGs use the same rule. Collected
 evidence and matched metrics remain unchanged.
+
+### HN rollover continuity
+
+Retained HN charts show their actual prior month range and “refresh pending”
+beside the chart. Counts, evidence links and the published cube-root maximum
+remain attached to that range until a complete replacement is available. The
+method disclosure distinguishes retained and current scales; current-window
+Scoreboard rankings exclude retained-window counts. See the
+[rollover and recovery contract](../site/CHART-OBSERVATIONS.md#hn-charts-during-window-rollover).

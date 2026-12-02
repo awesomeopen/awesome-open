@@ -152,6 +152,7 @@ def hn_box(project, hn_window):
         return box(title, empty_chart(), popup=state("Not recorded"), signal="hn")
     first, last = (hn_window or {}).get("first"), (hn_window or {}).get("last")
     maximum = (hn_window or {}).get("monthly_maximum")
+    pending = (hn_window or {}).get("refresh_pending", False)
     broad = "broad_total_stories" in hn
     matched_url = hn.get("matched_evidence_url", hn["search_url"])
     chart = hn.get("comparison_chart_url", hn["chart_url"])
@@ -172,6 +173,9 @@ def hn_box(project, hn_window):
     scale = (f"<p>Cube-root scale: 0–{esc(maximum)} stories/month for projects with matched stories and in-range zero-match charts. Above-range zero-match charts label their separate maximum; both series use the chart’s scale.</p>"
              if maximum is not None else "")
     period = f"{window(first, last)} · past 2y" if first and last else "Past 2y"
+    if pending:
+        body = f'<p class="pg-sub">{esc(first)}–{esc(last)} · refresh pending</p>' + body
+        period += " · refresh pending; retained published scale"
     popup = (f'<p>{period}.</p><p>{meaning}</p>{scale}'
              f'<p class="fine-print"><a href="{esc(hn.get("broad_search_url", hn["search_url"]))}">Browse HN search</a></p>')
     return box(title, body, popup=popup, signal="hn")

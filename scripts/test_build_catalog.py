@@ -357,7 +357,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual({p['url'] for p in result['projects'] if p['alternatives']},
                          {catalog.canonical_url(p['readme_url']) for p in alternatives['projects']} & urls)
         self.assertEqual({p['url'] for p in result['projects'] if p['hn']},
-                         {catalog.canonical_url(p['readme_url']) for p in evidence['projects']
+                         {catalog.canonical_url(p['readme_url']) for p in catalog.readme.display_hn_evidence(source, evidence)['projects']
                           if p['story_count'] > 0 or p.get('broad_story_count', 0) > 0} & urls)
         by_url = {item["url"]: item for item in result["projects"]}
         for row in source.splitlines():

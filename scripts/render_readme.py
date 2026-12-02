@@ -98,7 +98,7 @@ def validate_snapshot(snapshot):
     return as_of
 
 
-def render_text(source, snapshot, evidence):
+def render_text(source, snapshot, evidence, identities=None):
     validate_source(source)
     as_of = validate_snapshot(snapshot)
     # Reuse the established formatters; only this generator adds their markers.
@@ -110,12 +110,19 @@ def render_text(source, snapshot, evidence):
         lines.append(line)
     text = stats.update_text("".join(lines), snapshot["repositories"],
                              today=as_of, allow_missing=True)
-    return NOTICE + hn.decorate_readme(text, evidence)
+    return NOTICE + hn.decorate_readme(text, display_hn_evidence(source, evidence, identities) if evidence else evidence)
 
 
-def display_hn_evidence(source, evidence):
-    """Current labels and display scale; original evidence stays intact."""
-    evidence = hn.display_evidence(evidence)
+def load_hn_identities(source, root=ROOT):
+    path = root / 'data/hn_projects.json'
+    reviewed = json.loads(path.read_text())['projects'] if path.exists() else []
+    return {hn.canonical_url(p['readme_url']): p for p in hn.catalog_projects(
+        source, reviewed, hn.project_aliases.load_optional(root / hn.project_aliases.PATH))}
+
+
+def display_hn_evidence(source, evidence, identities=None):
+    """Current labels and independently dated chart snapshots; no source mutation."""
+    evidence = hn.display_evidence(evidence, identities)
     names = {hn.canonical_url(match[2]): match[1] for line in source.splitlines()
              if (match := ENTRY.fullmatch(line))}
     return {**evidence, 'projects': [dict(project, name=names.get(hn.canonical_url(project['readme_url']), project['name']))
@@ -136,14 +143,15 @@ def main():
     missing = sorted(set(repos) - snapshot["repositories"].keys())
     if missing and args.strict_metrics:
         parser.error("Missing cached metrics: " + ", ".join(missing))
-    rendered = render_text(source, snapshot, evidence)
+    identities = load_hn_identities(source)
+    rendered = render_text(source, snapshot, evidence, identities)
     count_badge = badges.count_badge(source)
     # Keep local artwork usable in downloadable previews as well as on GitHub.
     artwork = [relative for relative in README_ASSETS if f"]({relative})" in source]
     for relative in artwork:
         if not (ROOT / relative).is_file():
             raise ValueError("Missing README artwork: " + relative)
-    display = display_hn_evidence(source, evidence)
+    display = display_hn_evidence(source, evidence, identities)
     # Validate all SVGs and filenames before writing any output.
     for project in display["projects"]:
         if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", project["slug"]):

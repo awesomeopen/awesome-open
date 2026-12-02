@@ -105,9 +105,23 @@ class DisplayTests(unittest.TestCase):
         chart_observations.validate(archive)
         display = render_readme.display_hn_evidence((ROOT / 'README.source.md').read_text(), evidence)
         self.assertEqual(display['queue'], evidence['queue'])
-        self.assertEqual(sum(hn.chart_displayable(p) for p in display['projects']),
+        self.assertEqual(sum(hn.chart_displayable(p) for p in display['projects']
+                             if not p.get('display_window', {}).get('refresh_pending')),
                          sum(p['story_count'] > 0 or p.get('broad_story_count', 0) > 0
                              for p in evidence['projects']))
+        current_urls = {p['readme_url'] for p in evidence['projects']}
+        self.assertEqual(len(display['projects']), len({p['readme_url'] for p in display['projects']}))
+        for p in display['projects']:
+            context = p.get('display_window', {})
+            if context.get('refresh_pending'):
+                self.assertNotIn(p['readme_url'], current_urls)
+                key = hn.canonical_url(p['readme_url'])
+                good = evidence['queue'][key]['last_good']
+                self.assertEqual(evidence['display_contexts'][key]['observation'], hn.observation_key(good))
+                self.assertEqual(context['months'], good['months'])
+                self.assertLess(context['months'][-1], evidence['months'][-1])
+                self.assertEqual(context['monthly_maximum'], evidence['display_contexts'][key]['monthly_maximum'])
+                self.assertEqual(p['stories'], good['project']['stories'])
         self.assertEqual((evidence, archive), before)
         hn.validate_queue(evidence)
         chart_observations.validate(archive)

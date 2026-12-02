@@ -581,6 +581,7 @@ def refresh(now=None, *, existing=None, projects=None, metadata=None, getter=Non
                 'status': 'ok', 'last_good': {'months': existing['months'],
                     'identity_key': identity_key(identity), 'project': project},
             }
+    prior_contexts = published_contexts({**existing, 'queue': records})
     identities = {canonical_url(p['readme_url']): p for p in projects}
     records = {k: v for k, v in records.items() if k in identities}
     if retry_archive is not None:
@@ -695,7 +696,7 @@ def refresh(now=None, *, existing=None, projects=None, metadata=None, getter=Non
                 # Keep last_good, including its name/hash/date, exactly intact.
                 current.append({**good['project'], 'name': p['name']})
         maximum = max((max(p['monthly_counts']) for p in current if p['eligible']), default=1)
-        return {'schema_version': 2, 'window_start': start.isoformat(), 'window_end_exclusive': end.isoformat(),
+        result = {'schema_version': 2, 'window_start': start.isoformat(), 'window_end_exclusive': end.isoformat(),
                 'months': months, 'refreshed_utc_date': today,
                 'metric': 'Deduplicated HN story submissions per UTC month. Search coverage is best-effort and depends on the HN Algolia index.',
                 'eligibility': {'minimum_stories': MIN_STORIES, 'minimum_active_months': MIN_MONTHS},
@@ -709,6 +710,8 @@ def refresh(now=None, *, existing=None, projects=None, metadata=None, getter=Non
                                    'max_seconds_per_project_when_queued': min(90, seconds / 3),
                                    'selection': 'interleaved reserved lanes; new backlog stars descending, unknown last; retries/refreshes and continuations oldest attempt; once per project per UTC day',
                                    'coverage': 'exact-word title/URL candidates plus reviewed identity matches; legacy matched-only cache retained until refreshed'}}
+        result['display_contexts'] = published_contexts(result, prior_contexts, identities, capture_current=True)
+        return result
     for lane, project in selected_projects():
         started = monotonic()
         if budget['projects_used'] >= max_projects or budget['paused'] or budget['requests_used'] >= request_budget or started >= deadline or day_closed():
@@ -797,9 +800,9 @@ def refresh(now=None, *, existing=None, projects=None, metadata=None, getter=Non
 
 
 def chart_displayable(project):
-    """Display any completed current-window collection with a verified story.
+    """Display a completed collection with a matched story or broad candidate.
 
-    Callers use the collector's current projects view, never partial queue pages.
+    Callers select complete current or compatible prior snapshots, never partial pages.
     The stored eligible flag retains its original historical meaning.
     """
     count = project.get('story_count')
@@ -808,8 +811,84 @@ def chart_displayable(project):
     return count > 0 or project.get('broad_story_count', 0) > 0
 
 
-def display_evidence(evidence):
-    """Derive the shared scale without rewriting collected evidence."""
+def observation_key(good):
+    """Bind presentation metadata to exact retained evidence, excluding no fields."""
+    return hashlib.sha256(json.dumps(good, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
+
+
+def published_contexts(evidence, previous=None, identities=None, *, capture_current=False):
+    """Checkpoint scales for complete current charts; carry older exact snapshots.
+
+    Called before replacement as well as after collection. No provider observation,
+    attempt, quota or partial-page checkpoint is modified.
+    """
+    contexts = {}
+    previous = evidence.get('display_contexts', {}) if previous is None else previous
+    queue = evidence.get('queue', {})
+    for key, context in previous.items():
+        good = queue.get(key, {}).get('last_good')
+        if (good and context.get('observation') == observation_key(good)
+                and (identities is None or key in identities and identity_matches(good, identities[key]))):
+            if type(context.get('monthly_maximum')) is not int or context['monthly_maximum'] < 1:
+                raise ValueError('Invalid retained HN scale')
+            contexts[key] = dict(context)
+    maximum = current_display_maximum(evidence)
+    for project in evidence['projects']:
+        key = canonical_url(project['readme_url'])
+        good = queue.get(key, {}).get('last_good')
+        if (good and good['months'] == evidence['months'] and chart_displayable(project)
+                and identity_matches(good, project)):
+            if capture_current or key not in contexts:
+                contexts[key] = {'observation': observation_key(good), 'monthly_maximum': maximum}
+    return contexts
+
+
+def chart_context(project, evidence):
+    context = project.get('display_window')
+    return {**evidence, 'months': context['months'],
+            'shared_monthly_maximum': context['monthly_maximum']} if context else evidence
+
+
+def display_evidence(evidence, identities=None):
+    """Select one complete snapshot per project; collector projects stay current-only."""
+    # Idempotent: render callers may already have selected the display projection.
+    if evidence.get('_display_projection'):
+        return evidence
+    if identities is not None:
+        selected = []
+        for p in evidence['projects']:
+            key = canonical_url(p['readme_url'])
+            good = evidence.get('queue', {}).get(key, {}).get('last_good')
+            if good and (key not in identities or not identity_matches(good, identities[key])):
+                continue
+            selected.append(p)
+        evidence = {**evidence, 'projects': selected}
+    maximum = current_display_maximum(evidence)
+    if 'months' not in evidence:
+        return {**evidence, 'shared_monthly_maximum': maximum}
+    current = {canonical_url(p['readme_url']) for p in evidence['projects']}
+    contexts = published_contexts(evidence)
+    projects = [dict(p, display_window={'months': evidence['months'],
+                'monthly_maximum': contexts.get(canonical_url(p['readme_url']), {}).get('monthly_maximum', maximum),
+                'refresh_pending': False}) for p in evidence['projects']]
+    for key, context in contexts.items():
+        if key in current:
+            continue  # A complete zero result retires the preceding chart too.
+        good = evidence.get('queue', {}).get(key, {}).get('last_good')
+        if not good or good['months'][-1] >= evidence['months'][-1]:
+            continue
+        if identities is not None and (key not in identities or not identity_matches(good, identities[key])):
+            continue
+        if chart_displayable(good['project']):
+            projects.append(dict(good['project'], display_window={
+                'months': good['months'], 'monthly_maximum': context['monthly_maximum'],
+                'refresh_pending': True}))
+    return {**evidence, 'projects': projects, 'shared_monthly_maximum': maximum,
+            '_display_projection': True}
+
+
+def current_display_maximum(evidence):
+    """Derive only the complete current-window cohort scale."""
     maximum = 1
     for project in evidence['projects']:
         if chart_displayable(project):
@@ -826,10 +905,11 @@ def display_evidence(evidence):
                 raise ValueError('Invalid broad HN counts or subset')
             if project['story_count'] > 0:
                 maximum = max(maximum, max(broad))
-    return {**evidence, 'shared_monthly_maximum': maximum}
+    return maximum
 
 
 def svg(project, evidence, *, comparison=False):
+    evidence = chart_context(project, evidence)
     counts = project.get('broad_monthly_counts', project['monthly_counts'])
     if len(counts) != 24 or any(not isinstance(n, int) or n < 0 for n in counts):
         raise ValueError('Expected exactly 24 nonnegative monthly counts')
@@ -860,6 +940,7 @@ def svg(project, evidence, *, comparison=False):
 
 def evidence_html(project, evidence):
     """Static auditable story lists; provider content is escaped, never executable."""
+    evidence = chart_context(project, evidence)
     esc = html.escape
     title = esc(project['name'] + ' · Hacker News evidence')
     def section(key, heading, records):
@@ -883,13 +964,17 @@ def evidence_html(project, evidence):
     method = ('Broader matches are title/URL search candidates. Matched stories satisfy the recorded project identity rules. '
               'Both sets count unique HN submissions; the matched set is included in the broader set.'
               if dual else 'Matched stories satisfy the recorded project identity rules and count unique HN submissions.')
+    scale = (f'<p>Chart scale: 0–{evidence["shared_monthly_maximum"]} stories/month; cube root. Above-range zero-match charts label their separate maximum.</p>'
+             if 'shared_monthly_maximum' in evidence else '')
     dates = esc(evidence['months'][0] + ' through ' + evidence['months'][-1])
+    if project.get('display_window', {}).get('refresh_pending'):
+        dates += ' · refresh pending'
     queries = esc(', '.join(project.get('broad_queries', project.get('queries', []))))
     return ('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{title}</title><style>body{{max-width:70rem;margin:2rem auto;padding:0 1rem;color:#123047;background:white;font:1rem/1.6 system-ui}}'
             'a{color:inherit}li{margin:.7rem 0}small{display:block}nav{display:flex;gap:1rem}</style>'
             f'<h1>{title}</h1><p>{dates}; UTC submission dates.</p><nav>{nav}</nav>'
-            f'<p>{method}</p>'
+            f'<p>{method}</p>{scale}'
             f'<p>Discovery queries: {queries}</p>{broad}{matched}</html>\n')
 
 
@@ -905,6 +990,9 @@ def decorate_readme(text, evidence=None):
         link = ('https://awesomeopen.github.io/awesome-open/assets/hn/' + project['slug'] + '-evidence.html#broad'
                 if 'broad_stories' in project else project['search_url'])
         image = f"[![HN discussions / 2y](assets/hn/{project['slug']}.svg \"HN discussions / 2y\")]({link})"
+        context = project.get('display_window', {})
+        if context.get('refresh_pending'):
+            image += f" <sub>{context['months'][0]}–{context['months'][-1]} · refresh pending</sub>"
         return match.group(0) + '<br><!-- HN:START -->' + image + '<!-- HN:END -->'
     return pattern.sub(decorate, text)
 

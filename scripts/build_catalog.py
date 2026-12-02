@@ -159,6 +159,11 @@ def _hn_evidence(document):
                 "total_stories": count,
                 "matched_evidence_url": "assets/hn/" + slug + "-evidence.html#matched",
             }
+            if project.get('display_window'):
+                context = project['display_window']
+                by_url[url]['window'] = {'first': context['months'][0], 'last': context['months'][-1],
+                                        'monthly_maximum': context['monthly_maximum'],
+                                        'refresh_pending': context['refresh_pending']}
             if "broad_story_count" in project:
                 broad = project["broad_story_count"]
                 if type(broad) is not int or broad < count:
@@ -266,7 +271,7 @@ def attach_function_summaries(projects, document):
                                        "features": deepcopy(features)}
 
 
-def build_catalog(source, snapshot, alternatives, evidence, source_sha=None, optional_signals=None, function_summaries=None, *, deployment_evidence=None, star_evidence=None, aliases=None, history=None):
+def build_catalog(source, snapshot, alternatives, evidence, source_sha=None, optional_signals=None, function_summaries=None, *, deployment_evidence=None, star_evidence=None, aliases=None, history=None, hn_identities=None):
     """Return a fresh JSON-compatible catalog; never fetch data or read a clock.
 
     Category order follows the source, projects sort by name and canonical URL,
@@ -281,7 +286,7 @@ def build_catalog(source, snapshot, alternatives, evidence, source_sha=None, opt
     readme.validate_source(source)
     metrics_as_of = readme.validate_snapshot(snapshot).isoformat()
     by_alternative = _alternative_evidence(alternatives)
-    by_hn = _hn_evidence(evidence)
+    by_hn = _hn_evidence(readme.display_hn_evidence(source, evidence, hn_identities) if 'months' in evidence else evidence)
     categories, projects = {}, {}
     heading_ids = set()
     leaders = stats.category_leaders(source, snapshot["repositories"])
@@ -403,7 +408,8 @@ def main():
                             deployment_evidence=deployment.load_optional(ROOT / "data/deployment_evidence.json"),
                             star_evidence=star_history.load_optional(ROOT / "data/star_history.json"),
                             aliases=project_aliases.load_optional(ROOT / project_aliases.PATH),
-                            history=project_history.load_optional(ROOT / project_history.PATH))
+                            history=project_history.load_optional(ROOT / project_history.PATH),
+                            hn_identities=readme.load_hn_identities(source, ROOT))
     output = json.dumps(catalog, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(output, encoding="utf-8")

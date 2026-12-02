@@ -74,7 +74,8 @@ def snapshot(catalog, evidence, today, source_sha=None, input_hashes=None, recor
     as_of = date.fromisoformat(catalog['metrics_as_of'])
     start = utc_day(evidence['window_start'])
     end = utc_day(evidence['window_end_exclusive'])
-    hn_by_url = {canonical_url(p['readme_url']): p for p in evidence['projects']}
+    hn_by_url = {canonical_url(p['readme_url']): p for p in evidence['projects']
+                 if not p.get('display_window', {}).get('refresh_pending')}
     queue = {canonical_url(url): item for url, item in evidence.get('queue', {}).items()}
     rows = {m[0]: [] for m in METRICS}
     hn_covered = 0
