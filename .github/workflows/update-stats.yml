@@ -74,6 +74,7 @@ jobs:
           echo "build_attempt=$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PUBLISH_EVENT_NAME: ${{ github.event_name }}
           HISTORY_BACKFILL: ${{ github.event_name == 'workflow_dispatch' && inputs.history_backfill }}
       - name: Preserve unpublished chart observations on failure
         if: failure() || cancelled()
@@ -88,6 +89,10 @@ jobs:
         env:
           PUBLISHED_SHA: ${{ steps.publish.outputs.published_sha }}
           GOOGLE_ORIGIN_TRIAL_TOKEN: ${{ secrets.GOOGLE_ORIGIN_TRIAL_TOKEN }}
+      - name: Validate accepted site outputs
+        run: python3 scripts/validate_scheduled.py --site tmp/site --source-sha "$PUBLISHED_SHA"
+        env:
+          PUBLISHED_SHA: ${{ steps.publish.outputs.published_sha }}
       # Report only: PR CI enforces the budget, and a daily publish must not stall.
       - name: Report the site size budget
         run: python3 scripts/check_budget.py tmp/site --warn-only

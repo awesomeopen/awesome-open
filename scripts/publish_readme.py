@@ -119,10 +119,19 @@ def collect_and_render(root, star_budget_file=None):
     run(root, sys.executable, "scripts/weekly_scoreboard.py", "--source-sha", source_sha)
 
 
+def validation_command(event=None):
+    # Only the workflow's explicit event selects the scheduled path. Missing,
+    # push, PR, manual and unknown events retain full regression coverage.
+    event = os.environ.get("PUBLISH_EVENT_NAME", "") if event is None else event
+    if event == "schedule":
+        return [sys.executable, "scripts/validate_scheduled.py"]
+    return [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"]
+
+
 def validate(root):
     # Publish validates its own newly collected state. It must not depend on a
     # second workflow being triggered by a GITHUB_TOKEN-authored commit.
-    run(root, sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py")
+    run(root, *validation_command())
     with tempfile.TemporaryDirectory(prefix="readme-validation-") as directory:
         output = Path(directory) / "README.md"
         run(root, sys.executable, "scripts/render_readme.py", "--strict-metrics", "--output", str(output))
