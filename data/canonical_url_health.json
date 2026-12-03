@@ -1,14 +1,12 @@
 {
   "last_sweep": {
-    "catalog_source_sha": "bab5f8d32893e4cb875ca0495bef53a88382028c",
+    "catalog_source_sha": "7bd38ad6733b0dd9399bb9e05827fed086ea9ee9",
     "changed_ids": [
       "001b9a0fd0176cc0a7904bc59d7bb6dc0a9b1d1deee45b285aba01d6bbfb43e2",
-      "0056a935b6e84440f3a725975749b355fdb777397c299b2644f7f04831f110f6",
-      "051fcbac2f4f696dfec6685113a4bb14d251b654dd5b41198a1a59934f703352",
+      "00889f9db2eddb38d8e7be3c67ccc9f00539ede7348a64990cf7d82c05d9ad7e",
       "0551c3511fc6b038029706abc42b312cfaec6c2a10e92add9d9a5b801ece73a9",
       "072cc86568781283ab19d9c7593fd1702471534610ee159ec25b6bbddcea4212",
       "0c8ff7ef8e8c556445726f7aaf8b4143d4ff6830c270a14862e9351720072ee7",
-      "0d67a1ccd6b1930005c9295d21493d4c0020a343398ed5dbc6da46d4d6287c94",
       "171a8a0520cba0dcd5b1a61596e8506be873aa5d13b50369d38df4e8141709bb",
       "1b60fc9ebe21bffaf374af656fe840de40c1cbff38c738d3331ba859059b6a3b",
       "1c5a8343da2d0d21957fb2784e044fea8274fa5b0dc62a86010624cf65a7598b",
@@ -19,34 +17,27 @@
       "3cd644dc8c58da14ef188271530f48df489e4472067a1ae91121280f6dfa1c0f",
       "40714c1baa143116a098ce45ac6a439a034e3394530c0eaf56e89b0f8db3ab77",
       "4935674cdad2fc03b7de67a0040198295d12322eb4dacf32eecdb775735e3c00",
-      "49f53ec38535704380cc1f653d7120d48077434858929834453fcc3561117e8d",
       "5302907b521d495fcd4df1b42cbe473d37d7a22cabc7279fb77f4c7e600e183f",
       "608dfde0120eac998c5adcaadb52fafaa83e70687ef00a7202125aaa75eff482",
       "617fe5fb70db9959b7c17e6d5fdede0cfe34a87319830199334b1dcaddb23cd5",
-      "628661bb2c25021e8b16783a467954aa69183ccf80cce78e698234e99086eb12",
       "6ac741e019e8c2bb2db5d237af2f94776914fc05220f329968485b1c5be9e784",
       "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb",
       "79c63bf03f65fab31691d3f9dd0a884196d15614867c17dbc8d81956b648695c",
       "8516dc3af50fdd8e440adc73d980a32b40f3604baacad33014c4219cd28ed84e",
       "85353a4af81e408d73a691e929ae527a47c669bd3538088e7f5630c27dc614a1",
       "8ad408ff9627aed0f35938f4212661a4b3d869224a439c9e12a77b9e90df57bc",
-      "940b9064d9702a4687a341521a07789d1c7f8d7ca078deb739313338e8194841",
-      "940ec4695c1e241c2ff4b2dbbe30fd7fe9adf683efa182142fa954be4f3c9973",
       "99fe2bac5e212ca38f885c2a702b2ed0e7f173f8b041322eb74826dc307e707d",
       "9b026d08983e34a24b4e4b5375c8dc25e1ab550566d5d99463cfb07fd55ef7ba",
       "b0bd17d81d64c75fd2aff653c48c38ec5b0059ca5c8d45eed84827572c648bc3",
       "b134803c50a45ca20f36fa3ed33c19be89f0d83330d38a28fd14ade9ddabafd7",
       "b30b5e7c85864539bd1eac920e7b6582b88a5b83a7c8f804278ff01f9989c4db",
       "b325c7d94ca8c297c6b57916dbb53b3bf2344d27278abb6b94bd04596755684f",
-      "b50a7f6b9d22ebee70aaa7294991bb90d11bcfaf3095b8c6450ed22915889f99",
       "b7d1141b996a17d93d2a94318e8bc8066ef657d70a339e58d77178dde47793c6",
       "ba016f936e88665d75681f62b320e7d47700a6ebf48ef8018a2bfa665c035a5e",
       "c3a7686789a7db41124f44dc0709294baa14890dd31a55cc0e6e5faa24dc9f3e",
       "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f",
       "c98d0ea367ed772cc2bbc48a0960937a4f33d1fef98793305c4fe1d71166758a",
       "cd9221ab1876cc9789b727db64068cf1d822743d83ffe2a39c50bc692dc8b72b",
-      "ce8cea0276d0682cb2724ec47e65bf5593e3a197a924c823b51ec9fde4f60cb6",
-      "cec9693d2ebe82f43f396d116b359b9610edc57b68a99c925f870e79370aa288",
       "ced45611c2a57f134f635ed1bc756dec599e83aa6e784b50c4a0fed224f26cd1",
       "cfc8dca79b6a191cf5bd43a3f795a7c0736e47ff18109a3f209aefceea4d384a",
       "d363765f682ab8f882aee677f2eb058c53d49d73cb5750bb382247e1b08f47dd",
@@ -56,58 +47,73 @@
       "ebbe2c1eade172814c32d478695b70656f27f0527b19e79247c6aad09e84a490",
       "ec539470b3bf318faa983422bcd3ac7f15648edf30a2a865c89e104a4baeb909",
       "ed24c18e3af22ad3142bba9941910bad786b4741f1fcd3de60d4f00686d0bea9",
-      "f53302059daf4de6d0685801e855a4f8f084730867652482595f7b325df42e4c",
-      "ff877b63ec6089c84794ee0b759228379b25f1efc83131da5dd62670a9145135"
+      "f53302059daf4de6d0685801e855a4f8f084730867652482595f7b325df42e4c"
     ],
-    "checked": 591,
+    "checked": 605,
     "counts": {
       "blocked": 1,
       "client-error": 5,
-      "reachable": 563,
-      "redirect-permanent": 19,
+      "reachable": 576,
+      "redirect-permanent": 20,
       "redirect-temporary": 1,
       "server-error": 0,
       "transport-error": 2,
       "unknown": 0
     },
-    "date": "2026-11-24",
-    "digest": "a2d308a6856d5366a5ca916720e69b8b3696adf4f5e0bbd17c13ffc3e27b1450",
-    "elapsed_seconds": 1263.2,
+    "date": "2026-12-01",
+    "digest": "855473334342818cd5eca332610bb6803bcad942874f70df782924a636bc7d42",
+    "elapsed_seconds": 1136.6,
     "limits_hit": [],
-    "pruned_ids": [],
-    "requests": 617
+    "pruned_ids": [
+      "001b9a0fd0176cc0a7904bc59d7bb6dc0a9b1d1deee45b285aba01d6bbfb43e2",
+      "0551c3511fc6b038029706abc42b312cfaec6c2a10e92add9d9a5b801ece73a9",
+      "072cc86568781283ab19d9c7593fd1702471534610ee159ec25b6bbddcea4212",
+      "0c8ff7ef8e8c556445726f7aaf8b4143d4ff6830c270a14862e9351720072ee7",
+      "171a8a0520cba0dcd5b1a61596e8506be873aa5d13b50369d38df4e8141709bb",
+      "1b60fc9ebe21bffaf374af656fe840de40c1cbff38c738d3331ba859059b6a3b",
+      "1c5a8343da2d0d21957fb2784e044fea8274fa5b0dc62a86010624cf65a7598b",
+      "1e59457b7413d807112e3f60186dcbea5427521288abc92abc37ff9cac7f089b",
+      "2127fb25a9b8e533c1cf30640061b7c4b52ba804d6b09ea2aa6041bbafe00bef",
+      "2a300b578c3f45a56d20d1fe66c9e7a25d384a5ce08504e8e8112abc57c3d3bf",
+      "3b058c114e4fd6646a3ec886e74cd666501038e8e3d5c1b20adb0caee7064b5b",
+      "3cd644dc8c58da14ef188271530f48df489e4472067a1ae91121280f6dfa1c0f",
+      "40714c1baa143116a098ce45ac6a439a034e3394530c0eaf56e89b0f8db3ab77",
+      "4935674cdad2fc03b7de67a0040198295d12322eb4dacf32eecdb775735e3c00",
+      "5302907b521d495fcd4df1b42cbe473d37d7a22cabc7279fb77f4c7e600e183f",
+      "608dfde0120eac998c5adcaadb52fafaa83e70687ef00a7202125aaa75eff482",
+      "617fe5fb70db9959b7c17e6d5fdede0cfe34a87319830199334b1dcaddb23cd5",
+      "6ac741e019e8c2bb2db5d237af2f94776914fc05220f329968485b1c5be9e784",
+      "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb",
+      "79c63bf03f65fab31691d3f9dd0a884196d15614867c17dbc8d81956b648695c",
+      "8516dc3af50fdd8e440adc73d980a32b40f3604baacad33014c4219cd28ed84e",
+      "85353a4af81e408d73a691e929ae527a47c669bd3538088e7f5630c27dc614a1",
+      "8ad408ff9627aed0f35938f4212661a4b3d869224a439c9e12a77b9e90df57bc",
+      "99fe2bac5e212ca38f885c2a702b2ed0e7f173f8b041322eb74826dc307e707d",
+      "9b026d08983e34a24b4e4b5375c8dc25e1ab550566d5d99463cfb07fd55ef7ba",
+      "b0bd17d81d64c75fd2aff653c48c38ec5b0059ca5c8d45eed84827572c648bc3",
+      "b134803c50a45ca20f36fa3ed33c19be89f0d83330d38a28fd14ade9ddabafd7",
+      "b30b5e7c85864539bd1eac920e7b6582b88a5b83a7c8f804278ff01f9989c4db",
+      "b325c7d94ca8c297c6b57916dbb53b3bf2344d27278abb6b94bd04596755684f",
+      "b7d1141b996a17d93d2a94318e8bc8066ef657d70a339e58d77178dde47793c6",
+      "ba016f936e88665d75681f62b320e7d47700a6ebf48ef8018a2bfa665c035a5e",
+      "c3a7686789a7db41124f44dc0709294baa14890dd31a55cc0e6e5faa24dc9f3e",
+      "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f",
+      "c98d0ea367ed772cc2bbc48a0960937a4f33d1fef98793305c4fe1d71166758a",
+      "cd9221ab1876cc9789b727db64068cf1d822743d83ffe2a39c50bc692dc8b72b",
+      "ced45611c2a57f134f635ed1bc756dec599e83aa6e784b50c4a0fed224f26cd1",
+      "cfc8dca79b6a191cf5bd43a3f795a7c0736e47ff18109a3f209aefceea4d384a",
+      "d363765f682ab8f882aee677f2eb058c53d49d73cb5750bb382247e1b08f47dd",
+      "dd15d26ec22976b762d4517bee79dc8d7f6d38d31bcdf016b1d13ba5a18caafa",
+      "dd9bac0c3019c7bfc28419e33bbc8796a69659af09832d651e0d1f8f8b2f598a",
+      "e03768fd8d88a61825b9889105a0cfe9e4819a31df78a455b437959dfa498bc4",
+      "ebbe2c1eade172814c32d478695b70656f27f0527b19e79247c6aad09e84a490",
+      "ec539470b3bf318faa983422bcd3ac7f15648edf30a2a865c89e104a4baeb909",
+      "ed24c18e3af22ad3142bba9941910bad786b4741f1fcd3de60d4f00686d0bea9",
+      "f53302059daf4de6d0685801e855a4f8f084730867652482595f7b325df42e4c"
+    ],
+    "requests": 631
   },
   "records": {
-    "001b9a0fd0176cc0a7904bc59d7bb6dc0a9b1d1deee45b285aba01d6bbfb43e2": {
-      "attempts": 1,
-      "canonical_url_checked": "https://gitlab.opengeosys.org/ogs/ogs",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://gitlab.opengeosys.org/ogs/ogs",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://gitlab.opengeosys.org/ogs/ogs",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://gitlab.opengeosys.org/ogs/ogs",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://gitlab.opengeosys.org/ogs/ogs",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "0056a935b6e84440f3a725975749b355fdb777397c299b2644f7f04831f110f6": {
       "attempts": 2,
       "canonical_url_checked": "https://opentaxsolver.sourceforge.net",
@@ -137,6 +143,29 @@
       "review_note": "HEAD connection; GET fallback used. Methods: HEAD, GET.",
       "review_status": "pending",
       "status": "blocked"
+    },
+    "00889f9db2eddb38d8e7be3c67ccc9f00539ede7348a64990cf7d82c05d9ad7e": {
+      "attempts": 2,
+      "canonical_url_checked": "https://github.com/virtastic/openmw-web",
+      "checked_at": "2026-12-01",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/Virtastic/OpenTES3",
+      "github_identity_verified": false,
+      "github_repo_id_after": null,
+      "github_repo_id_before": null,
+      "http_status": 200,
+      "observations": [],
+      "project_url": "https://github.com/virtastic/openmw-web",
+      "redirect_chain": [
+        {
+          "location": "https://github.com/Virtastic/OpenTES3",
+          "status": 301
+        }
+      ],
+      "review_note": "GitHub identity unverified: no token available.",
+      "review_status": "pending",
+      "status": "redirect-permanent"
     },
     "01dcb8aa625987d3ea67539cd137628177bf5b5cd521b198a599c52d2d47895b": {
       "attempts": 2,
@@ -196,96 +225,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "0551c3511fc6b038029706abc42b312cfaec6c2a10e92add9d9a5b801ece73a9": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openmandriva.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openmandriva.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.openmandriva.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.openmandriva.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.openmandriva.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "072cc86568781283ab19d9c7593fd1702471534610ee159ec25b6bbddcea4212": {
-      "attempts": 2,
-      "canonical_url_checked": "https://osdoc.cogsci.nl",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://osdoc.cogsci.nl",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://osdoc.cogsci.nl",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://osdoc.cogsci.nl",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://osdoc.cogsci.nl",
-      "redirect_chain": [],
-      "review_note": "HEAD timeout; GET fallback used. Methods: HEAD, GET.",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "0c8ff7ef8e8c556445726f7aaf8b4143d4ff6830c270a14862e9351720072ee7": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.graphics.rwth-aachen.de/software/openflipper/",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.graphics.rwth-aachen.de/software/openflipper/",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.graphics.rwth-aachen.de/software/openflipper/",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.graphics.rwth-aachen.de/software/openflipper/",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.graphics.rwth-aachen.de/software/openflipper/",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "0d67a1ccd6b1930005c9295d21493d4c0020a343398ed5dbc6da46d4d6287c94": {
       "attempts": 2,
       "canonical_url_checked": "https://www.openldap.org/software",
@@ -321,36 +260,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "171a8a0520cba0dcd5b1a61596e8506be873aa5d13b50369d38df4e8141709bb": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opensong.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opensong.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://opensong.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://opensong.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://opensong.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "1b2b67afbcb7c4634eb5d12e976b2e32f5e7d800ef1c2b499157484550d5c8b5": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/twilightduck/openwhisper",
@@ -373,96 +282,6 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "1b60fc9ebe21bffaf374af656fe840de40c1cbff38c738d3331ba859059b6a3b": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openrgb.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openrgb.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://openrgb.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://openrgb.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://openrgb.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "1c5a8343da2d0d21957fb2784e044fea8274fa5b0dc62a86010624cf65a7598b": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.graphics.rwth-aachen.de/software/openmesh/",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.graphics.rwth-aachen.de/software/openmesh/",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.graphics.rwth-aachen.de/software/openmesh/",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.graphics.rwth-aachen.de/software/openmesh/",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.graphics.rwth-aachen.de/software/openmesh/",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "1e59457b7413d807112e3f60186dcbea5427521288abc92abc37ff9cac7f089b": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openjump.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openjump.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://openjump.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://openjump.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://openjump.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "1fdae8d932649f75aca85dde7221f208c7fd579c7b4c00814cb284c81cdc23cd": {
       "attempts": 2,
@@ -487,66 +306,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "2127fb25a9b8e533c1cf30640061b7c4b52ba804d6b09ea2aa6041bbafe00bef": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openstack.org/software",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openstack.org/software",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.openstack.org/software",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.openstack.org/software",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.openstack.org/software",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "2a300b578c3f45a56d20d1fe66c9e7a25d384a5ce08504e8e8112abc57c3d3bf": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openlp.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openlp.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 2,
-          "canonical_url_checked": "https://openlp.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openlp.org",
-          "http_status": 403,
-          "project_url": "https://openlp.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. Methods: HEAD, GET.",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openlp.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "2adc6806f7bb3286c4dc6a8fb5efa74e0137cc5c039f9519512c38a7fd8f926a": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/anichikage/open-typora",
@@ -570,66 +329,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "3b058c114e4fd6646a3ec886e74cd666501038e8e3d5c1b20adb0caee7064b5b": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openrouter.ai/docs/quickstart",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openrouter.ai/docs/quickstart",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openrouter.ai/docs/quickstart",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openrouter.ai/docs/quickstart",
-          "http_status": 403,
-          "project_url": "https://openrouter.ai/docs/quickstart",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openrouter.ai/docs/quickstart",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "3cd644dc8c58da14ef188271530f48df489e4472067a1ae91121280f6dfa1c0f": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openpli.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openpli.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.openpli.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.openpli.org",
-          "http_status": 403,
-          "project_url": "https://www.openpli.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.openpli.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "3d1d9d97d6271a99befab3f5fc6811f70e62ea4222b6229c8bbf7c219106dc59": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/openremote/openremote",
@@ -652,36 +351,6 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "40714c1baa143116a098ce45ac6a439a034e3394530c0eaf56e89b0f8db3ab77": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openstagecontrol.ammd.net",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openstagecontrol.ammd.net",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openstagecontrol.ammd.net",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openstagecontrol.ammd.net",
-          "http_status": 403,
-          "project_url": "https://openstagecontrol.ammd.net",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openstagecontrol.ammd.net",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "484814187d43f2b6a32f0bebfda32af1c3fcb1fd891d919e76af56334e1d0bec": {
       "attempts": 2,
@@ -729,36 +398,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "4935674cdad2fc03b7de67a0040198295d12322eb4dacf32eecdb775735e3c00": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openimis.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openimis.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.openimis.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.openimis.org",
-          "http_status": 403,
-          "project_url": "https://www.openimis.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.openimis.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "49f53ec38535704380cc1f653d7120d48077434858929834453fcc3561117e8d": {
       "attempts": 2,
       "canonical_url_checked": "https://www.openconcerto.org",
@@ -793,96 +432,6 @@
       "review_note": "",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "5302907b521d495fcd4df1b42cbe473d37d7a22cabc7279fb77f4c7e600e183f": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opendss.epri.com",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opendss.epri.com",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://opendss.epri.com",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://opendss.epri.com",
-          "http_status": 403,
-          "project_url": "https://opendss.epri.com",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://opendss.epri.com",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "608dfde0120eac998c5adcaadb52fafaa83e70687ef00a7202125aaa75eff482": {
-      "attempts": 1,
-      "canonical_url_checked": "https://m11.ai/openmarket",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://m11.ai/openmarket",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://m11.ai/openmarket",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://m11.ai/openmarket",
-          "http_status": 403,
-          "project_url": "https://m11.ai/openmarket",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://m11.ai/openmarket",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "617fe5fb70db9959b7c17e6d5fdede0cfe34a87319830199334b1dcaddb23cd5": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openhab.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openhab.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.openhab.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.openhab.org",
-          "http_status": 403,
-          "project_url": "https://www.openhab.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.openhab.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "628661bb2c25021e8b16783a467954aa69183ccf80cce78e698234e99086eb12": {
       "attempts": 3,
@@ -952,36 +501,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "6ac741e019e8c2bb2db5d237af2f94776914fc05220f329968485b1c5be9e784": {
-      "attempts": 1,
-      "canonical_url_checked": "https://git.opengrind.org/open-grind/open-grind",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://git.opengrind.org/open-grind/open-grind",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://git.opengrind.org/open-grind/open-grind",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://git.opengrind.org/open-grind/open-grind",
-          "http_status": 403,
-          "project_url": "https://git.opengrind.org/open-grind/open-grind",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://git.opengrind.org/open-grind/open-grind",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "76a37e514147ed94e2f472e1244be45364674fb02f408283762ad10e2f987702": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/gptchatly/openbrender",
@@ -1004,66 +523,6 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openbsd.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openbsd.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.openbsd.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.openbsd.org",
-          "http_status": 403,
-          "project_url": "https://www.openbsd.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.openbsd.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "79c63bf03f65fab31691d3f9dd0a884196d15614867c17dbc8d81956b648695c": {
-      "attempts": 1,
-      "canonical_url_checked": "https://developers.reddit.com/apps/open-moderator",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://developers.reddit.com/apps/open-moderator",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://developers.reddit.com/apps/open-moderator",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://developers.reddit.com/apps/open-moderator",
-          "http_status": 403,
-          "project_url": "https://developers.reddit.com/apps/open-moderator",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://developers.reddit.com/apps/open-moderator",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "7a1a2a439eba0da1add251935597c83df5f752f677068cce04fa072d7e069bcb": {
       "attempts": 1,
@@ -1094,96 +553,6 @@
       "review_note": "",
       "review_status": "pending",
       "status": "client-error"
-    },
-    "8516dc3af50fdd8e440adc73d980a32b40f3604baacad33014c4219cd28ed84e": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opencagedata.com",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opencagedata.com",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://opencagedata.com",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://opencagedata.com",
-          "http_status": 403,
-          "project_url": "https://opencagedata.com",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://opencagedata.com",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "85353a4af81e408d73a691e929ae527a47c669bd3538088e7f5630c27dc614a1": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opentalk.eu/en",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opentalk.eu/en",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://opentalk.eu/en",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://opentalk.eu/en",
-          "http_status": 403,
-          "project_url": "https://opentalk.eu/en",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://opentalk.eu/en",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "8ad408ff9627aed0f35938f4212661a4b3d869224a439c9e12a77b9e90df57bc": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.opendental.com",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.opendental.com",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.opendental.com",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.opendental.com",
-          "http_status": 403,
-          "project_url": "https://www.opendental.com",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.opendental.com",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "940b9064d9702a4687a341521a07789d1c7f8d7ca078deb739313338e8194841": {
       "attempts": 2,
@@ -1281,66 +650,6 @@
       "review_status": "pending",
       "status": "client-error"
     },
-    "99fe2bac5e212ca38f885c2a702b2ed0e7f173f8b041322eb74826dc307e707d": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.opendocrouter.ai",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.opendocrouter.ai",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.opendocrouter.ai",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.opendocrouter.ai",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.opendocrouter.ai",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "9b026d08983e34a24b4e4b5375c8dc25e1ab550566d5d99463cfb07fd55ef7ba": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openbox.ai",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openbox.ai",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.openbox.ai",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.openbox.ai",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.openbox.ai",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "a6960c400535b15e04d6cf5236d2fe812ceda74fcaeefc2f76e14fba5b249fdc": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/openkuasa/openkuasaos",
@@ -1363,126 +672,6 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "b0bd17d81d64c75fd2aff653c48c38ec5b0059ca5c8d45eed84827572c648bc3": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openmeet.net",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openmeet.net",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://openmeet.net",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://openmeet.net",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://openmeet.net",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "b134803c50a45ca20f36fa3ed33c19be89f0d83330d38a28fd14ade9ddabafd7": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.open-mpi.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.open-mpi.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.open-mpi.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.open-mpi.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.open-mpi.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "b30b5e7c85864539bd1eac920e7b6582b88a5b83a7c8f804278ff01f9989c4db": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opentodolist.rpdev.net",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opentodolist.rpdev.net",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://opentodolist.rpdev.net",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://opentodolist.rpdev.net",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://opentodolist.rpdev.net",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "b325c7d94ca8c297c6b57916dbb53b3bf2344d27278abb6b94bd04596755684f": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openart.ai",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openart.ai",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://openart.ai",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://openart.ai",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://openart.ai",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "b50a7f6b9d22ebee70aaa7294991bb90d11bcfaf3095b8c6450ed22915889f99": {
       "attempts": 2,
@@ -1507,66 +696,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "b7d1141b996a17d93d2a94318e8bc8066ef657d70a339e58d77178dde47793c6": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.opensuse.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.opensuse.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.opensuse.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.opensuse.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.opensuse.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "ba016f936e88665d75681f62b320e7d47700a6ebf48ef8018a2bfa665c035a5e": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openmpt.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openmpt.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://openmpt.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://openmpt.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://openmpt.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "ba95e748639f9bf1e2d548075ea1db7c41689aac3d2c3da3247f1f30d19001ed": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/calesthio/openmontage",
@@ -1589,126 +718,6 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "c3a7686789a7db41124f44dc0709294baa14890dd31a55cc0e6e5faa24dc9f3e": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openmeetings.apache.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openmeetings.apache.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://openmeetings.apache.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://openmeetings.apache.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://openmeetings.apache.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f": {
-      "attempts": 1,
-      "canonical_url_checked": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "c98d0ea367ed772cc2bbc48a0960937a4f33d1fef98793305c4fe1d71166758a": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opencrm.co.uk",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opencrm.co.uk",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://opencrm.co.uk",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "timeout",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://opencrm.co.uk",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET timeout; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://opencrm.co.uk",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "cd9221ab1876cc9789b727db64068cf1d822743d83ffe2a39c50bc692dc8b72b": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openpanel.com",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openpanel.com",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 2,
-          "canonical_url_checked": "https://openpanel.com",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openpanel.com",
-          "http_status": 403,
-          "project_url": "https://openpanel.com",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. Methods: HEAD, GET.",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openpanel.com",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "ce8cea0276d0682cb2724ec47e65bf5593e3a197a924c823b51ec9fde4f60cb6": {
       "attempts": 1,
@@ -1775,96 +784,6 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "ced45611c2a57f134f635ed1bc756dec599e83aa6e784b50c4a0fed224f26cd1": {
-      "attempts": 1,
-      "canonical_url_checked": "https://opencamera.org.uk",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://opencamera.org.uk",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://opencamera.org.uk",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://opencamera.org.uk",
-          "http_status": 403,
-          "project_url": "https://opencamera.org.uk",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://opencamera.org.uk",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "cfc8dca79b6a191cf5bd43a3f795a7c0736e47ff18109a3f209aefceea4d384a": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openeng.app",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openeng.app",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openeng.app",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openeng.app",
-          "http_status": 403,
-          "project_url": "https://openeng.app",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openeng.app",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "d363765f682ab8f882aee677f2eb058c53d49d73cb5750bb382247e1b08f47dd": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
-          "http_status": 403,
-          "project_url": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "d7f53f70ebbc9c6fc6d3a4e1483f709fc1d2c798b47420342dbaa0a8feda050e": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/hzdavy/openmijia",
@@ -1887,216 +806,6 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
-    },
-    "dd15d26ec22976b762d4517bee79dc8d7f6d38d31bcdf016b1d13ba5a18caafa": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openindiana.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openindiana.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.openindiana.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.openindiana.org",
-          "http_status": 403,
-          "project_url": "https://www.openindiana.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.openindiana.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "dd9bac0c3019c7bfc28419e33bbc8796a69659af09832d651e0d1f8f8b2f598a": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
-          "http_status": 403,
-          "project_url": "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "e03768fd8d88a61825b9889105a0cfe9e4819a31df78a455b437959dfa498bc4": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openoffice.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openoffice.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://www.openoffice.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://www.openoffice.org",
-          "http_status": 403,
-          "project_url": "https://www.openoffice.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://www.openoffice.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "ebbe2c1eade172814c32d478695b70656f27f0527b19e79247c6aad09e84a490": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openspades.yvt.jp",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openspades.yvt.jp",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openspades.yvt.jp",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openspades.yvt.jp",
-          "http_status": 403,
-          "project_url": "https://openspades.yvt.jp",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openspades.yvt.jp",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "ec539470b3bf318faa983422bcd3ac7f15648edf30a2a865c89e104a4baeb909": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openaudible.org",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openaudible.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openaudible.org",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openaudible.org",
-          "http_status": 403,
-          "project_url": "https://openaudible.org",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openaudible.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "ed24c18e3af22ad3142bba9941910bad786b4741f1fcd3de60d4f00686d0bea9": {
-      "attempts": 1,
-      "canonical_url_checked": "https://openloc.com",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://openloc.com",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://openloc.com",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://openloc.com",
-          "http_status": 403,
-          "project_url": "https://openloc.com",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://openloc.com",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
-    "f53302059daf4de6d0685801e855a4f8f084730867652482595f7b325df42e4c": {
-      "attempts": 1,
-      "canonical_url_checked": "https://developers.reddit.com/apps/open-mod",
-      "checked_at": "2026-11-24",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://developers.reddit.com/apps/open-mod",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 1,
-          "canonical_url_checked": "https://developers.reddit.com/apps/open-mod",
-          "checked_at": "2026-11-10",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": null,
-          "final_url": "https://developers.reddit.com/apps/open-mod",
-          "http_status": 403,
-          "project_url": "https://developers.reddit.com/apps/open-mod",
-          "redirect_chain": [],
-          "review_note": "",
-          "review_status": "pending",
-          "status": "blocked"
-        }
-      ],
-      "project_url": "https://developers.reddit.com/apps/open-mod",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
     },
     "ff877b63ec6089c84794ee0b759228379b25f1efc83131da5dd62670a9145135": {
       "attempts": 3,
