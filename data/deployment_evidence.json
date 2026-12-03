@@ -23814,6 +23814,1272 @@
           ]
         }
       ]
+    },
+    "d2742f542f3a2152f203c9334f100c7f2cd60f126531ef59eb3e8bfb1832d7dc": {
+      "project_url": "https://github.com/corentinravoux/opendeck",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README calls the project alpha. It documents a pip editable install from a checkout; no package registry entry was checked, and no operating systems are named.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/corentinravoux/opendeck/blob/f1feaebdc7bcc58eb6404c0530aebb05396c91c8/README.md",
+          "title": "opendeck README",
+          "kind": "upstream_repository",
+          "revision": "f1feaebdc7bcc58eb6404c0530aebb05396c91c8"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "opendeck opens the editor in a desktop window.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "opendeck serve --browser opens the same editor in a browser.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The opendeck command, with install-desktop and serve subcommands.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "pip install -e \".[dev]\" from a checkout, then npm ci and npm run build in web/.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.11 or newer.",
+          "scope": "README install section.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "PDF export and migration use Playwright with the system Google Chrome.",
+          "scope": "README install section; no browser download is needed.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "b6d9a575d023b1cbf18e4122d83ba85b9cca0f3ad7d0406ee9e26a9972ae2321": {
+      "project_url": "https://github.com/maanhimself/opendlss-nr",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README documents a Windows source build with PowerShell scripts and lists GPU driver extensions as requirements. No prebuilt release was documented.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/maanhimself/opendlss-nr/blob/9d08f4184bbcb9d858e2fb7a7834ec0837a9d2f1/README.md",
+          "title": "OpenDLSS-NR README",
+          "kind": "upstream_repository",
+          "revision": "9d08f4184bbcb9d858e2fb7a7834ec0837a9d2f1"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "build\\dlss5vk.exe runs the bench, profile, parity and verify commands.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "scripts\\fetch_tools.ps1 and scripts\\build.ps1 build dlss5vk.exe; the demo has further build scripts.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "Stated first in the README requirements for the build and run path.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "NVIDIA Ada or newer GPU with a driver exposing VK_KHR_cooperative_matrix, VK_NV_cooperative_matrix2, VK_EXT_shader_float8 and VK_NV_cuda_kernel_launch.",
+          "scope": "README requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "Visual Studio 2022 or later with the C++ x64 toolset, git and Python 3.",
+          "scope": "README requirements for the build.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The demo's Filament build takes about 15 minutes and 6 GB of build tree.",
+          "scope": "README, demo only.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "72f942f5c951a11763e3f1de29c9ccf02f8c6d90aa66cee02cf059e8129c7d55": {
+      "project_url": "https://github.com/openzwave/open-zwave",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README says the project is no longer maintained. Package-manager routes were not established.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openzwave/open-zwave/blob/3fff11d246a0d558d26110e1db6bd634a1b347c0/README.md",
+          "title": "OpenZWave README",
+          "kind": "upstream_repository",
+          "revision": "3fff11d246a0d558d26110e1db6bd634a1b347c0"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "A library for application developers who interface with Z-Wave controllers; MinOZW is a minimal example application.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "On Linux, macOS and BSD run make, optionally make install; on Windows open the Visual Studio solution.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux / macOS / BSD / Windows",
+          "scope": "Build routes named in Getting Started: make for the first three, a Visual Studio solution for Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The README says the project is no longer maintained; it has no maintainers.",
+          "scope": "Stated at the top of the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "2010382b7e67221b211756dabd4e1cbc9f53657dae1bbb0d238ddca211aaf194": {
+      "project_url": "https://github.com/fesens/opentpu",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The documented software path runs on a laptop with a simulator; the hardware path needs an FPGA card and JTAG. Hardware boards are named in the README, not recorded as platforms.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/fesens/opentpu/blob/d84db55712aba0d40811d7762cb052f05d55b7e5/README.md",
+          "title": "openTPU README",
+          "kind": "upstream_repository",
+          "revision": "d84db55712aba0d40811d7762cb052f05d55b7e5"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "otpu-chat, otpu-serve, otpu-smi, otpu-lens and otpu-selftest commands.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "otpu-serve provides an OpenAI-style API server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "pip install -e . from a checkout; the card path builds a bitstream with make in boards/ypcb-00338 or boards/bcu1525.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The simulator path runs without the card; RTL tests also need Verilator 5.",
+          "scope": "README Try it section.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The board backend needs an FPGA card such as the Inspur YPCB-00338 or BCU1525, a bitstream loaded over JTAG, and sudo otpu-setup.",
+          "scope": "README Try it section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "c1b801e83be42a34a125d87352a3993889638ce31ddbcf6fbd864a0a9de8cf38": {
+      "project_url": "https://github.com/haswitchplate/openhasp",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Only the README states the firmware nature and target chips. The openHASP documentation site redirects to the 0.7.0 pages, which were not used for facts.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/haswitchplate/openhasp/blob/c4fb5a7849e52847f4c2245fe60ac4749c7f082f/README.md",
+          "title": "openHASP README",
+          "kind": "upstream_repository",
+          "revision": "c4fb5a7849e52847f4c2245fe60ac4749c7f082f"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "firmware",
+          "scope": "The README title is openHASP firmware; it drives a touchscreen UI on a microcontroller.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "ESP32 / STM32F4",
+          "scope": "The README says openHASP uses the ESP32 and STM32F4 microcontrollers.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "a2045972cde24932ac69006717c012a84537a7245707c8f85c4e23369e7b1e1a": {
+      "project_url": "https://github.com/getopenpost/openpost",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the self-hosting overview only. Hosted signups were on a waitlist at review time. The binary install page and the per-platform pages were not opened.",
+      "sources": {
+        "selfhost": {
+          "url": "https://openpo.st/docs/self-hosting",
+          "title": "Self-host OpenPost",
+          "kind": "upstream_docs"
+        },
+        "readme": {
+          "url": "https://github.com/getopenpost/openpost/blob/b16a2ac962bbe3749054700626ed7a7f09df0ab5/README.md",
+          "title": "OpenPost README",
+          "kind": "upstream_repository",
+          "revision": "b16a2ac962bbe3749054700626ed7a7f09df0ab5"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "One container serves the app and runs background jobs.",
+          "source_ids": [
+            "selfhost",
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Docker Compose with ghcr.io/getopenpost/openpost:latest, with a bundled PostgreSQL 17 by default.",
+          "source_ids": [
+            "selfhost"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "The overview mentions a release binary that needs a PostgreSQL 17 server; its install page was not opened.",
+          "source_ids": [
+            "selfhost"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "amd64 / arm64 (Docker)",
+          "scope": "Docker picks the right image for amd64 or arm64.",
+          "source_ids": [
+            "selfhost"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL 17",
+          "requirement": "configuration-dependent",
+          "scope": "Bundled in the container by default; a separate server is needed for the binary or when OPENPOST_DATABASE_URL is set.",
+          "source_ids": [
+            "selfhost"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / GitHub Container Registry",
+          "coordinate": "ghcr.io/getopenpost/openpost",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The Compose example uses this image; the docs advise pinning a release tag for production.",
+          "source_ids": [
+            "selfhost"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Two secrets, OPENPOST_JWT_SECRET and OPENPOST_ENCRYPTION_KEY, must stay identical across restarts and restores.",
+          "scope": "Self-hosting overview.",
+          "source_ids": [
+            "selfhost"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "A domain and an HTTPS reverse proxy in front of port 8080 for a public instance.",
+          "scope": "Self-hosting overview.",
+          "source_ids": [
+            "selfhost"
+          ]
+        }
+      ]
+    },
+    "f3eef835bd90565456c0d4f705686c3e494c321b92138d2b053e5333269f0f83": {
+      "project_url": "https://github.com/academysoftwarefoundation/opencue",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README gives a Docker Compose quick start; the full installation guides on opencue.io were not opened.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/academysoftwarefoundation/opencue/blob/9cf345df46d3221e6249e0949a44c169cae3997b/README.md",
+          "title": "OpenCue README",
+          "kind": "upstream_repository",
+          "revision": "9cf345df46d3221e6249e0949a44c169cae3997b"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "A render farm manager: cuebot, rqd and a database run as services, with optional cueweb.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker compose up -d starts cuebot, db, flyway and rqd; profiles add cueweb and monitoring.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Database (db and flyway services)",
+          "requirement": "required",
+          "scope": "Started by the default Compose profile.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Create /tmp/rqd/logs and /tmp/rqd/shots before docker compose up.",
+          "scope": "README Docker Compose prerequisites.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "381b3c7b46757c2fb150babdeeb54131056b689f041e8374a8002960278ef638": {
+      "project_url": "https://github.com/openfast/openfast",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts come from the official install page. Conda and Docker paths were taken from the page text; the Windows binary needs Intel runtime libraries.",
+      "sources": {
+        "install": {
+          "url": "https://openfast.readthedocs.io/en/main/source/install/index.html",
+          "title": "Installing OpenFAST",
+          "kind": "upstream_docs"
+        },
+        "brew": {
+          "url": "https://formulae.brew.sh/api/formula/openfast.json",
+          "title": "Homebrew openfast formula",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The openfast executable runs a simulation from a .fst input file.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "The openfast_io Python package, and a C++ API section, are documented.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Conda Forge for Linux and macOS; Homebrew for macOS.",
+          "source_ids": [
+            "install",
+            "brew"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "GitHub Releases zip for Windows.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Docker images nrel/openfast and ghcr.io/openfast/openfast, from version 3.5.3.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Compile with CMake; guides for Linux, macOS and Windows.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux / macOS / Windows",
+          "scope": "Binary routes: Conda on Linux and macOS, Homebrew on macOS, GitHub Releases on Windows.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Homebrew formula",
+          "coordinate": "openfast",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Upstream documents Homebrew; the core formula exists. Upstream ownership was not established.",
+          "source_ids": [
+            "install",
+            "brew"
+          ]
+        },
+        {
+          "ecosystem": "Conda",
+          "coordinate": "conda-forge::openfast",
+          "channel": "conda-forge release",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Documented install route; the channel page was not opened.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "ecosystem": "OCI / Docker Hub",
+          "coordinate": "nrel/openfast",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Documented Docker Hub image.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openfast_io",
+          "channel": "pip",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Python wrapper for reading and writing OpenFAST files.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Windows binaries need the Intel Fortran compiler or the Intel MKL redistributable libraries, and admin rights to install them.",
+          "scope": "GitHub Releases route.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "37e8bdca242b1c54bec1b5d9d0ee9ece62c40cd1371630c0c210b6dd43ada5f4": {
+      "project_url": "https://github.com/theaxelander/openbudgeteer",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The quick start page is on the project documentation site, which moved from theaxelander.github.io to axelander.dev.",
+      "sources": {
+        "quick": {
+          "url": "https://axelander.dev/latest/quick-start/",
+          "title": "OpenBudgeteer Quick Start",
+          "kind": "upstream_docs"
+        },
+        "readme": {
+          "url": "https://github.com/theaxelander/openbudgeteer/blob/48eba0855d637f75364007f4e7912708b700e4d2/README.md",
+          "title": "OpenBudgeteer README",
+          "kind": "upstream_repository",
+          "revision": "48eba0855d637f75364007f4e7912708b700e4d2"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "A Blazor Server web app served on port 8080 in the Compose example.",
+          "source_ids": [
+            "quick",
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Docker Compose with axelander/openbudgeteer:latest, MariaDB and Redis.",
+          "source_ids": [
+            "quick"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "MariaDB",
+          "requirement": "configuration-dependent",
+          "scope": "The quick start uses MariaDB; CONNECTION_PROVIDER selects the database.",
+          "source_ids": [
+            "quick"
+          ]
+        },
+        {
+          "name": "Redis",
+          "requirement": "configuration-dependent",
+          "scope": "The quick-start Compose file defines a Redis service and sets CONNECTION_REDIS_SERVER.",
+          "source_ids": [
+            "quick"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / Docker Hub",
+          "coordinate": "axelander/openbudgeteer",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Image named in the quick-start Compose file; pre-release and 1.7 tags are shown as comments.",
+          "source_ids": [
+            "quick"
+          ]
+        }
+      ]
+    },
+    "b7eaa32d8f6433f0aa6e83b47e395a042b4dc75b363a2cc147c7e204fa2ded95": {
+      "project_url": "https://github.com/hascheksolutions/opentrashmail",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README prefers Docker. Mail delivery needs an MX record pointing at the host.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/hascheksolutions/opentrashmail/blob/cd5bec19bbed1b490ef4af7ece9b670b24067fc9/README.md",
+          "title": "Open Trashmail README",
+          "kind": "upstream_repository",
+          "revision": "cd5bec19bbed1b490ef4af7ece9b670b24067fc9"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Self-hosted mail catcher with a web UI, JSON API, RSS feed and webhooks.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker run with hascheksolutions/opentrashmail:1, ports 25 and 80; the README calls this the preferred route.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / Docker Hub",
+          "coordinate": "hascheksolutions/opentrashmail",
+          "channel": "1",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Image used in the README docker run examples.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "An MX record for the domain must point to the server's IP.",
+          "scope": "README Quick start.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The README badge states PHP 8.1 or newer.",
+          "scope": "Badge only; the Docker route bundles its own runtime.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "19d61663a527fda4d31ef629692a40d485e4f4f4f433fe194cc29d6692dfe249": {
+      "project_url": "https://github.com/dmfs/opentasks",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. OpenTasks is an Android app, so no run mode is recorded. The README requirements list build libraries from 2015 and the TODO list shows unfinished features.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/dmfs/opentasks/blob/3ccb6f9d0195795bd461c3e634bbb8b22c72932c/README.md",
+          "title": "OpenTasks README",
+          "kind": "upstream_repository",
+          "revision": "3ccb6f9d0195795bd461c3e634bbb8b22c72932c"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The README links F-Droid and Google Play for org.dmfs.tasks.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android",
+          "scope": "The README calls it an open source task app for Android.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "F-Droid",
+          "coordinate": "org.dmfs.tasks",
+          "channel": "F-Droid",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The README links this F-Droid application id.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "Google Play",
+          "coordinate": "org.dmfs.tasks",
+          "channel": "Google Play",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The README links this Google Play application id.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "072cc86568781283ab19d9c7593fd1702471534610ee159ec25b6bbddcea4212": {
+      "project_url": "https://osdoc.cogsci.nl",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts come from the 4.0 download page, which states version 4.1 as the latest stable release; the URL path says 4.0.",
+      "sources": {
+        "dl": {
+          "url": "https://osdoc.cogsci.nl/4.0/download/",
+          "title": "OpenSesame download",
+          "kind": "upstream_docs"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/opensesame-core/json",
+          "title": "PyPI opensesame-core",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Graphical experiment builder; the download page lists installers and a launcher app.",
+          "source_ids": [
+            "dl"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows .exe installer and macOS .dmg package.",
+          "source_ids": [
+            "dl"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows no-installation .zip package.",
+          "source_ids": [
+            "dl"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "All packages can be pip-installed; Anaconda is also listed.",
+          "source_ids": [
+            "dl",
+            "pypi"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / macOS / Linux",
+          "scope": "Windows 11, macOS Sequoia (Intel and Apple Silicon) and Ubuntu 24.04 are the tested systems named.",
+          "source_ids": [
+            "dl"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "opensesame-core",
+          "channel": "pip",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The download page says OpenSesame is called opensesame-core on PyPI; it needs Python 3.10 or newer.",
+          "source_ids": [
+            "dl",
+            "pypi"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "default",
+          "note": "Windows and macOS packages are based on Python 3.13; the Ubuntu script was tested with Python 3.12.",
+          "scope": "Download page.",
+          "source_ids": [
+            "dl"
+          ]
+        }
+      ]
+    },
+    "001b9a0fd0176cc0a7904bc59d7bb6dc0a9b1d1deee45b285aba01d6bbfb43e2": {
+      "project_url": "https://gitlab.opengeosys.org/ogs/ogs",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The documentation page was fetched at its stable URL. The Linux container pages were not opened.",
+      "sources": {
+        "intro": {
+          "url": "https://www.opengeosys.org/stable/docs/userguide/basics/introduction/",
+          "title": "OpenGeoSys user guide, Installation",
+          "kind": "upstream_docs"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/ogs/json",
+          "title": "PyPI ogs",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "ogs is a command line application that takes a .prj project file.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "pip and conda routes for Windows, macOS and Linux.",
+          "source_ids": [
+            "intro",
+            "pypi"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows and Linux binary downloads from the Releases page.",
+          "source_ids": [
+            "intro"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Serial and PETSc containers are listed for Linux.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / macOS / Linux",
+          "scope": "The guide lists installation methods for all three, with a feature matrix per method.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "ogs",
+          "channel": "pip",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The guide installs ogstools[ogs]; the ogs package lists the OpenGeoSys GitLab as its repository.",
+          "source_ids": [
+            "intro",
+            "pypi"
+          ]
+        },
+        {
+          "ecosystem": "Conda",
+          "coordinate": "conda-forge::ogs",
+          "channel": "conda-forge",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Documented install route; the channel page was not opened.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.10 to 3.13 with pip for the pip route.",
+          "scope": "User guide installation section.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ]
+    },
+    "1c5a8343da2d0d21957fb2784e044fea8274fa5b0dc62a86010624cf65a7598b": {
+      "project_url": "https://www.graphics.rwth-aachen.de/software/openmesh/",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the C++ library download page and the PyPI bindings entry only.",
+      "sources": {
+        "dl": {
+          "url": "https://www.graphics.rwth-aachen.de/software/openmesh/download/",
+          "title": "OpenMesh download",
+          "kind": "upstream_docs"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/openmesh/json",
+          "title": "PyPI openmesh",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "A C++ polygon mesh data structure library; Python bindings are also provided.",
+          "source_ids": [
+            "dl",
+            "pypi"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Source tarballs and a git repository; clone with --recursive.",
+          "source_ids": [
+            "dl"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Precompiled Windows setups for VS2017 and VS2019, shared and static.",
+          "source_ids": [
+            "dl"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Python bindings are distributed on PyPI.",
+          "source_ids": [
+            "pypi"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux / Windows / macOS",
+          "scope": "The download page lists Linux (gcc, clang), Windows (Visual Studio 2017, 2019, MinGW) and macOS (Intel and M1) as tested.",
+          "source_ids": [
+            "dl"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openmesh",
+          "channel": "1.2.1",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The project's own Python bindings; the PyPI entry points to the RWTH GitLab repository.",
+          "source_ids": [
+            "pypi"
+          ]
+        }
+      ]
+    },
+    "1e59457b7413d807112e3f60186dcbea5427521288abc92abc37ff9cac7f089b": {
+      "project_url": "https://openjump.org",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts come from the pinned README on GitHub, which the project site names as the current host. Java requirements were not established.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openjump-gis/openjump/blob/d1e2443a588223e80f70cab4c6bb93fdd4b5592b/README.md",
+          "title": "OpenJUMP README",
+          "kind": "upstream_repository",
+          "revision": "d1e2443a588223e80f70cab4c6bb93fdd4b5592b"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The README describes OpenJUMP as cross-platform desktop GIS software.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Releases for Windows, Linux and macOS are linked from the sf.net files area.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Development uses Maven; a wiki article describes setup in Eclipse.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / Linux / macOS",
+          "scope": "The README says releases are available for these systems.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "5302907b521d495fcd4df1b42cbe473d37d7a22cabc7279fb77f4c7e600e183f": {
+      "project_url": "https://opendss.epri.com",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The overview page says the program is a stand-alone executable installed by copying; the download page was not opened.",
+      "sources": {
+        "intro": {
+          "url": "https://opendss.epri.com/",
+          "title": "Introduction to OpenDSS",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The executable adds a basic text-based scripting interface.",
+          "source_ids": [
+            "intro"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "OpenDSS-G provides a graphical interface.",
+          "source_ids": [
+            "intro"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "A DLL registered as a COM server on Windows drives the engine; other platforms get a function-call DLL.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "The stand-alone executable may be installed simply by copying it to a disk.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "The COM server DLL is described for Windows; other platforms receive DLLs with standard function calls.",
+          "source_ids": [
+            "intro"
+          ]
+        }
+      ]
+    },
+    "ebbe2c1eade172814c32d478695b70656f27f0527b19e79247c6aad09e84a490": {
+      "project_url": "https://openspades.yvt.jp",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The requirements are quoted from the project site; the download links were not followed.",
+      "sources": {
+        "site": {
+          "url": "https://openspades.yvt.jp/",
+          "title": "OpenSpades",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A voxel first-person shooter game client.",
+          "source_ids": [
+            "site"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / OS X / Linux",
+          "scope": "The site lists Windows Vista or later, OS X, or Linux as minimum.",
+          "source_ids": [
+            "site"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "1 GHz dual-core CPU, 1 GB RAM, 512 MB VRAM GPU, 800x600 display and a broadband network connection.",
+          "scope": "Site Requirements, Minimum.",
+          "source_ids": [
+            "site"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "3 GHz quad-core CPU, 2 GB RAM and a GPU with 1 GB or more VRAM.",
+          "scope": "Site Requirements, Recommended.",
+          "source_ids": [
+            "site"
+          ]
+        }
+      ]
+    },
+    "0c8ff7ef8e8c556445726f7aaf8b4143d4ff6830c270a14862e9351720072ee7": {
+      "project_url": "https://www.graphics.rwth-aachen.de/software/openflipper/",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. OpenFlipper download page; the latest release listed there is 4.1 from December 2019.",
+      "sources": {
+        "dl": {
+          "url": "https://www.graphics.rwth-aachen.de/software/openflipper/download/",
+          "title": "OpenFlipper download",
+          "kind": "upstream_docs"
+        },
+        "site": {
+          "url": "https://www.graphics.rwth-aachen.de/software/openflipper/",
+          "title": "OpenFlipper",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A multi-platform application and programming framework for geometric data.",
+          "source_ids": [
+            "site"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Precompiled binaries for Windows and macOS.",
+          "source_ids": [
+            "dl"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Source tarballs; Linux is supported by building from source.",
+          "source_ids": [
+            "dl"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / macOS / Linux",
+          "scope": "The site names Windows, MacOS X and Linux; the download page lists tested compilers.",
+          "source_ids": [
+            "site",
+            "dl"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Qt 5.9 or newer, with 5.11 recommended, and OpenGL, for building from source.",
+          "scope": "Download page requirements.",
+          "source_ids": [
+            "dl"
+          ]
+        }
+      ]
+    },
+    "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f": {
+      "project_url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
+      "review_status": "approved",
+      "checked_at": "2026-12-02",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The GitLab project is archived and read-only. The README is the unpinned master copy because no commit was pinned.",
+      "sources": {
+        "readme": {
+          "url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager/-/blob/master/README.md",
+          "title": "Open Streaming Platform README",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "A self-hosted video streaming and recording server, a front end for the NGINX RTMP module.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Docker images deamos/osp-core, osp-rtmp and osp-ejabberd are listed.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / Docker Hub",
+          "coordinate": "deamos/osp-core",
+          "channel": "unspecified",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Listed in the README Docker section; the project is archived.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
     }
   }
 }
