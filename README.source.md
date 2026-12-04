@@ -674,6 +674,7 @@
 | [OpenOlat](https://github.com/OpenOLAT/OpenOLAT) | Learning management system. |
 | [Open Preprint Systems](https://github.com/pkp/ops) | Manage and publish preprints. |
 | [OpenRefine](https://github.com/OpenRefine/OpenRefine) | Clean, transform, and improve messy data. |
+| [OpenSay](https://github.com/sky-jiangcheng/opensay) | English and IELTS expression-practice coach with terminal and desktop interfaces, model-based scoring, and saved practice sessions. |
 | [OpenScholar](https://github.com/AkariAsai/OpenScholar) | Retrieval-augmented language-model pipeline that searches scientific papers and synthesizes source-grounded answers. |
 | [OpenSesame](https://osdoc.cogsci.nl) | Build psychology, neuroscience, and experimental-economics experiments with a graphical interface and Python or JavaScript scripting. |
 | [openSIS](https://github.com/OS4ED/openSIS-Classic) | Student information and school administration system. |
