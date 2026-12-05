@@ -16,7 +16,7 @@ mind. This framing was confirmed by the owner.
 The owner-approved [667-project ceiling and Field Notes direction](../PRD/2026-12-05_Catalog-ceiling-and-field-notes.md)
 adds editorial selection after eligibility. Implementation, membership moves and
 hosted-task handoff await the staged rollout; current operating rules remain in
-force until then.
+force until then. See the [editorial decision](decisions/B-PR450-01.md).
 
 ## Name and metaphor
 
