@@ -105,6 +105,75 @@ or unsupported accusations. Corrections can use the same contribution path.
 The page explains who selects entries, the meaning of the three sections, the
 667 ceiling and that a finding does not promise Catalog acceptance or a review date.
 
+### Required effort bounds
+
+Field Notes must be a by-product of one editorial pass during ordinary discovery.
+Retain only useful verified findings; do not log every lead. Reuse that pass's
+identity, sources and decision rather than starting another review to write a row.
+Formerly listed entries reuse the already reviewed move reason and decision link.
+
+Revisit requires a named evidence or change trigger in its note. Reconsideration
+starts when someone supplies evidence addressing that trigger, or the change is
+encountered during ordinary discovery. Do not create an independent recurring
+curation queue, polling, link sweeps or enrichment work for Field Notes. Its list
+size must not create a scheduled workload. Existing Catalog jobs keep their scopes.
+
+### Optional Revisit form and declarative WebMCP
+
+This is an optional design proposal, not a launch requirement or approved
+implementation. A normal human-usable form could help a person or agent prepare
+consistent evidence for manual reconsideration through the existing moderated
+GitHub contribution path. Filing a report does not promote or publish a project.
+
+Open the form from the selected Revisit row. Preselect and display the immutable
+canonical project identity and the current named revisit condition from that
+row's reviewed data. Neither the person nor the model invents these values.
+Treat them as fixed context, outside agent-fillable fields; bind the context to
+its source revision and verify it again before rendering a report. A stale or
+tampered identity/condition requires reloading or reviewer correction, not an
+inferred replacement.
+
+Ask for only a short **What changed** explanation and an **Official evidence URL**.
+Render this required report format deterministically, identically for manual and
+agent-assisted completion:
+
+```text
+Project: <canonical ID and official project URL from the selected row>
+Revisit condition: <current reviewed condition from the selected row>
+Context revision: <revision of that row>
+What changed: <short explanation>
+Official evidence: <public official HTTPS URL>
+```
+
+Validate required fields and safe public URL syntax before preparing the payload.
+Reject incomplete reports; reject or refer to an existing report for known
+duplicates, and decline unchanged reports that do not address the condition.
+Duplicate and unchanged-evidence decisions belong to the existing moderated
+review where they cannot be established locally; do not promise an automatic
+cross-GitHub deduplication service. A reviewer separately verifies the official
+source and claimed change. **Format validity is not evidence validity.**
+
+Chrome's [declarative WebMCP form documentation](https://developer.chrome.com/docs/ai/webmcp/declarative-api)
+(checked 2026-12-05) describes annotated HTML forms that agents can focus and
+prefill, with manual submission by default and optional `toolautosubmit`.
+If adopted, expose only the two editable fields for agent prefilling, retain
+visible human review and an explicit human click, and omit `toolautosubmit`.
+Do not infer support across browsers or origins from that documentation.
+
+Following the current [submission plan](../site/SUBMISSIONS.md), choose a
+prefilled GitHub issue draft only if that moderated route is verified at
+implementation time; otherwise provide a copyable report and the current
+contribution link. The person reviews and submits on GitHub. This optional form
+must make no direct GitHub writes or publication, provision no backend or service,
+and create no separate queue or issue consumer. The proposed URL intake service
+in that plan remains separate and unimplemented.
+
+Keep the ordinary form and copyable format usable without native WebMCP. If the
+enhancement is implemented, verify native registration and prefilling on an
+actually supported browser and origin; record the tested version and conditions.
+Test cancellation, stale context and missing native support without submitting
+anything automatically. Failure of the enhancement leaves the manual path usable.
+
 ## Identity, storage and movement
 
 Recommend a small curated Field Notes source plus an explicit membership/history
@@ -239,6 +308,17 @@ and restoration checks are implementation deliverables before the first move.
 - Verify Found, Revisit and Formerly listed rows contain only the minimal public
   fields. Promotion requires editorial acceptance; Revisit retains a concrete
   condition. Unsupported leads cannot leak into public verified findings.
+- Trace a discovery pass: only selected useful verified findings get notes; no
+  all-leads log or second research pass is created. Formerly listed reuses the
+  reviewed move reason. A Revisit row without a named trigger fails validation.
+  Repeating the same unchanged findings performs no new source requests or work;
+  no Field Notes scheduler, polling, link sweep or enrichment queue is introduced.
+- If the optional form is adopted, manual and agent-prefilled inputs produce the
+  same required format and fixed row identity/condition. Exercise missing fields,
+  unsafe URLs, stale/tampered context, known duplicates and unchanged evidence.
+  Verify human review/click, no `toolautosubmit`, and the manual fallback. Verify
+  native prefilling only on the recorded supported browser/origin. A valid report
+  alone must cause no catalog write, promotion, publication or automated review.
 - Show that all grandfathered IDs, aliases, evidence dates, provenance, existing
   artwork hashes and unrelated data survive migration, replacement and rollback.
   Exercise rename, successor, duplicate correction and temporary outage separately.
