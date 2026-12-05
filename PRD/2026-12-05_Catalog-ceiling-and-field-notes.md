@@ -125,6 +125,12 @@ implementation. A normal human-usable form could help a person or agent prepare
 consistent evidence for manual reconsideration through the existing moderated
 GitHub contribution path. Filing a report does not promote or publish a project.
 
+Use one visible, accessible HTML form as the interface and parameter contract for
+both manual and agent-assisted use. A person can complete it without an agent.
+On a supported browser, an agent fills the same structured fields; the maintainer
+keeps authorship, can edit every proposed value and controls the final click.
+Both paths produce the same deterministic, copyable report shape below.
+
 Open the form from the selected Revisit row. Preselect and display the immutable
 canonical project identity and the current named revisit condition from that
 row's reviewed data. Neither the person nor the model invents these values.
@@ -173,6 +179,36 @@ enhancement is implemented, verify native registration and prefilling on an
 actually supported browser and origin; record the tested version and conditions.
 Test cancellation, stale context and missing native support without submitting
 anything automatically. Failure of the enhancement leaves the manual path usable.
+
+#### Demo: evidence for a named revisit condition
+
+Demonstrate the optional flow with the concrete condition **“needs self-hosting
+docs”**, bound to a selected row and its revision. This is a demo scenario, not a
+claim about an existing project's evidence or a deployed form.
+
+1. Open the visible form from the row. On a supported browser, ask the agent to
+   fill **What changed** and **Official evidence URL** from published official
+   self-hosting documentation. Show the fixed project identity and condition
+   alongside the proposed values. Use actual reviewed documentation in the demo;
+   do not fabricate a URL or a claim that the condition has been met.
+2. The maintainer visibly corrects the agent's URL to the relevant documentation
+   page or section, then reviews the short explanation. No issue, PR or navigation
+   occurs while filling or reviewing. The corrected values remain authoritative.
+3. **Submit** renders the local copyable report and current contribution link.
+   **Reset** clears proposed values and any result, cancels pending agent execution
+   and performs no handoff. Repeat by filling the same form manually and compare
+   the output shape. An external filing step remains a separate human action.
+
+Today's Catalog contribution link opens CONTRIBUTING and the pull-request path.
+The demo therefore ends at the local report and that link until an exact filing
+route is verified; it creates neither an issue nor a second review queue.
+
+The upstream [no-autosubmit fixture](https://github.com/web-platform-tests/wpt/blob/7901dcf61875fb2ace4a3cd4e3729c66fc9df06f/webmcp/declarative/executeTool-no-autosubmit.https.html)
+(checked 2026-12-05) asserts waiting for a manual submit click and cancellation
+of pending execution on reset. It supports this proposed interaction; reading
+the fixture is not proof of behavior in the Catalog or any particular browser.
+Verify the implemented demo on the supported browser/origin before presenting
+those behaviors as working. Keep `toolautosubmit` absent.
 
 ## Identity, storage and movement
 
@@ -319,6 +355,12 @@ and restoration checks are implementation deliverables before the first move.
   Verify human review/click, no `toolautosubmit`, and the manual fallback. Verify
   native prefilling only on the recorded supported browser/origin. A valid report
   alone must cause no catalog write, promotion, publication or automated review.
+- For the optional demo, use the same accessible form and parameter contract for
+  manual and agent input. Show a human correction to the evidence URL surviving
+  into the deterministic report. Assert no issue, PR or navigation before review;
+  Submit produces only the local result/link, while Reset clears the result and
+  cancels pending execution with no handoff. Verify keyboard use, visible focus,
+  manual fallback and identical report shape; document native support actually tested.
 - Show that all grandfathered IDs, aliases, evidence dates, provenance, existing
   artwork hashes and unrelated data survive migration, replacement and rollback.
   Exercise rename, successor, duplicate correction and temporary outage separately.
