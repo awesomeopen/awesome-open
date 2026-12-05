@@ -15678,6 +15678,80 @@
           "source_url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md"
         }
       ]
+    },
+    "ab564d6b3533815914a90494914372404d43d500b966d600c8c46c65e8b24e36": {
+      "project_url": "https://github.com/aous72/openjph",
+      "text": "OpenJPH provides a C++ library and command-line tools for High-throughput JPEG 2000 image compression and decompression. It supports lossless and quantization-based lossy encoding, with tools that read and write PGM, PPM, YUV, raw and DPX images. Developers can build native applications with CMake or compile its decoder to JavaScript and WebAssembly for use in browsers.",
+      "sources": [
+        {
+          "url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/README.md",
+          "title": "OpenJPH README",
+          "revision": "27f647d8ef494a95cfa03669a7ef93821f59112d"
+        },
+        {
+          "url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/status.md",
+          "title": "OpenJPH implementation status",
+          "revision": "27f647d8ef494a95cfa03669a7ef93821f59112d"
+        },
+        {
+          "url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/compiling.md",
+          "title": "OpenJPH compilation guide",
+          "revision": "27f647d8ef494a95cfa03669a7ef93821f59112d"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the summary and feature claims against the pinned official documentation. Proposed for owner merge review.",
+      "features": [
+        {
+          "title": "Compression modes",
+          "text": "Encode images losslessly or with quantization-based lossy compression.",
+          "source_url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/status.md"
+        },
+        {
+          "title": "Image conversion tools",
+          "text": "Use ojph_compress and ojph_expand with PGM, PPM, YUV, raw and DPX image files.",
+          "source_url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/status.md"
+        },
+        {
+          "title": "Browser decoding",
+          "text": "Compile the JavaScript wrapper and WebAssembly decoder for browser-based image decoding.",
+          "source_url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/compiling.md"
+        }
+      ]
+    },
+    "d031438bafbfe8436770f078b292ea0270445763792947af23d49047640702c1": {
+      "project_url": "https://github.com/valioff8/openfit",
+      "text": "OpenFit tracks body weight and strength training on Android and the web. Users log measurements and exercise sets, review progress charts, customize training plans and export chart images. Both editions support offline logging: the device-only Android edition stores entries locally, while the self-hosted web and Android edition uses a server for accounts and encrypted synchronization across devices. Server deployment uses Docker Compose on Linux.",
+      "sources": [
+        {
+          "url": "https://github.com/ValiOff8/OpenFit/blob/9ed8d275b105a3743cd1668d72810daae93fd989/README.md",
+          "title": "OpenFit README",
+          "revision": "9ed8d275b105a3743cd1668d72810daae93fd989"
+        }
+      ],
+      "checked_at": "2026-12-03",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the summary and feature claims against the pinned official documentation. Proposed for owner merge review.",
+      "features": [
+        {
+          "title": "Weight history",
+          "text": "Review measurements, progress charts and a rolling seven-day average, and edit earlier entries.",
+          "source_url": "https://github.com/ValiOff8/OpenFit/blob/9ed8d275b105a3743cd1668d72810daae93fd989/README.md"
+        },
+        {
+          "title": "Training plans",
+          "text": "Customize exercises, their order, sets, repetitions and rest periods; completed sets save automatically.",
+          "source_url": "https://github.com/ValiOff8/OpenFit/blob/9ed8d275b105a3743cd1668d72810daae93fd989/README.md"
+        },
+        {
+          "title": "Chart export",
+          "text": "Export a weight or exercise chart as a PNG for the selected metric and date range.",
+          "source_url": "https://github.com/ValiOff8/OpenFit/blob/9ed8d275b105a3743cd1668d72810daae93fd989/README.md"
+        }
+      ]
     }
   }
 }
