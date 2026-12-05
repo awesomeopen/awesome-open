@@ -210,6 +210,38 @@ the fixture is not proof of behavior in the Catalog or any particular browser.
 Verify the implemented demo on the supported browser/origin before presenting
 those behaviors as working. Keep `toolautosubmit` absent.
 
+### Future work: inspectable agent-assisted exploration
+
+This solution makes agent work inspectable and reusable by users.
+
+Explore the same visible form approach for searches, comparisons and local
+previews. These ideas are optional future work, not launch requirements,
+architecture decisions or authorization to build. Keep the Revisit form's manual
+parity and Field Notes' one-pass discovery limits.
+
+**Hypothetical comparison:** a person asks for two self-hosted video editors that
+run offline. An agent sets the same visible filters a person would use. The
+person can change one filter and rerun the comparison without prompting an
+agent. Return only evidence-backed matches; show fewer than two when evidence
+supports fewer, and identify unknown capabilities rather than inferring them.
+
+For any later prototype:
+
+- Make agent-filled fields visibly and accessibly identifiable, with editable
+  values and Reset. Preserve ordinary labels, keyboard operation and the same
+  manual controls so people can inspect, correct and reuse the work.
+- Show one response to people and expose its equivalent structured content to
+  agents: applied filters, results and links, supporting sources and unknowns.
+  A rerun uses the values currently visible in the form.
+- Keep fast local previews, read-only searches and dry runs free of side effects.
+  Publishing, sending or persisting requires a separate explicit human action;
+  a preview or agent-filled form must not silently perform it.
+- Verify native WebMCP support on the actual browser/origin and retain the manual
+  fallback described above. Verify data and evidence coverage for each proposed
+  filter; current static data and evidence fields are not assumed to support
+  these queries. A prototype should demonstrate manual/agent result parity,
+  correction and rerun, accessible field state, Reset and the action boundary.
+
 ## Identity, storage and movement
 
 Recommend a small curated Field Notes source plus an explicit membership/history
