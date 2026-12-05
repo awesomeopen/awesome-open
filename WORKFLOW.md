@@ -5,6 +5,11 @@ entry, then publishes it. Illustrations and detailed evidence can follow later.
 This document describes the current workflow and supplies labels for a flowchart.
 The proposed URL form is planned separately in [Submit project](site/SUBMISSIONS.md).
 
+The accepted [667-project ceiling and Field Notes direction](PRD/2026-12-05_Catalog-ceiling-and-field-notes.md)
+will add editorial selection and a separate findings list after its staged rollout.
+The steps below describe current behavior; this plan does not activate membership
+moves or a new submission path.
+
 ## Entry points today
 
 - **Public contributor:** the website's “Submit a project” link opens
