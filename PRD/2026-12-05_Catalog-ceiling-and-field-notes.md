@@ -72,8 +72,8 @@ than manufacturing consensus.
 
 ## Field Notes: proposed public surface
 
-Recommend a static `/field-notes/` sibling page, linked from the Catalog footer
-and the contributor guide. Use the established
+Recommend a static `/field-notes/` sibling page, linked from the Catalog’s
+About pane and the contributor guide. Use the established
 [sibling-page shell](../site/RETRO-SCRAPERISM.md#route-shell-for-sibling-pages-b42),
 normal links, keyboard focus and a readable narrow layout. Alphabetical order
 within each section avoids a second ranking system. Keep Catalog search and
