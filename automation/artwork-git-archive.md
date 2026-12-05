@@ -2,8 +2,11 @@
 
 Merged in [PR #339](https://github.com/awesomeopen/awesome-open/pull/339) on
 2026-11-16 at `0e82031db665e99973c7b59c61a9c34d39dbbb7e`. This policy
-prepares recovery for roughly 900 remaining illustrations and a curated catalog
-of about 1,000 projects. It changes the private retention transport; the merged
+was planned for roughly 900 remaining illustrations and about 1,000 projects.
+The accepted [667-project direction](../PRD/2026-12-05_Catalog-ceiling-and-field-notes.md)
+revises that editorial scope; the original capacity scenarios below remain
+useful stress estimates. Archive thresholds and recovery gates are unchanged.
+This policy changes the private retention transport; the merged
 [batch candidate procedure](artwork-candidates.md) and all
 [recovery gates](artwork-recovery.md) remain in force.
 

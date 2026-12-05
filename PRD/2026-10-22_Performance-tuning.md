@@ -13,6 +13,14 @@
 - **Related:** [Remove the standalone download](2026-10-22_Remove-standalone-download.md)
   (separate PRD), TODO entry "Responsive hero images and compact catalog index"
 
+## Editorial scope update — 2026-12-05
+
+The accepted [667-project ceiling](2026-12-05_Catalog-ceiling-and-field-notes.md)
+replaces the earlier roughly 1,000-project growth assumption. The 1,000-record
+figures below remain capacity scenarios; measured baselines, budgets and
+implementation status retain their original meaning. This update changes no
+limits, batch sizes or runtime behavior.
+
 ## Problem
 
 The catalog ledger keeps growing: more projects, more specimen artwork, more
@@ -115,8 +123,8 @@ blocked.
 Initial limits sit just above the current baseline, so the check catches new
 growth; each later workstream lowers its limit in the same PR.
 
-The catalog is planned to grow to about 1,000 records, so outputs that grow
-with it (the site without `specimens/`, file count, `index.html`,
+The capacity model includes 1,000 records. Outputs that grow
+with the catalog (the site without `specimens/`, file count, `index.html`,
 `catalog.json`, the largest data file) take a limit of a fixed part plus an
 amount per static record. Specimen artwork grows by design, in batches of up to
 40 projects (about 16 MiB each); its limit is the average bytes per illustrated

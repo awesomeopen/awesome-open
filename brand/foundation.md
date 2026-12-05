@@ -3,7 +3,7 @@
 ## Purpose and scope
 
 Awesome Open* catalogs software whose names begin with Open, including documented
-expanded names. The prefix is a selection rule. `CONTRIBUTING.md` governs inclusion.
+expanded names. The prefix establishes eligibility. `CONTRIBUTING.md` governs current inclusion.
 Older descriptions claiming an exclusively vetted, maintained open-source list
 must not override that policy.
 
@@ -12,6 +12,11 @@ available evidence. Working audience definition: people comparing software and
 following those sources, especially developers and self-hosters, and curious
 browsers exploring the catalog and its specimen world without a specific tool in
 mind. This framing was confirmed by the owner.
+
+The owner-approved [667-project ceiling and Field Notes direction](../PRD/2026-12-05_Catalog-ceiling-and-field-notes.md)
+adds editorial selection after eligibility. Implementation, membership moves and
+hosted-task handoff await the staged rollout; current operating rules remain in
+force until then.
 
 ## Name and metaphor
 
