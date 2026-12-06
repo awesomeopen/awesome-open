@@ -266,6 +266,7 @@
 | [OpenVAS Scanner](https://github.com/greenbone/openvas-scanner) | Vulnerability scanning engine for Greenbone. |
 | [OpenVPN](https://github.com/OpenVPN/openvpn) | VPN daemon for encrypted network tunnels. |
 | [OpenWAAP](https://github.com/cveburak/OpenWAAP) | Self-hosted web application firewall with bot management, API request validation, rate limiting, and an admin console. |
+| [OpenWitness](https://github.com/shvma/openwitness) | Runs MCP scenarios, records independently observed effects, and verifies signed evidence for release admission. |
 | [openxor](https://github.com/orlyjamie/openxor) | Experimental command-line tools and Go library for one-time-pad encryption, message authentication, and threshold secret sharing. |
 
 ## Networking
@@ -457,6 +458,7 @@
 | [openFrameworks](https://github.com/openframeworks/openFrameworks) | Cross-platform C++ toolkit for creative coding. |
 | [OpenH264](https://github.com/cisco/openh264) | H.264 video encoding and decoding library for real-time applications such as WebRTC. |
 | [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO) | Image reading, writing, and processing library for visual effects. |
+| [OpenJPEG](https://github.com/uclouvain/openjpeg) | C library and applications for encoding and decoding JPEG 2000 images. |
 | [OpenJPH](https://github.com/aous72/OpenJPH) | C++ library and command-line tools for encoding and decoding High-throughput JPEG 2000 images. |
 | [OpenKaraoke](https://github.com/tm3u/OpenKaraoke) | Windows karaoke software with accompaniment creation, song queues, recording, and pitch scoring. |
 | [OpenLP](https://openlp.org) | Worship presentation software for lyrics, scripture, images, and video. |
