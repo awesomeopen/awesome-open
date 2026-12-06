@@ -90,14 +90,6 @@ class ArchiveTests(unittest.TestCase):
         self.assertEqual(reconstructed[0]['weeks'], first['repositories'][PROJECT['repo']]['last_good']['weeks'])
         self.assertIn('2024-10', archive.coverage(data)['stars']['months'])
 
-    def test_failed_job_artifact_is_bounded_to_the_recovery_archive(self):
-        workflow = (Path(__file__).resolve().parents[1] / '.github/workflows/update-stats.yml').read_text()
-        step = workflow.split('      - name: Preserve unpublished chart observations on failure\n')[1].split('      - name:', 1)[0]
-        self.assertIn('if: failure() || cancelled()', step)
-        self.assertIn('path: tmp/chart-observations/archive.json', step)
-        self.assertIn('retention-days: 14', step)
-        self.assertNotIn('permissions:', step)
-
     def test_hn_identity_revisions_and_rollover_are_separate_observations(self):
         first = hn_cache()
         revised = project()

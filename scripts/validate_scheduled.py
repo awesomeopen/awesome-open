@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Offline checks at the collected-data and accepted-site boundaries.
 
-The scheduled regression groups exercise collectors and data consumers. Actual
-snapshot and site checks below also validate inputs that fixture tests cannot see.
+The publisher selects regression tests through its existing data-check switch.
+These checks validate actual snapshot and site inputs beyond the fixtures.
 No collector, clock-based update, Git write or network request runs here.
 """
 import argparse
@@ -11,36 +11,10 @@ import json
 from pathlib import Path
 import sys
 import tempfile
-import unittest
 
 import published_hn
 import update_hn
 import weekly_scoreboard
-
-# Boundaries, not individual test methods: new tests in these families run too.
-GROUPS = {
-    'HN collection, quota, recovery and rollover': ('test_hn*.py', 'test_update_hn.py', 'test_openworker_hn.py'),
-    'Other collectors and retained observations': ('test_update_stats.py', 'test_metrics_freshness.py',
-        'test_update_star_history.py', 'test_signals.py', 'test_languages.py', 'test_chart_observations.py'),
-    'Catalog and reviewed evidence': ('test_build_catalog.py', 'test_alternatives.py',
-        'test_project_aliases.py', 'test_project_history.py', 'test_function_summaries.py',
-        'test_deployment.py', 'test_repository_identity.py'),
-    'Rendered evidence and weekly consumers': ('test_render_readme.py', 'test_readme_badges.py',
-        'test_published_hn.py', 'test_weekly_draw.py', 'test_*scoreboard*.py', 'test_scheduled_validation.py'),
-}
-
-
-def regression_suite(root):
-    loader = unittest.TestLoader()
-    suite = unittest.TestSuite()
-    files = sorted({p for patterns in GROUPS.values() for pattern in patterns
-                    for p in (Path(root) / 'scripts').glob(pattern)})
-    for path in files:
-        suite.addTests(loader.discover(str(path.parent), pattern=path.name))
-    if loader.errors:
-        raise RuntimeError('\n'.join(loader.errors))
-    return suite
-
 
 def check_snapshot(catalog, evidence):
     """Exercise fresh data through current-only ranking, without saving a week."""
@@ -90,12 +64,21 @@ def check_site(site, source_sha):
         for key in ('chart_url', 'comparison_chart_url', 'broad_evidence_url', 'matched_evidence_url'):
             if value := (project.get('hn') or {}).get(key):
                 require(value.split('#')[0])
+    edition = catalog.get('scoreboard_edition')
     snapshot = site / 'scoreboard/snapshot.json'
-    if snapshot.exists():
-        doc = json.loads(snapshot.read_text())
-        if doc.pop('preview', False):
-            raise ValueError('Production Scoreboard is provisional')
+    if edition is not None:
+        if (not isinstance(edition, dict) or edition.get('preview') is not False
+                or not isinstance(edition.get('week'), str)
+                or not isinstance(edition.get('recorded_on'), str)):
+            raise ValueError('Invalid production Scoreboard edition')
+        doc = json.loads(require('scoreboard/snapshot.json').read_text())
+        if not isinstance(doc, dict) or doc.pop('preview', None) is not False:
+            raise ValueError('Production Scoreboard is provisional or malformed')
         weekly_scoreboard.validate(doc)
+        if any(doc[key] != edition[key] for key in ('week', 'recorded_on')):
+            raise ValueError('Scoreboard snapshot does not match the advertised edition')
+    elif snapshot.exists():
+        raise ValueError('Scoreboard snapshot exists without an advertised edition')
     print(f'Accepted site: {len(ids)} records and all referenced HN assets verified')
 
 
@@ -110,10 +93,6 @@ def main():
             parser.error('--site requires --source-sha')
         check_site(args.site, args.source_sha)
     else:
-        suite = regression_suite(root)
-        print(f'Scheduled regression: {suite.countTestCases()} checks', flush=True)
-        if not unittest.TextTestRunner(verbosity=1).run(suite).wasSuccessful():
-            raise SystemExit(1)
         check_collected(root)
 
 

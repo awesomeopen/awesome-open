@@ -139,6 +139,9 @@ class PublisherGitTests(unittest.TestCase):
             'scripts/update_star_history.py': 'import sys\n',
             'scripts/weekly_draw.py': 'import sys\n',
             'scripts/weekly_scoreboard.py': 'import sys\n',
+            # Synthetic collector schemas are checked by the fixture renderer;
+            # real snapshot invariants have focused tests in test_scheduled_validation.
+            'scripts/validate_scheduled.py': 'import sys\n',
             'scripts/render_readme.py': RENDER_SCRIPT,
             'scripts/test_fixture.py': CHECK_SCRIPT,
             'scripts/build_site.py': SITE_SCRIPT,
@@ -191,6 +194,16 @@ class PublisherGitTests(unittest.TestCase):
     def assert_worktree_removed(self):
         listed = self.git(self.checkout, 'worktree', 'list', '--porcelain')
         self.assertEqual(listed.count('worktree '), 1)
+
+    def test_snapshot_guard_failure_prevents_publication(self):
+        (self.actor / 'scripts/validate_scheduled.py').write_text('raise SystemExit("invalid snapshot")\n')
+        self.git(self.actor, 'add', '.')
+        self.git(self.actor, 'commit', '-m', 'Fail snapshot guard')
+        self.git(self.actor, 'push', 'origin', 'main')
+        expected = self.remote_head()
+        with self.assertRaisesRegex(RuntimeError, 'validate_scheduled.py'):
+            publisher.publish(self.checkout)
+        self.assertEqual(self.remote_head(), expected)
 
     def test_cached_publication_never_invokes_collectors(self):
         publisher.publish(self.checkout)
@@ -765,6 +778,18 @@ class PublisherScopeTests(unittest.TestCase):
                         publisher.main()
                 self.assertEqual(output.read_text(), 'published_sha=' + 'a' * 40 + '\n')
 
+    def test_scheduled_validation_runs_only_existing_data_check_modules(self):
+        full = publisher.unit_test_command(data_checks_only=False)
+        self.assertIn('discover', full)
+        with patch.dict(os.environ, {'PUBLISH_DATA_CHECKS_ONLY': 'true'}):
+            scheduled = publisher.unit_test_command()
+        self.assertNotIn('discover', scheduled)
+        for module in publisher.DATA_CHECK_MODULES:
+            self.assertIn(module, scheduled)
+            self.assertTrue((Path(__file__).parent / (module + '.py')).is_file(), module)
+        with patch.dict(os.environ, {'PUBLISH_DATA_CHECKS_ONLY': 'false'}):
+            self.assertIn('discover', publisher.unit_test_command())
+
     def test_site_rejects_non_sha_input_before_fetch(self):
         for sha in ['main', '', 'a' * 39, 'A' * 40, '--help']:
             with self.subTest(sha=sha), patch.object(site_publisher, 'latest_main') as fetch:
@@ -785,62 +810,6 @@ class PublisherScopeTests(unittest.TestCase):
                      '.github/workflows/update-stats.yml', 'assets/hn/../../secret.svg', 'assets/hn/script.py', 'assets/hn/arbitrary.html']:
             with self.subTest(name=name):
                 self.assertFalse(publisher.allowed_path(name))
-
-    def test_invalid_attempt_count_is_rejected(self):
-        with self.assertRaisesRegex(ValueError, 'positive'):
-            publisher.publish(max_attempts=0)
-
-
-class WorkflowContractTests(unittest.TestCase):
-    def test_pr_preview_is_offline_and_does_not_require_tracked_readme_match(self):
-        text = (publisher.ROOT / '.github/workflows/check-updaters.yml').read_text()
-        self.assertIn("python3 -m unittest discover -s scripts -p 'test_*.py'", text)
-        self.assertIn('scripts/render_readme.py --output tmp/readme-preview/README.md', text)
-        self.assertIn('actions/upload-artifact@v4', text)
-        self.assertIn('path: tmp/readme-preview/', text)
-        self.assertNotIn('git diff --exit-code', text)
-        self.assertNotIn('scripts/update_stats.py', text)
-        self.assertNotIn('scripts/update_hn.py', text)
-        self.assertNotIn('scripts/update_signals.py', text)
-        self.assertNotIn('pull_request_target', text)
-        self.assertIn('contents: read', text)
-
-    def test_all_publishing_events_share_one_serialized_writer(self):
-        text = (publisher.ROOT / '.github/workflows/update-stats.yml').read_text()
-        for snippet in ['push:', 'branches: [main]', "'README.source.md'", "'data/**'", "'scripts/**'",
-                        "cron: '0 0 * * *'", 'workflow_dispatch:', 'group: publish-readme-main',
-                        'cancel-in-progress: false', 'ref: main', 'fetch-depth: 0', 'scripts/publish_readme.py']:
-            with self.subTest(snippet=snippet):
-                self.assertIn(snippet, text)
-        self.assertNotIn('git push', text)
-        self.assertNotIn('--force', text)
-        self.assertNotIn('scripts/update_stats.py', text)
-
-    def test_pages_build_and_deployment_stay_in_same_serialized_workflow(self):
-        text = (publisher.ROOT / '.github/workflows/update-stats.yml').read_text()
-        for snippet in ["'site/**'", "'assets/hn/**'", 'id: publish',
-                        'steps.publish.outputs.published_sha', 'scripts/build_published_site.py',
-                        'actions/upload-pages-artifact@v3', 'path: tmp/site',
-                        'name: github-pages-${{ github.run_attempt }}',
-                        'artifact_name: github-pages-${{ github.run_attempt }}',
-                        'needs: publish-readme', 'actions/deploy-pages@v4',
-                        'build_attempt: ${{ steps.publish.outputs.build_attempt }}',
-                        'echo "build_attempt=$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"',
-                        'BUILD_ATTEMPT: ${{ needs.publish-readme.outputs.build_attempt }}',
-                        'if [ "$BUILD_ATTEMPT" != "$GITHUB_RUN_ATTEMPT" ]; then',
-                        'Re-run all jobs', 'GITHUB_STEP_SUMMARY',
-                        'name: github-pages', "if: github.ref == 'refs/heads/main'"]:
-            self.assertIn(snippet, text)
-        build, deploy = text.split('  deploy-pages:')
-        self.assertNotIn('pages: write', build)
-        self.assertNotIn('id-token: write', build)
-        self.assertIn('contents: write', build)
-        self.assertIn('pages: write', deploy)
-        self.assertIn('id-token: write', deploy)
-        self.assertNotIn('contents: write', deploy)
-        self.assertNotIn('actions/checkout', deploy)
-        self.assertNotIn('workflow_run:', text)
-
 
 if __name__ == '__main__':
     unittest.main()

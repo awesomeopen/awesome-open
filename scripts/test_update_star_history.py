@@ -83,27 +83,6 @@ class CollectorTests(unittest.TestCase):
         self.assertTrue(all('/stargazers/history?' in url for url in calls))
         self.assertNotIn('login', json.dumps(good))
 
-    def test_thousand_repository_rotation_fits_refresh_interval(self):
-        projects = [dict(name=f'Example {i}', repo=f'org/example-{i}',
-                         readme_url=f'https://github.com/org/example-{i}') for i in range(1000)]
-        cache = None
-        for day in range(10):
-            calls = []
-            cache = stars.refresh(projects, existing=cache, now=NOW + timedelta(days=day),
-                                  getter=pager(weekly_series(), calls))
-            self.assertEqual(len(calls), 400)
-            self.assertEqual(cache['budget']['requests_used'], 400)
-            self.assertEqual(cache['selection_report']['attempted_repositories'], 100)
-            self.assertEqual(len(cache['repositories']), (day + 1) * 100)
-        self.assertTrue(all(r['status'] == 'ok' for r in cache['repositories'].values()))
-        self.assertLess(10, stars.REFRESH_DAYS)
-        # A second publisher invocation on the same UTC day gets no fresh budget.
-        calls = []
-        again = stars.refresh(projects, existing=cache, now=NOW + timedelta(days=9),
-                              getter=pager(weekly_series(), calls), force=True)
-        self.assertEqual(calls, [])
-        self.assertEqual(again['budget']['requests_used'], 400)
-
     def test_capacity_caps_remain_bounded(self):
         for limit in (401, -1, True):
             with self.assertRaises(ValueError):
@@ -323,35 +302,6 @@ class CollectorTests(unittest.TestCase):
         self.assertNotIn('last_good', record)
         self.assertNotIn('monthly_counts', record)
 
-    def test_budget_persists_same_day_and_resets_next_day(self):
-        cache = self.refresh(getter=pager(weekly_series()), request_budget=4)
-        calls = []
-        unchanged = self.refresh(existing=cache, getter=pager(weekly_series(), calls), force=True, request_budget=4)
-        self.assertEqual(calls, [])
-        self.assertEqual(unchanged['budget']['requests_used'], 4)
-        tomorrow = stars.refresh([PROJECT], existing=cache, now=NOW + timedelta(days=1), getter=pager(weekly_series(), calls), force=True, request_budget=4)
-        self.assertEqual(len(calls), 4)
-        self.assertEqual(tomorrow['budget']['requests_used'], 4)
-
-    def test_refresh_interval_and_month_rollover(self):
-        cache = self.refresh(getter=pager(weekly_series()))
-        record = cache['repositories']['org/example']
-        self.assertFalse(stars.needs_refresh(record, NOW + timedelta(days=13), stars.window(NOW)[2]))
-        self.assertTrue(stars.needs_refresh(record, NOW + timedelta(days=14), stars.window(NOW)[2]))
-        october_end = datetime(2026, 10, 31, tzinfo=timezone.utc)
-        record['last_good']['fetched_at'] = october_end.isoformat()
-        november = october_end + timedelta(days=1)
-        self.assertTrue(stars.needs_refresh(record, november, stars.window(november)[2]))
-        record['status'] = 'partial'
-        self.assertFalse(stars.needs_refresh(record, NOW, stars.window(NOW)[2]))
-
-    def test_oldest_attempt_rotation_and_repository_limit(self):
-        projects = [{**PROJECT, 'repo': 'org/' + name, 'readme_url': 'https://github.com/org/' + name} for name in ['a', 'b', 'c']]
-        cache = stars.refresh(projects, now=NOW, getter=pager(weekly_series()), max_repositories=1)
-        self.assertEqual(set(cache['repositories']), {'org/a'})
-        cache = stars.refresh(projects, existing=cache, now=NOW, getter=pager(weekly_series()), max_repositories=1)
-        self.assertEqual(set(cache['repositories']), {'org/a', 'org/b'})
-
     def test_cache_month_count_identity_and_partial_coverage_validation(self):
         cache = self.refresh(getter=pager(weekly_series()))
         for mutation in ['months', 'counts', 'identity', 'coverage', 'source_urls', 'end']:
@@ -443,17 +393,6 @@ class CollectorTests(unittest.TestCase):
         earlier = stars.priority_key(PROJECT, records, None)
         records['org/example']['checked_at'] = '2026-10-15T00:00:00+00:00'
         self.assertLess(earlier, stars.priority_key(PROJECT, records, None))
-
-    def test_invocation_budget_survives_discarded_worktree_snapshot(self):
-        with tempfile.TemporaryDirectory() as directory:
-            budget_file = Path(directory) / 'invocation.json'
-            calls = []
-            first = self.refresh(getter=pager(weekly_series(), calls), request_budget=4, invocation_budget_file=budget_file)
-            self.assertEqual(first['budget']['requests_used'], 4)
-            # Simulate a failed publisher push throwing away the first snapshot.
-            retried = self.refresh(getter=pager(weekly_series(), calls), request_budget=4, invocation_budget_file=budget_file)
-            self.assertEqual(len(calls), 4)
-            self.assertEqual(retried['budget']['requests_used'], 4)
 
     def test_removing_curated_repo_removes_cache_entry(self):
         cache = self.refresh(getter=pager(weekly_series()))

@@ -457,6 +457,7 @@
 | [openFrameworks](https://github.com/openframeworks/openFrameworks) | Cross-platform C++ toolkit for creative coding. |
 | [OpenH264](https://github.com/cisco/openh264) | H.264 video encoding and decoding library for real-time applications such as WebRTC. |
 | [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO) | Image reading, writing, and processing library for visual effects. |
+| [OpenJPH](https://github.com/aous72/OpenJPH) | C++ library and command-line tools for encoding and decoding High-throughput JPEG 2000 images. |
 | [OpenKaraoke](https://github.com/tm3u/OpenKaraoke) | Windows karaoke software with accompaniment creation, song queues, recording, and pitch scoring. |
 | [OpenLP](https://openlp.org) | Worship presentation software for lyrics, scripture, images, and video. |
 | [openMarquee](https://github.com/qarl/openmarquee) | Raspberry Pi digital-signage controller with browser-based editing, media playlists, transitions, and HDMI playback. |
@@ -686,6 +687,7 @@
 | [Open Dental](https://www.opendental.com) | Dental practice management software. |
 | [OpenELIS Global](https://github.com/DIGI-UW/OpenELIS-Global-2) | Laboratory information system for clinical and public-health labs. |
 | [OpenEMR](https://github.com/openemr/openemr) | Electronic health records and medical practice management. |
+| [OpenFit](https://github.com/ValiOff8/OpenFit) | Android and browser app for tracking body weight, exercises, workout sets, and training-day routines. |
 | [openGym](https://github.com/DuarteSantos8/openGym) | Self-hosted workout and body-weight tracker with routine planning, guided workouts, and progress charts. |
 | [Open Hospital](https://github.com/informatici/openhospital) | Hospital health information management system. |
 | [openIMIS](https://www.openimis.org) | Manage health financing and social protection programs. |

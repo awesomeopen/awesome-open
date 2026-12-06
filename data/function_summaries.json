@@ -15624,6 +15624,60 @@
           "source_url": "https://github.com/opencarlink-cmd/OpenCarLink/blob/c2859f657daf8aa26a8634f1702fffe1121f8919/README.md"
         }
       ]
+    },
+    "dfefafa0d2c20974a9ef6916b81c791fbe061d23142d07143218d1e2f6adb7af": {
+      "project_url": "https://github.com/jacobnwolf/opencode-subagent-router",
+      "text": "OpenCode Subagent Router is a plugin for choosing models for subagent tasks within OpenCode V2. It builds a routing ladder from enabled models, supplies it to the parent agent, and uses a fallback evaluator when a model is omitted. Routing decisions and outcomes are recorded in local SQLite storage. Optional local prompt embeddings support escalation after similar tasks have failed on a cheaper model.",
+      "sources": [
+        {
+          "url": "https://github.com/JacobNWolf/opencode-subagent-router/blob/6748f958b94057c3dc123f9a055e68c4ad4162a8/README.md",
+          "title": "OpenCode Subagent Router official README",
+          "revision": "6748f958b94057c3dc123f9a055e68c4ad4162a8"
+        }
+      ],
+      "checked_at": "2026-12-02",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Verified the summary and feature claims against the pinned official README. AI content review; owner merge review remains required.",
+      "features": [
+        {
+          "title": "Model routing ladder",
+          "text": "Builds a capability-labeled ladder from enabled OpenCode models and supplies it through session instructions.",
+          "source_url": "https://github.com/JacobNWolf/opencode-subagent-router/blob/6748f958b94057c3dc123f9a055e68c4ad4162a8/README.md"
+        },
+        {
+          "title": "Outcome-based escalation",
+          "text": "Records routing outcomes in SQLite and can use local prompt embeddings to select a higher rung after similar failures.",
+          "source_url": "https://github.com/JacobNWolf/opencode-subagent-router/blob/6748f958b94057c3dc123f9a055e68c4ad4162a8/README.md"
+        }
+      ]
+    },
+    "906d4fe21010a4a441693fd3c4495713e1ac23cb255b13401b28e990eb48838b": {
+      "project_url": "https://github.com/wespreadjam/openaeo",
+      "text": "OpenAEO provides a coding-agent skill and reference material for auditing how AI answers recommend a product. Its workflow develops buyer questions, separates mentions from citations and recommendations, checks answer accuracy, and examines website crawler visibility. The skill produces an evidence-linked report and ranked fixes, with helper scripts requiring Python 3. It can be installed as a Claude Code plugin or used by other coding agents.",
+      "sources": [
+        {
+          "url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md",
+          "title": "OpenAEO official README",
+          "revision": "c2ceed6613c58da37aea4b5e1e4df97f8fb3d659"
+        }
+      ],
+      "checked_at": "2026-12-02",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Verified the summary and feature claims against the pinned official README. AI content review; owner merge review remains required.",
+      "features": [
+        {
+          "title": "Audit answer recommendations",
+          "text": "Organizes buyer questions and scores mentions, citations and recommendations separately, including competitor comparisons.",
+          "source_url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md"
+        },
+        {
+          "title": "Check website visibility",
+          "text": "Reviews crawler rules, JavaScript-dependent pages, structured data, canonical links, indexing directives and sitemaps.",
+          "source_url": "https://github.com/wespreadjam/openaeo/blob/c2ceed6613c58da37aea4b5e1e4df97f8fb3d659/README.md"
+        }
+      ]
     }
   }
 }

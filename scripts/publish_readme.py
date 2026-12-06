@@ -119,19 +119,35 @@ def collect_and_render(root, star_budget_file=None):
     run(root, sys.executable, "scripts/weekly_scoreboard.py", "--source-sha", source_sha)
 
 
-def validation_command(event=None):
-    # Only the workflow's explicit event selects the scheduled path. Missing,
-    # push, PR, manual and unknown events retain full regression coverage.
-    event = os.environ.get("PUBLISH_EVENT_NAME", "") if event is None else event
-    if event == "schedule":
-        return [sys.executable, "scripts/validate_scheduled.py"]
+# Tests that read the checked-in/newly collected data (catalog, evidence,
+# archives, README source) rather than only exercising code. A scheduled
+# publish changes data but no code, and the code was already fully tested when
+# it merged, so the scheduled path runs just these. Add a module here when its
+# tests validate published data.
+DATA_CHECK_MODULES = (
+    "test_alternatives", "test_build_catalog", "test_chart_observations", "test_hn_display",
+    "test_hn_rollover", "test_scheduled_validation",
+    "test_project_aliases", "test_project_history", "test_published_hn", "test_readme_badges",
+    "test_render_readme", "test_repository_identity", "test_update_hn",
+)
+
+
+def unit_test_command(data_checks_only=None):
+    if data_checks_only is None:
+        data_checks_only = os.environ.get("PUBLISH_DATA_CHECKS_ONLY") == "true"
+    if data_checks_only:
+        return ["env", "PYTHONPATH=scripts", sys.executable, "-m", "unittest", *DATA_CHECK_MODULES]
     return [sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"]
 
 
 def validate(root):
     # Publish validates its own newly collected state. It must not depend on a
-    # second workflow being triggered by a GITHUB_TOKEN-authored commit.
-    run(root, *validation_command())
+    # second workflow being triggered by a GITHUB_TOKEN-authored commit. Pushes
+    # and manual runs run the whole suite; scheduled runs set
+    # PUBLISH_DATA_CHECKS_ONLY and run only the data checks. The strict offline
+    # render and reproducibility checks below always run.
+    run(root, *unit_test_command())
+    run(root, sys.executable, "scripts/validate_scheduled.py")
     with tempfile.TemporaryDirectory(prefix="readme-validation-") as directory:
         output = Path(directory) / "README.md"
         run(root, sys.executable, "scripts/render_readme.py", "--strict-metrics", "--output", str(output))

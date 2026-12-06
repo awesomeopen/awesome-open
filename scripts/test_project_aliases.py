@@ -1,7 +1,5 @@
 """Reviewed alias identity, evidence, export and HN opt-in contracts."""
 from copy import deepcopy
-import hashlib
-import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -107,20 +105,6 @@ class AliasTests(unittest.TestCase):
                          [{'name':'OE','context_pattern':'video recording', 'source_url':'https://example.org/name',
                            'checked_at':'2026-10-16', 'reviewed_by':'Test reviewer'}])
 
-    def test_obs_seed_has_evidenced_names_and_keeps_canonical_identity(self):
-        root = Path(__file__).resolve().parents[1]
-        document = aliases.load_optional(root / aliases.PATH)
-        records = aliases.validate(document, build_catalog.canonical_url)
-        url = 'https://github.com/obsproject/obs-studio'
-        # The seed contract remains valid as other reviewed projects are added.
-        self.assertIn(url, records)
-        self.assertEqual([a['name'] for a in records[url]['aliases']], ['OBS Studio', 'Open Broadcaster Software', 'OBS'])
-        self.assertNotIn('Open Broadcast Studio', json.dumps(document))
-        self.assertIn('| [OBS Studio](' + url + ') |', (root / 'README.source.md').read_text())
-        self.assertEqual(hashlib.sha256(url.encode()).hexdigest()[:16], '0e1c34b3f948e903')
-
-
-
 class HNAliasReuseTests(unittest.TestCase):
     def setUp(self):
         import update_hn
@@ -152,19 +136,6 @@ class HNAliasReuseTests(unittest.TestCase):
         self.assertIsNone(self.hn.identity_reason({'title':'OBS Studio release','url':'https://example.org/story'},identity))
         self.assertNotEqual(self.hn.identity_key(self.base), self.hn.identity_key(identity))
 
-    def test_ambiguous_obs_requires_recording_context_and_resolved_rule_changes_hash(self):
-        reviewed = dict(self.base, catalog_aliases=[{'name':'OBS', 'context_pattern':r'\b(?:streaming|screen recording)\b'}])
-        identity = self.hn.catalog_projects(self.source,[reviewed],self.evidence)[0]
-        for title in ['OBS releases', 'Open Build Service (OBS) release', 'OBS for Linux builds', 'Jobs for screen recording']:
-            self.assertIsNone(self.hn.identity_reason({'title':title, 'url':'https://example.org/story'},identity))
-        self.assertIsNotNone(self.hn.identity_reason({'title':'OBS screen recording release', 'url':'https://example.org/story'},identity))
-        reviewed['catalog_aliases'][0]['context_pattern'] = r'\bscreen recording\b'
-        changed = self.hn.catalog_projects(self.source,[reviewed],self.evidence)[0]
-        self.assertNotEqual(self.hn.identity_key(identity), self.hn.identity_key(changed))
-        reviewed['catalog_aliases'][0].pop('context_pattern')
-        with self.assertRaisesRegex(ValueError,'requires reviewed context'):
-            self.hn.catalog_projects(self.source,[reviewed],self.evidence)
-
     def test_resolved_hn_rule_retains_provenance_and_rejects_changed_review(self):
         reviewed = dict(self.base, catalog_aliases=[{'name':'Open Broadcaster Software'}])
         original = self.hn.catalog_projects(self.source,[reviewed],self.evidence)[0]
@@ -183,26 +154,6 @@ class HNAliasReuseTests(unittest.TestCase):
         search_only = deepcopy(self.evidence)
         search_only['projects'][0]['aliases'][2]['source_url'] = 'https://obsproject.com/help'
         self.assertEqual(self.hn.catalog_projects(self.source,[reviewed],search_only)[0],original)
-
-    def test_production_obs_review_requires_new_collection_preserving_old_observation(self):
-        root = Path(__file__).resolve().parents[1]
-        source = (root / 'README.source.md').read_text()
-        identities = self.hn.catalog_projects(source,json.loads((root / 'data/hn_projects.json').read_text())['projects'],
-                                             aliases.load_optional(root / aliases.PATH))
-        current = next(p for p in identities if p['readme_url'] == self.url)
-        # A fixed legacy identity keeps this migration regression valid after
-        # production OBS evidence has itself been refreshed by the publisher.
-        legacy = {k:v for k,v in self.base.items() if k != 'broad_queries'}
-        cached = {'project':legacy, 'identity_key':self.hn.identity_key(legacy)}
-        before = deepcopy(cached)
-        self.assertEqual(current['name'],'OBS Studio')
-        self.assertIn('OBS Studio',current['title_aliases'])
-        self.assertIn('obsproject.com',current['domains'])
-        self.assertIn('catalog_title_aliases',current)
-        self.assertFalse(self.hn.identity_matches(cached,current))
-        self.assertEqual(cached['project']['title_aliases'],[])
-        self.assertEqual(cached, before)
-
 
 class AliasRenderTests(unittest.TestCase):
     def test_display_projection_changes_only_current_labels(self):

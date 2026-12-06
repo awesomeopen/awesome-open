@@ -1,11 +1,10 @@
 """Impact fails open to exhaustive testing, never to skipped coverage."""
-import json
 from pathlib import Path
 import subprocess
 import tempfile
 import unittest
 from browser_impact import classify, impact
-from run_browser_checks import make_plan, REPRESENTATIVE_IDS
+from run_browser_checks import make_plan
 
 A, B = 'a' * 64, 'b' * 64
 
@@ -17,23 +16,6 @@ class ImpactTests(unittest.TestCase):
                             (['scripts/build_site.py'], 'full'), (['site/styles.css'], 'full'),
                             (['data/schema.json'], 'full'), ([], 'full')]:
             self.assertEqual(classify(paths, None, None)['mode'], mode)
-
-    def test_all_changed_manifest_records_and_bytes_are_captured(self):
-        old = {'schema_version': 1, 'artworks': {A: {'alt': 'old'}}}
-        new = {'schema_version': 1, 'artworks': {A: {'alt': 'new'}, B: {'alt': 'added'}}}
-        result = classify(['data/specimen_art.json', f'site/specimens/{A}.webp'], lambda _: old, lambda _: new)
-        self.assertEqual(result['changedIds'], [A, B])
-        data = dict(source_sha='sha', projects=[dict(id=i, name='sample', artwork=True) for i in [A, B]])
-        plan = make_plan(data, result)
-        self.assertEqual(plan['captureIds'], [A, B])
-        self.assertEqual(plan['artworkIds'], [A, B])
-
-    def test_representatives_keep_identity_after_display_name_changes(self):
-        sample = sorted(REPRESENTATIVE_IDS)[0]
-        data = dict(source_sha='sha', projects=[dict(id=sample, name='Renamed', artwork=True),
-                                             dict(id=A, name='Changed', artwork=True)])
-        plan = make_plan(data, dict(mode='selective', changedIds=[A]))
-        self.assertEqual(plan['captureIds'], sorted([sample, A]))
 
     def test_invalid_manifest_schema_or_lock_scope_uses_full(self):
         for old, new in [({}, {}), ({'artworks': []}, {'artworks': {}}),

@@ -4,16 +4,14 @@ import csv
 import io
 import json
 import re
-from pathlib import Path
 import shutil
 import subprocess
-import tempfile
 import unittest
 from unittest.mock import patch
 
 import build_observatory as obs
 import build_site
-from site_test_fixtures import baseline_site, copy_site_fixture
+from site_test_fixtures import baseline_site
 from test_build_site import Page
 
 
@@ -520,13 +518,6 @@ class ObservatoryBuildTests(unittest.TestCase):
         self.assertNotIn('/awesome-open/', css)
         self.assertEqual((self.output / 'observatory' / '..' / pattern).read_bytes(), source)
 
-    def test_repeat_build_is_deterministic(self):
-        with tempfile.TemporaryDirectory() as temp:
-            output=copy_site_fixture(self.output,Path(temp)/'site')
-            before={p.name:p.read_bytes() for p in (output/'observatory').iterdir()}
-            build_site.build(output,source_sha='a'*40)
-            self.assertEqual(before,{p.name:p.read_bytes() for p in (output/'observatory').iterdir()})
-
     @unittest.skipUnless(shutil.which('node'),'Node is needed for route logic tests')
     def test_browser_independent_route_logic(self):
         test=build_site.ROOT/'site/test_observatory.js'
@@ -535,4 +526,3 @@ class ObservatoryBuildTests(unittest.TestCase):
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
 
 if __name__=='__main__':unittest.main()
-

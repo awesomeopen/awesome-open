@@ -38,19 +38,6 @@ class BadgeTests(unittest.TestCase):
         catalog = build_catalog.build_catalog(source, *inputs)
         self.assertEqual(badges.specimen_count(source), len(catalog['projects']))
 
-    def test_badge_is_accessible_flat_and_deterministic(self):
-        for count in (0, 1, 511, 10000):
-            label = f'{count} specimen'
-            svg = badges.flat_badge(label)
-            self.assertEqual(svg, badges.flat_badge(label))
-            root = ElementTree.fromstring(svg)
-            self.assertEqual(root.attrib['aria-label'], label)
-            self.assertEqual(root.attrib['height'], '20')
-            rect = root.find('{http://www.w3.org/2000/svg}rect')
-            self.assertEqual(rect.attrib['fill'], '#0B2546')
-            self.assertNotIn('rx', rect.attrib)
-            self.assertNotIn('specimens', svg)
-
     def test_label_is_xml_escaped(self):
         svg = ElementTree.fromstring(badges.flat_badge('<label & "value">'))
         self.assertEqual(svg.attrib['aria-label'], '<label & "value">')

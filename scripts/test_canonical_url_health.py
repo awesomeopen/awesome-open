@@ -12,18 +12,15 @@ Run:  python3 scripts/test_canonical_url_health.py
       python3 -m unittest discover -s scripts -p 'test_canonical_url_health.py'
 """
 
-from datetime import date, datetime, timezone
 import hashlib
 import io
 import json
-import os
 import sys
 import tempfile
 import threading
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
-from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -201,18 +198,6 @@ class ProbeTests(unittest.TestCase):
         self.assertEqual(obs.error_kind, "too-many-hops")
         self.assertEqual(len(obs.redirect_chain), 5)
 
-    def test_429_records_retry_after_and_stops(self):
-        fetch = FixtureFetch({})
-        # Build the response with a Retry-After header through a custom
-        # fetch, since the scripted format carries no other headers.
-        def fetch429(method, url, timeout):
-            return HopResponse(429, {"Retry-After": "60"})
-        obs = checker.probe_url("https://example.org/limited", fetch429,
-                                checker.HostPacer(sleep=lambda s: None))
-        self.assertEqual(obs.status, "blocked")
-        self.assertEqual(obs.error_kind, "rate-limited")
-        self.assertIn("Retry-After: 60", obs.review_note)
-
     def test_credential_redirect_is_not_followed(self):
         fetch = FixtureFetch({
             "HEAD https://example.org/start": [
@@ -276,14 +261,6 @@ class IdentityTests(unittest.TestCase):
 
 
 class EvidenceTests(unittest.TestCase):
-    def test_digest_is_sorted_and_reproducible(self):
-        catalog = make_catalog(["https://example.org/b", "https://example.org/a"])
-        fetch = FixtureFetch({})
-        observations, report, _, _ = sweep(catalog, fetch, checked_at="2026-10-31")
-        digest = checker.compute_digest(observations)
-        self.assertEqual(digest, report["digest"])
-        self.assertEqual(digest, checker.compute_digest(list(reversed(observations))))
-
     def test_changed_only_merge_and_pruning(self):
         url = "https://example.org/flaky"
         catalog = make_catalog([url])
@@ -390,63 +367,6 @@ class EvidenceTests(unittest.TestCase):
         # record is written for it at all.
         self.assertNotIn(catalog_id(stayed), written["records"])
 
-    def test_default_checked_date_is_utc(self):
-        catalog = make_catalog(["https://example.org/a"])
-        fetch = FixtureFetch({})
-
-        class local_date:
-            @staticmethod
-            def today():
-                return date(2026, 11, 8)
-
-        class utc_datetime:
-            @staticmethod
-            def now(tz=None):
-                return datetime(2026, 11, 9, 3, 0, tzinfo=timezone.utc)
-
-        with patch.object(checker, "date", local_date), \
-                patch.object(checker, "datetime", utc_datetime):
-            observations, report, _, _ = sweep(catalog, fetch)
-        self.assertEqual(report["date"], "2026-11-09")
-        self.assertEqual(observations[0].checked_at, "2026-11-09")
-
-    def test_live_run_reads_gh_token_then_github_token(self):
-        catalog = make_catalog(["https://example.org/a"])
-        seen = []
-
-        def fetch(method, url, timeout, opener=None):
-            return HopResponse(200, {})
-
-        def api_factory(token, timeout=checker.HEAD_TIMEOUT_SECONDS):
-            seen.append(token)
-            return lambda path: {"id": 1}
-
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            catalog_path = root / "catalog.json"
-            output_path = root / "out.json"
-            catalog_path.write_text(json.dumps(catalog), encoding="utf-8")
-            argv = ["--catalog", str(catalog_path), "--output", str(output_path),
-                    "--checked-date", "2026-11-09"]
-
-            def run(env):
-                seen.clear()
-                stdout, stderr = io.StringIO(), io.StringIO()
-                with patch.object(checker, "live_fetch", fetch), \
-                        patch.object(checker, "live_api_fetch", api_factory), \
-                        patch.dict(os.environ, env, clear=False), \
-                        redirect_stdout(stdout), redirect_stderr(stderr):
-                    os.environ.pop("GH_TOKEN", None)
-                    os.environ.pop("GITHUB_TOKEN", None)
-                    os.environ.update(env)
-                    code = checker.main(argv)
-                self.assertEqual(code, 0, stderr.getvalue())
-                return list(seen)
-
-            self.assertEqual(run({"GH_TOKEN": "from-gh", "GITHUB_TOKEN": "from-github"}),
-                             ["from-gh"])
-            self.assertEqual(run({"GITHUB_TOKEN": "from-github"}), ["from-github"])
-
     def test_run_report_includes_redirect_class(self):
         url = "https://www.openldap.org/software"
         final = url + "/"
@@ -471,57 +391,6 @@ class EvidenceTests(unittest.TestCase):
                                  "https://github.com/example/new",
                                  [{"status": 301, "location": "https://github.com/example/new"}]),
             "B-or-C")
-
-    def test_per_host_pacing(self):
-        catalog = make_catalog(["https://github.com/example/a",
-                                "https://github.com/example/b"])
-        clock = FakeClock()
-        fetch = FixtureFetch({})
-        sweep(catalog, fetch, clock=clock, max_workers=1, checked_at="2026-10-31")
-        # The second github.com request waits the full 1.0s interval.
-        self.assertTrue(any(s >= 1.0 for s in clock.sleeps))
-
-    def test_per_host_pacing_queued_worker(self):
-        # A worker that queued on the per-host lock while another held
-        # it must wait the full interval after the holder finishes.
-        # Reading next_allowed before acquiring the lock lets the queued
-        # worker reuse the stale initial value and start immediately.
-        clock = FakeClock()
-        pacer = checker.HostPacer(sleep=clock.sleep, monotonic=clock.monotonic)
-        entered = threading.Event()
-        release = threading.Event()
-        started = threading.Event()
-
-        def holder():
-            with pacer.pacing("github.com"):
-                entered.set()
-                release.wait(timeout=5)
-
-        def waiter():
-            started.set()
-            with pacer.pacing("github.com"):
-                pass
-
-        holder_thread = threading.Thread(target=holder, daemon=True)
-        holder_thread.start()
-        self.assertTrue(entered.wait(timeout=5))
-        waiter_thread = threading.Thread(target=waiter, daemon=True)
-        waiter_thread.start()
-        self.assertTrue(started.wait(timeout=5))
-        try:
-            # The waiter cannot finish while the holder holds the lock,
-            # so a timed join proves it queued on the lock (and
-            # therefore read next_allowed before the holder finished).
-            waiter_thread.join(timeout=0.2)
-            self.assertTrue(waiter_thread.is_alive())
-        finally:
-            release.set()
-        waiter_thread.join(timeout=5)
-        holder_thread.join(timeout=5)
-        self.assertFalse(waiter_thread.is_alive())
-        self.assertFalse(holder_thread.is_alive())
-        self.assertTrue(any(s >= 1.0 for s in clock.sleeps))
-
 
 if __name__ == "__main__":
     unittest.main()

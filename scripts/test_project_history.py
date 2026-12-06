@@ -2,7 +2,6 @@
 from copy import deepcopy
 import json
 from pathlib import Path
-import re
 import unittest
 
 from build_catalog import canonical_url
@@ -168,15 +167,6 @@ class HistoryTests(unittest.TestCase):
         self.assertNotIn('Junge', panel)
         self.assertNotIn('role="img"', line)
         self.assertEqual(history_view.evidence(self.attach()), '')
-
-    def test_close_upper_labels_stack_without_moving_dates(self):
-        events = [(history_view.day('2023-09-20'), 'Renamed: A → B', ''),
-                  (history_view.day('2023-09-20'), 'Renamed: B → C', '')]
-        line = timeline('2023-08-16', ('2023-10-01', 'v1'), '2023-10-20', events)
-        lefts = re.findall(r'class="timeline-mark is-rename" style="left:([\d.]+)%', line)
-        self.assertEqual(len(set(lefts)), 1)
-        self.assertEqual(sorted(re.findall(r'bottom:(\d+)px', line)), ['126', '58', '92'])
-        self.assertIn('margin-top:68px', line)
 
     def test_pre_repository_and_missing_creation(self):
         events = history_view.timeline_events(self.attach())

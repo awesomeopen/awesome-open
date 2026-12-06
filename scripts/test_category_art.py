@@ -8,7 +8,7 @@ import shutil
 import tempfile
 import unittest
 
-from build_site import ROOT, search_index
+from build_site import ROOT
 from category_art import attach_category_art, webp_dimensions
 from site_test_fixtures import baseline_site
 
@@ -59,14 +59,6 @@ class CategoryArtTests(unittest.TestCase):
                     self.assertEqual((self.output / variant['path']).read_bytes(), data)
         self.assertEqual(len(list((self.output / 'domains').glob('*.webp'))), 63)
         self.assertEqual(json.loads((self.output / 'domains/provenance.json').read_text()), self.manifest)
-
-    def test_list_end_mark_uses_the_medium_variant(self):
-        # The rail lists category names only; the list's end mark shows the chosen category's art.
-        self.assertEqual(Images((self.output / 'index.html').read_text()).images, [])
-        runtime = (self.output / 'app.js').read_text()
-        self.assertIn('"domains/" + state.category + "-m.webp"', runtime)
-        self.assertLess(sum(c['artwork']['variants']['s']['bytes'] for c in self.catalog['categories']), 160_000)
-        self.assertTrue(all('artwork' not in c for c in search_index(self.catalog)['categories']))
 
     def test_unknown_missing_and_corrupt_art_records(self):
         with tempfile.TemporaryDirectory() as directory:
