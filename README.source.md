@@ -481,6 +481,7 @@
 | [Open Stage Control](https://openstagecontrol.ammd.net) | Modular OSC and MIDI controller. |
 | [OpenStrand Studio](https://github.com/ysetbon/OpenStrandStudio) | Desktop editor for knot and weave diagrams with editable strands and over-under masking. |
 | [Open Streaming Platform](https://gitlab.com/osp-group/flask-nginx-rtmp-manager) | Self-hosted RTMP video streaming server with recording, on-demand playback, clips, and channel chat. |
+| [OpenStream](https://github.com/coskunozel/openstream) | Flutter playlist player for Windows, Android and iOS with M3U, M3U8 and JSON sources, search and favorites. |
 | [OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) | Subdivision surface library. |
 | [OpenSV](https://github.com/MetaMikuAI/OpenSV) | Command-line tools and a local interface for training singing-voice models and rendering songs. |
 | [OpenTabletArtist](https://github.com/TheSevenPens/OpenTabletArtist) | Windows application for configuring drawing tablets through OpenTabletDriver. |
@@ -620,6 +621,7 @@
 | [Open-Meteo](https://github.com/open-meteo/open-meteo) | Weather API providing forecasts and historical weather data. |
 | [OpenMM](https://github.com/openmm/openmm) | Molecular simulation toolkit with GPU acceleration. |
 | [OpenModelica](https://github.com/OpenModelica/OpenModelica) | Modelica-based modeling and simulation environment. |
+| [openmodelicaup](https://github.com/OpenModelica/openmodelicaup) | Installs, updates and switches between OpenModelica nightly builds on Windows, Linux and macOS. |
 | [OpenMolcas](https://github.com/Molcas/OpenMolcas) | Quantum chemistry software for electronic-structure calculations. |
 | [Open MPI](https://www.open-mpi.org/) | Message Passing Interface implementation for parallel applications across processes and computing nodes. |
 | [OpenMS](https://github.com/OpenMS/OpenMS) | Mass-spectrometry data management and analysis tools. |
