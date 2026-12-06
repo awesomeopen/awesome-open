@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-05T13:35:11Z",
+  "collected_at": "2026-12-06T05:03:46Z",
   "method_version": "1",
   "provider_retry_after": {
-    "languages": "2026-12-05T14:35:11Z",
-    "release": "2026-12-05T14:35:11Z",
+    "languages": null,
+    "release": null,
     "scorecard": null
   },
   "repositories": {
@@ -1901,13 +1901,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"3ab222957e6c3d7460829beb92e1ddb5cc7b0a9f68406fb3610c6c06644f5d99\"",
+        "etag": "\"57e372e65e05abe29e7d07b1e2709277d5b218c5cbeba3660a378faca914f085\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-12-03T05:26:09Z",
           "source_commit": null,
           "tool_commit": null,
@@ -1919,7 +1919,7 @@
             "tag_name": "runsc-20261123.0-62-devpts-isig1-cow1-recyc2-mapr1-segv1-admit1"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/andylizf/open-daytona/releases/latest",
         "status": "available",
@@ -2355,13 +2355,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"c6affb84379baf784f1c8434a71faadca442a8c0d808101b663c1f2ef1b60738\"",
+        "etag": "\"3a2ed07fc586a0260c5e08e62d9be35cf61d5eec199ec1286c0b4b995c58367a\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-01T22:00:37Z",
           "source_commit": null,
           "tool_commit": null,
@@ -2373,7 +2373,7 @@
             "tag_name": "0.33.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/aous72/openjph/releases/latest",
         "status": "available",
@@ -4134,13 +4134,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"60190e6040f60f244d2c1fa6db43582ef975d7331c3bd2dcce16824b405b55f0\"",
+        "etag": "\"2757296a9ca758982257b068aba126be3a1b24e45b6cafa226996d4aa78e99c7\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-29T12:15:30Z",
           "source_commit": null,
           "tool_commit": null,
@@ -4152,7 +4152,7 @@
             "tag_name": "v2.3.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/chanyouhi/openwsa/releases/latest",
         "status": "available",
@@ -5913,25 +5913,25 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"659dd9ca127c5d766d9f44c7a26be036af5217e86157074e16022a8a5e8712d4\"",
+        "etag": "\"655482733fdeb11a2e2a91d4ee6b9e5bf679a6a70eb3997d124277e67737dad9\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
-          "observed_at": "2026-12-01T00:16:00Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-05T05:39:08Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "html_url": "https://github.com/daleeb/OpenGangsters/releases/tag/v1.2",
-            "published_at": "2026-12-01T00:16:00Z",
-            "release_id": 464105747,
-            "tag_name": "v1.2"
+            "html_url": "https://github.com/daleeb/OpenGangsters/releases/tag/v1.3",
+            "published_at": "2026-12-05T05:39:08Z",
+            "release_id": 470056259,
+            "tag_name": "v1.3"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/daleeb/opengangsters/releases/latest",
         "status": "available",
@@ -5982,7 +5982,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -8283,13 +8283,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"86028551bf67d6597879012a1fd9109340d0cdaaca50479fddf01419644df140\"",
+        "etag": "\"91a40a22f01460a72802a0d88fea286612c3032288d0f069c83ade65fb4f515d\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-11T18:32:33Z",
           "source_commit": null,
           "tool_commit": null,
@@ -8301,7 +8301,7 @@
             "tag_name": "1.21.11/0.12.1"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/fnuecke/oc2/releases/latest",
         "status": "available",
@@ -9700,13 +9700,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"27c1f2daa0a52a05e58f4be3b5cf05b215f9d58be6289ddfff6b0fdd905f5785\"",
+        "etag": "\"006199f401adb1fe78ea4dca35725e3fa3f974a3e7fe8daf6c11e3f425162908\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-15T10:37:44Z",
           "source_commit": null,
           "tool_commit": null,
@@ -9718,7 +9718,7 @@
             "tag_name": "1.10.8"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/habzg/opencomputers-modernized/releases/latest",
         "status": "available",
@@ -11636,13 +11636,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"8722a0c5d8ad3b32afca2da3f765642c3fe59df3fb4a227794eb67bc8cfe4f12\"",
+        "etag": "\"5be9e7c7071bede08382a39e57ca2b91a1ee7d6d54dd170cf6282af47f043183\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-30T17:58:20Z",
           "source_commit": null,
           "tool_commit": null,
@@ -11654,7 +11654,7 @@
             "tag_name": "v0.7.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/jacobnwolf/opencode-subagent-router/releases/latest",
         "status": "available",
@@ -23835,33 +23835,33 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T06:19:24Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T06:19:24Z",
-          "observed_at": "2026-11-23T00:00:00Z",
-          "source_commit": "e608f7b79498b0c6b7c63c6afa9356bfa3ce2932",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "bf20ab0efa0daba7c7542f629aec47ded4c42164",
           "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
           "tool_version": "v5.7.0",
           "value": {
             "checks": [
               {
                 "name": "Code-Review",
-                "reason": "Found 4/17 approved changesets -- score normalized to 2",
-                "score": 2
+                "reason": "Found 5/9 approved changesets -- score normalized to 5",
+                "score": 5
+              },
+              {
+                "name": "Dangerous-Workflow",
+                "reason": "no workflows found",
+                "score": null
               },
               {
                 "name": "Maintained",
-                "reason": "30 commit(s) and 19 issue activity found in the last 90 days -- score normalized to 10",
+                "reason": "30 commit(s) and 9 issue activity found in the last 90 days -- score normalized to 10",
                 "score": 10
-              },
-              {
-                "name": "Token-Permissions",
-                "reason": "No tokens found",
-                "score": null
               },
               {
                 "name": "Packaging",
@@ -23869,8 +23869,8 @@
                 "score": null
               },
               {
-                "name": "Dangerous-Workflow",
-                "reason": "no workflows found",
+                "name": "Token-Permissions",
+                "reason": "No tokens found",
                 "score": null
               },
               {
@@ -23894,14 +23894,14 @@
                 "score": 10
               },
               {
-                "name": "Pinned-Dependencies",
-                "reason": "no dependencies found",
-                "score": null
-              },
-              {
                 "name": "Signed-Releases",
                 "reason": "Project has not signed or included provenance with any releases.",
                 "score": 0
+              },
+              {
+                "name": "Pinned-Dependencies",
+                "reason": "no dependencies found",
+                "score": null
               },
               {
                 "name": "Branch-Protection",
@@ -23920,10 +23920,10 @@
               }
             ],
             "repository": "github.com/openemr/openemr",
-            "score": 3.9
+            "score": 4.3
           }
         },
-        "last_success_at": "2026-11-28T06:19:24Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openemr/openemr",
         "status": "partial",
@@ -29969,7 +29969,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -31371,13 +31371,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-09T00:00:00Z",
           "source_commit": "64dbc89fafc1e7869e8bf48b1bc74611f9ce9cb0",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
@@ -31459,7 +31459,7 @@
             "score": 4.5
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openrewrite/rewrite",
         "status": "partial",
@@ -32023,13 +32023,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-16T00:00:00Z",
           "source_commit": "40189a0f714d76365b6e4723305d59c1def4ce66",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
@@ -32111,7 +32111,7 @@
             "score": 5.5
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openscad/openscad",
         "status": "partial",
@@ -33007,13 +33007,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-23T00:00:00Z",
           "source_commit": "7e098de20dd7c97f3c9743c41c80e1fc1334cc56",
           "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
@@ -33095,7 +33095,7 @@
             "score": 5.1
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/opensim-org/opensim-core",
         "status": "partial",
@@ -33727,19 +33727,29 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-09T00:00:00Z",
-          "source_commit": "1d28115e040b792075a391de01b0f0c033a4850a",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "7eb0ba1cbe23449ea2c52d8117f214a571b3af0c",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
+              {
+                "name": "Maintained",
+                "reason": "30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
+                "score": 10
+              },
+              {
+                "name": "Code-Review",
+                "reason": "Found 0/30 approved changesets -- score normalized to 0",
+                "score": 0
+              },
               {
                 "name": "Security-Policy",
                 "reason": "security policy file detected",
@@ -33756,23 +33766,13 @@
                 "score": null
               },
               {
-                "name": "Maintained",
-                "reason": "30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
+                "name": "Binary-Artifacts",
+                "reason": "no binaries found in the repo",
                 "score": 10
-              },
-              {
-                "name": "Code-Review",
-                "reason": "Found 0/30 approved changesets -- score normalized to 0",
-                "score": 0
               },
               {
                 "name": "Token-Permissions",
                 "reason": "GitHub workflow tokens follow principle of least privilege",
-                "score": 10
-              },
-              {
-                "name": "Binary-Artifacts",
-                "reason": "no binaries found in the repo",
                 "score": 10
               },
               {
@@ -33786,6 +33786,11 @@
                 "score": 0
               },
               {
+                "name": "Signed-Releases",
+                "reason": "no releases found",
+                "score": null
+              },
+              {
                 "name": "License",
                 "reason": "license file detected",
                 "score": 9
@@ -33794,11 +33799,6 @@
                 "name": "Fuzzing",
                 "reason": "project is fuzzed",
                 "score": 10
-              },
-              {
-                "name": "Signed-Releases",
-                "reason": "no releases found",
-                "score": null
               },
               {
                 "name": "Pinned-Dependencies",
@@ -33815,7 +33815,7 @@
             "score": 7.6
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openssh/openssh-portable",
         "status": "partial",
@@ -33889,17 +33889,17 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-09T00:00:00Z",
-          "source_commit": "b73e7d517e543fadcc6002dd32be22e8a2c6e26b",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "2c112b259312115ff6a880cf6a3cf47acc7f8b8d",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
               {
@@ -33913,14 +33913,14 @@
                 "score": null
               },
               {
-                "name": "Maintained",
-                "reason": "30 commit(s) and 14 issue activity found in the last 90 days -- score normalized to 10",
-                "score": 10
-              },
-              {
                 "name": "Token-Permissions",
                 "reason": "No tokens found",
                 "score": null
+              },
+              {
+                "name": "Maintained",
+                "reason": "30 commit(s) and 6 issue activity found in the last 90 days -- score normalized to 10",
+                "score": 10
               },
               {
                 "name": "Dangerous-Workflow",
@@ -33938,18 +33938,13 @@
                 "score": 5
               },
               {
-                "name": "License",
-                "reason": "license file detected",
-                "score": 10
-              },
-              {
                 "name": "Binary-Artifacts",
                 "reason": "no binaries found in the repo",
                 "score": 10
               },
               {
-                "name": "Fuzzing",
-                "reason": "project is fuzzed",
+                "name": "License",
+                "reason": "license file detected",
                 "score": 10
               },
               {
@@ -33961,6 +33956,11 @@
                 "name": "Pinned-Dependencies",
                 "reason": "dependency not pinned by hash detected -- score normalized to 0",
                 "score": 0
+              },
+              {
+                "name": "Fuzzing",
+                "reason": "project is fuzzed",
+                "score": 10
               },
               {
                 "name": "Signed-Releases",
@@ -33977,7 +33977,7 @@
             "score": 6.3
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openssl/openssl",
         "status": "partial",
@@ -34027,11 +34027,11 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
-        "error": null,
+        "checked_at": "2026-12-06T05:03:46Z",
+        "error": "not_found",
         "etag": null,
-        "fetch_status": "ok",
-        "http_status": 200,
+        "fetch_status": "not_found",
+        "http_status": 404,
         "last_good": {
           "fetched_at": "2026-11-28T05:38:49Z",
           "observed_at": "2026-11-16T00:00:00Z",
@@ -34118,7 +34118,7 @@
         "last_success_at": "2026-11-28T05:38:49Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openstack/cinder",
-        "status": "partial",
+        "status": "stale",
         "success_time_precision": "second"
       }
     },
@@ -34167,13 +34167,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-16T00:00:00Z",
           "source_commit": "f29f0d4536315ecf598e8a000f133ca0e6eb2e37",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
@@ -34255,7 +34255,7 @@
             "score": 4.1
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openstack/swift",
         "status": "partial",
@@ -34355,7 +34355,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -35203,11 +35203,11 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
-        "error": null,
+        "checked_at": "2026-12-06T05:03:46Z",
+        "error": "not_found",
         "etag": null,
-        "fetch_status": "ok",
-        "http_status": 200,
+        "fetch_status": "not_found",
+        "http_status": 404,
         "last_good": {
           "fetched_at": "2026-11-28T05:38:49Z",
           "observed_at": "2026-11-02T00:00:00Z",
@@ -36035,13 +36035,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-23T00:00:00Z",
           "source_commit": "62b6251ba0d225e3dc262a817a4f8bfb32c88936",
           "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
@@ -36123,7 +36123,7 @@
             "score": 8.5
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openvinotoolkit/openvino",
         "status": "partial",
@@ -36571,13 +36571,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-23T00:00:00Z",
           "source_commit": "e77c3bac93f5f62234e5e586b6b02488a43e4557",
           "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
@@ -36659,7 +36659,7 @@
             "score": 4.7
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openvswitch/ovs",
         "status": "partial",
@@ -36856,11 +36856,11 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
-        "error": null,
+        "checked_at": "2026-12-06T05:03:46Z",
+        "error": "not_found",
         "etag": null,
-        "fetch_status": "ok",
-        "http_status": 200,
+        "fetch_status": "not_found",
+        "http_status": 404,
         "last_good": {
           "fetched_at": "2026-11-28T05:38:49Z",
           "observed_at": "2026-11-23T00:00:00Z",
@@ -36947,7 +36947,7 @@
         "last_success_at": "2026-11-28T05:38:49Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openwisp/openwisp-controller",
-        "status": "partial",
+        "status": "stale",
         "success_time_precision": "second"
       }
     },
@@ -37139,38 +37139,38 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-23T00:00:00Z",
-          "source_commit": "ce245c873917cfbb412244dad80e395effed3167",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "43276866f7fd98951943de8110351b317e382f82",
           "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
           "tool_version": "v5.7.0",
           "value": {
             "checks": [
+              {
+                "name": "Code-Review",
+                "reason": "Found 14/16 approved changesets -- score normalized to 8",
+                "score": 8
+              },
+              {
+                "name": "Maintained",
+                "reason": "30 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10",
+                "score": 10
+              },
               {
                 "name": "Packaging",
                 "reason": "packaging workflow not detected",
                 "score": null
               },
               {
-                "name": "Maintained",
-                "reason": "30 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 10",
-                "score": 10
-              },
-              {
                 "name": "Dangerous-Workflow",
                 "reason": "no dangerous workflow patterns detected",
                 "score": 10
-              },
-              {
-                "name": "Code-Review",
-                "reason": "Found 19/24 approved changesets -- score normalized to 7",
-                "score": 7
               },
               {
                 "name": "Security-Policy",
@@ -37193,19 +37193,14 @@
                 "score": 9
               },
               {
-                "name": "Fuzzing",
-                "reason": "project is not fuzzed",
-                "score": 0
-              },
-              {
                 "name": "Binary-Artifacts",
                 "reason": "no binaries found in the repo",
                 "score": 10
               },
               {
-                "name": "Branch-Protection",
-                "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
-                "score": null
+                "name": "Fuzzing",
+                "reason": "project is not fuzzed",
+                "score": 0
               },
               {
                 "name": "Signed-Releases",
@@ -37213,21 +37208,26 @@
                 "score": null
               },
               {
-                "name": "Pinned-Dependencies",
-                "reason": "dependency not pinned by hash detected -- score normalized to 0",
-                "score": 0
+                "name": "Branch-Protection",
+                "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+                "score": null
               },
               {
                 "name": "SAST",
                 "reason": "SAST tool is not run on all commits -- score normalized to 0",
                 "score": 0
+              },
+              {
+                "name": "Pinned-Dependencies",
+                "reason": "dependency not pinned by hash detected -- score normalized to 0",
+                "score": 0
               }
             ],
             "repository": "github.com/openwrt/openwrt",
-            "score": 5.8
+            "score": 5.9
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openwrt/openwrt",
         "status": "partial",
@@ -37428,19 +37428,34 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-28T01:37:30Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-05T01:37:07Z",
           "source_commit": "4840e2d1e130ab15654eb815aed9033059ba56ea",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
           "tool_version": "v5.6.0",
           "value": {
             "checks": [
+              {
+                "name": "Code-Review",
+                "reason": "all changesets reviewed",
+                "score": 10
+              },
+              {
+                "name": "Maintained",
+                "reason": "30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
+                "score": 10
+              },
+              {
+                "name": "Dangerous-Workflow",
+                "reason": "no dangerous workflow patterns detected",
+                "score": 10
+              },
               {
                 "name": "Dependency-Update-Tool",
                 "reason": "update tool detected",
@@ -37457,21 +37472,6 @@
                 "score": 10
               },
               {
-                "name": "Dangerous-Workflow",
-                "reason": "no dangerous workflow patterns detected",
-                "score": 10
-              },
-              {
-                "name": "Code-Review",
-                "reason": "all changesets reviewed",
-                "score": 10
-              },
-              {
-                "name": "Maintained",
-                "reason": "30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
-                "score": 10
-              },
-              {
                 "name": "Binary-Artifacts",
                 "reason": "no binaries found in the repo",
                 "score": 10
@@ -37482,19 +37482,14 @@
                 "score": 5
               },
               {
-                "name": "Packaging",
-                "reason": "packaging workflow detected",
-                "score": 10
-              },
-              {
-                "name": "License",
-                "reason": "license file detected",
-                "score": 10
-              },
-              {
                 "name": "Vulnerabilities",
                 "reason": "26 existing vulnerabilities detected",
                 "score": 0
+              },
+              {
+                "name": "SAST",
+                "reason": "SAST tool is run on all commits",
+                "score": 10
               },
               {
                 "name": "Fuzzing",
@@ -37502,8 +37497,13 @@
                 "score": 10
               },
               {
-                "name": "SAST",
-                "reason": "SAST tool is run on all commits",
+                "name": "Packaging",
+                "reason": "packaging workflow detected",
+                "score": 10
+              },
+              {
+                "name": "License",
+                "reason": "license file detected",
                 "score": 10
               },
               {
@@ -37536,7 +37536,7 @@
             "score": 7.8
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openyurtio/openyurt",
         "status": "partial",
@@ -37676,22 +37676,22 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-16T00:00:00Z",
-          "source_commit": "c913da86156eba3243cc1ef515e98d69887654a7",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "a45cdc032be8e084b31d4a046fa60c179f6870cb",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
               {
                 "name": "Maintained",
-                "reason": "30 commit(s) and 2 issue activity found in the last 90 days -- score normalized to 10",
+                "reason": "30 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 10",
                 "score": 10
               },
               {
@@ -37701,8 +37701,8 @@
               },
               {
                 "name": "Code-Review",
-                "reason": "Found 9/30 approved changesets -- score normalized to 3",
-                "score": 3
+                "reason": "Found 14/30 approved changesets -- score normalized to 4",
+                "score": 4
               },
               {
                 "name": "Packaging",
@@ -37740,11 +37740,6 @@
                 "score": 0
               },
               {
-                "name": "Pinned-Dependencies",
-                "reason": "dependency not pinned by hash detected -- score normalized to 0",
-                "score": 0
-              },
-              {
                 "name": "Branch-Protection",
                 "reason": "branch protection is not maximal on development and all release branches",
                 "score": 8
@@ -37755,16 +37750,21 @@
                 "score": 8
               },
               {
+                "name": "Pinned-Dependencies",
+                "reason": "dependency not pinned by hash detected -- score normalized to 0",
+                "score": 0
+              },
+              {
                 "name": "SAST",
                 "reason": "SAST tool is run on all commits",
                 "score": 10
               }
             ],
             "repository": "github.com/openzfs/zfs",
-            "score": 6.1
+            "score": 6.2
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openzfs/zfs",
         "status": "partial",
@@ -38047,13 +38047,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-16T00:00:00Z",
           "source_commit": "7698dc7e259ae2da03c50b75b910a27ac6f2889e",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
@@ -38135,7 +38135,7 @@
             "score": 6.9
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/opf/openproject",
         "status": "partial",
@@ -38296,13 +38296,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-16T00:00:00Z",
           "source_commit": "dd385925e974873e5cdf44fe3599ae40e1866166",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
@@ -38384,7 +38384,7 @@
             "score": 5.1
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/oracle/opengrok",
         "status": "partial",
@@ -38421,7 +38421,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -39028,24 +39028,19 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-16T00:00:00Z",
-          "source_commit": "57ab3c4085e5d629b5f9d4b1fcb5b5e1b9a64998",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "36e281175d624b98a653556e5aad53d4ef41dc97",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
-              {
-                "name": "Code-Review",
-                "reason": "Found 2/15 approved changesets -- score normalized to 1",
-                "score": 1
-              },
               {
                 "name": "Maintained",
                 "reason": "30 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 10",
@@ -39055,6 +39050,11 @@
                 "name": "Packaging",
                 "reason": "packaging workflow not detected",
                 "score": null
+              },
+              {
+                "name": "Code-Review",
+                "reason": "Found 8/18 approved changesets -- score normalized to 4",
+                "score": 4
               },
               {
                 "name": "Security-Policy",
@@ -39082,11 +39082,6 @@
                 "score": 10
               },
               {
-                "name": "Pinned-Dependencies",
-                "reason": "dependency not pinned by hash detected -- score normalized to 0",
-                "score": 0
-              },
-              {
                 "name": "Fuzzing",
                 "reason": "project is not fuzzed",
                 "score": 0
@@ -39107,16 +39102,21 @@
                 "score": 3
               },
               {
+                "name": "Pinned-Dependencies",
+                "reason": "dependency not pinned by hash detected -- score normalized to 0",
+                "score": 0
+              },
+              {
                 "name": "SAST",
                 "reason": "SAST tool is not run on all commits -- score normalized to 0",
                 "score": 0
               }
             ],
             "repository": "github.com/pkp/ojs",
-            "score": 4.9
+            "score": 5.2
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/pkp/ojs",
         "status": "partial",
@@ -39815,13 +39815,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-16T00:00:00Z",
           "source_commit": "e76b0b2489a3ec2cf8fa044019a1975b446318a7",
           "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
@@ -39903,7 +39903,7 @@
             "score": 4.7
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/rdiankov/openrave",
         "status": "partial",
@@ -40434,14 +40434,14 @@
     "rossecho/openreception": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T12:17:32Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"b2a8c6e7031eda34703a8bb5704163e8de3a07220d592682b8c334181868207f\"",
+        "etag": "\"dd6a76b7c1586a774a4be012f83bf916bc615b85892ac5988927d5e378e12bfd\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T12:17:32Z",
-          "observed_at": "2026-11-23T12:17:32Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -40454,7 +40454,7 @@
             "PowerShell": 3524
           }
         },
-        "last_success_at": "2026-11-23T12:17:32Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/rossecho/openreception/languages",
         "status": "available",
@@ -40490,14 +40490,14 @@
     "rpng/open_vins": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T12:17:32Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"d61d81c70366b200f8329b263315e54314ebebf350d7b93f1602ecc010117150\"",
+        "etag": "\"cd1959ffda1bbc6be6ef53d50d2900432dcbfa8444345995504b8df457624301\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T12:17:32Z",
-          "observed_at": "2026-11-23T12:17:32Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -40510,7 +40510,7 @@
             "Shell": 23685
           }
         },
-        "last_success_at": "2026-11-23T12:17:32Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/rpng/open_vins/languages",
         "status": "available",
@@ -40544,38 +40544,38 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
-          "observed_at": "2026-11-02T00:00:00Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-11-30T00:00:00Z",
           "source_commit": "69488123ed9362dd44b6f28e7f4680abbff1442b",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
-              {
-                "name": "Maintained",
-                "reason": "0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0",
-                "score": 0
-              },
               {
                 "name": "Code-Review",
                 "reason": "Found 3/10 approved changesets -- score normalized to 3",
                 "score": 3
               },
               {
-                "name": "Packaging",
-                "reason": "packaging workflow not detected",
-                "score": null
-              },
-              {
                 "name": "Dangerous-Workflow",
                 "reason": "no dangerous workflow patterns detected",
                 "score": 10
+              },
+              {
+                "name": "Maintained",
+                "reason": "0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0",
+                "score": 0
+              },
+              {
+                "name": "Packaging",
+                "reason": "packaging workflow not detected",
+                "score": null
               },
               {
                 "name": "Token-Permissions",
@@ -40603,6 +40603,11 @@
                 "score": 0
               },
               {
+                "name": "Branch-Protection",
+                "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+                "score": null
+              },
+              {
                 "name": "License",
                 "reason": "license file detected",
                 "score": 10
@@ -40613,18 +40618,13 @@
                 "score": null
               },
               {
-                "name": "Branch-Protection",
-                "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
-                "score": null
+                "name": "SAST",
+                "reason": "SAST tool is not run on all commits -- score normalized to 0",
+                "score": 0
               },
               {
                 "name": "Pinned-Dependencies",
                 "reason": "dependency not pinned by hash detected -- score normalized to 0",
-                "score": 0
-              },
-              {
-                "name": "SAST",
-                "reason": "SAST tool is not run on all commits -- score normalized to 0",
                 "score": 0
               }
             ],
@@ -40632,30 +40632,30 @@
             "score": 3.4
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/rpng/open_vins",
-        "status": "stale",
+        "status": "partial",
         "success_time_precision": "second"
       }
     },
     "sandlbn/polyend-tracker-re": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"0f64990b83f1b33fcb11051e0aea21ee67459cc81e910669e8c9079633f2551f\"",
+        "etag": "\"8c8fedcf70855d1ec4b51c3e5f6a4b0dc1e69383a4d75fdf1632da25a2c331d4\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "C": 14995,
-            "C++": 5857076,
+            "C++": 5867319,
             "Linker Script": 7155,
             "Makefile": 37657,
             "NASL": 99700,
@@ -40663,7 +40663,7 @@
             "Shell": 11847
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/sandlbn/polyend-tracker-re/languages",
         "status": "available",
@@ -40712,14 +40712,14 @@
     "scoheart/openrar": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"d77591ee166a9f495e290fa833ebe1643c55401c02e18cdaedee1336e4d82924\"",
+        "etag": "\"2729c2ef616b79c60a54594b9d064e8e106fa5eca34f47277df670c872de6eb7\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -40729,7 +40729,7 @@
             "Swift": 27811
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/scoheart/openrar/languages",
         "status": "available",
@@ -40765,14 +40765,14 @@
     "securiteru/openlaunch": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"15ce064ed601bf52a610478fc8b2e6e156f920f1f6e74f43b37df990c160156a\"",
+        "etag": "\"08193d07fbfbe2d0ad72c4dada5c31fb27c4a76293b67024240b1d525ac0b63a\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -40782,7 +40782,7 @@
             "Python": 15302
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/securiteru/openlaunch/languages",
         "status": "available",
@@ -40818,14 +40818,14 @@
     "seemoo-lab/openhaystack": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"192eac75150a6116d2effa9e8bb4f49e6aae3f9551bef429e5ce1c0725535f03\"",
+        "etag": "\"690f0b0ad3f78a496fa19fb8b78f6db7bfa4c53fee6eef64eb34ba1c950cae07\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -40844,7 +40844,7 @@
             "Swift": 240358
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/seemoo-lab/openhaystack/languages",
         "status": "available",
@@ -40893,14 +40893,14 @@
     "sfttech/openage": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"feb860ab39a022913878ef805cd9117960101bbc3eef7e328aece42578fea3e3\"",
+        "etag": "\"355b9da2bdde890a805715315d9982fb16f4a4cb0e037f336b03504f888c8373\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -40921,7 +40921,7 @@
             "Vim Snippet": 150
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/sfttech/openage/languages",
         "status": "available",
@@ -40970,7 +40970,7 @@
     "shadowwalker2014/open-sunsama": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -41011,14 +41011,14 @@
     "shayekhbinislam/openrag": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"07bffb8713d72f2caff282876535a2b9c2fd3a3fc200687ef7db24598dc98832\"",
+        "etag": "\"95aa8e3aeed0dc974f925a2ac747eb1aa4e174edd4c6c0c52ce798aefd96e376\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41026,7 +41026,7 @@
             "Python": 165225
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/shayekhbinislam/openrag/languages",
         "status": "available",
@@ -41062,7 +41062,7 @@
     "shoemoney/openskitch": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -41103,14 +41103,14 @@
     "simonliu-ai-product/open-dashboard": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"3b512927a198a836cd99f1818397fd0aa4452cc6ad0628f8d1a78db8cbe553e5\"",
+        "etag": "\"24635d34dad403ab67c9714f4a76fc3356c8b18f323a6df5a01ed7c745ac9f51\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41120,7 +41120,7 @@
             "TypeScript": 1733036
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/simonliu-ai-product/open-dashboard/languages",
         "status": "available",
@@ -41169,26 +41169,26 @@
     "simonliu-ai-product/open-doc": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"44215e6be1a5a7a62dadfa02b0f0daa9386aa576d7b2d333d1aa0a44d69639fc\"",
+        "etag": "\"4b3ac3b408f22d4966f5ea878155c6babbc7ac447e61623524ce69b155d013d0\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "CSS": 13085,
             "HTML": 292,
-            "JavaScript": 14501,
+            "JavaScript": 51923,
             "Mermaid": 686,
-            "TypeScript": 2159173
+            "TypeScript": 2614727
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/simonliu-ai-product/open-doc/languages",
         "status": "available",
@@ -41237,14 +41237,14 @@
     "simonoppowa/opennutritracker": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"b96fcc1048c647e57729f38f167a5aa36b32c37db259470d07cf73296bc5ffa0\"",
+        "etag": "\"48bdcd600d3b6c6cd15599345f162db8808c55242837bd9ab5247e4319db4840\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41260,7 +41260,7 @@
             "Swift": 13214
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/simonoppowa/opennutritracker/languages",
         "status": "available",
@@ -41309,14 +41309,14 @@
     "sindresorhus/open": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"57b6b571e2e3050f187117aaf8dd390230ce0af5a9bd4f1650e647d30840245d\"",
+        "etag": "\"5c294c93d16aaa466d6c959be5ea399c9050c1c7430e524e414916736d480035\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41325,7 +41325,7 @@
             "TypeScript": 458
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/sindresorhus/open/languages",
         "status": "available",
@@ -41490,13 +41490,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"c1b5133cbec1a317be120ff8cdb2c2c8ce5747455dd5f77b18837bb1b9de43d5\"",
+        "etag": "\"ffc5c2c78949eb9d72b8c51035da453974001565ca8cd129329a0a20b94d31d2\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-12-04T10:28:13Z",
           "source_commit": null,
           "tool_commit": null,
@@ -41508,7 +41508,7 @@
             "tag_name": "1.8.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/solucetechnologies/openmailbox/releases/latest",
         "status": "available",
@@ -41531,7 +41531,7 @@
     "sophontrace/opennex": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -41572,24 +41572,24 @@
     "swallowdili/openpaste": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"df9c5b851765a7c4d79fb52e47c8e416d649c9ad479337327a5978f26e44ca87\"",
+        "etag": "\"4d96e13df8f2904db4fa0d618793b392278092514492546abf68acbabc26b9ea\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "Python": 55595,
+            "Python": 55603,
             "Shell": 12770,
-            "Swift": 859948
+            "Swift": 1052869
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/swallowdili/openpaste/languages",
         "status": "available",
@@ -41638,14 +41638,14 @@
     "syvaidya/openstego": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"aeda70eeb2be3144bee1e3cc9e654cfc758b9385ef7363e001bb130b59a419f3\"",
+        "etag": "\"1dc465d7d979b896ece46b49d27a4304f509df083da607f49b8d8a43d04155ce\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41654,7 +41654,7 @@
             "Java": 507148
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/syvaidya/openstego/languages",
         "status": "available",
@@ -41703,14 +41703,14 @@
     "taymcquaya/openopen": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"70ab0c1ec9d31a3bf1404e24a7d0db8ba32f75a4801768523bf2d162eb0b7dcb\"",
+        "etag": "\"7b7de172bb0564201823cc71ce59b8922e601f51bb46246bcce26eed756fa543\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41721,7 +41721,7 @@
             "TeX": 143884
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/taymcquaya/openopen/languages",
         "status": "available",
@@ -41757,14 +41757,14 @@
     "tbnobody/opendtu": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"bc1f86e68e531d495ada3fe33f7214676d694f753a810021104630700c2dd1d6\"",
+        "etag": "\"0c4a3273c6bbf776a8ebff45ae1413a988aa7b9c74c36d6df3ba9873818c14c0\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41780,7 +41780,7 @@
             "Vue": 287106
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/tbnobody/opendtu/languages",
         "status": "available",
@@ -41829,14 +41829,14 @@
     "techjiang/openblog": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"81c76301df93f16f978de7029290c7f916d091c424e42027eee0c037c77554d7\"",
+        "etag": "\"7ac3ac7ab96424d97f5d338994f9bfbfe32bceea67f9167552c29049eead7d62\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41847,7 +41847,7 @@
             "PowerShell": 1929
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/techjiang/openblog/languages",
         "status": "available",
@@ -41883,14 +41883,14 @@
     "theanam/openlaser.app": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"ca10acaa92a8ba343736682cfa5db15be5c7b760fe423376c0756960e6658d42\"",
+        "etag": "\"de96c2fbea031ed14f6ff541878a275251b9592403b83186047de70657c82d64\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41903,7 +41903,7 @@
             "TypeScript": 1661362
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/theanam/openlaser.app/languages",
         "status": "available",
@@ -41939,14 +41939,14 @@
     "theaxelander/openbudgeteer": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"8dc21cb5a3d038dcc467dd497b0b922480b70a5bbffc095061f5d3d6840b6f4a\"",
+        "etag": "\"39e801a236a2c8f763453309d5d4881737d2ce8db761af410d8d9048ed5bbfe1\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -41958,7 +41958,7 @@
             "JavaScript": 1015
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/theaxelander/openbudgeteer/languages",
         "status": "available",
@@ -42007,14 +42007,14 @@
     "theopen-institute/opendesk": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"9d1422160716647b4cea969a88ad57c0412d43a1ff64d88c085392c0dfa4df5c\"",
+        "etag": "\"b2530e18ea1ed419a14931843c095063e22dbf7db36ec45169189817a0a1f046\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -42025,7 +42025,7 @@
             "Shell": 2461
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/theopen-institute/opendesk/languages",
         "status": "available",
@@ -42061,14 +42061,14 @@
     "thesevenpens/opentabletartist": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"50de39b7e115b60edf7ecaed743022b14a521acc1c471319d826f82c58439bdb\"",
+        "etag": "\"602b4598206132c9b40b6e0c88fd1886d7a26775886cbdfc432af0554fbb9aef\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -42079,7 +42079,7 @@
             "Shell": 3266
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thesevenpens/opentabletartist/languages",
         "status": "available",
@@ -42128,14 +42128,14 @@
     "thesongzhu/openopen": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"7a153baa85e275e98d6c7237262a73e51bfb3ee41b1f803ec46407331e69a386\"",
+        "etag": "\"74d91355eccad282c1a5558358e8d168dfe86338f6a6aeb47c3a5cb599cee859\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -42146,7 +42146,7 @@
             "Swift": 1220605
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thesongzhu/openopen/languages",
         "status": "available",
@@ -42182,14 +42182,14 @@
     "thesysdev/open-intelligent-ui": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"28335d8d3d4d473191868487c278e944311fefb5e9e63ffee6f02aabc126f4a8\"",
+        "etag": "\"efad81cde5dab8603847ac02fc24d1b2cb6e989e1f2b2c4e24f72b0b754f3e75\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -42197,10 +42197,10 @@
             "CSS": 36138,
             "HTML": 974,
             "JavaScript": 76591,
-            "TypeScript": 319784
+            "TypeScript": 319201
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thesysdev/open-intelligent-ui/languages",
         "status": "available",
@@ -42236,27 +42236,29 @@
     "thesysdev/openui": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"5a0ea38de88943e04f2b44d829a8df639a85fc0485604f1f7648a4dd27454e93\"",
+        "etag": "\"782fe5139298026dedd9bd56a57467a8b4575e3493d3c0f189ec16888797f20b\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "CSS": 11062,
-            "JavaScript": 56489,
-            "SCSS": 398026,
+            "JavaScript": 75431,
+            "SCSS": 398351,
+            "Shell": 334,
             "Svelte": 6495,
-            "TypeScript": 7237664,
+            "Swift": 2065438,
+            "TypeScript": 7796936,
             "Vue": 6833
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thesysdev/openui/languages",
         "status": "available",
@@ -42305,14 +42307,14 @@
     "thinkst/opencanary": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"bfa064761a0b3c82d57f5e3cc34ec1c6e895cce279d13798696b44fb1fb71214\"",
+        "etag": "\"63fcc14ea9e0bb0e5ab0a447e0d145ac0454ebbdddfddba94be88b7aada032c0\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -42324,7 +42326,7 @@
             "Shell": 9447
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thinkst/opencanary/languages",
         "status": "available",
@@ -42358,13 +42360,13 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-28T05:38:49Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
         "etag": null,
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-28T05:38:49Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-23T00:00:00Z",
           "source_commit": "ece4a855587de1127d76b0d6188916908361b7cd",
           "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
@@ -42446,7 +42448,7 @@
             "score": 6.3
           }
         },
-        "last_success_at": "2026-11-28T05:38:49Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/thinkst/opencanary",
         "status": "partial",
@@ -42456,14 +42458,14 @@
     "thomiceli/opengist": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"d732b470aede5276580c713032079c5dea7b7574fa30a40e209dc29c13607a20\"",
+        "etag": "\"5aee8de65b0d0055be136c37f51a501f7910a3dee46cb48132288fc4ccc6cf75\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -42476,7 +42478,7 @@
             "TypeScript": 62724
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thomiceli/opengist/languages",
         "status": "available",
@@ -42525,28 +42527,28 @@
     "thu-maic/openmaic": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-11-23T20:30:12Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"c8b3c0cf3ba8c971f7a0a1fec9195d1d9d96a2b8522c0a8715ec1d11f4b050f3\"",
+        "etag": "\"8586c22b701a75a231704d7fe82145e9f890ab1c88d6d4976838e3413a61ee55\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-23T20:30:12Z",
-          "observed_at": "2026-11-23T20:30:12Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-06T05:03:46Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "CSS": 223279,
-            "Dockerfile": 10052,
+            "CSS": 301626,
+            "Dockerfile": 11846,
             "HTML": 15358,
-            "JavaScript": 744723,
-            "MDX": 1032950,
-            "Shell": 7023,
-            "TypeScript": 34770325
+            "JavaScript": 756836,
+            "MDX": 1030399,
+            "Shell": 7335,
+            "TypeScript": 36782604
           }
         },
-        "last_success_at": "2026-11-23T20:30:12Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/thu-maic/openmaic/languages",
         "status": "available",
@@ -43402,7 +43404,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -43908,13 +43910,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"bde2c68fd01afbab3cb9d462aec72d3fd7777c74690a8c7488712ac7f71dc7ed\"",
+        "etag": "\"adba6bc6238c2e1867fec02773a9f75d4c0d4f160ddb8ab057602b3ab7c3cd14\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-10-15T13:01:18Z",
           "source_commit": null,
           "tool_commit": null,
@@ -43926,7 +43928,7 @@
             "tag_name": "wasp-v0.26-template"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/wasp-lang/open-saas/releases/latest",
         "status": "available",
@@ -43973,7 +43975,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44029,7 +44031,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44085,13 +44087,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"18100d153003747c445a0b182d22346a8fb2c36d613143f31e0715810e13e559\"",
+        "etag": "\"38a28c35311fafeeb6ff972e01588411faa9c35a438354450f2da817ec6dc4f3\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-28T07:06:37Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44103,7 +44105,7 @@
             "tag_name": "v0.12.1"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/wingedpanther/openshelf/releases/latest",
         "status": "available",
@@ -44149,13 +44151,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"388bc50cac3beb84ba04c2baca36251a3220b1c581c3508e2bbdf39b81c6a6f2\"",
+        "etag": "\"041f8439ba126ba9fd1715fc1021ef3e7c00bc1eb5b76c3c05824f0a97b4fd3f\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-10-29T01:36:22Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44167,7 +44169,7 @@
             "tag_name": "v0.9.2"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/wouterapts/openik-unity/releases/latest",
         "status": "available",
@@ -44227,13 +44229,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"243d3cbbdbce61188271e90e50bf1eb071d1aa18d47a70508fcf7887eda705b0\"",
+        "etag": "\"2002550a4998e1d570a9efb9cd1d4fd47742322a0e8914a0a8d296e0dad51ee9\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2021-01-22T18:39:17Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44245,7 +44247,7 @@
             "tag_name": "v3.0.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/xelerance/openswan/releases/latest",
         "status": "available",
@@ -44294,25 +44296,25 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"bb97091cfc6ee5b149f96be18dee4f1587f05299928a6df0b48ac3d0be789640\"",
+        "etag": "\"c050749bd022385ad3aa7f0cdc7eb60bb1a044cb51ca6cd7857ac1cdc311ca1e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
-          "observed_at": "2026-11-25T15:01:09Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
+          "observed_at": "2026-12-05T07:55:59Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "html_url": "https://github.com/XenetDev/openaeo/releases/tag/v0.1.3",
-            "published_at": "2026-11-25T15:01:09Z",
-            "release_id": 458269270,
-            "tag_name": "v0.1.3"
+            "html_url": "https://github.com/XenetDev/openaeo/releases/tag/v0.2.0",
+            "published_at": "2026-12-05T07:55:59Z",
+            "release_id": 470132235,
+            "tag_name": "v0.2.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/xenetdev/openaeo/releases/latest",
         "status": "available",
@@ -44361,7 +44363,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44420,13 +44422,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"187571f88bbf418fce4c57da9c11abe2d33ec1298b7f5d91e66c33174d3cd066\"",
+        "etag": "\"9d0d5fec413058d9c0a8ab152de4bff12951b91d41b69cfbebf04bc2798c1a2b\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-12-03T10:18:28Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44438,7 +44440,7 @@
             "tag_name": "v0.3.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/xlennart/openofficetab/releases/latest",
         "status": "available",
@@ -44497,13 +44499,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"d6b6e8c65a88f79819ba304a6d7b436482858cbbd959713833ac8b4a87db2fbf\"",
+        "etag": "\"21c990fc0e3382ca3f5d15a0168e13f474519ba98d9e491b2b558d8b473c5a44\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2019-01-11T07:42:30Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44515,7 +44517,7 @@
             "tag_name": "latest"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/xproger/openlara/releases/latest",
         "status": "available",
@@ -44563,7 +44565,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44622,7 +44624,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44676,13 +44678,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"349f096c783eea2c2089599531e7c36974d191a91b85eb03c72d7d4e35342699\"",
+        "etag": "\"d4c64ce52bf94ff4d260ee80afb46fb17ad4388f7d677c10636e57c9bb7e50c3\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-10-07T11:16:55Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44694,7 +44696,7 @@
             "tag_name": "v0.2.2"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/yuanzhixiang/openphoto/releases/latest",
         "status": "available",
@@ -44745,13 +44747,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"64ee932e59f85079fe88c19cfb9d7fc9a601c398d27d4e34dcedd66a57357517\"",
+        "etag": "\"e7611e5532228fde1aa1f4080ccee6ea0aaf686dd3dbe3cc7d3d9a72b45ce80a\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-12T11:55:31Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44763,7 +44765,7 @@
             "tag_name": "v3.0.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/yuno3311/openeditor/releases/latest",
         "status": "available",
@@ -44809,7 +44811,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44865,13 +44867,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"be955596e9e0ded96e3322403586beb45deca992452296f4ff31171116a77c9f\"",
+        "etag": "\"a5ead3221e84cf71424fada4bf2df5351e7e33deeb3961dc54cc7fb349aeba1e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-11-26T10:57:52Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44883,7 +44885,7 @@
             "tag_name": "v1.1.3"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/zeekk0/openamika/releases/latest",
         "status": "available",
@@ -44932,13 +44934,13 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": null,
-        "etag": "\"931198364d7a121774b7c1089f4c4deee9d7417430c0a0cf9ae9a4bfac5dc0d1\"",
+        "etag": "\"372bb80c4d771a9d2193ee90d6a43b9681788afa19237808de50e52c5803d2f1\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-04T12:16:10Z",
+          "fetched_at": "2026-12-06T05:03:46Z",
           "observed_at": "2026-05-05T08:58:37Z",
           "source_commit": null,
           "tool_commit": null,
@@ -44950,7 +44952,7 @@
             "tag_name": "v2.39.0"
           }
         },
-        "last_success_at": "2026-12-04T12:16:10Z",
+        "last_success_at": "2026-12-06T05:03:46Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/zhijiewong/openharness/releases/latest",
         "status": "available",
@@ -44999,7 +45001,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45069,7 +45071,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-04T12:16:10Z",
+        "checked_at": "2026-12-06T05:03:46Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45096,5 +45098,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "a9afc9c4716bd3ed054c2becf47f3d01ecc3f0dc"
+  "source_sha": "1c4d27512928019b7832c752788a846ff691cb78"
 }
