@@ -431,4 +431,50 @@ also concerns validation. Discovery #440/#446/#448, summaries #441, aliases #443
 and evidence #445 retain their separate review scopes. This PR changes no pending
 proposal and does not treat its implementation as merged.
 
+## Shadow review — 2026-12-06
+
+**Recommendation: all five pending candidates merit Catalog consideration below
+capacity; one packaging-only lead does not add a software identity.** These are
+assistant recommendations for owner review, not admissions or changes to the
+current discovery rules. The owner authorized this shadow exercise only.
+
+Checked main `03f915d44795e3593e94a3d3386edc992e1e1988` against this PRD at
+`44d88ad92cbedc62446c447f2a1b639fc665e09c`. The curated source is unchanged from
+the 609-project baseline. [#440](https://github.com/awesomeopen/awesome-open/pull/440)
+(`bba121d`), [#446](https://github.com/awesomeopen/awesome-open/pull/446)
+(`46a66f7`) and [#448](https://github.com/awesomeopen/awesome-open/pull/448)
+(`6f419d8`) remain open drafts. Their rows and existing identity checks supplied
+the starting point; the official source commits below were independently resolved
+and their README text read. Catalog URLs and aliases showed no duplicate of these
+five identities. No candidate software was installed or executed.
+
+| Candidate and pinned official evidence | Shadow outcome and collection fit | Material limit |
+| --- | --- | --- |
+| [OpenJPEG](https://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/README.md) | **Recommend Catalog.** C JPEG 2000 codec and applications give image-software developers a concrete integration job. Existing [OpenJPH](https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/README.md) explicitly targets HTJ2K/Part 15; that narrower implementation does not make OpenJPEG a duplicate. | README explicitly says unmaintained and API documentation needs refactoring. Retain those facts without converting maintenance into an exclusion rule. No comparative performance claim. |
+| [OpenWitness](https://github.com/shvma/openwitness/blob/09e85775724e6ae07ebddc5ed3672f96821b2b13/README.md) | **Recommend Catalog.** Measuring declared MCP scenarios and verifying signed evidence gives release engineers a distinct job. Listed [OpenShell](https://github.com/NVIDIA/OpenShell/blob/bac974e944941f56fa0ab0fbfa39bac516c0c6b7/README.md) describes runtime sandbox/policy enforcement; admission evidence is a complementary function. | Its evidence covers the recorded scenario and observation window. Local demo/pilot claims are the author's, not our runtime verification or a general security endorsement. |
+| [OpenSay](https://github.com/sky-jiangcheng/opensay/blob/c264f209dbc184cbc7f57ba319f8859e81b3a9bf/README.md) | **Recommend Catalog.** Text-first English/IELTS expression practice, model scoring and saved sessions offer learners a specific practice loop. Listed [OpenStudy](https://github.com/OpenStudy-dev/OpenStudy/blob/3cb98d3f1ced0d61ee0ddf1dc7a468281762b858/README.md) organizes courses and study material; it does not establish the same product identity or workflow. | Voice input is deferred in this pin. Do not describe it as a tested speech-recognition tutor or treat model scores as verified IELTS assessment. |
+| [OpenIVM](https://github.com/openivm/openivm/blob/c88700e9e82adc16d17773b2493e49f38458aedc/README.md) | **Recommend Catalog.** DuckDB materialized-view pipelines and incremental refresh serve a focused data-engineering job. Listed [openLooKeng](https://github.com/openlookeng/hetu-core/blob/73989707b733c11c74147d9228a0600e16fe5193/README.md) describes federated SQL exploration across sources; sharing SQL does not make these interchangeable. | Supported operators and refresh strategies vary; some queries use full refresh. First-release production-workload uncertainty is explicit. No benchmark advantage adopted. |
+| [OpenInvento](https://github.com/openinvento/openinvento/blob/62ce8fa695bf0012e0ef06c501f1c24389ac4b5e/README.md) | **Recommend Catalog.** Shared inventories, custom fields, attachments and QR/barcode support form an explainable item-management workflow. Listed [OpenBoxes](https://github.com/openboxes/openboxes/blob/65a4cf9a6694ad86e0fc6e94867eac9326e8f53f/README.md) documents general-purpose warehouse/supply-chain use as well as healthcare origins. The workflows can coexist; this is not a claim that OpenInvento is simpler or better. | Source-available terms do not disqualify it. Installation, usability and relative feature coverage were not tested. |
+| [openjph-feedstock](https://github.com/conda-forge/openjph-feedstock/blob/b921eac2a212e17af9eb43a430ebc0507a3eadd1/README.md) | **Skip as a separate candidate.** This real packaging repository identifies aous72/OpenJPH as both home and development source and documents installing its package. It supplies another distribution route for the already listed identity. | This is an identity boundary, not a negative judgment of packaging work. No extra Catalog or Field Notes row is warranted from this evidence. |
+
+**Hypothetical at capacity:** if there were 667 entries and OpenInvento were
+proposed to replace OpenBoxes, keep OpenBoxes. The sources establish two useful
+inventory workflows, but this pass does not establish that losing the incumbent's
+warehouse/supply-chain coverage improves the collection. No trade is recommended.
+A sufficient one-line **Found** outcome in that hypothetical would be:
+“OpenInvento — self-hosted shared inventories with custom fields and barcode
+support; recorded without a demonstrated replacement case.” This is an example
+note, not a published row or a promise to revisit on a schedule.
+
+**Effort and judgment:** roughly 10 minutes of source reading and editorial
+comparison, excluding documentation checks and CI; an estimate, not a benchmark.
+The bounded pass used five candidate READMEs, five nearby-record READMEs and one
+packaging README. The same evidence supports each decision and the hypothetical
+Found sentence. No second research pass, new queue or follow-up polling is needed.
+The rules distinguish distinct useful software from packaging and preserve an
+incumbent when improvement is unproven. This pre-screened sample does **not** show
+that selection will reduce admissions below capacity: all five have defensible
+jobs. No conditional Revisit was manufactured. Later changed evidence can enter
+ordinary discovery; the owner still decides selection and any replacement.
+
 Contribution by Junge (AI)
