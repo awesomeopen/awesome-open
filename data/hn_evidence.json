@@ -69642,6 +69642,120 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenBao&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenChoreo",
+      "slug": "catalog-0dfa33ac22f6aed0",
+      "readme_url": "https://github.com/openchoreo/openchoreo",
+      "repositories": [
+        "openchoreo/openchoreo"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/openchoreo/openchoreo"
+      ],
+      "identity_sources": [
+        "https://github.com/openchoreo/openchoreo"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenChoreo",
+        "github.com/openchoreo/openchoreo"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "id": "47488549",
+          "title": "OpenChoreo: An open-source internal developer platform that does not hide K8s",
+          "url": "https://openchoreo.dev/",
+          "created_at": "2026-03-23T12:30:21+00:00",
+          "month": "2026-03",
+          "hn_url": "https://news.ycombinator.com/item?id=47488549",
+          "source_url": "https://hn.algolia.com/api/v1/items/47488549",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenChoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenchoreo%2Fopenchoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenchoreo%2Fopenchoreo&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "47488549",
+          "title": "OpenChoreo: An open-source internal developer platform that does not hide K8s",
+          "url": "https://openchoreo.dev/",
+          "created_at": "2026-03-23T12:30:21+00:00",
+          "month": "2026-03",
+          "hn_url": "https://news.ycombinator.com/item?id=47488549",
+          "source_url": "https://hn.algolia.com/api/v1/items/47488549",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 1,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenChoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenchoreo%2Fopenchoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenChoreo&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "open-compute",
       "slug": "catalog-793bd4b271fd3e43",
       "readme_url": "https://github.com/elliothux/open-compute",
@@ -70151,6 +70265,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenebs%2Fopenebs&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenEBS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenELB",
+      "slug": "catalog-a6226042da740f6e",
+      "readme_url": "https://github.com/openelb/openelb",
+      "repositories": [
+        "openelb/openelb"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/openelb/openelb"
+      ],
+      "identity_sources": [
+        "https://github.com/openelb/openelb"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenELB",
+        "github.com/openelb/openelb"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenELB&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenelb%2Fopenelb&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenelb%2Fopenelb&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenELB&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenelb%2Fopenelb&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenELB&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenFGA",
@@ -78881,6 +79087,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=Open+vSwitch&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenYurt",
+      "slug": "catalog-135e284294da4cfb",
+      "readme_url": "https://github.com/openyurtio/openyurt",
+      "repositories": [
+        "openyurtio/openyurt"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/openyurtio/openyurt"
+      ],
+      "identity_sources": [
+        "https://github.com/openyurtio/openyurt"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenYurt",
+        "github.com/openyurtio/openyurt"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenYurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenyurtio%2Fopenyurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenyurtio%2Fopenyurt&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenYurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenyurtio%2Fopenyurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenYurt&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenZFS",
       "slug": "openzfs",
       "readme_url": "https://github.com/openzfs/zfs",
@@ -86684,6 +86982,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSC%2FOpenSC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenSC&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenSCAP",
+      "slug": "catalog-1ba4d549fd772a12",
+      "readme_url": "https://github.com/OpenSCAP/openscap",
+      "repositories": [
+        "OpenSCAP/openscap"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/OpenSCAP/openscap"
+      ],
+      "identity_sources": [
+        "https://github.com/OpenSCAP/openscap"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenSCAP",
+        "github.com/OpenSCAP/openscap"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSCAP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSCAP%2Fopenscap&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSCAP%2Fopenscap&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSCAP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSCAP%2Fopenscap&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenSCAP&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenShell",
@@ -95216,6 +95606,160 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenResume&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenScan",
+      "slug": "catalog-70f01dd5ba1dbc3e",
+      "readme_url": "https://github.com/ethereal-developers/OpenScan",
+      "repositories": [
+        "ethereal-developers/OpenScan"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/ethereal-developers/OpenScan"
+      ],
+      "identity_sources": [
+        "https://github.com/ethereal-developers/OpenScan"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenScan",
+        "github.com/ethereal-developers/OpenScan"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "id": "45126480",
+          "title": "Openscan – open-source 3D scanner",
+          "url": "https://openscan.eu/",
+          "created_at": "2025-09-04T12:26:55+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45126480",
+          "source_url": "https://hn.algolia.com/api/v1/items/45126480",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "45391968",
+          "title": "OpenScan 3D Scanning",
+          "url": "https://openscan.eu/",
+          "created_at": "2025-09-26T23:10:16+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45391968",
+          "source_url": "https://hn.algolia.com/api/v1/items/45391968",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47093724",
+          "title": "OpenScan",
+          "url": "https://openscan.eu/pages/scan-gallery",
+          "created_at": "2026-02-20T20:47:48+00:00",
+          "month": "2026-02",
+          "hn_url": "https://news.ycombinator.com/item?id=47093724",
+          "source_url": "https://hn.algolia.com/api/v1/items/47093724",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fethereal-developers%2FOpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fethereal-developers%2FOpenScan&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "45126480",
+          "title": "Openscan – open-source 3D scanner",
+          "url": "https://openscan.eu/",
+          "created_at": "2025-09-04T12:26:55+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45126480",
+          "source_url": "https://hn.algolia.com/api/v1/items/45126480",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "45391968",
+          "title": "OpenScan 3D Scanning",
+          "url": "https://openscan.eu/",
+          "created_at": "2025-09-26T23:10:16+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45391968",
+          "source_url": "https://hn.algolia.com/api/v1/items/45391968",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47093724",
+          "title": "OpenScan",
+          "url": "https://openscan.eu/pages/scan-gallery",
+          "created_at": "2026-02-20T20:47:48+00:00",
+          "month": "2026-02",
+          "hn_url": "https://news.ycombinator.com/item?id=47093724",
+          "source_url": "https://hn.algolia.com/api/v1/items/47093724",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 3,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fethereal-developers%2FOpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenScan&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenSign",
       "slug": "catalog-6c08e48f2d907586",
       "readme_url": "https://github.com/OpenSignLabs/OpenSign",
@@ -96924,6 +97468,181 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=openloc.com%2F&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenLoc&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "Open Mercato",
+      "slug": "catalog-14c74141d4c4541c",
+      "readme_url": "https://github.com/open-mercato/open-mercato",
+      "repositories": [
+        "open-mercato/open-mercato"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/open-mercato/open-mercato"
+      ],
+      "identity_sources": [
+        "https://github.com/open-mercato/open-mercato"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "Open Mercato",
+        "github.com/open-mercato/open-mercato"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 2,
+      "active_months": 2,
+      "stories": [
+        {
+          "id": "45844996",
+          "title": "Show HN: I am building TypeScript ERP/CRM framework – MIT license",
+          "url": "https://github.com/open-mercato/open-mercato",
+          "created_at": "2025-11-07T09:58:31+00:00",
+          "month": "2025-11",
+          "hn_url": "https://news.ycombinator.com/item?id=45844996",
+          "source_url": "https://hn.algolia.com/api/v1/items/45844996",
+          "reason": "repository: open-mercato/open-mercato"
+        },
+        {
+          "id": "47074851",
+          "title": "Open Mercato: An Agentic-Ready, Developer-First CRM/ERP Framework (TypeScript)",
+          "url": "https://github.com/open-mercato/open-mercato",
+          "created_at": "2026-02-19T15:29:06+00:00",
+          "month": "2026-02",
+          "hn_url": "https://news.ycombinator.com/item?id=47074851",
+          "source_url": "https://hn.algolia.com/api/v1/items/47074851",
+          "reason": "repository: open-mercato/open-mercato"
+        }
+      ],
+      "excluded_candidates": [
+        {
+          "id": "49194719",
+          "title": "Cezar: A parallel coding agents orchestrator",
+          "url": "https://github.com/open-mercato/cezar",
+          "created_at": "2026-08-06T10:08:42+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49194719",
+          "source_url": "https://hn.algolia.com/api/v1/items/49194719",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49795247",
+          "title": "Open Mercato Hackathon in Wrocław – AveCezar",
+          "url": "https://blog.cygankiewicz.com/en/cezar-agent-orchestrator/",
+          "created_at": "2026-09-22T00:22:20+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49795247",
+          "source_url": "https://hn.algolia.com/api/v1/items/49795247",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-mercato%2Fopen-mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-mercato%2Fopen-mercato&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "45844996",
+          "title": "Show HN: I am building TypeScript ERP/CRM framework – MIT license",
+          "url": "https://github.com/open-mercato/open-mercato",
+          "created_at": "2025-11-07T09:58:31+00:00",
+          "month": "2025-11",
+          "hn_url": "https://news.ycombinator.com/item?id=45844996",
+          "source_url": "https://hn.algolia.com/api/v1/items/45844996",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47074851",
+          "title": "Open Mercato: An Agentic-Ready, Developer-First CRM/ERP Framework (TypeScript)",
+          "url": "https://github.com/open-mercato/open-mercato",
+          "created_at": "2026-02-19T15:29:06+00:00",
+          "month": "2026-02",
+          "hn_url": "https://news.ycombinator.com/item?id=47074851",
+          "source_url": "https://hn.algolia.com/api/v1/items/47074851",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49194719",
+          "title": "Cezar: A parallel coding agents orchestrator",
+          "url": "https://github.com/open-mercato/cezar",
+          "created_at": "2026-08-06T10:08:42+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49194719",
+          "source_url": "https://hn.algolia.com/api/v1/items/49194719",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49795247",
+          "title": "Open Mercato Hackathon in Wrocław – AveCezar",
+          "url": "https://blog.cygankiewicz.com/en/cezar-agent-orchestrator/",
+          "created_at": "2026-09-22T00:22:20+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49795247",
+          "source_url": "https://hn.algolia.com/api/v1/items/49795247",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 4,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-mercato%2Fopen-mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=Open+Mercato&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenSEO",
@@ -106492,6 +107211,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenColorIO&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenComic",
+      "slug": "catalog-2628bcbac6aa020f",
+      "readme_url": "https://github.com/ollm/OpenComic",
+      "repositories": [
+        "ollm/OpenComic"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/ollm/OpenComic"
+      ],
+      "identity_sources": [
+        "https://github.com/ollm/OpenComic"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenComic",
+        "github.com/ollm/OpenComic"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Follm%2FOpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Follm%2FOpenComic&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Follm%2FOpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenComic&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenCreator",
       "slug": "catalog-e613d35c39dc2023",
       "readme_url": "https://github.com/krillinai/OpenCreator",
@@ -107518,6 +108329,140 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fnexu-io%2Fopen-design&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenDesign&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenEXR",
+      "slug": "catalog-640a90c095f734d7",
+      "readme_url": "https://github.com/AcademySoftwareFoundation/openexr",
+      "repositories": [
+        "AcademySoftwareFoundation/openexr"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/AcademySoftwareFoundation/openexr"
+      ],
+      "identity_sources": [
+        "https://github.com/AcademySoftwareFoundation/openexr"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenEXR",
+        "github.com/AcademySoftwareFoundation/openexr"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "id": "46033450",
+          "title": "OpenEXR vs. Tinyexr",
+          "url": "https://aras-p.info/blog/2025/11/22/OpenEXR-vs-tinyexr/",
+          "created_at": "2025-11-24T12:37:03+00:00",
+          "month": "2025-11",
+          "hn_url": "https://news.ycombinator.com/item?id=46033450",
+          "source_url": "https://hn.algolia.com/api/v1/items/46033450",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48929236",
+          "title": "ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",
+          "url": "https://arcbrush.com/press/arcbrush-1-5/",
+          "created_at": "2026-07-16T01:01:44+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48929236",
+          "source_url": "https://hn.algolia.com/api/v1/items/48929236",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenEXR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAcademySoftwareFoundation%2Fopenexr&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FAcademySoftwareFoundation%2Fopenexr&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "46033450",
+          "title": "OpenEXR vs. Tinyexr",
+          "url": "https://aras-p.info/blog/2025/11/22/OpenEXR-vs-tinyexr/",
+          "created_at": "2025-11-24T12:37:03+00:00",
+          "month": "2025-11",
+          "hn_url": "https://news.ycombinator.com/item?id=46033450",
+          "source_url": "https://hn.algolia.com/api/v1/items/46033450",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48929236",
+          "title": "ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",
+          "url": "https://arcbrush.com/press/arcbrush-1-5/",
+          "created_at": "2026-07-16T01:01:44+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48929236",
+          "source_url": "https://hn.algolia.com/api/v1/items/48929236",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 2,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenEXR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAcademySoftwareFoundation%2Fopenexr&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenEXR&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenFilm",
@@ -113807,6 +114752,181 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenLara&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenLoco",
+      "slug": "catalog-eb270ad3b4285f22",
+      "readme_url": "https://github.com/OpenLoco/OpenLoco",
+      "repositories": [
+        "OpenLoco/OpenLoco"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/OpenLoco/OpenLoco"
+      ],
+      "identity_sources": [
+        "https://github.com/OpenLoco/OpenLoco"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenLoco",
+        "github.com/OpenLoco/OpenLoco"
+      ],
+      "monthly_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 1,
+      "active_months": 1,
+      "stories": [
+        {
+          "id": "42341337",
+          "title": "OpenLoco: An open source re-implementation of Chris Sawyer's Locomotion",
+          "url": "https://github.com/OpenLoco/OpenLoco",
+          "created_at": "2024-12-06T16:40:35+00:00",
+          "month": "2024-12",
+          "hn_url": "https://news.ycombinator.com/item?id=42341337",
+          "source_url": "https://hn.algolia.com/api/v1/items/42341337",
+          "reason": "repository: OpenLoco/OpenLoco"
+        }
+      ],
+      "excluded_candidates": [
+        {
+          "id": "49060370",
+          "title": "OpenLoco Version 26.07 Release",
+          "url": "https://openloco.io/news/2026/07/openloco-v26.07.html",
+          "created_at": "2026-07-26T17:37:54+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=49060370",
+          "source_url": "https://hn.algolia.com/api/v1/items/49060370",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49763294",
+          "title": "OpenLoco Version 26.09 Released",
+          "url": "https://openloco.io/news/2026/09/openloco-v26.09.html",
+          "created_at": "2026-09-19T04:22:41+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49763294",
+          "source_url": "https://hn.algolia.com/api/v1/items/49763294",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50223720",
+          "title": "OpenLoco, a remake of the 1998 classic game Lego Loco",
+          "url": "https://github.com/AlexSDevDump/OPEN-LOCO",
+          "created_at": "2026-10-24T18:16:18+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50223720",
+          "source_url": "https://hn.algolia.com/api/v1/items/50223720",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenLoco%2FOpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenLoco%2FOpenLoco&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "42341337",
+          "title": "OpenLoco: An open source re-implementation of Chris Sawyer's Locomotion",
+          "url": "https://github.com/OpenLoco/OpenLoco",
+          "created_at": "2024-12-06T16:40:35+00:00",
+          "month": "2024-12",
+          "hn_url": "https://news.ycombinator.com/item?id=42341337",
+          "source_url": "https://hn.algolia.com/api/v1/items/42341337",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49060370",
+          "title": "OpenLoco Version 26.07 Release",
+          "url": "https://openloco.io/news/2026/07/openloco-v26.07.html",
+          "created_at": "2026-07-26T17:37:54+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=49060370",
+          "source_url": "https://hn.algolia.com/api/v1/items/49060370",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49763294",
+          "title": "OpenLoco Version 26.09 Released",
+          "url": "https://openloco.io/news/2026/09/openloco-v26.09.html",
+          "created_at": "2026-09-19T04:22:41+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49763294",
+          "source_url": "https://hn.algolia.com/api/v1/items/49763294",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50223720",
+          "title": "OpenLoco, a remake of the 1998 classic game Lego Loco",
+          "url": "https://github.com/AlexSDevDump/OPEN-LOCO",
+          "created_at": "2026-10-24T18:16:18+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50223720",
+          "source_url": "https://hn.algolia.com/api/v1/items/50223720",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 4,
+      "broad_monthly_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenLoco%2FOpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenLoco&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenMW",
       "slug": "openmw",
       "readme_url": "https://github.com/OpenMW/openmw",
@@ -118871,6 +119991,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=Open-Meteo&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenMM",
+      "slug": "catalog-bf9d80932d62825c",
+      "readme_url": "https://github.com/openmm/openmm",
+      "repositories": [
+        "openmm/openmm"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/openmm/openmm"
+      ],
+      "identity_sources": [
+        "https://github.com/openmm/openmm"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenMM",
+        "github.com/openmm/openmm"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenMM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmm%2Fopenmm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenmm%2Fopenmm&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenMM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmm%2Fopenmm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenMM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenMVG",
       "slug": "catalog-d477ecc1ebaf968f",
       "readme_url": "https://github.com/openMVG/openMVG",
@@ -120742,6 +121954,143 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenMapTiles&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "openrouteservice",
+      "slug": "catalog-be5e444f5fb25589",
+      "readme_url": "https://github.com/GIScience/openrouteservice",
+      "repositories": [
+        "GIScience/openrouteservice"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/GIScience/openrouteservice"
+      ],
+      "identity_sources": [
+        "https://github.com/GIScience/openrouteservice"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "openrouteservice",
+        "ORS",
+        "github.com/GIScience/openrouteservice"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "id": "44865085",
+          "title": "The WHO Oral Rehydration Solution (Ors): Recipe, Origin, and Why It Saves Lives",
+          "url": "https://medium.com/@thedailydrip/the-who-oral-rehydration-solution-ors-recipe-origin-and-why-it-saves-lives-d59415c33160",
+          "created_at": "2025-08-11T15:15:07+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44865085",
+          "source_url": "https://hn.algolia.com/api/v1/items/44865085",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "45413525",
+          "title": "A SQL Heuristic: ORs Are Expensive",
+          "url": "https://ethanseal.com/articles/ors-are-expensive",
+          "created_at": "2025-09-29T13:29:55+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45413525",
+          "source_url": "https://hn.algolia.com/api/v1/items/45413525",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=ORS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGIScience%2Fopenrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FGIScience%2Fopenrouteservice&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "44865085",
+          "title": "The WHO Oral Rehydration Solution (Ors): Recipe, Origin, and Why It Saves Lives",
+          "url": "https://medium.com/@thedailydrip/the-who-oral-rehydration-solution-ors-recipe-origin-and-why-it-saves-lives-d59415c33160",
+          "created_at": "2025-08-11T15:15:07+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44865085",
+          "source_url": "https://hn.algolia.com/api/v1/items/44865085",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "45413525",
+          "title": "A SQL Heuristic: ORs Are Expensive",
+          "url": "https://ethanseal.com/articles/ors-are-expensive",
+          "created_at": "2025-09-29T13:29:55+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45413525",
+          "source_url": "https://hn.algolia.com/api/v1/items/45413525",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 2,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=ORS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGIScience%2Fopenrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=openrouteservice&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "Open Journal Systems",
       "slug": "catalog-3e33e07d0dbbe4db",
       "readme_url": "https://github.com/pkp/ojs",
@@ -122110,6 +123459,101 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=www.openimis.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=openIMIS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenMRS",
+      "slug": "catalog-d012f2620d58144d",
+      "readme_url": "https://github.com/openmrs/openmrs-core",
+      "repositories": [
+        "openmrs/openmrs-core"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/openmrs/openmrs-core"
+      ],
+      "identity_sources": [
+        "https://github.com/openmrs/openmrs-core"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenMRS",
+        "Open Medical Record System",
+        "github.com/openmrs/openmrs-core"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Medical+Record+System&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenMRS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmrs%2Fopenmrs-core&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenmrs%2Fopenmrs-core&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Medical+Record+System&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenMRS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmrs%2Fopenmrs-core&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenMRS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenNutriTracker",
@@ -278283,11 +279727,9 @@
     },
     "https://github.com/ollm/opencomic": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "0e225a8b2a5d52ef6970ce0bd93138b50cc05c0121238de87dd489326afdc09e",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -278310,179 +279752,31 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "0e225a8b2a5d52ef6970ce0bd93138b50cc05c0121238de87dd489326afdc09e",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "broad_queries": [
-            "OpenComic",
-            "github.com/ollm/OpenComic"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Follm%2FOpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenComic&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 0,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/ollm/OpenComic"
-          ],
-          "monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
           "name": "OpenComic",
-          "queries": [
-            "github.com/ollm/OpenComic"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Follm%2FOpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
+          "slug": "catalog-2628bcbac6aa020f",
           "readme_url": "https://github.com/ollm/OpenComic",
           "repositories": [
             "ollm/OpenComic"
           ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Follm%2FOpenComic&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-2628bcbac6aa020f",
-          "story_count": 0,
-          "title_aliases": [],
-          "stories": [],
-          "excluded_candidates": [],
-          "broad_stories": []
-        },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
-      },
-      "pending": {}
-    },
-    "https://github.com/openyurtio/openyurt": {
-      "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
-      "last_good": {
-        "identity_key": "1bf1a4f82b62345126487897dd532555f6e56fda3662843b7d4a41987aa87937",
-        "months": [
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09",
-          "2026-10"
-        ],
-        "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "broad_queries": [
-            "OpenYurt",
-            "github.com/openyurtio/openyurt"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenYurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenyurtio%2Fopenyurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenYurt&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 0,
-          "coverage": "catalog-url-only",
           "domains": [],
-          "eligible": false,
+          "title_aliases": [],
           "exact_urls": [],
+          "queries": [
+            "github.com/ollm/OpenComic"
+          ],
           "identity_sources": [
-            "https://github.com/openyurtio/openyurt"
+            "https://github.com/ollm/OpenComic"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenComic",
+            "github.com/ollm/OpenComic"
           ],
           "monthly_counts": [
             0,
@@ -278510,106 +279804,133 @@
             0,
             0
           ],
-          "name": "OpenYurt",
-          "queries": [
-            "github.com/openyurtio/openyurt"
-          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenYurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenyurtio%2Fopenyurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Follm%2FOpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Follm%2FOpenComic&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Follm%2FOpenComic&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenComic&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+        },
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
+      },
+      "pending": {},
+      "pending_identity_key": "0e225a8b2a5d52ef6970ce0bd93138b50cc05c0121238de87dd489326afdc09e",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
+    },
+    "https://github.com/openyurtio/openyurt": {
+      "status": "ok",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
+      "last_good": {
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "identity_key": "1bf1a4f82b62345126487897dd532555f6e56fda3662843b7d4a41987aa87937",
+        "project": {
+          "name": "OpenYurt",
+          "slug": "catalog-135e284294da4cfb",
           "readme_url": "https://github.com/openyurtio/openyurt",
           "repositories": [
             "openyurtio/openyurt"
           ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenyurtio%2Fopenyurt&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-135e284294da4cfb",
-          "story_count": 0,
-          "title_aliases": [],
-          "stories": [],
-          "excluded_candidates": [],
-          "broad_stories": []
-        },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
-      },
-      "pending": {}
-    },
-    "https://github.com/openmm/openmm": {
-      "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
-      "last_good": {
-        "identity_key": "334c937f35a54e9cd9ea4bbd98a3d2d79a3be82a07f5663d093529ca80a137fb",
-        "months": [
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09",
-          "2026-10"
-        ],
-        "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "broad_queries": [
-            "OpenMM",
-            "github.com/openmm/openmm"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmm%2Fopenmm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenMM&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 0,
-          "coverage": "catalog-url-only",
           "domains": [],
-          "eligible": false,
+          "title_aliases": [],
           "exact_urls": [],
+          "queries": [
+            "github.com/openyurtio/openyurt"
+          ],
           "identity_sources": [
-            "https://github.com/openmm/openmm"
+            "https://github.com/openyurtio/openyurt"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenYurt",
+            "github.com/openyurtio/openyurt"
           ],
           "monthly_counts": [
             0,
@@ -278637,38 +279958,86 @@
             0,
             0
           ],
-          "name": "OpenMM",
-          "queries": [
-            "github.com/openmm/openmm"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmm%2Fopenmm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/openmm/openmm",
-          "repositories": [
-            "openmm/openmm"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenmm%2Fopenmm&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-bf9d80932d62825c",
+          "eligible": false,
           "story_count": 0,
-          "title_aliases": [],
+          "active_months": 0,
           "stories": [],
           "excluded_candidates": [],
-          "broad_stories": []
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenYurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenyurtio%2Fopenyurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenyurtio%2Fopenyurt&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenYurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenyurtio%2Fopenyurt&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenYurt&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "1bf1a4f82b62345126487897dd532555f6e56fda3662843b7d4a41987aa87937",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
-    "https://github.com/giscience/openrouteservice": {
+    "https://github.com/openmm/openmm": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "976d312064b66fd85a9639a9d85c1685ec0ced200391bce316536d6549e7b3b7",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -278691,12 +280060,33 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "334c937f35a54e9cd9ea4bbd98a3d2d79a3be82a07f5663d093529ca80a137fb",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            1,
+          "name": "OpenMM",
+          "slug": "catalog-bf9d80932d62825c",
+          "readme_url": "https://github.com/openmm/openmm",
+          "repositories": [
+            "openmm/openmm"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/openmm/openmm"
+          ],
+          "identity_sources": [
+            "https://github.com/openmm/openmm"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenMM",
+            "github.com/openmm/openmm"
+          ],
+          "monthly_counts": [
             0,
             0,
             0,
@@ -278705,8 +280095,9 @@
             0,
             0,
             0,
-            1,
-            1,
+            0,
+            0,
+            0,
             0,
             0,
             0,
@@ -278721,25 +280112,135 @@
             0,
             0
           ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmm%2Fopenmm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenmm%2Fopenmm&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmm%2Fopenmm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenMM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+        },
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
+      },
+      "pending": {},
+      "pending_identity_key": "334c937f35a54e9cd9ea4bbd98a3d2d79a3be82a07f5663d093529ca80a137fb",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
+    },
+    "https://github.com/giscience/openrouteservice": {
+      "status": "ok",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
+      "last_good": {
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "identity_key": "976d312064b66fd85a9639a9d85c1685ec0ced200391bce316536d6549e7b3b7",
+        "project": {
+          "name": "openrouteservice",
+          "slug": "catalog-be5e444f5fb25589",
+          "readme_url": "https://github.com/GIScience/openrouteservice",
+          "repositories": [
+            "GIScience/openrouteservice"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/GIScience/openrouteservice"
+          ],
+          "identity_sources": [
+            "https://github.com/GIScience/openrouteservice"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "openrouteservice",
             "ORS",
             "github.com/GIScience/openrouteservice"
           ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=ORS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGIScience%2Fopenrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=openrouteservice&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 3,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/GIScience/openrouteservice"
-          ],
           "monthly_counts": [
             0,
             0,
@@ -278766,93 +280267,124 @@
             0,
             0
           ],
-          "name": "openrouteservice",
-          "queries": [
-            "github.com/GIScience/openrouteservice"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=ORS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGIScience%2Fopenrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/GIScience/openrouteservice",
-          "repositories": [
-            "GIScience/openrouteservice"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2FGIScience%2Fopenrouteservice&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-be5e444f5fb25589",
+          "eligible": false,
           "story_count": 0,
-          "title_aliases": [],
+          "active_months": 0,
           "stories": [],
           "excluded_candidates": [
             {
-              "created_at": "2024-11-03T19:50:21+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=42035630",
-              "id": "42035630",
-              "month": "2024-11",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/42035630",
-              "title": "Model checking safety of Ben-Or's Byzantine consensus with Apalache",
-              "url": "https://protocols-made-fun.com/specification/modelchecking/tlaplus/apalache/2024/11/03/ben-or.html"
-            },
-            {
-              "created_at": "2025-08-11T15:15:07+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=44865085",
               "id": "44865085",
-              "month": "2025-08",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/44865085",
               "title": "The WHO Oral Rehydration Solution (Ors): Recipe, Origin, and Why It Saves Lives",
-              "url": "https://medium.com/@thedailydrip/the-who-oral-rehydration-solution-ors-recipe-origin-and-why-it-saves-lives-d59415c33160"
+              "url": "https://medium.com/@thedailydrip/the-who-oral-rehydration-solution-ors-recipe-origin-and-why-it-saves-lives-d59415c33160",
+              "created_at": "2025-08-11T15:15:07+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44865085",
+              "source_url": "https://hn.algolia.com/api/v1/items/44865085",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             },
             {
-              "created_at": "2025-09-29T13:29:55+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45413525",
               "id": "45413525",
-              "month": "2025-09",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/45413525",
               "title": "A SQL Heuristic: ORs Are Expensive",
-              "url": "https://ethanseal.com/articles/ors-are-expensive"
+              "url": "https://ethanseal.com/articles/ors-are-expensive",
+              "created_at": "2025-09-29T13:29:55+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45413525",
+              "source_url": "https://hn.algolia.com/api/v1/items/45413525",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             }
           ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=ORS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGIScience%2Fopenrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2FGIScience%2Fopenrouteservice&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
-              "created_at": "2024-11-03T19:50:21+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=42035630",
-              "id": "42035630",
-              "month": "2024-11",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/42035630",
-              "title": "Model checking safety of Ben-Or's Byzantine consensus with Apalache",
-              "url": "https://protocols-made-fun.com/specification/modelchecking/tlaplus/apalache/2024/11/03/ben-or.html"
-            },
-            {
-              "created_at": "2025-08-11T15:15:07+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=44865085",
               "id": "44865085",
-              "month": "2025-08",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/44865085",
               "title": "The WHO Oral Rehydration Solution (Ors): Recipe, Origin, and Why It Saves Lives",
-              "url": "https://medium.com/@thedailydrip/the-who-oral-rehydration-solution-ors-recipe-origin-and-why-it-saves-lives-d59415c33160"
+              "url": "https://medium.com/@thedailydrip/the-who-oral-rehydration-solution-ors-recipe-origin-and-why-it-saves-lives-d59415c33160",
+              "created_at": "2025-08-11T15:15:07+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44865085",
+              "source_url": "https://hn.algolia.com/api/v1/items/44865085",
+              "reason": "Candidate: exact-word title/URL search"
             },
             {
-              "created_at": "2025-09-29T13:29:55+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45413525",
               "id": "45413525",
-              "month": "2025-09",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/45413525",
               "title": "A SQL Heuristic: ORs Are Expensive",
-              "url": "https://ethanseal.com/articles/ors-are-expensive"
+              "url": "https://ethanseal.com/articles/ors-are-expensive",
+              "created_at": "2025-09-29T13:29:55+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45413525",
+              "source_url": "https://hn.algolia.com/api/v1/items/45413525",
+              "reason": "Candidate: exact-word title/URL search"
             }
-          ]
+          ],
+          "broad_story_count": 2,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=ORS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGIScience%2Fopenrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=openrouteservice&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "976d312064b66fd85a9639a9d85c1685ec0ced200391bce316536d6549e7b3b7",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
     "https://github.com/elliothux/open-compute": {
       "pending": {},
@@ -279153,11 +280685,9 @@
     },
     "https://github.com/openmrs/openmrs-core": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "9665ce071926972bec092dea1902127f90a53911031fdde55fdbe8ba585d7e5b",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -279180,55 +280710,33 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "9665ce071926972bec092dea1902127f90a53911031fdde55fdbe8ba585d7e5b",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+          "name": "OpenMRS",
+          "slug": "catalog-d012f2620d58144d",
+          "readme_url": "https://github.com/openmrs/openmrs-core",
+          "repositories": [
+            "openmrs/openmrs-core"
           ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/openmrs/openmrs-core"
+          ],
+          "identity_sources": [
+            "https://github.com/openmrs/openmrs-core"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenMRS",
             "Open Medical Record System",
             "github.com/openmrs/openmrs-core"
           ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Medical+Record+System&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMRS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmrs%2Fopenmrs-core&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenMRS&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 0,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/openmrs/openmrs-core"
-          ],
           "monthly_counts": [
             0,
             0,
@@ -279255,39 +280763,88 @@
             0,
             0
           ],
-          "name": "OpenMRS",
-          "queries": [
-            "github.com/openmrs/openmrs-core"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Medical+Record+System&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMRS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmrs%2Fopenmrs-core&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/openmrs/openmrs-core",
-          "repositories": [
-            "openmrs/openmrs-core"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenmrs%2Fopenmrs-core&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-d012f2620d58144d",
+          "eligible": false,
           "story_count": 0,
-          "title_aliases": [],
+          "active_months": 0,
           "stories": [],
           "excluded_candidates": [],
-          "broad_stories": []
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Medical+Record+System&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMRS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmrs%2Fopenmrs-core&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenmrs%2Fopenmrs-core&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Medical+Record+System&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenMRS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenmrs%2Fopenmrs-core&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenMRS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "9665ce071926972bec092dea1902127f90a53911031fdde55fdbe8ba585d7e5b",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
     "https://github.com/openloco/openloco": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "e2bd0e49d376a132cd04c23d451a77ea52160069eee811f3ec6e056cb2098bcc",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -279310,56 +280867,35 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "e2bd0e49d376a132cd04c23d451a77ea52160069eee811f3ec6e056cb2098bcc",
         "project": {
-          "active_months": 1,
-          "broad_monthly_counts": [
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            1,
-            1
+          "name": "OpenLoco",
+          "slug": "catalog-eb270ad3b4285f22",
+          "readme_url": "https://github.com/OpenLoco/OpenLoco",
+          "repositories": [
+            "OpenLoco/OpenLoco"
           ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/OpenLoco/OpenLoco"
+          ],
+          "identity_sources": [
+            "https://github.com/OpenLoco/OpenLoco"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenLoco",
             "github.com/OpenLoco/OpenLoco"
           ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenLoco%2FOpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenLoco&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 4,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/OpenLoco/OpenLoco"
-          ],
           "monthly_counts": [
-            0,
             1,
+            0,
             0,
             0,
             0,
@@ -279383,113 +280919,163 @@
             0,
             0
           ],
-          "name": "OpenLoco",
-          "queries": [
-            "github.com/OpenLoco/OpenLoco"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenLoco%2FOpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/OpenLoco/OpenLoco",
-          "repositories": [
-            "OpenLoco/OpenLoco"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenLoco%2FOpenLoco&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-eb270ad3b4285f22",
+          "eligible": false,
           "story_count": 1,
-          "title_aliases": [],
+          "active_months": 1,
           "stories": [
             {
-              "created_at": "2024-12-06T16:40:35+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=42341337",
               "id": "42341337",
-              "month": "2024-12",
-              "reason": "repository: OpenLoco/OpenLoco",
-              "source_url": "https://hn.algolia.com/api/v1/items/42341337",
               "title": "OpenLoco: An open source re-implementation of Chris Sawyer's Locomotion",
-              "url": "https://github.com/OpenLoco/OpenLoco"
+              "url": "https://github.com/OpenLoco/OpenLoco",
+              "created_at": "2024-12-06T16:40:35+00:00",
+              "month": "2024-12",
+              "hn_url": "https://news.ycombinator.com/item?id=42341337",
+              "source_url": "https://hn.algolia.com/api/v1/items/42341337",
+              "reason": "repository: OpenLoco/OpenLoco"
             }
           ],
           "excluded_candidates": [
             {
-              "created_at": "2026-07-26T17:37:54+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49060370",
               "id": "49060370",
-              "month": "2026-07",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/49060370",
               "title": "OpenLoco Version 26.07 Release",
-              "url": "https://openloco.io/news/2026/07/openloco-v26.07.html"
+              "url": "https://openloco.io/news/2026/07/openloco-v26.07.html",
+              "created_at": "2026-07-26T17:37:54+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=49060370",
+              "source_url": "https://hn.algolia.com/api/v1/items/49060370",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             },
             {
-              "created_at": "2026-09-19T04:22:41+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49763294",
               "id": "49763294",
-              "month": "2026-09",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/49763294",
               "title": "OpenLoco Version 26.09 Released",
-              "url": "https://openloco.io/news/2026/09/openloco-v26.09.html"
+              "url": "https://openloco.io/news/2026/09/openloco-v26.09.html",
+              "created_at": "2026-09-19T04:22:41+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49763294",
+              "source_url": "https://hn.algolia.com/api/v1/items/49763294",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             },
             {
-              "created_at": "2026-10-24T18:16:18+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=50223720",
               "id": "50223720",
-              "month": "2026-10",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/50223720",
               "title": "OpenLoco, a remake of the 1998 classic game Lego Loco",
-              "url": "https://github.com/AlexSDevDump/OPEN-LOCO"
+              "url": "https://github.com/AlexSDevDump/OPEN-LOCO",
+              "created_at": "2026-10-24T18:16:18+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50223720",
+              "source_url": "https://hn.algolia.com/api/v1/items/50223720",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             }
           ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenLoco%2FOpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenLoco%2FOpenLoco&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
-              "created_at": "2024-12-06T16:40:35+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=42341337",
               "id": "42341337",
-              "month": "2024-12",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/42341337",
               "title": "OpenLoco: An open source re-implementation of Chris Sawyer's Locomotion",
-              "url": "https://github.com/OpenLoco/OpenLoco"
+              "url": "https://github.com/OpenLoco/OpenLoco",
+              "created_at": "2024-12-06T16:40:35+00:00",
+              "month": "2024-12",
+              "hn_url": "https://news.ycombinator.com/item?id=42341337",
+              "source_url": "https://hn.algolia.com/api/v1/items/42341337",
+              "reason": "Candidate: exact-word title/URL search"
             },
             {
-              "created_at": "2026-07-26T17:37:54+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49060370",
               "id": "49060370",
-              "month": "2026-07",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/49060370",
               "title": "OpenLoco Version 26.07 Release",
-              "url": "https://openloco.io/news/2026/07/openloco-v26.07.html"
+              "url": "https://openloco.io/news/2026/07/openloco-v26.07.html",
+              "created_at": "2026-07-26T17:37:54+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=49060370",
+              "source_url": "https://hn.algolia.com/api/v1/items/49060370",
+              "reason": "Candidate: exact-word title/URL search"
             },
             {
-              "created_at": "2026-09-19T04:22:41+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49763294",
               "id": "49763294",
-              "month": "2026-09",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/49763294",
               "title": "OpenLoco Version 26.09 Released",
-              "url": "https://openloco.io/news/2026/09/openloco-v26.09.html"
+              "url": "https://openloco.io/news/2026/09/openloco-v26.09.html",
+              "created_at": "2026-09-19T04:22:41+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49763294",
+              "source_url": "https://hn.algolia.com/api/v1/items/49763294",
+              "reason": "Candidate: exact-word title/URL search"
             },
             {
-              "created_at": "2026-10-24T18:16:18+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=50223720",
               "id": "50223720",
-              "month": "2026-10",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/50223720",
               "title": "OpenLoco, a remake of the 1998 classic game Lego Loco",
-              "url": "https://github.com/AlexSDevDump/OPEN-LOCO"
+              "url": "https://github.com/AlexSDevDump/OPEN-LOCO",
+              "created_at": "2026-10-24T18:16:18+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50223720",
+              "source_url": "https://hn.algolia.com/api/v1/items/50223720",
+              "reason": "Candidate: exact-word title/URL search"
             }
-          ]
+          ],
+          "broad_story_count": 4,
+          "broad_monthly_counts": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenLoco%2FOpenLoco&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenLoco&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "e2bd0e49d376a132cd04c23d451a77ea52160069eee811f3ec6e056cb2098bcc",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
     "https://github.com/openremote/openremote": {
       "status": "ok",
@@ -279650,11 +281236,9 @@
     },
     "https://github.com/academysoftwarefoundation/openexr": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "200564a853972d8420f7afe6356e4a3c868f83c76320850e71e958ca504cf7e0",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -279677,221 +281261,31 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "200564a853972d8420f7afe6356e4a3c868f83c76320850e71e958ca504cf7e0",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0
-          ],
-          "broad_queries": [
-            "OpenEXR",
-            "github.com/AcademySoftwareFoundation/openexr"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenEXR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAcademySoftwareFoundation%2Fopenexr&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenEXR&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 2,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/AcademySoftwareFoundation/openexr"
-          ],
-          "monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
           "name": "OpenEXR",
-          "queries": [
-            "github.com/AcademySoftwareFoundation/openexr"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenEXR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAcademySoftwareFoundation%2Fopenexr&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
+          "slug": "catalog-640a90c095f734d7",
           "readme_url": "https://github.com/AcademySoftwareFoundation/openexr",
           "repositories": [
             "AcademySoftwareFoundation/openexr"
           ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2FAcademySoftwareFoundation%2Fopenexr&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-640a90c095f734d7",
-          "story_count": 0,
-          "title_aliases": [],
-          "stories": [],
-          "excluded_candidates": [
-            {
-              "created_at": "2025-11-24T12:37:03+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=46033450",
-              "id": "46033450",
-              "month": "2025-11",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/46033450",
-              "title": "OpenEXR vs. Tinyexr",
-              "url": "https://aras-p.info/blog/2025/11/22/OpenEXR-vs-tinyexr/"
-            },
-            {
-              "created_at": "2026-07-16T01:01:44+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=48929236",
-              "id": "48929236",
-              "month": "2026-07",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/48929236",
-              "title": "ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",
-              "url": "https://arcbrush.com/press/arcbrush-1-5/"
-            }
-          ],
-          "broad_stories": [
-            {
-              "created_at": "2025-11-24T12:37:03+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=46033450",
-              "id": "46033450",
-              "month": "2025-11",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/46033450",
-              "title": "OpenEXR vs. Tinyexr",
-              "url": "https://aras-p.info/blog/2025/11/22/OpenEXR-vs-tinyexr/"
-            },
-            {
-              "created_at": "2026-07-16T01:01:44+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=48929236",
-              "id": "48929236",
-              "month": "2026-07",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/48929236",
-              "title": "ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",
-              "url": "https://arcbrush.com/press/arcbrush-1-5/"
-            }
-          ]
-        },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
-      },
-      "pending": {}
-    },
-    "https://github.com/open-mercato/open-mercato": {
-      "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
-      "last_good": {
-        "identity_key": "5906a6f40145d9cd73bf1082a860bbef63e708f46e36e251e465618860dcb932",
-        "months": [
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09",
-          "2026-10"
-        ],
-        "project": {
-          "active_months": 2,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            1,
-            0
-          ],
-          "broad_queries": [
-            "Open Mercato",
-            "github.com/open-mercato/open-mercato"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-mercato%2Fopen-mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=Open+Mercato&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 4,
-          "coverage": "catalog-url-only",
           "domains": [],
-          "eligible": false,
+          "title_aliases": [],
           "exact_urls": [],
+          "queries": [
+            "github.com/AcademySoftwareFoundation/openexr"
+          ],
           "identity_sources": [
-            "https://github.com/open-mercato/open-mercato"
+            "https://github.com/AcademySoftwareFoundation/openexr"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenEXR",
+            "github.com/AcademySoftwareFoundation/openexr"
           ],
           "monthly_counts": [
             0,
@@ -279906,10 +281300,10 @@
             0,
             0,
             0,
-            1,
             0,
             0,
-            1,
+            0,
+            0,
             0,
             0,
             0,
@@ -279919,121 +281313,128 @@
             0,
             0
           ],
-          "name": "Open Mercato",
-          "queries": [
-            "github.com/open-mercato/open-mercato"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-mercato%2Fopen-mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/open-mercato/open-mercato",
-          "repositories": [
-            "open-mercato/open-mercato"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-mercato%2Fopen-mercato&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-14c74141d4c4541c",
-          "story_count": 2,
-          "title_aliases": [],
-          "stories": [
-            {
-              "created_at": "2025-11-07T09:58:31+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45844996",
-              "id": "45844996",
-              "month": "2025-11",
-              "reason": "repository: open-mercato/open-mercato",
-              "source_url": "https://hn.algolia.com/api/v1/items/45844996",
-              "title": "Show HN: I am building TypeScript ERP/CRM framework – MIT license",
-              "url": "https://github.com/open-mercato/open-mercato"
-            },
-            {
-              "created_at": "2026-02-19T15:29:06+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=47074851",
-              "id": "47074851",
-              "month": "2026-02",
-              "reason": "repository: open-mercato/open-mercato",
-              "source_url": "https://hn.algolia.com/api/v1/items/47074851",
-              "title": "Open Mercato: An Agentic-Ready, Developer-First CRM/ERP Framework (TypeScript)",
-              "url": "https://github.com/open-mercato/open-mercato"
-            }
-          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
           "excluded_candidates": [
             {
-              "created_at": "2026-08-06T10:08:42+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49194719",
-              "id": "49194719",
-              "month": "2026-08",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/49194719",
-              "title": "Cezar: A parallel coding agents orchestrator",
-              "url": "https://github.com/open-mercato/cezar"
+              "id": "46033450",
+              "title": "OpenEXR vs. Tinyexr",
+              "url": "https://aras-p.info/blog/2025/11/22/OpenEXR-vs-tinyexr/",
+              "created_at": "2025-11-24T12:37:03+00:00",
+              "month": "2025-11",
+              "hn_url": "https://news.ycombinator.com/item?id=46033450",
+              "source_url": "https://hn.algolia.com/api/v1/items/46033450",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             },
             {
-              "created_at": "2026-09-22T00:22:20+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49795247",
-              "id": "49795247",
-              "month": "2026-09",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/49795247",
-              "title": "Open Mercato Hackathon in Wrocław – AveCezar",
-              "url": "https://blog.cygankiewicz.com/en/cezar-agent-orchestrator/"
+              "id": "48929236",
+              "title": "ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",
+              "url": "https://arcbrush.com/press/arcbrush-1-5/",
+              "created_at": "2026-07-16T01:01:44+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48929236",
+              "source_url": "https://hn.algolia.com/api/v1/items/48929236",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             }
           ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenEXR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAcademySoftwareFoundation%2Fopenexr&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2FAcademySoftwareFoundation%2Fopenexr&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
-              "created_at": "2025-11-07T09:58:31+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45844996",
-              "id": "45844996",
+              "id": "46033450",
+              "title": "OpenEXR vs. Tinyexr",
+              "url": "https://aras-p.info/blog/2025/11/22/OpenEXR-vs-tinyexr/",
+              "created_at": "2025-11-24T12:37:03+00:00",
               "month": "2025-11",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/45844996",
-              "title": "Show HN: I am building TypeScript ERP/CRM framework – MIT license",
-              "url": "https://github.com/open-mercato/open-mercato"
+              "hn_url": "https://news.ycombinator.com/item?id=46033450",
+              "source_url": "https://hn.algolia.com/api/v1/items/46033450",
+              "reason": "Candidate: exact-word title/URL search"
             },
             {
-              "created_at": "2026-02-19T15:29:06+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=47074851",
-              "id": "47074851",
-              "month": "2026-02",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/47074851",
-              "title": "Open Mercato: An Agentic-Ready, Developer-First CRM/ERP Framework (TypeScript)",
-              "url": "https://github.com/open-mercato/open-mercato"
-            },
-            {
-              "created_at": "2026-08-06T10:08:42+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49194719",
-              "id": "49194719",
-              "month": "2026-08",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/49194719",
-              "title": "Cezar: A parallel coding agents orchestrator",
-              "url": "https://github.com/open-mercato/cezar"
-            },
-            {
-              "created_at": "2026-09-22T00:22:20+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=49795247",
-              "id": "49795247",
-              "month": "2026-09",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/49795247",
-              "title": "Open Mercato Hackathon in Wrocław – AveCezar",
-              "url": "https://blog.cygankiewicz.com/en/cezar-agent-orchestrator/"
+              "id": "48929236",
+              "title": "ArcBrush 1.5 – Node-based image editor (OCIO, OpenEXR, 97 nodes)",
+              "url": "https://arcbrush.com/press/arcbrush-1-5/",
+              "created_at": "2026-07-16T01:01:44+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48929236",
+              "source_url": "https://hn.algolia.com/api/v1/items/48929236",
+              "reason": "Candidate: exact-word title/URL search"
             }
-          ]
+          ],
+          "broad_story_count": 2,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenEXR&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAcademySoftwareFoundation%2Fopenexr&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenEXR&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "200564a853972d8420f7afe6356e4a3c868f83c76320850e71e958ca504cf7e0",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
-    "https://github.com/ethereal-developers/openscan": {
+    "https://github.com/open-mercato/open-mercato": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "24d605a59a22f7ab3117cffbd893834962d8e57eccc12306482262642016468d",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -280056,12 +281457,370 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "5906a6f40145d9cd73bf1082a860bbef63e708f46e36e251e465618860dcb932",
         "project": {
-          "active_months": 0,
+          "name": "Open Mercato",
+          "slug": "catalog-14c74141d4c4541c",
+          "readme_url": "https://github.com/open-mercato/open-mercato",
+          "repositories": [
+            "open-mercato/open-mercato"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/open-mercato/open-mercato"
+          ],
+          "identity_sources": [
+            "https://github.com/open-mercato/open-mercato"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "Open Mercato",
+            "github.com/open-mercato/open-mercato"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 2,
+          "active_months": 2,
+          "stories": [
+            {
+              "id": "45844996",
+              "title": "Show HN: I am building TypeScript ERP/CRM framework – MIT license",
+              "url": "https://github.com/open-mercato/open-mercato",
+              "created_at": "2025-11-07T09:58:31+00:00",
+              "month": "2025-11",
+              "hn_url": "https://news.ycombinator.com/item?id=45844996",
+              "source_url": "https://hn.algolia.com/api/v1/items/45844996",
+              "reason": "repository: open-mercato/open-mercato"
+            },
+            {
+              "id": "47074851",
+              "title": "Open Mercato: An Agentic-Ready, Developer-First CRM/ERP Framework (TypeScript)",
+              "url": "https://github.com/open-mercato/open-mercato",
+              "created_at": "2026-02-19T15:29:06+00:00",
+              "month": "2026-02",
+              "hn_url": "https://news.ycombinator.com/item?id=47074851",
+              "source_url": "https://hn.algolia.com/api/v1/items/47074851",
+              "reason": "repository: open-mercato/open-mercato"
+            }
+          ],
+          "excluded_candidates": [
+            {
+              "id": "49194719",
+              "title": "Cezar: A parallel coding agents orchestrator",
+              "url": "https://github.com/open-mercato/cezar",
+              "created_at": "2026-08-06T10:08:42+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49194719",
+              "source_url": "https://hn.algolia.com/api/v1/items/49194719",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49795247",
+              "title": "Open Mercato Hackathon in Wrocław – AveCezar",
+              "url": "https://blog.cygankiewicz.com/en/cezar-agent-orchestrator/",
+              "created_at": "2026-09-22T00:22:20+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49795247",
+              "source_url": "https://hn.algolia.com/api/v1/items/49795247",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-mercato%2Fopen-mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-mercato%2Fopen-mercato&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [
+            {
+              "id": "45844996",
+              "title": "Show HN: I am building TypeScript ERP/CRM framework – MIT license",
+              "url": "https://github.com/open-mercato/open-mercato",
+              "created_at": "2025-11-07T09:58:31+00:00",
+              "month": "2025-11",
+              "hn_url": "https://news.ycombinator.com/item?id=45844996",
+              "source_url": "https://hn.algolia.com/api/v1/items/45844996",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47074851",
+              "title": "Open Mercato: An Agentic-Ready, Developer-First CRM/ERP Framework (TypeScript)",
+              "url": "https://github.com/open-mercato/open-mercato",
+              "created_at": "2026-02-19T15:29:06+00:00",
+              "month": "2026-02",
+              "hn_url": "https://news.ycombinator.com/item?id=47074851",
+              "source_url": "https://hn.algolia.com/api/v1/items/47074851",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49194719",
+              "title": "Cezar: A parallel coding agents orchestrator",
+              "url": "https://github.com/open-mercato/cezar",
+              "created_at": "2026-08-06T10:08:42+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49194719",
+              "source_url": "https://hn.algolia.com/api/v1/items/49194719",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49795247",
+              "title": "Open Mercato Hackathon in Wrocław – AveCezar",
+              "url": "https://blog.cygankiewicz.com/en/cezar-agent-orchestrator/",
+              "created_at": "2026-09-22T00:22:20+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49795247",
+              "source_url": "https://hn.algolia.com/api/v1/items/49795247",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 4,
           "broad_monthly_counts": [
             0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-mercato%2Fopen-mercato&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=Open+Mercato&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+        },
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
+      },
+      "pending": {},
+      "pending_identity_key": "5906a6f40145d9cd73bf1082a860bbef63e708f46e36e251e465618860dcb932",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
+    },
+    "https://github.com/ethereal-developers/openscan": {
+      "status": "ok",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
+      "last_good": {
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "identity_key": "24d605a59a22f7ab3117cffbd893834962d8e57eccc12306482262642016468d",
+        "project": {
+          "name": "OpenScan",
+          "slug": "catalog-70f01dd5ba1dbc3e",
+          "readme_url": "https://github.com/ethereal-developers/OpenScan",
+          "repositories": [
+            "ethereal-developers/OpenScan"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/ethereal-developers/OpenScan"
+          ],
+          "identity_sources": [
+            "https://github.com/ethereal-developers/OpenScan"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenScan",
+            "github.com/ethereal-developers/OpenScan"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [
+            {
+              "id": "45126480",
+              "title": "Openscan – open-source 3D scanner",
+              "url": "https://openscan.eu/",
+              "created_at": "2025-09-04T12:26:55+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45126480",
+              "source_url": "https://hn.algolia.com/api/v1/items/45126480",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "45391968",
+              "title": "OpenScan 3D Scanning",
+              "url": "https://openscan.eu/",
+              "created_at": "2025-09-26T23:10:16+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45391968",
+              "source_url": "https://hn.algolia.com/api/v1/items/45391968",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47093724",
+              "title": "OpenScan",
+              "url": "https://openscan.eu/pages/scan-gallery",
+              "created_at": "2026-02-20T20:47:48+00:00",
+              "month": "2026-02",
+              "hn_url": "https://news.ycombinator.com/item?id=47093724",
+              "source_url": "https://hn.algolia.com/api/v1/items/47093724",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fethereal-developers%2FOpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fethereal-developers%2FOpenScan&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [
+            {
+              "id": "45126480",
+              "title": "Openscan – open-source 3D scanner",
+              "url": "https://openscan.eu/",
+              "created_at": "2025-09-04T12:26:55+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45126480",
+              "source_url": "https://hn.algolia.com/api/v1/items/45126480",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "45391968",
+              "title": "OpenScan 3D Scanning",
+              "url": "https://openscan.eu/",
+              "created_at": "2025-09-26T23:10:16+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45391968",
+              "source_url": "https://hn.algolia.com/api/v1/items/45391968",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47093724",
+              "title": "OpenScan",
+              "url": "https://openscan.eu/pages/scan-gallery",
+              "created_at": "2026-02-20T20:47:48+00:00",
+              "month": "2026-02",
+              "hn_url": "https://news.ycombinator.com/item?id=47093724",
+              "source_url": "https://hn.algolia.com/api/v1/items/47093724",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 3,
+          "broad_monthly_counts": [
             0,
             0,
             0,
@@ -280084,145 +281843,51 @@
             0,
             0,
             0,
+            0,
             0
-          ],
-          "broad_queries": [
-            "OpenScan",
-            "github.com/ethereal-developers/OpenScan"
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fethereal-developers%2FOpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fethereal-developers%2FOpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenScan&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 3,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/ethereal-developers/OpenScan"
-          ],
-          "monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "name": "OpenScan",
-          "queries": [
-            "github.com/ethereal-developers/OpenScan"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fethereal-developers%2FOpenScan&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/ethereal-developers/OpenScan",
-          "repositories": [
-            "ethereal-developers/OpenScan"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fethereal-developers%2FOpenScan&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-70f01dd5ba1dbc3e",
-          "story_count": 0,
-          "title_aliases": [],
-          "stories": [],
-          "excluded_candidates": [
-            {
-              "created_at": "2025-09-04T12:26:55+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45126480",
-              "id": "45126480",
-              "month": "2025-09",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/45126480",
-              "title": "Openscan – open-source 3D scanner",
-              "url": "https://openscan.eu/"
-            },
-            {
-              "created_at": "2025-09-26T23:10:16+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45391968",
-              "id": "45391968",
-              "month": "2025-09",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/45391968",
-              "title": "OpenScan 3D Scanning",
-              "url": "https://openscan.eu/"
-            },
-            {
-              "created_at": "2026-02-20T20:47:48+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=47093724",
-              "id": "47093724",
-              "month": "2026-02",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/47093724",
-              "title": "OpenScan",
-              "url": "https://openscan.eu/pages/scan-gallery"
-            }
-          ],
-          "broad_stories": [
-            {
-              "created_at": "2025-09-04T12:26:55+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45126480",
-              "id": "45126480",
-              "month": "2025-09",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/45126480",
-              "title": "Openscan – open-source 3D scanner",
-              "url": "https://openscan.eu/"
-            },
-            {
-              "created_at": "2025-09-26T23:10:16+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=45391968",
-              "id": "45391968",
-              "month": "2025-09",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/45391968",
-              "title": "OpenScan 3D Scanning",
-              "url": "https://openscan.eu/"
-            },
-            {
-              "created_at": "2026-02-20T20:47:48+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=47093724",
-              "id": "47093724",
-              "month": "2026-02",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/47093724",
-              "title": "OpenScan",
-              "url": "https://openscan.eu/pages/scan-gallery"
-            }
-          ]
+          "broad_search_url": "https://hn.algolia.com/?query=OpenScan&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "24d605a59a22f7ab3117cffbd893834962d8e57eccc12306482262642016468d",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
     "https://github.com/openscap/openscap": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "2a34417b38659ceca78d6252bae430c36915969244a1183a7135ed07ac8be3d0",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -280245,179 +281910,31 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "2a34417b38659ceca78d6252bae430c36915969244a1183a7135ed07ac8be3d0",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "broad_queries": [
-            "OpenSCAP",
-            "github.com/OpenSCAP/openscap"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSCAP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSCAP%2Fopenscap&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenSCAP&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 0,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/OpenSCAP/openscap"
-          ],
-          "monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
           "name": "OpenSCAP",
-          "queries": [
-            "github.com/OpenSCAP/openscap"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSCAP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSCAP%2Fopenscap&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
+          "slug": "catalog-1ba4d549fd772a12",
           "readme_url": "https://github.com/OpenSCAP/openscap",
           "repositories": [
             "OpenSCAP/openscap"
           ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSCAP%2Fopenscap&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-1ba4d549fd772a12",
-          "story_count": 0,
-          "title_aliases": [],
-          "stories": [],
-          "excluded_candidates": [],
-          "broad_stories": []
-        },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
-      },
-      "pending": {}
-    },
-    "https://github.com/openelb/openelb": {
-      "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
-      "last_good": {
-        "identity_key": "57b2fb6c4a158d3f652f8c96859886415170506a835df178b82b6e586c6b1df3",
-        "months": [
-          "2024-11",
-          "2024-12",
-          "2025-01",
-          "2025-02",
-          "2025-03",
-          "2025-04",
-          "2025-05",
-          "2025-06",
-          "2025-07",
-          "2025-08",
-          "2025-09",
-          "2025-10",
-          "2025-11",
-          "2025-12",
-          "2026-01",
-          "2026-02",
-          "2026-03",
-          "2026-04",
-          "2026-05",
-          "2026-06",
-          "2026-07",
-          "2026-08",
-          "2026-09",
-          "2026-10"
-        ],
-        "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "broad_queries": [
-            "OpenELB",
-            "github.com/openelb/openelb"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenELB&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenelb%2Fopenelb&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenELB&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 0,
-          "coverage": "catalog-url-only",
           "domains": [],
-          "eligible": false,
+          "title_aliases": [],
           "exact_urls": [],
+          "queries": [
+            "github.com/OpenSCAP/openscap"
+          ],
           "identity_sources": [
-            "https://github.com/openelb/openelb"
+            "https://github.com/OpenSCAP/openscap"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenSCAP",
+            "github.com/OpenSCAP/openscap"
           ],
           "monthly_counts": [
             0,
@@ -280445,30 +281962,234 @@
             0,
             0
           ],
-          "name": "OpenELB",
-          "queries": [
-            "github.com/openelb/openelb"
-          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenELB&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenelb%2Fopenelb&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSCAP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSCAP%2Fopenscap&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSCAP%2Fopenscap&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSCAP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSCAP%2Fopenscap&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenSCAP&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+        },
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
+      },
+      "pending": {},
+      "pending_identity_key": "2a34417b38659ceca78d6252bae430c36915969244a1183a7135ed07ac8be3d0",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
+    },
+    "https://github.com/openelb/openelb": {
+      "status": "ok",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
+      "last_good": {
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "identity_key": "57b2fb6c4a158d3f652f8c96859886415170506a835df178b82b6e586c6b1df3",
+        "project": {
+          "name": "OpenELB",
+          "slug": "catalog-a6226042da740f6e",
           "readme_url": "https://github.com/openelb/openelb",
           "repositories": [
             "openelb/openelb"
           ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenelb%2Fopenelb&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-a6226042da740f6e",
-          "story_count": 0,
+          "domains": [],
           "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/openelb/openelb"
+          ],
+          "identity_sources": [
+            "https://github.com/openelb/openelb"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenELB",
+            "github.com/openelb/openelb"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
           "stories": [],
           "excluded_candidates": [],
-          "broad_stories": []
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenELB&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenelb%2Fopenelb&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenelb%2Fopenelb&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenELB&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenelb%2Fopenelb&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenELB&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "57b2fb6c4a158d3f652f8c96859886415170506a835df178b82b6e586c6b1df3",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
     "https://github.com/opennebula/one": {
       "pending": {},
@@ -281428,11 +283149,9 @@
     },
     "https://github.com/openchoreo/openchoreo": {
       "status": "ok",
-      "checked_at": "2026-11-17T00:39:54.779750+00:00",
+      "checked_at": "2026-12-06T06:42:54.536916+00:00",
       "last_good": {
-        "identity_key": "2b0d17f0f01386795b8bae4f6d5844cc58d64145e103ba52c882eb120684b649",
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -281455,52 +283174,31 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
+        "identity_key": "2b0d17f0f01386795b8bae4f6d5844cc58d64145e103ba52c882eb120684b649",
         "project": {
-          "active_months": 0,
-          "broad_monthly_counts": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+          "name": "OpenChoreo",
+          "slug": "catalog-0dfa33ac22f6aed0",
+          "readme_url": "https://github.com/openchoreo/openchoreo",
+          "repositories": [
+            "openchoreo/openchoreo"
           ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/openchoreo/openchoreo"
+          ],
+          "identity_sources": [
+            "https://github.com/openchoreo/openchoreo"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenChoreo",
             "github.com/openchoreo/openchoreo"
-          ],
-          "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenChoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenchoreo%2Fopenchoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenChoreo&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "broad_story_count": 1,
-          "coverage": "catalog-url-only",
-          "domains": [],
-          "eligible": false,
-          "exact_urls": [],
-          "identity_sources": [
-            "https://github.com/openchoreo/openchoreo"
           ],
           "monthly_counts": [
             0,
@@ -281528,52 +283226,102 @@
             0,
             0
           ],
-          "name": "OpenChoreo",
-          "queries": [
-            "github.com/openchoreo/openchoreo"
-          ],
-          "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenChoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenchoreo%2Fopenchoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
-          ],
-          "readme_url": "https://github.com/openchoreo/openchoreo",
-          "repositories": [
-            "openchoreo/openchoreo"
-          ],
-          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenchoreo%2Fopenchoreo&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
-          "slug": "catalog-0dfa33ac22f6aed0",
+          "eligible": false,
           "story_count": 0,
-          "title_aliases": [],
+          "active_months": 0,
           "stories": [],
           "excluded_candidates": [
             {
-              "created_at": "2026-03-23T12:30:21+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=47488549",
               "id": "47488549",
-              "month": "2026-03",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
-              "source_url": "https://hn.algolia.com/api/v1/items/47488549",
               "title": "OpenChoreo: An open-source internal developer platform that does not hide K8s",
-              "url": "https://openchoreo.dev/"
+              "url": "https://openchoreo.dev/",
+              "created_at": "2026-03-23T12:30:21+00:00",
+              "month": "2026-03",
+              "hn_url": "https://news.ycombinator.com/item?id=47488549",
+              "source_url": "https://hn.algolia.com/api/v1/items/47488549",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             }
           ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenChoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenchoreo%2Fopenchoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenchoreo%2Fopenchoreo&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
-              "created_at": "2026-03-23T12:30:21+00:00",
-              "hn_url": "https://news.ycombinator.com/item?id=47488549",
               "id": "47488549",
-              "month": "2026-03",
-              "reason": "Candidate: exact-word title/URL search",
-              "source_url": "https://hn.algolia.com/api/v1/items/47488549",
               "title": "OpenChoreo: An open-source internal developer platform that does not hide K8s",
-              "url": "https://openchoreo.dev/"
+              "url": "https://openchoreo.dev/",
+              "created_at": "2026-03-23T12:30:21+00:00",
+              "month": "2026-03",
+              "hn_url": "https://news.ycombinator.com/item?id=47488549",
+              "source_url": "https://hn.algolia.com/api/v1/items/47488549",
+              "reason": "Candidate: exact-word title/URL search"
             }
-          ]
+          ],
+          "broad_story_count": 1,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenChoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenchoreo%2Fopenchoreo&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenChoreo&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-17T00:39:54.779750+00:00"
+        "collected_at": "2026-12-06T06:42:54.536916+00:00"
       },
-      "pending": {}
+      "pending": {},
+      "pending_identity_key": "2b0d17f0f01386795b8bae4f6d5844cc58d64145e103ba52c882eb120684b649",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ]
     },
     "https://github.com/opensage/opensage": {
       "pending": {},
@@ -731894,67 +733642,79 @@
   },
   "budget": {
     "utc_date": "2026-12-06",
-    "requests_used": 86,
+    "requests_used": 112,
     "limit": 160,
     "paused": false,
-    "projects_used": 38,
+    "projects_used": 50,
     "project_limit": 50,
     "attempted_urls": [
+      "https://github.com/academysoftwarefoundation/opencolorio",
+      "https://github.com/academysoftwarefoundation/openimageio",
+      "https://github.com/academysoftwarefoundation/opentimelineio",
       "https://github.com/aimclub/osa",
-      "https://www.graphics.rwth-aachen.de/software/openflipper/",
-      "https://www.openldap.org/software",
-      "https://github.com/openfilm/openfilm",
-      "https://github.com/thinkst/opencanary",
-      "https://github.com/openlit/openlit",
-      "https://github.com/opensc/opensc",
-      "https://github.com/simonoppowa/opennutritracker",
-      "https://github.com/openboard-org/openboard",
-      "https://github.com/pixaranimationstudios/opensubdiv",
-      "https://github.com/igniterealtime/openfire",
+      "https://github.com/andremichelle/opendaw",
       "https://github.com/cristianolivera1/openvid",
       "https://github.com/dscripka/openwakeword",
-      "https://github.com/openrecall/openrecall",
-      "https://github.com/openfrontio/openfrontio",
-      "https://github.com/openmv/openmv",
-      "https://github.com/openpipe/openpipe",
-      "https://github.com/open5gs/open5gs",
-      "https://github.com/openlineage/openlineage",
-      "https://github.com/openstack/swift",
-      "https://github.com/kcat/openal-soft",
-      "https://github.com/open-keychain/open-keychain",
-      "https://github.com/openbmc/openbmc",
-      "https://github.com/nekename/opendeck",
-      "https://github.com/andremichelle/opendaw",
-      "https://github.com/logiclabs-ou/openarchiver",
       "https://github.com/evan-buss/openbooks",
-      "https://github.com/academysoftwarefoundation/openimageio",
-      "https://github.com/openocd-org/openocd",
-      "https://github.com/openipc/firmware",
+      "https://github.com/igniterealtime/openfire",
+      "https://github.com/kcat/openal-soft",
+      "https://github.com/logiclabs-ou/openarchiver",
+      "https://github.com/nekename/opendeck",
+      "https://github.com/open-keychain/open-keychain",
+      "https://github.com/open5gs/open5gs",
+      "https://github.com/openbmc/openbmc",
+      "https://github.com/openboard-org/openboard",
+      "https://github.com/openfilm/openfilm",
       "https://github.com/openfoam/openfoam-dev",
+      "https://github.com/openfrontio/openfrontio",
+      "https://github.com/openipc/firmware",
+      "https://github.com/openlineage/openlineage",
+      "https://github.com/openlit/openlit",
+      "https://github.com/openmv/openmv",
+      "https://github.com/openocd-org/openocd",
+      "https://github.com/openpipe/openpipe",
       "https://github.com/openpnp/openpnp",
-      "https://github.com/openxcom/openxcom",
-      "https://github.com/tbnobody/opendtu",
-      "https://github.com/opentx/opentx",
-      "https://github.com/academysoftwarefoundation/opencolorio",
+      "https://github.com/openrecall/openrecall",
+      "https://github.com/opensc/opensc",
       "https://github.com/opensearch-project/opensearch-dashboards",
-      "https://github.com/academysoftwarefoundation/opentimelineio"
+      "https://github.com/openstack/swift",
+      "https://github.com/opentx/opentx",
+      "https://github.com/openxcom/openxcom",
+      "https://github.com/pixaranimationstudios/opensubdiv",
+      "https://github.com/simonoppowa/opennutritracker",
+      "https://github.com/tbnobody/opendtu",
+      "https://github.com/thinkst/opencanary",
+      "https://www.graphics.rwth-aachen.de/software/openflipper/",
+      "https://www.openldap.org/software",
+      "https://github.com/ollm/opencomic",
+      "https://github.com/openmm/openmm",
+      "https://github.com/openmrs/openmrs-core",
+      "https://github.com/openyurtio/openyurt",
+      "https://github.com/giscience/openrouteservice",
+      "https://github.com/open-mercato/open-mercato",
+      "https://github.com/openchoreo/openchoreo",
+      "https://github.com/openloco/openloco",
+      "https://github.com/academysoftwarefoundation/openexr",
+      "https://github.com/ethereal-developers/openscan",
+      "https://github.com/openscap/openscap",
+      "https://github.com/openelb/openelb"
     ],
     "lane_projects": {
       "new": 0,
-      "refresh": 38,
+      "refresh": 50,
       "continuation": 0
     },
     "lane_requests": {
       "new": 0,
-      "refresh": 86,
+      "refresh": 112,
       "continuation": 0
     }
   },
   "selection_report": {
     "catalog_projects": 609,
-    "due_projects": 359,
-    "attempted_projects": 38,
-    "current_window_projects": 288,
+    "due_projects": 321,
+    "attempted_projects": 12,
+    "current_window_projects": 300,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
@@ -732181,26 +733941,6 @@
       "observation": "204b2a85452e37719f83e58afce980559f8a66f394e224f4148d8f7a5e62c593",
       "monthly_maximum": 608
     },
-    "https://github.com/giscience/openrouteservice": {
-      "observation": "a09396cc382984e49fd25a2d3bab612c57a8bcb9717682d953909a5e664fa861",
-      "monthly_maximum": 608
-    },
-    "https://github.com/openloco/openloco": {
-      "observation": "2ef0c6d657684ac6d840e7a37a1d1103851f79a562a916678d733920c627f11b",
-      "monthly_maximum": 608
-    },
-    "https://github.com/academysoftwarefoundation/openexr": {
-      "observation": "3f1d850cadede72679480da454d430a77c0c789f266c82b72bb41eb7d7e64130",
-      "monthly_maximum": 608
-    },
-    "https://github.com/open-mercato/open-mercato": {
-      "observation": "255ed1836f0402f624972415f001315b2b5e24775ac12e3ed02162938a2c1f4d",
-      "monthly_maximum": 608
-    },
-    "https://github.com/ethereal-developers/openscan": {
-      "observation": "779052de5a3a6b2c6e9146bec03b484db4bb0a2c66a626f33667b8f4f5098029",
-      "monthly_maximum": 608
-    },
     "https://github.com/opennebula/one": {
       "observation": "883e583a5fefccc63b03ffcf93cea19f26f5f1bfbfabe9b87d0f6fc6b98f42c2",
       "monthly_maximum": 608
@@ -732211,10 +733951,6 @@
     },
     "https://github.com/opendune/opendune": {
       "observation": "069660e3f931fa840d968c36be08dce18eb1512717bd367283ecf4d9583aab29",
-      "monthly_maximum": 608
-    },
-    "https://github.com/openchoreo/openchoreo": {
-      "observation": "a7b65f2e37b09603a88049cc4a2a98ccec8bd2395d30289e0d2cbdb3299634a0",
       "monthly_maximum": 608
     },
     "https://github.com/opensage/opensage": {
@@ -733183,6 +734919,30 @@
     },
     "https://github.com/openstack/swift": {
       "observation": "a87a92d60dfe3b778eca9bf4e750ade9035c651ece142d10df2d7c746a818460",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openchoreo/openchoreo": {
+      "observation": "a04d5e017544372d81826aeccc3f67ae32a936a5aa63483e1fe196af5289b3fd",
+      "monthly_maximum": 608
+    },
+    "https://github.com/ethereal-developers/openscan": {
+      "observation": "a1cdf292d54e596db22f5a956a7fe8139412fb1de5ff495c718274b71b61aed8",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-mercato/open-mercato": {
+      "observation": "eb2d05cfd5639ca9847238a652cb0e703612f19c1a8e98dc39ac1f3776bd0e18",
+      "monthly_maximum": 608
+    },
+    "https://github.com/academysoftwarefoundation/openexr": {
+      "observation": "be4f2fbacd6af50dde53923b2e20c96690ae41594702b96ee9c2460b8c3a0875",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openloco/openloco": {
+      "observation": "0bccfbad328fee8c2f6df1f2005c11622439a8362044d3e5978dc448cbdb5bd2",
+      "monthly_maximum": 608
+    },
+    "https://github.com/giscience/openrouteservice": {
+      "observation": "3838d660e340e9542d18a1291c255fb391584cbb131d12ca7faf5e75a86efaaf",
       "monthly_maximum": 608
     }
   }
