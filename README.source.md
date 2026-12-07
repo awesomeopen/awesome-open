@@ -481,7 +481,7 @@
 | [Open Stage Control](https://openstagecontrol.ammd.net) | Modular OSC and MIDI controller. |
 | [OpenStrand Studio](https://github.com/ysetbon/OpenStrandStudio) | Desktop editor for knot and weave diagrams with editable strands and over-under masking. |
 | [Open Streaming Platform](https://gitlab.com/osp-group/flask-nginx-rtmp-manager) | Self-hosted RTMP video streaming server with recording, on-demand playback, clips, and channel chat. |
-| [OpenStream](https://github.com/coskunozel/openstream) | Flutter playlist player for Windows, Android and iOS with M3U, M3U8 and JSON sources, search and favorites. |
+| [OpenStream](https://github.com/coskunozel/openstream) | Flutter playlist player for M3U, M3U8 and JSON sources, with search and favorites. Documents Windows, Android and iOS build targets. |
 | [OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) | Subdivision surface library. |
 | [OpenSV](https://github.com/MetaMikuAI/OpenSV) | Command-line tools and a local interface for training singing-voice models and rendering songs. |
 | [OpenTabletArtist](https://github.com/TheSevenPens/OpenTabletArtist) | Windows application for configuring drawing tablets through OpenTabletDriver. |
