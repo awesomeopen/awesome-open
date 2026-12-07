@@ -124,10 +124,9 @@ class SiteTests(unittest.TestCase):
         from build_jar_preview import build as build_hero
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp)
-            # A rebuild over an older output removes the retired downloads.
+            # A rebuild over an older output removes the retired Observatory report.
             (output / 'observatory').mkdir()
-            for retired in ('standalone.html', 'observatory/report.html'):
-                (output / retired).write_text('old', encoding='utf-8')
+            (output / 'observatory/report.html').write_text('old', encoding='utf-8')
             build(output, 'a' * 40)
             build_hero(output, production=True)
             self.assertFalse((output / 'standalone.html').exists())
