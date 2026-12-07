@@ -14,6 +14,8 @@ const fs=require('node:fs');
  try {
  await page.goto(url);await ready();await fits();
  const data=await page.locator('#exhibition-data').evaluate(n=>JSON.parse(n.textContent));
+ assert.equal(await page.locator('#ex-sort').inputValue(),'name');
+ assert.deepEqual(await page.locator('#ex-list>.project-card').evaluateAll(ns=>ns.map(n=>n.dataset.projectId)),await page.evaluate(()=>{const d=JSON.parse(document.getElementById('exhibition-data').textContent);return OpenCatalog.selectProjects(d.projects,{...OpenCatalog.DEFAULTS,sort:'name'},d).map(p=>p.id);}));
  assert.equal(await page.locator('.exhibit').count(),3);
  assert.equal(await page.locator('#ex-list .project-card').count(),data.projects.length);
  await page.locator('.ex-hall img').evaluateAll(imgs=>Promise.all(imgs.map(img=>img.decode())));
