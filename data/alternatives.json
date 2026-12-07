@@ -697,6 +697,17 @@
           "claimant": "CopilotKit"
         }
       ]
+    },
+    {
+      "readme_url": "https://github.com/opensearch-project/OpenSearch-Dashboards",
+      "alternatives": [
+        {
+          "name": "Kibana",
+          "source_url": "https://docs.opensearch.org/latest/classic/migration-assistant/is-migration-assistant-right-for-you/#supported-features",
+          "checked_utc_date": "2026-12-07",
+          "scope": "Saved dashboard visualizations. Official guidance describes migrating Kibana visualizations to OpenSearch Dashboards through manual JSON export/import. Legacy X-Pack visualizations may need sanitizing or modification; this mapping does not establish full feature parity."
+        }
+      ]
     }
   ]
 }

@@ -239,7 +239,7 @@
 | [OpenMLDB](https://github.com/4paradigm/OpenMLDB) | Machine-learning database with consistent features for training and inference. |
 | [OpenRefine](https://github.com/OpenRefine/OpenRefine) | Clean, transform, and improve messy data. |
 | [OpenSearch](https://github.com/opensearch-project/OpenSearch) | Distributed search and analytics engine with a REST API.<br>Alternative to: [Elasticsearch](https://docs.opensearch.org/latest/migration-assistant/), [Apache Solr](https://docs.opensearch.org/latest/migration-assistant/solr-migration/) |
-| [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) | Visualization and dashboards for OpenSearch. |
+| [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) | Visualization and dashboards for OpenSearch.<br>Alternative to: [Kibana](https://docs.opensearch.org/latest/classic/migration-assistant/is-migration-assistant-right-for-you/#supported-features) |
 | [OpenTSDB](https://github.com/OpenTSDB/opentsdb) | Distributed time-series database. |
 
 ## Security
