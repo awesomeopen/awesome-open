@@ -41,6 +41,7 @@
 | [OpenAmika](https://github.com/zeekk0/OpenAmika) | AI companion with a Live2D avatar, voice and text conversations, persistent memory, and local or hosted language models. |
 | [open-annie](https://github.com/rehan-remade/open-annie) | Browser-based 3D character that combines spoken AI conversations with model-directed facial expressions and gestures. |
 | [OpenArchEvo](https://github.com/Optima-CityU/OpenArchEvo) | Neural architecture search framework that combines LLM-written model programs with population-based evolution. |
+| [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | Local workspace for editing, commenting on, and exporting documents, slides, spreadsheets, and other artifacts created by coding agents. |
 | [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) | Chat assistant that handles tasks, interacts with external systems, and retrieves information.<br>Alternative to: [ChatGPT](https://projects.laion.ai/Open-Assistant/blog/we-need-your-help) |
 | [OpenAttention](https://github.com/hyunwoo137/OpenAttention) | Sparse-attention implementation that combines selected key-value tokens with cluster proxies during language-model inference. |
 | [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | AI models and framework for phone automation. |
@@ -360,6 +361,7 @@
 | [OpenEduCat](https://github.com/openeducat/openeducat_erp) | ERP for educational institutions. |
 | [OpenEMM](https://github.com/agnitas-org/openemm) | Email marketing and automation software for newsletters, campaigns, and transactional messages. |
 | [OpenEvents](https://github.com/clawnify/OpenEvents) | Event-networking app template for agent-assisted attendee research, approved outreach, reply tracking, and meeting records. |
+| [OpenExplee](https://github.com/vikasvardhanv/openexplee) | Self-hosted sales outreach application with lead discovery, mailbox verification, AI-assisted message drafting, and multi-inbox email campaigns. |
 | [openheard](https://github.com/Heilonng23/openheard) | Customer feedback boards with voting, roadmaps, and changelog publishing.<br>Alternative to: [Canny](https://github.com/Heilonng23/openheard), [Featurebase](https://github.com/Heilonng23/openheard) |
 | [OpenImport](https://github.com/iranimij/openimport) | Magento 2 extension for scheduled imports and exports with field mapping, transformations, previews, and run history. |
 | [OpenKuasa OS](https://github.com/OpenKuasa/OpenKuasaOS) | Early-stage business-application prototype with CRM, HR, recruiting, advertising, and accounting interfaces running on sample data. |
