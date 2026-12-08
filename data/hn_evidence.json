@@ -95264,98 +95264,6 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenLDAP&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
-      "name": "OpenNex",
-      "slug": "catalog-48f2963d9fe66181",
-      "readme_url": "https://github.com/SophonTrace/OpenNex",
-      "repositories": [
-        "SophonTrace/OpenNex"
-      ],
-      "domains": [],
-      "title_aliases": [],
-      "exact_urls": [],
-      "queries": [
-        "github.com/SophonTrace/OpenNex"
-      ],
-      "identity_sources": [
-        "https://github.com/SophonTrace/OpenNex"
-      ],
-      "coverage": "catalog-url-only",
-      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-      "broad_queries": [
-        "OpenNex",
-        "github.com/SophonTrace/OpenNex"
-      ],
-      "monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "eligible": false,
-      "story_count": 0,
-      "active_months": 0,
-      "stories": [],
-      "excluded_candidates": [],
-      "query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenNex&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FSophonTrace%2FOpenNex&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "search_url": "https://hn.algolia.com/?q=github.com%2FSophonTrace%2FOpenNex&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
-      "broad_monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "broad_query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenNex&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FSophonTrace%2FOpenNex&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "broad_search_url": "https://hn.algolia.com/?query=OpenNex&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
-    },
-    {
       "name": "OpenNHP",
       "slug": "catalog-3d4109cbeddbb930",
       "readme_url": "https://github.com/OpenNHP/opennhp",
@@ -130857,98 +130765,6 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=openscad.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenSCAD&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
-    },
-    {
-      "name": "OpenSees",
-      "slug": "catalog-49e456f5cbeb17bf",
-      "readme_url": "https://github.com/OpenSees/OpenSees",
-      "repositories": [
-        "OpenSees/OpenSees"
-      ],
-      "domains": [],
-      "title_aliases": [],
-      "exact_urls": [],
-      "queries": [
-        "github.com/OpenSees/OpenSees"
-      ],
-      "identity_sources": [
-        "https://github.com/OpenSees/OpenSees"
-      ],
-      "coverage": "catalog-url-only",
-      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-      "broad_queries": [
-        "OpenSees",
-        "github.com/OpenSees/OpenSees"
-      ],
-      "monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "eligible": false,
-      "story_count": 0,
-      "active_months": 0,
-      "stories": [],
-      "excluded_candidates": [],
-      "query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSees&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSees%2FOpenSees&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSees%2FOpenSees&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
-      "broad_monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "broad_query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSees&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSees%2FOpenSees&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "broad_search_url": "https://hn.algolia.com/?query=OpenSees&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenSim",
@@ -746534,17 +746350,22 @@
     "attempted_urls": [
       "https://github.com/academysoftwarefoundation/openrv",
       "https://github.com/alkacon/opencms-core",
+      "https://github.com/anil-matcha/open-duet",
       "https://github.com/anomalyco/opentunnel",
       "https://github.com/composio-community/open-dot",
       "https://github.com/devhyper/open-video-editor",
       "https://github.com/dyc3/opentogethertube",
       "https://github.com/ganeshmshetty/openclip",
+      "https://github.com/gem/oq-engine",
       "https://github.com/informatici/openhospital",
+      "https://github.com/longsurf-ai/openchart",
       "https://github.com/mariagorskikh/open-instinct",
+      "https://github.com/mcdcorp/opentest",
       "https://github.com/natlabrockies/openstudio",
       "https://github.com/openapoc/openapoc",
       "https://github.com/opencfp/opencfp",
       "https://github.com/openclinica/openclinica",
+      "https://github.com/opencourant/opencourant",
       "https://github.com/opendatacube/datacube-core",
       "https://github.com/opendungeons/opendungeons",
       "https://github.com/opengauss-mirror/opengauss-server",
@@ -746552,9 +746373,11 @@
       "https://github.com/openlightingproject/ola",
       "https://github.com/openlookeng/hetu-core",
       "https://github.com/openmdao/openmdao",
+      "https://github.com/openmeeg/openmeeg",
       "https://github.com/openmoh/openmohaa",
       "https://github.com/openms/openms",
       "https://github.com/openmsx/openmsx",
+      "https://github.com/openolat/openolat",
       "https://github.com/openomsi-project/openomsi",
       "https://github.com/openorienteering/mapper",
       "https://github.com/openpbs/openpbs",
@@ -746574,14 +746397,7 @@
       "https://github.com/rose22/openlumara",
       "https://github.com/tover0314-w/opentypeless",
       "https://github.com/vittorioromeo/ssvopenhexagon",
-      "https://github.com/xelerance/openswan",
-      "https://github.com/mcdcorp/opentest",
-      "https://github.com/gem/oq-engine",
-      "https://github.com/openmeeg/openmeeg",
-      "https://github.com/anil-matcha/open-duet",
-      "https://github.com/opencourant/opencourant",
-      "https://github.com/longsurf-ai/openchart",
-      "https://github.com/openolat/openolat"
+      "https://github.com/xelerance/openswan"
     ],
     "lane_projects": {
       "new": 0,
@@ -746596,9 +746412,9 @@
   },
   "selection_report": {
     "catalog_projects": 611,
-    "due_projects": 219,
-    "attempted_projects": 7,
-    "current_window_projects": 399,
+    "due_projects": 214,
+    "attempted_projects": 0,
+    "current_window_projects": 397,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
