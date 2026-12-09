@@ -2,8 +2,8 @@
   "budget": {
     "limit": 400,
     "paused_reason": "GitHub history HTTP 403",
-    "requests_used": 12,
-    "utc_date": "2026-12-08"
+    "requests_used": 4,
+    "utc_date": "2026-12-09"
   },
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
   "metric": "Stars retained on the repository at fetch time, grouped by the month their stars were created. Removed stars are absent and past buckets can change.",
@@ -49891,7 +49891,7 @@
       "status": "ok"
     },
     "calesthio/openmontage": {
-      "checked_at": "2026-12-07T05:28:09.070092+00:00",
+      "checked_at": "2026-12-09T08:49:12.640043+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -50371,7 +50371,7 @@
       "name": "OpenMontage",
       "readme_url": "https://github.com/calesthio/openmontage",
       "repo": "calesthio/openmontage",
-      "source_sha": "eb80831c29f83bbb7369728eeed57c667ff5fd87",
+      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
       "source_url": "https://api.github.com/repos/calesthio/openmontage/stargazers/history",
       "status": "unavailable"
     },
@@ -150039,7 +150039,7 @@
       "status": "ok"
     },
     "lawlaw09/opendam": {
-      "checked_at": "2026-12-06T05:04:18.496985+00:00",
+      "checked_at": "2026-12-09T08:49:12.640043+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -150219,7 +150219,7 @@
       "name": "OpenDAM",
       "readme_url": "https://github.com/lawlaw09/opendam",
       "repo": "lawlaw09/opendam",
-      "source_sha": "1c4d27512928019b7832c752788a846ff691cb78",
+      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
       "source_url": "https://api.github.com/repos/lawlaw09/opendam/stargazers/history",
       "status": "unavailable"
     },
@@ -585743,7 +585743,7 @@
       "status": "ok"
     },
     "virtastic/openmw-web": {
-      "checked_at": "2026-12-06T05:04:18.496985+00:00",
+      "checked_at": "2026-12-09T08:49:12.640043+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -586105,7 +586105,7 @@
       "name": "openmw-web",
       "readme_url": "https://github.com/virtastic/openmw-web",
       "repo": "virtastic/openmw-web",
-      "source_sha": "1c4d27512928019b7832c752788a846ff691cb78",
+      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
       "source_url": "https://api.github.com/repos/virtastic/openmw-web/stargazers/history",
       "status": "unavailable"
     },
@@ -588458,7 +588458,7 @@
       "status": "ok"
     },
     "wandb/openui": {
-      "checked_at": "2026-12-07T05:28:09.070092+00:00",
+      "checked_at": "2026-12-09T08:49:12.640043+00:00",
       "error": "GitHub history HTTP 403",
       "last_good": {
         "coverage": {
@@ -590097,7 +590097,7 @@
       "name": "OpenUI",
       "readme_url": "https://github.com/wandb/openui",
       "repo": "wandb/openui",
-      "source_sha": "eb80831c29f83bbb7369728eeed57c667ff5fd87",
+      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
       "source_url": "https://api.github.com/repos/wandb/openui/stargazers/history",
       "status": "unavailable"
     },
@@ -602850,12 +602850,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 0,
-    "due_repositories": 4,
+    "attempted_repositories": 4,
+    "due_repositories": 16,
     "eligible_repositories": 557,
     "unattempted_repositories": 0
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "a39474cfe39e4092f73a1b98a34ae736b60050d5",
-  "updated_at": "2026-12-08T23:10:50.356597+00:00"
+  "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
+  "updated_at": "2026-12-09T08:49:12.640043+00:00"
 }
