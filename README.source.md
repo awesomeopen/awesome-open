@@ -233,6 +233,7 @@
 | [OpenDataDiscovery Platform](https://github.com/opendatadiscovery/odd-platform) | Data catalog and observability platform with lineage, quality monitoring, metadata management, and collaboration. |
 | [openGauss](https://github.com/opengauss-mirror/openGauss-server) | Relational database management system. |
 | [openGemini](https://github.com/openGemini/openGemini) | Distributed time-series database. |
+| [OpenIVM](https://github.com/openivm/openivm) | DuckDB extension for defining materialized-view pipelines in SQL and incrementally refreshing supported queries. |
 | [OpenLineage](https://github.com/OpenLineage/OpenLineage) | Libraries and integrations for collecting data-lineage metadata. |
 | [openLooKeng](https://github.com/openlookeng/hetu-core) | SQL analytics engine for querying distributed data sources. |
 | [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and metadata platform for discovery and governance. |
@@ -362,6 +363,7 @@
 | [OpenEvents](https://github.com/clawnify/OpenEvents) | Event-networking app template for agent-assisted attendee research, approved outreach, reply tracking, and meeting records. |
 | [openheard](https://github.com/Heilonng23/openheard) | Customer feedback boards with voting, roadmaps, and changelog publishing.<br>Alternative to: [Canny](https://github.com/Heilonng23/openheard), [Featurebase](https://github.com/Heilonng23/openheard) |
 | [OpenImport](https://github.com/iranimij/openimport) | Magento 2 extension for scheduled imports and exports with field mapping, transformations, previews, and run history. |
+| [OpenInvento](https://github.com/openinvento/openinvento) | Self-hosted inventory manager with shared inventories, custom fields, item images and attachments, and QR and barcode support. |
 | [OpenKuasa OS](https://github.com/OpenKuasa/OpenKuasaOS) | Early-stage business-application prototype with CRM, HR, recruiting, advertising, and accounting interfaces running on sample data. |
 | [OpenLaunch](https://github.com/Securiteru/openlaunch) | Agent-driven product-launch toolkit with submission playbooks and a local progress tracker. |
 | [OpenLoc](https://openloc.com/) | Enterprise translation management software with configurable AI workflows, integrations, dashboards, and MCP access. |
