@@ -48866,6 +48866,120 @@
       "broad_search_url": "https://hn.algolia.com/?query=Open+R1&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "Open-RAG",
+      "slug": "catalog-db960f3bdc5bf495",
+      "readme_url": "https://github.com/ShayekhBinIslam/openrag",
+      "repositories": [
+        "ShayekhBinIslam/openrag"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/ShayekhBinIslam/openrag"
+      ],
+      "identity_sources": [
+        "https://github.com/ShayekhBinIslam/openrag"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "Open-RAG",
+        "github.com/ShayekhBinIslam/openrag"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "id": "43622319",
+          "title": "Open RAG Eval",
+          "url": "https://github.com/vectara/open-rag-eval",
+          "created_at": "2025-04-08T14:37:37+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43622319",
+          "source_url": "https://hn.algolia.com/api/v1/items/43622319",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open-RAG&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FShayekhBinIslam%2Fopenrag&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FShayekhBinIslam%2Fopenrag&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "43622319",
+          "title": "Open RAG Eval",
+          "url": "https://github.com/vectara/open-rag-eval",
+          "created_at": "2025-04-08T14:37:37+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43622319",
+          "source_url": "https://hn.algolia.com/api/v1/items/43622319",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 1,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open-RAG&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FShayekhBinIslam%2Fopenrag&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=Open-RAG&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "Open Responses",
       "slug": "catalog-8b4b70badba773be",
       "readme_url": "https://github.com/openresponses/openresponses",
@@ -95949,6 +96063,190 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenClash&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenDKIM",
+      "slug": "catalog-9e7866b34a959cdc",
+      "readme_url": "https://github.com/trusteddomainproject/OpenDKIM",
+      "repositories": [
+        "trusteddomainproject/OpenDKIM"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/trusteddomainproject/OpenDKIM"
+      ],
+      "identity_sources": [
+        "https://github.com/trusteddomainproject/OpenDKIM"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenDKIM",
+        "github.com/trusteddomainproject/OpenDKIM"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Ftrusteddomainproject%2FOpenDKIM&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenDKIM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenDMARC",
+      "slug": "catalog-69d1874ce67705b7",
+      "readme_url": "https://github.com/trusteddomainproject/OpenDMARC",
+      "repositories": [
+        "trusteddomainproject/OpenDMARC"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/trusteddomainproject/OpenDMARC"
+      ],
+      "identity_sources": [
+        "https://github.com/trusteddomainproject/OpenDMARC"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenDMARC",
+        "github.com/trusteddomainproject/OpenDMARC"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Ftrusteddomainproject%2FOpenDMARC&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenDMARC&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "Openfire",
       "slug": "catalog-79a14ce095741241",
       "readme_url": "https://github.com/igniterealtime/Openfire",
@@ -100201,6 +100499,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenHabitTracker&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenNumismat",
+      "slug": "catalog-c3cdcfdd208b07c7",
+      "readme_url": "https://github.com/OpenNumismat/open-numismat",
+      "repositories": [
+        "OpenNumismat/open-numismat"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/OpenNumismat/open-numismat"
+      ],
+      "identity_sources": [
+        "https://github.com/OpenNumismat/open-numismat"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenNumismat",
+        "github.com/OpenNumismat/open-numismat"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenNumismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenNumismat%2Fopen-numismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenNumismat%2Fopen-numismat&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenNumismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenNumismat%2Fopen-numismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenNumismat&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenOffice",
       "slug": "catalog-e03768fd8d88a618",
       "readme_url": "https://www.openoffice.org",
@@ -101522,6 +101912,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSignLabs%2FOpenSign&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenSign&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "open-slide",
+      "slug": "catalog-75feda43b250d844",
+      "readme_url": "https://github.com/open-slide/open-slide",
+      "repositories": [
+        "open-slide/open-slide"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/open-slide/open-slide"
+      ],
+      "identity_sources": [
+        "https://github.com/open-slide/open-slide"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "open-slide",
+        "github.com/open-slide/open-slide"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-slide%2Fopen-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=open-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-slide%2Fopen-slide&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-slide%2Fopen-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=open-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=open-slide&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenSlides",
@@ -129809,6 +130291,140 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenXRay&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenXW",
+      "slug": "catalog-8c4d404e723ac564",
+      "readme_url": "https://github.com/elyosh/OpenXW",
+      "repositories": [
+        "elyosh/OpenXW"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/elyosh/OpenXW"
+      ],
+      "identity_sources": [
+        "https://github.com/elyosh/OpenXW"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenXW",
+        "github.com/elyosh/OpenXW"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "eligible": false,
+      "story_count": 2,
+      "active_months": 2,
+      "stories": [
+        {
+          "id": "49910907",
+          "title": "Show HN: OpenXW, a modern enhanced port of Star Wars: X-Wing",
+          "url": "https://github.com/elyosh/OpenXW",
+          "created_at": "2026-09-30T16:20:58+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49910907",
+          "source_url": "https://hn.algolia.com/api/v1/items/49910907",
+          "reason": "repository: elyosh/OpenXW"
+        },
+        {
+          "id": "49944902",
+          "title": "Show HN: OpenXW, a modern enhanced port of Star Wars: X-Wing",
+          "url": "https://github.com/elyosh/OpenXW",
+          "created_at": "2026-10-03T15:01:16+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=49944902",
+          "source_url": "https://hn.algolia.com/api/v1/items/49944902",
+          "reason": "repository: elyosh/OpenXW"
+        }
+      ],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Felyosh%2FOpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Felyosh%2FOpenXW&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "49910907",
+          "title": "Show HN: OpenXW, a modern enhanced port of Star Wars: X-Wing",
+          "url": "https://github.com/elyosh/OpenXW",
+          "created_at": "2026-09-30T16:20:58+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49910907",
+          "source_url": "https://hn.algolia.com/api/v1/items/49910907",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49944902",
+          "title": "Show HN: OpenXW, a modern enhanced port of Star Wars: X-Wing",
+          "url": "https://github.com/elyosh/OpenXW",
+          "created_at": "2026-10-03T15:01:16+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=49944902",
+          "source_url": "https://hn.algolia.com/api/v1/items/49944902",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 2,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Felyosh%2FOpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenXW&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "open62541",
       "slug": "catalog-ce29fcc5c452d5a7",
       "readme_url": "https://github.com/open62541/open62541",
@@ -132708,6 +133324,98 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenVINS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenVLA",
+      "slug": "catalog-84e16c57c820866a",
+      "readme_url": "https://github.com/openvla/openvla",
+      "repositories": [
+        "openvla/openvla"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/openvla/openvla"
+      ],
+      "identity_sources": [
+        "https://github.com/openvla/openvla"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenVLA",
+        "github.com/openvla/openvla"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenVLA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvla%2Fopenvla&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenvla%2Fopenvla&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenVLA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvla%2Fopenvla&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenVLA&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "Open Volar S",
       "slug": "catalog-5590e70b852313ba",
       "readme_url": "https://github.com/NullMagic2/Open-Volar-S",
@@ -134531,6 +135239,101 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenFOAM%2FOpenFOAM-dev&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenFOAM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenIPSL",
+      "slug": "catalog-e53102bd8cd84f6d",
+      "readme_url": "https://github.com/OpenIPSL/OpenIPSL",
+      "repositories": [
+        "OpenIPSL/OpenIPSL"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/OpenIPSL/OpenIPSL"
+      ],
+      "identity_sources": [
+        "https://github.com/OpenIPSL/OpenIPSL"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenIPSL",
+        "Open-Instance Power System Library",
+        "github.com/OpenIPSL/OpenIPSL"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open-Instance+Power+System+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenIPSL%2FOpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenIPSL%2FOpenIPSL&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open-Instance+Power+System+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenIPSL%2FOpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenIPSL&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "openLCA",
@@ -138078,6 +138881,101 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenDroneMap&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "name": "OpenJUMP",
+      "slug": "catalog-1e59457b7413d807",
+      "readme_url": "https://openjump.org",
+      "repositories": [],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [
+        "https://openjump.org"
+      ],
+      "queries": [
+        "openjump.org"
+      ],
+      "identity_sources": [
+        "https://openjump.org"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenJUMP",
+        "OpenJUMP GIS",
+        "openjump.org"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP+GIS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openjump.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=openjump.org&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP+GIS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=openjump.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenJUMP&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
       "name": "OpenLayers",
       "slug": "catalog-ace2e3225763c249",
       "readme_url": "https://github.com/openlayers/openlayers",
@@ -138665,6 +139563,120 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=openrouteservice&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=openrouteservice&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenSfM",
+      "slug": "catalog-0b51a9b4e9a7c395",
+      "readme_url": "https://github.com/OpenSfM/OpenSfM",
+      "repositories": [
+        "OpenSfM/OpenSfM"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/OpenSfM/OpenSfM"
+      ],
+      "identity_sources": [
+        "https://github.com/OpenSfM/OpenSfM"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenSfM",
+        "github.com/OpenSfM/OpenSfM"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 1,
+      "active_months": 1,
+      "stories": [
+        {
+          "id": "48726208",
+          "title": "Show HN: OpenSfM v1.0",
+          "url": "https://github.com/OpenSfM/OpenSfM",
+          "created_at": "2026-06-29T22:32:56+00:00",
+          "month": "2026-06",
+          "hn_url": "https://news.ycombinator.com/item?id=48726208",
+          "source_url": "https://hn.algolia.com/api/v1/items/48726208",
+          "reason": "repository: OpenSfM/OpenSfM"
+        }
+      ],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSfM%2FOpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSfM%2FOpenSfM&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [
+        {
+          "id": "48726208",
+          "title": "Show HN: OpenSfM v1.0",
+          "url": "https://github.com/OpenSfM/OpenSfM",
+          "created_at": "2026-06-29T22:32:56+00:00",
+          "month": "2026-06",
+          "hn_url": "https://news.ycombinator.com/item?id=48726208",
+          "source_url": "https://hn.algolia.com/api/v1/items/48726208",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 1,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSfM%2FOpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenSfM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "Open Journal Systems",
@@ -139377,6 +140389,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FTHU-MAIC%2FOpenMAIC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenMAIC&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "Open Monograph Press",
+      "slug": "catalog-5a544a968dec704f",
+      "readme_url": "https://github.com/pkp/omp",
+      "repositories": [
+        "pkp/omp"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/pkp/omp"
+      ],
+      "identity_sources": [
+        "https://github.com/pkp/omp"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "Open Monograph Press",
+        "github.com/pkp/omp"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fpkp%2Fomp&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=Open+Monograph+Press&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "OpenSesame",
@@ -334463,9 +335567,8 @@
     },
     "https://github.com/pkp/omp": {
       "pending": {},
-      "pending_identity_key": "b20b86cfce1d77f22ac20ea26ffc4fa32c32c3ba77e6a873ed2012ada93fe2e7",
+      "pending_identity_key": "9ed86ee2bb218786097739dd7d91db65946c51435446e0df32d382bd1d541de1",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -334488,12 +335591,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -334516,7 +335619,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "9ed86ee2bb218786097739dd7d91db65946c51435446e0df32d382bd1d541de1",
         "project": {
@@ -334573,10 +335677,10 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fpkp%2Fomp&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fpkp%2Fomp&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -334606,20 +335710,19 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=Open+Monograph+Press&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=Open+Monograph+Press&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "status": "ok"
     },
     "https://github.com/shayekhbinislam/openrag": {
       "pending": {},
-      "pending_identity_key": "444bf13dc1a8d7a5206cfd305ae6b84d638b6baaf4d5350ba92ac3cd952f830d",
+      "pending_identity_key": "bdcc3b3f0cd7fa32d0f20a47f666d1343476bde645eaae8611c3746f2af0b70a",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -334642,12 +335745,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -334670,7 +335773,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "bdcc3b3f0cd7fa32d0f20a47f666d1343476bde645eaae8611c3746f2af0b70a",
         "project": {
@@ -334738,10 +335842,10 @@
             }
           ],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open-RAG&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FShayekhBinIslam%2Fopenrag&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open-RAG&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FShayekhBinIslam%2Fopenrag&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2FShayekhBinIslam%2Fopenrag&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2FShayekhBinIslam%2Fopenrag&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
               "id": "43622319",
@@ -334756,7 +335860,6 @@
           ],
           "broad_story_count": 1,
           "broad_monthly_counts": [
-            0,
             0,
             0,
             0,
@@ -334779,23 +335882,23 @@
             0,
             0,
             0,
+            0,
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open-RAG&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FShayekhBinIslam%2Fopenrag&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open-RAG&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FShayekhBinIslam%2Fopenrag&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=Open-RAG&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=Open-RAG&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "status": "ok"
     },
     "https://github.com/opennumismat/open-numismat": {
       "pending": {},
-      "pending_identity_key": "ada7b737c3e7c34e053a686145c5932c65def074cd08001504345a7ea7c95344",
+      "pending_identity_key": "9351ca2a5a40dab0c9d9059e7f6d7eac06b84e395793df5e6aae96e9c3ef9525",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -334818,12 +335921,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -334846,7 +335949,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "9351ca2a5a40dab0c9d9059e7f6d7eac06b84e395793df5e6aae96e9c3ef9525",
         "project": {
@@ -334903,10 +336007,10 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenNumismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenNumismat%2Fopen-numismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenNumismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenNumismat%2Fopen-numismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenNumismat%2Fopen-numismat&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenNumismat%2Fopen-numismat&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -334936,20 +336040,19 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenNumismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenNumismat%2Fopen-numismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenNumismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenNumismat%2Fopen-numismat&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenNumismat&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenNumismat&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "status": "ok"
     },
     "https://github.com/trusteddomainproject/opendmarc": {
       "pending": {},
-      "pending_identity_key": "f7be92207d4312314f6b9c61745eaeba62fefb3ac1be85216a40e0bbdfa332d7",
+      "pending_identity_key": "f698a91c40ede27a9118511ec480d8e89ae6547af5789878f62f15dc1c51c7dc",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -334972,12 +336075,12 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ],
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -335000,7 +336103,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "f698a91c40ede27a9118511ec480d8e89ae6547af5789878f62f15dc1c51c7dc",
         "project": {
@@ -335057,10 +336161,10 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Ftrusteddomainproject%2FOpenDMARC&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Ftrusteddomainproject%2FOpenDMARC&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -335090,12 +336194,12 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDMARC&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenDMARC&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenDMARC&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "status": "ok"
     },
@@ -335255,10 +336359,9 @@
     },
     "https://github.com/trusteddomainproject/opendkim": {
       "status": "ok",
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -335281,7 +336384,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "cc488041fe579a46c68118af4b1266e3eaa9701c61c45334ca983c497014e4a2",
         "project": {
@@ -335338,10 +336442,10 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Ftrusteddomainproject%2FOpenDKIM&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Ftrusteddomainproject%2FOpenDKIM&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -335371,17 +336475,16 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Ftrusteddomainproject%2FOpenDKIM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenDKIM&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenDKIM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "cc488041fe579a46c68118af4b1266e3eaa9701c61c45334ca983c497014e4a2",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -335404,15 +336507,15 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://github.com/elyosh/openxw": {
       "status": "ok",
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -335435,7 +336538,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "f0a2501547e5384803384388a579d3be06d48e125d10dc5c5e626aef2601897a",
         "project": {
@@ -335482,9 +336586,9 @@
             0,
             0,
             0,
-            0,
             1,
-            1
+            1,
+            0
           ],
           "eligible": false,
           "story_count": 2,
@@ -335513,10 +336617,10 @@
           ],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Felyosh%2FOpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Felyosh%2FOpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Felyosh%2FOpenXW&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Felyosh%2FOpenXW&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
               "id": "49910907",
@@ -335562,22 +336666,21 @@
             0,
             0,
             0,
-            0,
             1,
-            1
+            1,
+            0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Felyosh%2FOpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Felyosh%2FOpenXW&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenXW&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenXW&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "f0a2501547e5384803384388a579d3be06d48e125d10dc5c5e626aef2601897a",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -335600,7 +336703,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://github.com/opencarlink-cmd/opencarlink": {
@@ -335759,10 +336863,9 @@
     },
     "https://github.com/openipsl/openipsl": {
       "status": "ok",
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -335785,7 +336888,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "fdb3d2449aeb09126727425e4c4c614d1e98b25cd966a2c1a96a5ad4d0f78d38",
         "project": {
@@ -335843,11 +336947,11 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open-Instance+Power+System+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenIPSL%2FOpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open-Instance+Power+System+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenIPSL%2FOpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenIPSL%2FOpenIPSL&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenIPSL%2FOpenIPSL&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -335877,18 +336981,17 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=Open-Instance+Power+System+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenIPSL%2FOpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open-Instance+Power+System+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenIPSL%2FOpenIPSL&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenIPSL&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenIPSL&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "fdb3d2449aeb09126727425e4c4c614d1e98b25cd966a2c1a96a5ad4d0f78d38",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -335911,7 +337014,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://github.com/simonliu-ai-product/open-doc": {
@@ -337038,10 +338142,9 @@
     },
     "https://github.com/opensfm/opensfm": {
       "status": "ok",
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -337064,7 +338167,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "72647d3b320066a1545dc3942b88548d2bd787830914a5debd31be3a7fd14295",
         "project": {
@@ -337108,8 +338212,8 @@
             0,
             0,
             0,
-            0,
             1,
+            0,
             0,
             0,
             0,
@@ -337132,10 +338236,10 @@
           ],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSfM%2FOpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSfM%2FOpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSfM%2FOpenSfM&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2FOpenSfM%2FOpenSfM&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [
             {
               "id": "48726208",
@@ -337168,25 +338272,24 @@
             0,
             0,
             0,
-            0,
             1,
+            0,
             0,
             0,
             0,
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSfM%2FOpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenSfM%2FOpenSfM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenSfM&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenSfM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "72647d3b320066a1545dc3942b88548d2bd787830914a5debd31be3a7fd14295",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -337209,7 +338312,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://github.com/mem0ai/openmemory": {
@@ -370226,10 +371330,9 @@
     },
     "https://openjump.org": {
       "status": "ok",
-      "checked_at": "2026-11-20T01:54:56.514388+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -370252,7 +371355,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "9b8ed7fd9e5c2d1a7895e7ccd1c47eacb5bcf5d145800bff9bcc6ddb3399ae6d",
         "project": {
@@ -370310,11 +371414,11 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP+GIS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=openjump.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP+GIS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openjump.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=openjump.org&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=openjump.org&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -370344,18 +371448,17 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP+GIS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=openjump.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenJUMP+GIS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=openjump.org&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenJUMP&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenJUMP&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-20T01:54:56.514388+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "9b8ed7fd9e5c2d1a7895e7ccd1c47eacb5bcf5d145800bff9bcc6ddb3399ae6d",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -370378,7 +371481,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://openloc.com": {
@@ -392008,10 +393112,9 @@
     },
     "https://github.com/openvla/openvla": {
       "status": "ok",
-      "checked_at": "2026-11-21T04:50:30.513948+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -392034,7 +393137,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "4ecd155ee8165558d497ee90938e116c92474aec03b50b381e42c1fb5ce752b9",
         "project": {
@@ -392091,10 +393195,10 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenVLA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvla%2Fopenvla&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenVLA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvla%2Fopenvla&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenvla%2Fopenvla&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenvla%2Fopenvla&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -392124,17 +393228,16 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=OpenVLA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvla%2Fopenvla&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenVLA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvla%2Fopenvla&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=OpenVLA&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=OpenVLA&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-21T04:50:30.513948+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "4ecd155ee8165558d497ee90938e116c92474aec03b50b381e42c1fb5ce752b9",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -392157,7 +393260,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://github.com/sindresorhus/open": {
@@ -747427,10 +748531,9 @@
     },
     "https://github.com/open-slide/open-slide": {
       "status": "ok",
-      "checked_at": "2026-11-21T04:50:30.513948+00:00",
+      "checked_at": "2026-12-09T14:24:48.706797+00:00",
       "last_good": {
         "months": [
-          "2024-11",
           "2024-12",
           "2025-01",
           "2025-02",
@@ -747453,7 +748556,8 @@
           "2026-07",
           "2026-08",
           "2026-09",
-          "2026-10"
+          "2026-10",
+          "2026-11"
         ],
         "identity_key": "f56b5cfa43977030b869680ed19a5a2ed4018ad2afe10d197513bb9349953259",
         "project": {
@@ -747510,10 +748614,10 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-slide%2Fopen-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=open-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-slide%2Fopen-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=open-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-slide%2Fopen-slide&type=story&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-slide%2Fopen-slide&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
           "broad_stories": [],
           "broad_story_count": 0,
           "broad_monthly_counts": [
@@ -747543,17 +748647,16 @@
             0
           ],
           "broad_query_sources": [
-            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-slide%2Fopen-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone",
-            "https://hn.algolia.com/api/v1/search_by_date?query=open-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1730419200%2Ccreated_at_i%3C1793491200&hitsPerPage=100&page=0&queryType=prefixNone"
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-slide%2Fopen-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=open-slide&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
-          "broad_search_url": "https://hn.algolia.com/?query=open-slide&type=story&prefix=false&dateRange=custom&dateStart=1730419200&dateEnd=1793491199&sort=byDate"
+          "broad_search_url": "https://hn.algolia.com/?query=open-slide&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-11-21T04:50:30.513948+00:00"
+        "collected_at": "2026-12-09T14:24:48.706797+00:00"
       },
       "pending": {},
       "pending_identity_key": "f56b5cfa43977030b869680ed19a5a2ed4018ad2afe10d197513bb9349953259",
       "pending_months": [
-        "2024-11",
         "2024-12",
         "2025-01",
         "2025-02",
@@ -747576,7 +748679,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     },
     "https://github.com/zmeyer44/openvitals": {
@@ -753008,68 +754112,79 @@
   },
   "budget": {
     "utc_date": "2026-12-09",
-    "requests_used": 85,
+    "requests_used": 109,
     "limit": 160,
     "paused": false,
-    "projects_used": 39,
+    "projects_used": 50,
     "project_limit": 50,
     "attempted_urls": [
-      "https://github.com/opendungeons/opendungeons",
-      "https://github.com/openturns/openturns",
-      "https://github.com/sophontrace/opennex",
-      "https://github.com/opensees/opensees",
-      "https://github.com/oleyyu/openclaudedesktop",
-      "https://github.com/opentimestamps/opentimestamps-client",
-      "https://github.com/alistert/openjazz",
-      "https://github.com/openclonk/openclonk",
       "https://github.com/137137137/opendisk",
-      "https://github.com/leezer3/openbve",
-      "https://github.com/co-l/openfox",
-      "https://github.com/minimax-ai/openagentcore",
-      "https://github.com/os4ed/opensis-classic",
-      "https://github.com/jinjinov/openhabittracker",
-      "https://github.com/openlierox/openlierox",
-      "https://github.com/digi-uw/openelis-global-2",
-      "https://github.com/open-feature/js-sdk",
-      "https://github.com/opendocman/opendocman",
-      "https://github.com/openrac/openrac",
-      "https://github.com/open-industry-project/open-industry-project",
-      "https://github.com/openwisp/openwisp-network-topology",
       "https://github.com/a-funk/open-appleremote",
-      "https://github.com/nexaflowfrance/openfamily",
-      "https://github.com/openarena/engine",
-      "https://github.com/openworkers/openworkers-runner",
-      "https://github.com/opengamma/og-platform",
+      "https://github.com/alistert/openjazz",
       "https://github.com/cloudgeni-ai/opengeni",
-      "https://github.com/eclecticiq/opentaxii",
-      "https://github.com/shadowwalker2014/open-sunsama",
-      "https://github.com/open-chat-labs/open-chat",
+      "https://github.com/co-l/openfox",
       "https://github.com/cpc/openasip",
+      "https://github.com/digi-uw/openelis-global-2",
+      "https://github.com/eclecticiq/opentaxii",
       "https://github.com/gizcesi/opentricky",
-      "https://github.com/openbionics/prosthetic-hands",
-      "https://github.com/heilonng23/openheard",
       "https://github.com/goalgorilla/open_social",
-      "https://github.com/tinyhumansai/openscion",
+      "https://github.com/heilonng23/openheard",
+      "https://github.com/jinjinov/openhabittracker",
+      "https://github.com/leezer3/openbve",
+      "https://github.com/minimax-ai/openagentcore",
+      "https://github.com/nexaflowfrance/openfamily",
+      "https://github.com/oleyyu/openclaudedesktop",
+      "https://github.com/open-chat-labs/open-chat",
+      "https://github.com/open-feature/js-sdk",
+      "https://github.com/open-industry-project/open-industry-project",
+      "https://github.com/openarena/engine",
+      "https://github.com/openbionics/prosthetic-hands",
       "https://github.com/opencarlink-cmd/opencarlink",
+      "https://github.com/openclonk/openclonk",
+      "https://github.com/opendocman/opendocman",
+      "https://github.com/opendungeons/opendungeons",
+      "https://github.com/opengamma/og-platform",
+      "https://github.com/openlierox/openlierox",
+      "https://github.com/openrac/openrac",
+      "https://github.com/opensees/opensees",
+      "https://github.com/opentimestamps/opentimestamps-client",
+      "https://github.com/openturns/openturns",
+      "https://github.com/openwisp/openwisp-network-topology",
+      "https://github.com/openworkers/openworkers-runner",
+      "https://github.com/os4ed/opensis-classic",
+      "https://github.com/shadowwalker2014/open-sunsama",
       "https://github.com/simonliu-ai-product/open-doc",
-      "https://github.com/virtastic/openmw-web"
+      "https://github.com/sophontrace/opennex",
+      "https://github.com/tinyhumansai/openscion",
+      "https://github.com/virtastic/openmw-web",
+      "https://github.com/pkp/omp",
+      "https://github.com/shayekhbinislam/openrag",
+      "https://github.com/opennumismat/open-numismat",
+      "https://github.com/elyosh/openxw",
+      "https://github.com/trusteddomainproject/opendmarc",
+      "https://github.com/trusteddomainproject/opendkim",
+      "https://github.com/opensfm/opensfm",
+      "https://github.com/openipsl/openipsl",
+      "https://openjump.org",
+      "https://github.com/open-slide/open-slide",
+      "https://github.com/openvla/openvla"
     ],
     "lane_projects": {
       "new": 0,
-      "refresh": 38,
+      "refresh": 49,
       "continuation": 1
     },
     "lane_requests": {
       "new": 0,
-      "refresh": 84,
+      "refresh": 108,
       "continuation": 1
     }
   },
   "selection_report": {
     "catalog_projects": 611,
-    "due_projects": 214,
-    "attempted_projects": 39,
-    "current_window_projects": 436,
+    "due_projects": 175,
+    "attempted_projects": 11,
+    "current_window_projects": 447,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
@@ -753298,18 +754413,6 @@
     },
     "https://github.com/codingmoh/open-codex": {
       "observation": "cea73d56bf2b36f6bfd8e01c02af863409b3711b0e5c81d1fbfb9baff97e472b",
-      "monthly_maximum": 608
-    },
-    "https://github.com/shayekhbinislam/openrag": {
-      "observation": "990ee426a787c6f7bf83f8c2d7854b60002095386714f9fc1f4eecab6122e7c1",
-      "monthly_maximum": 608
-    },
-    "https://github.com/elyosh/openxw": {
-      "observation": "cf75b484ac7804506115b5caa568e1014a14ad412b78c1c2a37c817ed83c60fa",
-      "monthly_maximum": 608
-    },
-    "https://github.com/opensfm/opensfm": {
-      "observation": "a51f6844cf14fd13482cc21b1242fe4d5bac372704ae03c30ca197813c45befa",
       "monthly_maximum": 608
     },
     "https://github.com/mem0ai/openmemory": {
@@ -754306,6 +755409,18 @@
     },
     "https://github.com/open-industry-project/open-industry-project": {
       "observation": "14a04b88d9003da933726530447fc0e198a5ef1f7d11ae594b85a01e94d9ec6d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/shayekhbinislam/openrag": {
+      "observation": "83ca880037b7b547b3c854098c1462226b00b5c4aafa9ed6b1bd7a9d2cbd0d51",
+      "monthly_maximum": 608
+    },
+    "https://github.com/elyosh/openxw": {
+      "observation": "f1843372aadb1d8bd93abc9715d4b8d2437c1222515cba0845ebc5e78668abc6",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensfm/opensfm": {
+      "observation": "bcd34e2be866b762a5b89410ee6a5855628fa24c3362a8ddf30a93f0b2de914c",
       "monthly_maximum": 608
     }
   }
