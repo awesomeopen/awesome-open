@@ -145440,98 +145440,6 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenTURNS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
-      "name": "OpenVolumeMesh",
-      "slug": "catalog-4b4cc559a255bc6b",
-      "readme_url": "https://github.com/OpenVolumeMesh/OpenVolumeMesh",
-      "repositories": [
-        "OpenVolumeMesh/OpenVolumeMesh"
-      ],
-      "domains": [],
-      "title_aliases": [],
-      "exact_urls": [],
-      "queries": [
-        "github.com/OpenVolumeMesh/OpenVolumeMesh"
-      ],
-      "identity_sources": [
-        "https://github.com/OpenVolumeMesh/OpenVolumeMesh"
-      ],
-      "coverage": "catalog-url-only",
-      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
-      "broad_queries": [
-        "OpenVolumeMesh",
-        "github.com/OpenVolumeMesh/OpenVolumeMesh"
-      ],
-      "monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "eligible": false,
-      "story_count": 0,
-      "active_months": 0,
-      "stories": [],
-      "excluded_candidates": [],
-      "query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenVolumeMesh&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenVolumeMesh%2FOpenVolumeMesh&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "search_url": "https://hn.algolia.com/?q=github.com%2FOpenVolumeMesh%2FOpenVolumeMesh&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
-      "broad_monthly_counts": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "broad_query_sources": [
-        "https://hn.algolia.com/api/v1/search_by_date?query=OpenVolumeMesh&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
-        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenVolumeMesh%2FOpenVolumeMesh&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
-      ],
-      "broad_search_url": "https://hn.algolia.com/?query=OpenVolumeMesh&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
-    },
-    {
       "name": "OpenVSP",
       "slug": "catalog-b989cc8b8ad1a9eb",
       "readme_url": "https://github.com/OpenVSP/OpenVSP",
@@ -762151,11 +762059,11 @@
     }
   },
   "selection_report": {
-    "catalog_projects": 617,
-    "due_projects": 120,
+    "catalog_projects": 619,
+    "due_projects": 123,
     "attempted_projects": 0,
-    "current_window_projects": 497,
-    "never_attempted_projects": 3
+    "current_window_projects": 496,
+    "never_attempted_projects": 5
   },
   "refresh_policy": {
     "successful_refresh_days": 30,
