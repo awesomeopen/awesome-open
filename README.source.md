@@ -584,6 +584,7 @@
 | [OpenRAVE](https://github.com/rdiankov/openrave) | Develop, test, and deploy robotics motion-planning algorithms. |
 | [OpenRGB](https://openrgb.org) | Control RGB lighting across devices from different manufacturers on Windows, Linux, and macOS. |
 | [Open-RMF](https://github.com/open-rmf/rmf) | Coordinate multiple robot fleets and building infrastructure. |
+| [Openscan](https://github.com/JAC117/Openscan) | Automotive diagnostics and As-Built configuration tools for Ford, Lincoln and Mazda vehicles, with live data views and a virtual ECU simulator. |
 | [OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | Cross-platform tablet driver with configurable pen mapping, pressure output, button bindings, and plugins. |
 | [openTPU](https://github.com/FeSens/openTPU) | Compiler, simulator, profiler, and host software for running language models on an FPGA-based AI accelerator. |
 | [OpenVINS](https://github.com/rpng/open_vins) | Platform for visual-inertial navigation research. |
