@@ -15752,6 +15752,87 @@
           "source_url": "https://github.com/ValiOff8/OpenFit/blob/9ed8d275b105a3743cd1668d72810daae93fd989/README.md"
         }
       ]
+    },
+    "2e0476878bcca83ba6b464854d12b0fc2164d1b61526732810037c5497fbe2d3": {
+      "project_url": "https://github.com/sky-jiangcheng/opensay",
+      "text": "OpenSay is an English and IELTS expression-practice coach with terminal and Tauri desktop interfaces. It sends typed answers to an OpenAI-compatible model endpoint for scoring and conversation, stores sessions and scores in SQLite, and supports restoring practice sessions. Text-to-speech can read corrected sentences through browser or configured service engines; voice input remains planned.",
+      "sources": [
+        {
+          "url": "https://github.com/sky-jiangcheng/opensay/blob/c264f209dbc184cbc7f57ba319f8859e81b3a9bf/README.md",
+          "title": "OpenSay official README",
+          "revision": "c264f209dbc184cbc7f57ba319f8859e81b3a9bf"
+        }
+      ],
+      "checked_at": "2026-12-10",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed summary and feature claims against the pinned official README; AI review for proposed display. Candidate software was not executed.",
+      "features": [
+        {
+          "title": "Practice sessions",
+          "text": "Stores sessions, turns, messages and scores in SQLite and supports session restoration.",
+          "source_url": "https://github.com/sky-jiangcheng/opensay/blob/c264f209dbc184cbc7f57ba319f8859e81b3a9bf/README.md"
+        },
+        {
+          "title": "Model-based practice",
+          "text": "Uses an OpenAI-compatible endpoint for answer scoring and streamed conversation.",
+          "source_url": "https://github.com/sky-jiangcheng/opensay/blob/c264f209dbc184cbc7f57ba319f8859e81b3a9bf/README.md"
+        }
+      ]
+    },
+    "12ab30de97f7122cff55b5012a9b32e738555a5f46cdb1cc00e557246c9ef1dd": {
+      "project_url": "https://github.com/openivm/openivm",
+      "text": "OpenIVM extends DuckDB with materialized views that can refresh supported SQL queries incrementally. Users can stack views into data pipelines over native DuckDB or DuckLake tables and refresh them manually or on a schedule while the database is open. Cascade settings control upstream and downstream refresh propagation; native-table writes need connections with the extension loaded to capture changes.",
+      "sources": [
+        {
+          "url": "https://github.com/openivm/openivm/blob/c88700e9e82adc16d17773b2493e49f38458aedc/README.md",
+          "title": "OpenIVM official README",
+          "revision": "c88700e9e82adc16d17773b2493e49f38458aedc"
+        }
+      ],
+      "checked_at": "2026-12-10",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed summary and feature claims against the pinned official README; AI review for proposed display. Candidate software was not executed.",
+      "features": [
+        {
+          "title": "Materialized-view pipelines",
+          "text": "Defines materialized views in SQL and composes them into pipelines over DuckDB or DuckLake tables.",
+          "source_url": "https://github.com/openivm/openivm/blob/c88700e9e82adc16d17773b2493e49f38458aedc/README.md"
+        },
+        {
+          "title": "Refresh control",
+          "text": "Supports manual refresh, scheduled refresh while the database is open, and configurable cascade directions.",
+          "source_url": "https://github.com/openivm/openivm/blob/c88700e9e82adc16d17773b2493e49f38458aedc/README.md"
+        }
+      ]
+    },
+    "5659073acf71335c9a9269b2dae3f49ee3c93ae6c73a9c83c9c03b8393b8d35a": {
+      "project_url": "https://github.com/openinvento/openinvento",
+      "text": "OpenInvento is a self-hosted inventory manager for organizing articles in customizable inventories. It provides user management and shared inventories, lets users attach images and files to articles, and supports custom fields and categories. QR-code and barcode support helps identify items. The project documents Docker installation and provides desktop and mobile views of inventory areas and article details.",
+      "sources": [
+        {
+          "url": "https://github.com/openinvento/openinvento/blob/62ce8fa695bf0012e0ef06c501f1c24389ac4b5e/README.md",
+          "title": "OpenInvento official README",
+          "revision": "62ce8fa695bf0012e0ef06c501f1c24389ac4b5e"
+        }
+      ],
+      "checked_at": "2026-12-10",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed summary and feature claims against the pinned official README; AI review for proposed display. Candidate software was not executed.",
+      "features": [
+        {
+          "title": "Shared inventories",
+          "text": "Provides user management and shared inventories with customizable fields and categories.",
+          "source_url": "https://github.com/openinvento/openinvento/blob/62ce8fa695bf0012e0ef06c501f1c24389ac4b5e/README.md"
+        },
+        {
+          "title": "Article records",
+          "text": "Supports article images, attachments, QR codes and barcodes.",
+          "source_url": "https://github.com/openinvento/openinvento/blob/62ce8fa695bf0012e0ef06c501f1c24389ac4b5e/README.md"
+        }
+      ]
     }
   }
 }
