@@ -214,6 +214,7 @@
 | [OpenResty](https://github.com/openresty/openresty) | Web application platform based on Nginx and LuaJIT. |
 | [OpenSearch](https://github.com/opensearch-project/OpenSearch) | Distributed search and analytics engine with a REST API.<br>Alternative to: [Elasticsearch](https://docs.opensearch.org/latest/migration-assistant/), [Apache Solr](https://docs.opensearch.org/latest/migration-assistant/solr-migration/) |
 | [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) | Kubernetes application platform for building and operating applications. |
+| [OpenSRE](https://github.com/Tracer-Cloud/opensre) | CLI agent that investigates failed CI runs and production incidents using logs and integrations, and proposes code fixes for review. |
 | [OpenStack](https://www.openstack.org/software) | Cloud infrastructure software for managing compute, storage, and networking. |
 | [openstatus](https://github.com/openstatusHQ/openstatus) | Uptime monitoring, status pages, and incident management with infrastructure-as-code configuration.<br>Alternative to: [UptimeRobot](https://www.openstatus.dev/compare/uptime-robot), [Better Stack](https://www.openstatus.dev/compare/betterstack), [Status.io](https://www.openstatus.dev/compare/statusio) |
 | [OpenTaco](https://github.com/diggerhq/digger) | Terraform and OpenTofu orchestration with pull-request automation, CI integration, locking, and drift detection. |
@@ -527,6 +528,7 @@
 | [Open Hexagon](https://github.com/vittorioromeo/SSVOpenHexagon) | Arcade survival game about dodging incoming walls, with customizable levels and Lua scripting. |
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
 | [OpenJazz](https://github.com/AlisterT/openjazz) | Engine for the original Jazz Jackrabbit games. |
+| [OpenJK](https://github.com/JACoders/OpenJK) | Game engine for Jedi Academy single-player and multiplayer, with Jedi Outcast single-player support; requires original game data. |
 | [OpenLara](https://github.com/XProger/OpenLara) | Classic Tomb Raider engine reimplementation with browser and standalone builds. |
 | [OpenLieroX](https://github.com/openlierox/openlierox) | Real-time 2D shooter based on Liero Xtreme, featuring worms, weapons, and ninja ropes. |
 | [OpenLoco](https://github.com/OpenLoco/OpenLoco) | Reimplementation of Chris Sawyer's Locomotion. |
