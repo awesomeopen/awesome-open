@@ -76,6 +76,12 @@ The manual `history_backfill` input defaults to false and adds no GitHub cron.
 
 ## Discover Open software
 
+**Planned editorial handoff:** The owner-approved [667-project ceiling and Field
+Notes direction](../PRD/2026-12-05_Catalog-ceiling-and-field-notes.md) requires a later verified
+rollout of implementation, contributor guidance and affected hosted prompts. The
+current scopes below remain in force; this planning change does not register or
+update tasks, authorize membership moves, or start Field Notes enrichment.
+
 **Inputs and scope:** Read `README.source.md`, published `README.md` and the
 contribution policy. Search for missing Open-named software, including older
 omissions, proprietary/hosted products, small projects and archived projects.

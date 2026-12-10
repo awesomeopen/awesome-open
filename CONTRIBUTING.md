@@ -14,6 +14,13 @@ The website's setup evidence uses optional, source-reviewed `data/deployment_evi
 
 ## Scope
 
+**Current operating policy:** The rules below remain in force until the reviewed
+rollout and hosted-task handoff. The owner has accepted a
+[667-project editorial ceiling and Field Notes plan](PRD/2026-12-05_Catalog-ceiling-and-field-notes.md).
+That direction separates broad name-based eligibility from editorial selection.
+Its implementation and migration remain proposed; this documentation change
+does not authorize moving records or writing a new candidate list.
+
 Awesome Open catalogs software projects whose names begin with **Open**. This naming convention is the sole defining criterion for inclusion. Capitalization, spacing, and punctuation do not alter eligibility: `OpenSomething`, `Open Something`, `openSomething`, and `Open-Something` are equivalent forms. Use the project's own spelling, and link to an official source that establishes its name and purpose.
 
 The word must belong to the software's name. An organization named OpenSomething does not make all its products eligible, and describing software as “open source,” “open access,” or “open standards” does not qualify it. A documented expanded name qualifies when the project commonly uses an abbreviation, such as Open Broadcaster Software (OBS).
@@ -287,7 +294,7 @@ Collection targets the same 24 completed calendar months as HN; each displayed c
 
 Collection is bounded to **400 HTTP attempts per UTC day and 100 repositories per run**. Every page and retry spends the persisted budget. Requests are serial and paced at one per second. Never-attempted repositories come first, ordered by cached current star count descending; unknown counts follow real zero counts, with canonical IDs breaking ties. Attempted repositories rotate by oldest `checked_at`, including failures, then star count and ID. Newly added repositories enter the unseen queue.
 
-Successful windows become eligible after 14 days or a month-window change. A healthy two-year history needs about 105 weekly aggregates: four pages of 30 weeks. The limits therefore support 100 histories per day and a 1,000-repository rotation in ten healthy daily runs, leaving four days of margin within the refresh interval. The catalog is expected to remain near 1,000 repositories through curation. Retries, failures and quota stops reduce throughput; this is a capacity model, not a freshness guarantee. `selection_report` records eligible, due, attempted and never-attempted counts. Month rollover retains queue progress.
+Successful windows become eligible after 14 days or a month-window change. A healthy two-year history needs about 105 weekly aggregates: four pages of 30 weeks. The limits therefore support 100 histories per day and a 1,000-repository rotation in ten healthy daily runs, leaving four days of margin within the refresh interval. The 1,000-repository case remains a capacity scenario; the accepted [667-project editorial direction](PRD/2026-12-05_Catalog-ceiling-and-field-notes.md) has a separate rollout. Retries, failures and quota stops reduce throughput; this is a capacity model, not a freshness guarantee. `selection_report` records eligible, due, attempted and never-attempted counts. Month rollover retains queue progress.
 
 Current total stars remain in II / Repository record, supplied by the ordinary metadata collector. III / Observations & evidence labels its chart “GitHub star history”. Each validated last-good chart displays its actual month range. A window older than HN's current window, or a failed refresh, shows “Stale cached result” beside the chart; the disclosure keeps the last successful fetch, latest attempt and provider source. Unknown months are never appended as zeros. The chart's count is the sum of retained monthly stars in the displayed period.
 
