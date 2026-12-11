@@ -142,6 +142,7 @@
 | [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | Extensions and MCP tools that add UI design workflows, templates, and design systems to coding agents. |
 | [OpenDex](https://github.com/dogmastr/OpenDex) | Roblox explorer and script-analysis suite with Luau navigation, flowcharts, and runtime inspection. |
 | [OpenDocRouter](https://www.opendocrouter.ai/) | Unified document-parsing API that converts PDFs and images into page-by-page Markdown using a selected model. |
+| [opendrs](https://github.com/error-path/opendrs) | Pull-request risk and dependency-impact analyzer using Git history, with command-line, GitHub Action, and MCP interfaces. |
 | [OpenEng](https://openeng.app) | Browser-based developer workbench with local engines for terminal sessions, Kubernetes management, and database queries. |
 | [OpenFaaS](https://github.com/openfaas/faas) | Platform for deploying serverless functions. |
 | [OpenFeature Dart SDKs](https://github.com/open-feature/dart-sdk) | Vendor-neutral feature-flag SDKs for Dart server applications and Dart or Flutter clients. |
@@ -309,6 +310,7 @@
 | [OpenDictate](https://github.com/hkumarsaikia/OpenDictate) | Linux voice dictation with local Whisper transcription and cloud AI providers. |
 | [open-doc](https://github.com/simonliu-ai-product/open-doc) | React-based document framework with paginated layouts, outlines, tables of contents, and PDF export. |
 | [OpenFamily](https://github.com/NexaFlowFrance/OpenFamily) | Self-hosted family organizer. |
+| [OpenFile](https://openfile.to/) | Browser-based file-sharing service for individual uploads and multi-file collections, with share links and media streaming. |
 | [opengtd](https://github.com/CarlosZ4un/opengtd) | GTD-inspired task manager with experience points, a mobile web interface, and a Telegram bot. |
 | [OpenHabitTracker](https://github.com/Jinjinov/OpenHabitTracker) | Cross-platform Markdown notes, task planning, and habit tracking with optional self-hosted synchronization. |
 | [OpenMD](https://github.com/MuLiuSaMa/OpenMD) | Desktop Markdown reader and editor with tabbed documents, rendered and source views, outline navigation, and visual editing. |
