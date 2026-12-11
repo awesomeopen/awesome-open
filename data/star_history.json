@@ -2,8 +2,8 @@
   "budget": {
     "limit": 400,
     "paused_reason": "GitHub history HTTP 403",
-    "requests_used": 9,
-    "utc_date": "2026-12-10"
+    "requests_used": 18,
+    "utc_date": "2026-12-11"
   },
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
   "metric": "Stars retained on the repository at fetch time, grouped by the month their stars were created. Removed stars are absent and past buckets can change.",
@@ -22175,7 +22175,7 @@
       "status": "ok"
     },
     "airwan-dev/opensport": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -22290,7 +22290,7 @@
       "name": "OpenSport",
       "readme_url": "https://github.com/airwan-dev/opensport",
       "repo": "airwan-dev/opensport",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/airwan-dev/opensport/stargazers/history",
       "status": "unavailable"
     },
@@ -29304,7 +29304,7 @@
       "status": "ok"
     },
     "anichikage/open-typora": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -29406,7 +29406,7 @@
       "name": "Open Typora",
       "readme_url": "https://github.com/anichikage/open-typora",
       "repo": "anichikage/open-typora",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/anichikage/open-typora/stargazers/history",
       "status": "unavailable"
     },
@@ -49891,7 +49891,7 @@
       "status": "ok"
     },
     "calesthio/openmontage": {
-      "checked_at": "2026-12-09T08:49:12.640043+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -50371,7 +50371,7 @@
       "name": "OpenMontage",
       "readme_url": "https://github.com/calesthio/openmontage",
       "repo": "calesthio/openmontage",
-      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/calesthio/openmontage/stargazers/history",
       "status": "unavailable"
     },
@@ -64597,6 +64597,99 @@
       "repo": "corentinravoux/opendeck",
       "source_sha": "cfb5b8268767c0da5fa44b4372bee28f5d1b32da",
       "source_url": "https://api.github.com/repos/corentinravoux/opendeck/stargazers/history",
+      "status": "ok"
+    },
+    "coskunozel/openstream": {
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": true,
+          "newest_week": 1796515200,
+          "oldest_week": 1796515200,
+          "repository_created_at": "2026-12-06T08:08:34+00:00",
+          "terminal_page": 1
+        },
+        "fetched_at": "2026-12-11T13:04:30.543453+00:00",
+        "monthly_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+        "source_urls": [
+          "https://api.github.com/repos/coskunozel/openstream/stargazers/history?per_page=30&page=1"
+        ],
+        "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1796515200
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "OpenStream",
+      "readme_url": "https://github.com/coskunozel/openstream",
+      "repo": "coskunozel/openstream",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+      "source_url": "https://api.github.com/repos/coskunozel/openstream/stargazers/history",
       "status": "ok"
     },
     "cpc/openasip": {
@@ -134381,6 +134474,99 @@
       "source_url": "https://api.github.com/repos/iursevla/open-receipt-ocr/stargazers/history",
       "status": "ok"
     },
+    "jac117/openscan": {
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": true,
+          "newest_week": 1796515200,
+          "oldest_week": 1796515200,
+          "repository_created_at": "2026-12-07T08:04:04+00:00",
+          "terminal_page": 1
+        },
+        "fetched_at": "2026-12-11T13:04:30.543453+00:00",
+        "monthly_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+        "source_urls": [
+          "https://api.github.com/repos/jac117/openscan/stargazers/history?per_page=30&page=1"
+        ],
+        "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1796515200
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "Openscan",
+      "readme_url": "https://github.com/jac117/openscan",
+      "repo": "jac117/openscan",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+      "source_url": "https://api.github.com/repos/jac117/openscan/stargazers/history",
+      "status": "ok"
+    },
     "jackwener/opencli": {
       "checked_at": "2026-12-04T14:12:07.773428+00:00",
       "last_good": {
@@ -135203,6 +135389,1649 @@
       "repo": "jacobnwolf/opencode-subagent-router",
       "source_sha": "396c413ff19235d6e929cf352b37ebffec74c742",
       "source_url": "https://api.github.com/repos/jacobnwolf/opencode-subagent-router/stargazers/history",
+      "status": "ok"
+    },
+    "jacoders/openjk": {
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": false,
+          "newest_week": 1796515200,
+          "oldest_week": 1724544000,
+          "repository_created_at": "2013-04-04T09:12:04+00:00",
+          "terminal_page": null
+        },
+        "fetched_at": "2026-12-11T13:04:30.543453+00:00",
+        "monthly_counts": [
+          6,
+          13,
+          11,
+          12,
+          13,
+          17,
+          12,
+          11,
+          9,
+          14,
+          7,
+          9,
+          11,
+          11,
+          8,
+          10,
+          10,
+          52,
+          17,
+          15,
+          13,
+          10,
+          27,
+          36
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+        "source_urls": [
+          "https://api.github.com/repos/jacoders/openjk/stargazers/history?per_page=30&page=1",
+          "https://api.github.com/repos/jacoders/openjk/stargazers/history?per_page=30&page=2",
+          "https://api.github.com/repos/jacoders/openjk/stargazers/history?per_page=30&page=3",
+          "https://api.github.com/repos/jacoders/openjk/stargazers/history?per_page=30&page=4"
+        ],
+        "weeks": [
+          {
+            "days": [
+              0,
+              2,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 5,
+            "week": 1796515200
+          },
+          {
+            "days": [
+              0,
+              4,
+              1,
+              2,
+              0,
+              2,
+              0
+            ],
+            "total": 9,
+            "week": 1795910400
+          },
+          {
+            "days": [
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              2,
+              3,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "total": 7,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              0,
+              0,
+              3,
+              2,
+              1,
+              4,
+              3
+            ],
+            "total": 13,
+            "week": 1794096000
+          },
+          {
+            "days": [
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              2
+            ],
+            "total": 8,
+            "week": 1793491200
+          },
+          {
+            "days": [
+              0,
+              3,
+              0,
+              0,
+              1,
+              2,
+              1
+            ],
+            "total": 7,
+            "week": 1792886400
+          },
+          {
+            "days": [
+              3,
+              1,
+              0,
+              0,
+              2,
+              1,
+              0
+            ],
+            "total": 7,
+            "week": 1792281600
+          },
+          {
+            "days": [
+              2,
+              1,
+              0,
+              1,
+              1,
+              1,
+              4
+            ],
+            "total": 10,
+            "week": 1791676800
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            "total": 3,
+            "week": 1791072000
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1790467200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1789862400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1789257600
+          },
+          {
+            "days": [
+              1,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1788652800
+          },
+          {
+            "days": [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "total": 4,
+            "week": 1788048000
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1787443200
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 2,
+            "week": 1786838400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "total": 3,
+            "week": 1786233600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1785628800
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              2
+            ],
+            "total": 4,
+            "week": 1785024000
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              2,
+              0,
+              1,
+              0
+            ],
+            "total": 4,
+            "week": 1784419200
+          },
+          {
+            "days": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 4,
+            "week": 1783814400
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1783209600
+          },
+          {
+            "days": [
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1782604800
+          },
+          {
+            "days": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1782000000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "total": 2,
+            "week": 1781395200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              3,
+              2,
+              0,
+              0
+            ],
+            "total": 5,
+            "week": 1780790400
+          },
+          {
+            "days": [
+              0,
+              1,
+              2,
+              0,
+              1,
+              1,
+              0
+            ],
+            "total": 5,
+            "week": 1780185600
+          },
+          {
+            "days": [
+              1,
+              0,
+              2,
+              1,
+              0,
+              3,
+              0
+            ],
+            "total": 7,
+            "week": 1779580800
+          },
+          {
+            "days": [
+              2,
+              1,
+              20,
+              4,
+              1,
+              6,
+              1
+            ],
+            "total": 35,
+            "week": 1778976000
+          },
+          {
+            "days": [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1778371200
+          },
+          {
+            "days": [
+              0,
+              3,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 5,
+            "week": 1777766400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "total": 3,
+            "week": 1777161600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1776556800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1775952000
+          },
+          {
+            "days": [
+              3,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 5,
+            "week": 1775347200
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "total": 4,
+            "week": 1774742400
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1774137600
+          },
+          {
+            "days": [
+              2,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "total": 5,
+            "week": 1773532800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1772928000
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 2,
+            "week": 1772323200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1771718400
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1771113600
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              2
+            ],
+            "total": 4,
+            "week": 1770508800
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1769904000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1769299200
+          },
+          {
+            "days": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1768694400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1768089600
+          },
+          {
+            "days": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1767484800
+          },
+          {
+            "days": [
+              1,
+              0,
+              3,
+              1,
+              4,
+              0,
+              0
+            ],
+            "total": 9,
+            "week": 1766880000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1766275200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1765670400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1765065600
+          },
+          {
+            "days": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1
+            ],
+            "total": 4,
+            "week": 1764460800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1763856000
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1763251200
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1762646400
+          },
+          {
+            "days": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1762041600
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1761436800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1760832000
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1760227200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1759622400
+          },
+          {
+            "days": [
+              1,
+              1,
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            "total": 6,
+            "week": 1759017600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1758412800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1757808000
+          },
+          {
+            "days": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "total": 4,
+            "week": 1757203200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "total": 3,
+            "week": 1756598400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1755993600
+          },
+          {
+            "days": [
+              2,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1755388800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1754784000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1754179200
+          },
+          {
+            "days": [
+              0,
+              2,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "total": 6,
+            "week": 1753574400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1752969600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1752364800
+          },
+          {
+            "days": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 3,
+            "week": 1751760000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "total": 2,
+            "week": 1751155200
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1750550400
+          },
+          {
+            "days": [
+              1,
+              0,
+              2,
+              1,
+              1,
+              0,
+              0
+            ],
+            "total": 5,
+            "week": 1749945600
+          },
+          {
+            "days": [
+              1,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1749340800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1748736000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1748131200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1747526400
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "total": 4,
+            "week": 1746921600
+          },
+          {
+            "days": [
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "total": 8,
+            "week": 1746316800
+          },
+          {
+            "days": [
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "total": 5,
+            "week": 1745712000
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "total": 3,
+            "week": 1745107200
+          },
+          {
+            "days": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1744502400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "total": 2,
+            "week": 1743897600
+          },
+          {
+            "days": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "total": 4,
+            "week": 1743292800
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1742688000
+          },
+          {
+            "days": [
+              0,
+              0,
+              3,
+              0,
+              1,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1742083200
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              1,
+              2,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1741478400
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1740873600
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            "total": 3,
+            "week": 1740268800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1739664000
+          },
+          {
+            "days": [
+              1,
+              0,
+              1,
+              3,
+              0,
+              1,
+              0
+            ],
+            "total": 6,
+            "week": 1739059200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1738454400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            "total": 2,
+            "week": 1737849600
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 2,
+            "week": 1737244800
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "total": 3,
+            "week": 1736640000
+          },
+          {
+            "days": [
+              3,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1736035200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            "total": 2,
+            "week": 1735430400
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1734825600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1734220800
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            "total": 4,
+            "week": 1733616000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 1,
+            "week": 1733011200
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "total": 3,
+            "week": 1732406400
+          },
+          {
+            "days": [
+              2,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 4,
+            "week": 1731801600
+          },
+          {
+            "days": [
+              0,
+              1,
+              2,
+              1,
+              3,
+              0,
+              0
+            ],
+            "total": 7,
+            "week": 1731196800
+          },
+          {
+            "days": [
+              0,
+              0,
+              2,
+              0,
+              1,
+              0,
+              1
+            ],
+            "total": 4,
+            "week": 1730592000
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              3,
+              0
+            ],
+            "total": 5,
+            "week": 1729987200
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 2,
+            "week": 1729382400
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ],
+            "total": 5,
+            "week": 1728777600
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1728172800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "total": 2,
+            "week": 1727568000
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 2,
+            "week": 1726963200
+          },
+          {
+            "days": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1726358400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1725753600
+          },
+          {
+            "days": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "total": 5,
+            "week": 1725148800
+          },
+          {
+            "days": [
+              0,
+              2,
+              2,
+              1,
+              3,
+              0,
+              2
+            ],
+            "total": 10,
+            "week": 1724544000
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "OpenJK",
+      "readme_url": "https://github.com/jacoders/openjk",
+      "repo": "jacoders/openjk",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+      "source_url": "https://api.github.com/repos/jacoders/openjk/stargazers/history",
       "status": "ok"
     },
     "janpetr93/opentrainer": {
@@ -167691,7 +169520,7 @@
       "status": "ok"
     },
     "multi-applications/opentunes": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -167806,7 +169635,7 @@
       "name": "OpenTunes",
       "readme_url": "https://github.com/multi-applications/opentunes",
       "repo": "multi-applications/opentunes",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/multi-applications/opentunes/stargazers/history",
       "status": "unavailable"
     },
@@ -175370,7 +177199,7 @@
       "status": "ok"
     },
     "noemauser/openfeed": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -175472,7 +177301,7 @@
       "name": "OpenFeed",
       "readme_url": "https://github.com/noemauser/openfeed",
       "repo": "noemauser/openfeed",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/noemauser/openfeed/stargazers/history",
       "status": "unavailable"
     },
@@ -299770,7 +301599,7 @@
       "status": "ok"
     },
     "opengamma/og-platform": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -301409,7 +303238,7 @@
       "name": "OpenGamma Platform",
       "readme_url": "https://github.com/opengamma/og-platform",
       "repo": "opengamma/og-platform",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/opengamma/og-platform/stargazers/history",
       "status": "unavailable"
     },
@@ -321995,7 +323824,7 @@
       "status": "ok"
     },
     "openkuasa/openkuasaos": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -322097,7 +323926,7 @@
       "name": "OpenKuasa OS",
       "readme_url": "https://github.com/openkuasa/openkuasaos",
       "repo": "openkuasa/openkuasaos",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/openkuasa/openkuasaos/stargazers/history",
       "status": "unavailable"
     },
@@ -353124,6 +354953,99 @@
       "repo": "openmodelica/openmodelica",
       "source_sha": "396c413ff19235d6e929cf352b37ebffec74c742",
       "source_url": "https://api.github.com/repos/openmodelica/openmodelica/stargazers/history",
+      "status": "ok"
+    },
+    "openmodelica/openmodelicaup": {
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": true,
+          "newest_week": 1796515200,
+          "oldest_week": 1796515200,
+          "repository_created_at": "2026-12-06T08:04:18+00:00",
+          "terminal_page": 1
+        },
+        "fetched_at": "2026-12-11T13:04:30.543453+00:00",
+        "monthly_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+        "source_urls": [
+          "https://api.github.com/repos/openmodelica/openmodelicaup/stargazers/history?per_page=30&page=1"
+        ],
+        "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1796515200
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "openmodelicaup",
+      "readme_url": "https://github.com/openmodelica/openmodelicaup",
+      "repo": "openmodelica/openmodelicaup",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+      "source_url": "https://api.github.com/repos/openmodelica/openmodelicaup/stargazers/history",
       "status": "ok"
     },
     "openmoh/openmohaa": {
@@ -551924,7 +553846,7 @@
       "status": "ok"
     },
     "shadowwalker2014/open-sunsama": {
-      "checked_at": "2026-12-08T09:17:13.220648+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -552495,7 +554417,7 @@
       "name": "Open Sunsama",
       "readme_url": "https://github.com/shadowwalker2014/open-sunsama",
       "repo": "shadowwalker2014/open-sunsama",
-      "source_sha": "a5a71873039cedf1e03b8c49fe4e17065695d45e",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/shadowwalker2014/open-sunsama/stargazers/history",
       "status": "unavailable"
     },
@@ -575606,6 +577528,711 @@
       "source_url": "https://api.github.com/repos/traceloop/openllmetry/stargazers/history",
       "status": "ok"
     },
+    "tracer-cloud/opensre": {
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": true,
+          "newest_week": 1796515200,
+          "oldest_week": 1768089600,
+          "repository_created_at": "2026-01-13T00:04:47+00:00",
+          "terminal_page": 2
+        },
+        "fetched_at": "2026-12-11T13:04:30.543453+00:00",
+        "monthly_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          263,
+          3697,
+          2134,
+          1504,
+          1916,
+          1336,
+          359,
+          1383,
+          4501
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+        "source_urls": [
+          "https://api.github.com/repos/tracer-cloud/opensre/stargazers/history?per_page=30&page=1",
+          "https://api.github.com/repos/tracer-cloud/opensre/stargazers/history?per_page=30&page=2"
+        ],
+        "weeks": [
+          {
+            "days": [
+              30,
+              39,
+              33,
+              10,
+              10,
+              2,
+              0
+            ],
+            "total": 124,
+            "week": 1796515200
+          },
+          {
+            "days": [
+              321,
+              318,
+              295,
+              331,
+              379,
+              110,
+              29
+            ],
+            "total": 1783,
+            "week": 1795910400
+          },
+          {
+            "days": [
+              443,
+              386,
+              359,
+              318,
+              311,
+              277,
+              292
+            ],
+            "total": 2386,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              6,
+              4,
+              23,
+              22,
+              395,
+              449,
+              376
+            ],
+            "total": 1275,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              21,
+              21,
+              12,
+              11,
+              7,
+              5,
+              3
+            ],
+            "total": 80,
+            "week": 1794096000
+          },
+          {
+            "days": [
+              10,
+              28,
+              25,
+              17,
+              16,
+              13,
+              12
+            ],
+            "total": 121,
+            "week": 1793491200
+          },
+          {
+            "days": [
+              34,
+              26,
+              35,
+              35,
+              33,
+              9,
+              19
+            ],
+            "total": 191,
+            "week": 1792886400
+          },
+          {
+            "days": [
+              89,
+              62,
+              70,
+              53,
+              39,
+              31,
+              35
+            ],
+            "total": 379,
+            "week": 1792281600
+          },
+          {
+            "days": [
+              49,
+              53,
+              42,
+              47,
+              39,
+              34,
+              84
+            ],
+            "total": 348,
+            "week": 1791676800
+          },
+          {
+            "days": [
+              15,
+              12,
+              75,
+              145,
+              62,
+              50,
+              40
+            ],
+            "total": 399,
+            "week": 1791072000
+          },
+          {
+            "days": [
+              7,
+              17,
+              23,
+              27,
+              25,
+              27,
+              14
+            ],
+            "total": 140,
+            "week": 1790467200
+          },
+          {
+            "days": [
+              23,
+              21,
+              18,
+              12,
+              9,
+              6,
+              12
+            ],
+            "total": 101,
+            "week": 1789862400
+          },
+          {
+            "days": [
+              10,
+              7,
+              12,
+              19,
+              27,
+              13,
+              16
+            ],
+            "total": 104,
+            "week": 1789257600
+          },
+          {
+            "days": [
+              0,
+              4,
+              8,
+              5,
+              18,
+              8,
+              6
+            ],
+            "total": 49,
+            "week": 1788652800
+          },
+          {
+            "days": [
+              12,
+              8,
+              11,
+              9,
+              3,
+              5,
+              3
+            ],
+            "total": 51,
+            "week": 1788048000
+          },
+          {
+            "days": [
+              42,
+              62,
+              34,
+              10,
+              14,
+              5,
+              11
+            ],
+            "total": 178,
+            "week": 1787443200
+          },
+          {
+            "days": [
+              43,
+              26,
+              35,
+              30,
+              40,
+              35,
+              26
+            ],
+            "total": 235,
+            "week": 1786838400
+          },
+          {
+            "days": [
+              69,
+              52,
+              44,
+              54,
+              49,
+              35,
+              34
+            ],
+            "total": 337,
+            "week": 1786233600
+          },
+          {
+            "days": [
+              75,
+              77,
+              105,
+              93,
+              64,
+              31,
+              51
+            ],
+            "total": 496,
+            "week": 1785628800
+          },
+          {
+            "days": [
+              86,
+              74,
+              71,
+              97,
+              62,
+              65,
+              70
+            ],
+            "total": 525,
+            "week": 1785024000
+          },
+          {
+            "days": [
+              60,
+              55,
+              92,
+              75,
+              77,
+              65,
+              68
+            ],
+            "total": 492,
+            "week": 1784419200
+          },
+          {
+            "days": [
+              85,
+              62,
+              66,
+              59,
+              73,
+              58,
+              51
+            ],
+            "total": 454,
+            "week": 1783814400
+          },
+          {
+            "days": [
+              37,
+              61,
+              54,
+              53,
+              56,
+              67,
+              74
+            ],
+            "total": 402,
+            "week": 1783209600
+          },
+          {
+            "days": [
+              62,
+              35,
+              8,
+              7,
+              36,
+              34,
+              36
+            ],
+            "total": 218,
+            "week": 1782604800
+          },
+          {
+            "days": [
+              67,
+              39,
+              58,
+              49,
+              41,
+              66,
+              45
+            ],
+            "total": 365,
+            "week": 1782000000
+          },
+          {
+            "days": [
+              56,
+              62,
+              55,
+              49,
+              43,
+              54,
+              52
+            ],
+            "total": 371,
+            "week": 1781395200
+          },
+          {
+            "days": [
+              67,
+              81,
+              56,
+              44,
+              37,
+              42,
+              60
+            ],
+            "total": 387,
+            "week": 1780790400
+          },
+          {
+            "days": [
+              51,
+              28,
+              44,
+              40,
+              44,
+              55,
+              65
+            ],
+            "total": 327,
+            "week": 1780185600
+          },
+          {
+            "days": [
+              60,
+              65,
+              88,
+              56,
+              53,
+              84,
+              47
+            ],
+            "total": 453,
+            "week": 1779580800
+          },
+          {
+            "days": [
+              23,
+              65,
+              69,
+              68,
+              97,
+              75,
+              74
+            ],
+            "total": 471,
+            "week": 1778976000
+          },
+          {
+            "days": [
+              41,
+              27,
+              105,
+              86,
+              68,
+              107,
+              70
+            ],
+            "total": 504,
+            "week": 1778371200
+          },
+          {
+            "days": [
+              100,
+              73,
+              84,
+              71,
+              72,
+              32,
+              43
+            ],
+            "total": 475,
+            "week": 1777766400
+          },
+          {
+            "days": [
+              249,
+              194,
+              203,
+              123,
+              105,
+              106,
+              74
+            ],
+            "total": 1054,
+            "week": 1777161600
+          },
+          {
+            "days": [
+              126,
+              133,
+              223,
+              272,
+              227,
+              244,
+              223
+            ],
+            "total": 1448,
+            "week": 1776556800
+          },
+          {
+            "days": [
+              2,
+              114,
+              125,
+              151,
+              153,
+              469,
+              138
+            ],
+            "total": 1152,
+            "week": 1775952000
+          },
+          {
+            "days": [
+              19,
+              24,
+              5,
+              22,
+              5,
+              0,
+              3
+            ],
+            "total": 78,
+            "week": 1775347200
+          },
+          {
+            "days": [
+              1,
+              1,
+              10,
+              3,
+              21,
+              73,
+              48
+            ],
+            "total": 157,
+            "week": 1774742400
+          },
+          {
+            "days": [
+              0,
+              5,
+              9,
+              46,
+              98,
+              0,
+              0
+            ],
+            "total": 158,
+            "week": 1774137600
+          },
+          {
+            "days": [
+              1,
+              11,
+              5,
+              3,
+              7,
+              12,
+              0
+            ],
+            "total": 39,
+            "week": 1773532800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              6,
+              37,
+              11,
+              0
+            ],
+            "total": 54,
+            "week": 1772928000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1772323200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1771718400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1771113600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1770508800
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1769904000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1769299200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1768694400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1768089600
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "OpenSRE",
+      "readme_url": "https://github.com/tracer-cloud/opensre",
+      "repo": "tracer-cloud/opensre",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
+      "source_url": "https://api.github.com/repos/tracer-cloud/opensre/stargazers/history",
+      "status": "ok"
+    },
     "trusteddomainproject/opendkim": {
       "checked_at": "2026-12-03T14:22:57.643536+00:00",
       "last_good": {
@@ -589453,7 +592080,7 @@
       "status": "ok"
     },
     "wandb/openui": {
-      "checked_at": "2026-12-09T08:49:12.640043+00:00",
+      "checked_at": "2026-12-11T13:04:30.543453+00:00",
       "error": "GitHub history HTTP 403",
       "last_good": {
         "coverage": {
@@ -591092,7 +593719,7 @@
       "name": "OpenUI",
       "readme_url": "https://github.com/wandb/openui",
       "repo": "wandb/openui",
-      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
+      "source_sha": "608a4bde672c8fa65525563d2b9a6287492fa97b",
       "source_url": "https://api.github.com/repos/wandb/openui/stargazers/history",
       "status": "unavailable"
     },
@@ -603845,12 +606472,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 8,
-    "due_repositories": 19,
-    "eligible_repositories": 560,
-    "unattempted_repositories": 0
+    "attempted_repositories": 0,
+    "due_repositories": 8,
+    "eligible_repositories": 566,
+    "unattempted_repositories": 1
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "dc481ef116d3e820fea084ff5dd0e2ae98e11094",
-  "updated_at": "2026-12-10T01:22:31.257652+00:00"
+  "source_sha": "1de7831e472d866b0df550c1789d8c03f8571233",
+  "updated_at": "2026-12-11T21:14:19.287496+00:00"
 }

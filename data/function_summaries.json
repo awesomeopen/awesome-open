@@ -15753,6 +15753,65 @@
         }
       ]
     },
+    "a518376028b3e62bcebabe9f3033398349f6e476afa4d33f5f1600a9cf6352d8": {
+      "project_url": "https://github.com/uclouvain/openjpeg",
+      "text": "OpenJPEG provides a C library and applications for working with JPEG 2000 still images. Developers can integrate its codec through the exposed API or use the accompanying applications. The repository includes a basic codec, a viewer for J2K files, Java bindings and an OpenJPIP client-server component for remotely browsing JPEG 2000 images.",
+      "sources": [
+        {
+          "url": "https://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/README.md",
+          "title": "OpenJPEG README",
+          "revision": "8314119b067c0fc77834731168daaebd379fdb12"
+        }
+      ],
+      "checked_at": "2026-12-06",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the pinned official README and feature claims. Agent content review; owner merge review remains separate. The repository declares itself unmaintained; no maintenance claim is made.",
+      "features": [
+        {
+          "title": "Codec library",
+          "text": "Integrate JPEG 2000 processing through the library’s exposed C API.",
+          "source_url": "https://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/README.md"
+        },
+        {
+          "title": "Remote image browsing",
+          "text": "The OpenJPIP component provides a client-server architecture for browsing JPEG 2000 images remotely.",
+          "source_url": "https://github.com/uclouvain/openjpeg/blob/8314119b067c0fc77834731168daaebd379fdb12/README.md"
+        }
+      ]
+    },
+    "0fc8533e357f5f24fcaeed4d864e70fd0edf5a3296349115e1082a73e64d7bf7": {
+      "project_url": "https://github.com/shvma/openwitness",
+      "text": "OpenWitness runs declared MCP scenarios and uses a separate observer to check resource state against an effect contract. It binds observations to the scenario and artifact in signed evidence, then applies a consumer policy to return allow, deny or review. CI systems can verify evidence through a CLI or HTTP API, with a Python SDK and a Kubernetes admission webhook available for integration.",
+      "sources": [
+        {
+          "url": "https://github.com/shvma/openwitness/blob/09e85775724e6ae07ebddc5ed3672f96821b2b13/README.md",
+          "title": "OpenWitness README",
+          "revision": "09e85775724e6ae07ebddc5ed3672f96821b2b13"
+        }
+      ],
+      "checked_at": "2026-12-06",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the pinned official README and feature claims. Agent content review; owner merge review remains separate. Evidence covers the recorded scenario and observation window; no general security guarantee is claimed.",
+      "features": [
+        {
+          "title": "Signed scenario evidence",
+          "text": "Bind observed results to the scenario, configuration, effect contract and artifact.",
+          "source_url": "https://github.com/shvma/openwitness/blob/09e85775724e6ae07ebddc5ed3672f96821b2b13/README.md"
+        },
+        {
+          "title": "Release decisions",
+          "text": "Verify signed evidence against consumer policy through the CLI or HTTP API; missing observations can require review.",
+          "source_url": "https://github.com/shvma/openwitness/blob/09e85775724e6ae07ebddc5ed3672f96821b2b13/README.md"
+        },
+        {
+          "title": "Kubernetes admission",
+          "text": "Require signed OCI evidence for platform-pinned Pod images in configured namespaces.",
+          "source_url": "https://github.com/shvma/openwitness/blob/09e85775724e6ae07ebddc5ed3672f96821b2b13/README.md"
+        }
+      ]
+    },
     "2e0476878bcca83ba6b464854d12b0fc2164d1b61526732810037c5497fbe2d3": {
       "project_url": "https://github.com/sky-jiangcheng/opensay",
       "text": "OpenSay is an English and IELTS expression-practice coach with terminal and Tauri desktop interfaces. It sends typed answers to an OpenAI-compatible model endpoint for scoring and conversation, stores sessions and scores in SQLite, and supports restoring practice sessions. Text-to-speech can read corrected sentences through browser or configured service engines; voice input remains planned.",

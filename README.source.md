@@ -142,6 +142,7 @@
 | [Open Design Agent Kit](https://github.com/feimacode/open-design-agent-kit) | Extensions and MCP tools that add UI design workflows, templates, and design systems to coding agents. |
 | [OpenDex](https://github.com/dogmastr/OpenDex) | Roblox explorer and script-analysis suite with Luau navigation, flowcharts, and runtime inspection. |
 | [OpenDocRouter](https://www.opendocrouter.ai/) | Unified document-parsing API that converts PDFs and images into page-by-page Markdown using a selected model. |
+| [opendrs](https://github.com/error-path/opendrs) | Pull-request risk and dependency-impact analyzer using Git history, with command-line, GitHub Action, and MCP interfaces. |
 | [OpenEng](https://openeng.app) | Browser-based developer workbench with local engines for terminal sessions, Kubernetes management, and database queries. |
 | [OpenFaaS](https://github.com/openfaas/faas) | Platform for deploying serverless functions. |
 | [OpenFeature Dart SDKs](https://github.com/open-feature/dart-sdk) | Vendor-neutral feature-flag SDKs for Dart server applications and Dart or Flutter clients. |
@@ -214,6 +215,7 @@
 | [OpenResty](https://github.com/openresty/openresty) | Web application platform based on Nginx and LuaJIT. |
 | [OpenSearch](https://github.com/opensearch-project/OpenSearch) | Distributed search and analytics engine with a REST API.<br>Alternative to: [Elasticsearch](https://docs.opensearch.org/latest/migration-assistant/), [Apache Solr](https://docs.opensearch.org/latest/migration-assistant/solr-migration/) |
 | [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) | Kubernetes application platform for building and operating applications. |
+| [OpenSRE](https://github.com/Tracer-Cloud/opensre) | CLI agent that investigates failed CI runs and production incidents using logs and integrations, and proposes code fixes for review. |
 | [OpenStack](https://www.openstack.org/software) | Cloud infrastructure software for managing compute, storage, and networking. |
 | [openstatus](https://github.com/openstatusHQ/openstatus) | Uptime monitoring, status pages, and incident management with infrastructure-as-code configuration.<br>Alternative to: [UptimeRobot](https://www.openstatus.dev/compare/uptime-robot), [Better Stack](https://www.openstatus.dev/compare/betterstack), [Status.io](https://www.openstatus.dev/compare/statusio) |
 | [OpenTaco](https://github.com/diggerhq/digger) | Terraform and OpenTofu orchestration with pull-request automation, CI integration, locking, and drift detection. |
@@ -240,7 +242,7 @@
 | [OpenMLDB](https://github.com/4paradigm/OpenMLDB) | Machine-learning database with consistent features for training and inference. |
 | [OpenRefine](https://github.com/OpenRefine/OpenRefine) | Clean, transform, and improve messy data. |
 | [OpenSearch](https://github.com/opensearch-project/OpenSearch) | Distributed search and analytics engine with a REST API.<br>Alternative to: [Elasticsearch](https://docs.opensearch.org/latest/migration-assistant/), [Apache Solr](https://docs.opensearch.org/latest/migration-assistant/solr-migration/) |
-| [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) | Visualization and dashboards for OpenSearch. |
+| [OpenSearch Dashboards](https://github.com/opensearch-project/OpenSearch-Dashboards) | Visualization and dashboards for OpenSearch.<br>Alternative to: [Kibana](https://docs.opensearch.org/latest/classic/migration-assistant/is-migration-assistant-right-for-you/#supported-features) |
 | [OpenTSDB](https://github.com/OpenTSDB/opentsdb) | Distributed time-series database. |
 
 ## Security
@@ -308,6 +310,7 @@
 | [OpenDictate](https://github.com/hkumarsaikia/OpenDictate) | Linux voice dictation with local Whisper transcription and cloud AI providers. |
 | [open-doc](https://github.com/simonliu-ai-product/open-doc) | React-based document framework with paginated layouts, outlines, tables of contents, and PDF export. |
 | [OpenFamily](https://github.com/NexaFlowFrance/OpenFamily) | Self-hosted family organizer. |
+| [OpenFile](https://openfile.to/) | Browser-based file-sharing service for individual uploads and multi-file collections, with share links and media streaming. |
 | [opengtd](https://github.com/CarlosZ4un/opengtd) | GTD-inspired task manager with experience points, a mobile web interface, and a Telegram bot. |
 | [OpenHabitTracker](https://github.com/Jinjinov/OpenHabitTracker) | Cross-platform Markdown notes, task planning, and habit tracking with optional self-hosted synchronization. |
 | [OpenMD](https://github.com/MuLiuSaMa/OpenMD) | Desktop Markdown reader and editor with tabbed documents, rendered and source views, outline navigation, and visual editing. |
@@ -483,6 +486,7 @@
 | [Open Stage Control](https://openstagecontrol.ammd.net) | Modular OSC and MIDI controller. |
 | [OpenStrand Studio](https://github.com/ysetbon/OpenStrandStudio) | Desktop editor for knot and weave diagrams with editable strands and over-under masking. |
 | [Open Streaming Platform](https://gitlab.com/osp-group/flask-nginx-rtmp-manager) | Self-hosted RTMP video streaming server with recording, on-demand playback, clips, and channel chat. |
+| [OpenStream](https://github.com/coskunozel/openstream) | Flutter playlist player for M3U, M3U8 and JSON sources, with search and favorites. Documents Windows, Android and iOS build targets. |
 | [OpenSubdiv](https://github.com/PixarAnimationStudios/OpenSubdiv) | Subdivision surface library. |
 | [OpenSV](https://github.com/MetaMikuAI/OpenSV) | Command-line tools and a local interface for training singing-voice models and rendering songs. |
 | [OpenTabletArtist](https://github.com/TheSevenPens/OpenTabletArtist) | Windows application for configuring drawing tablets through OpenTabletDriver. |
@@ -526,6 +530,7 @@
 | [Open Hexagon](https://github.com/vittorioromeo/SSVOpenHexagon) | Arcade survival game about dodging incoming walls, with customizable levels and Lua scripting. |
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
 | [OpenJazz](https://github.com/AlisterT/openjazz) | Engine for the original Jazz Jackrabbit games. |
+| [OpenJK](https://github.com/JACoders/OpenJK) | Game engine for Jedi Academy single-player and multiplayer, with Jedi Outcast single-player support; requires original game data. |
 | [OpenLara](https://github.com/XProger/OpenLara) | Classic Tomb Raider engine reimplementation with browser and standalone builds. |
 | [OpenLieroX](https://github.com/openlierox/openlierox) | Real-time 2D shooter based on Liero Xtreme, featuring worms, weapons, and ninja ropes. |
 | [OpenLoco](https://github.com/OpenLoco/OpenLoco) | Reimplementation of Chris Sawyer's Locomotion. |
@@ -583,6 +588,7 @@
 | [OpenRAVE](https://github.com/rdiankov/openrave) | Develop, test, and deploy robotics motion-planning algorithms. |
 | [OpenRGB](https://openrgb.org) | Control RGB lighting across devices from different manufacturers on Windows, Linux, and macOS. |
 | [Open-RMF](https://github.com/open-rmf/rmf) | Coordinate multiple robot fleets and building infrastructure. |
+| [Openscan](https://github.com/JAC117/Openscan) | Automotive diagnostics and As-Built configuration tools for Ford, Lincoln and Mazda vehicles, with live data views and a virtual ECU simulator. |
 | [OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver) | Cross-platform tablet driver with configurable pen mapping, pressure output, button bindings, and plugins. |
 | [openTPU](https://github.com/FeSens/openTPU) | Compiler, simulator, profiler, and host software for running language models on an FPGA-based AI accelerator. |
 | [OpenVINS](https://github.com/rpng/open_vins) | Platform for visual-inertial navigation research. |
@@ -622,6 +628,7 @@
 | [Open-Meteo](https://github.com/open-meteo/open-meteo) | Weather API providing forecasts and historical weather data. |
 | [OpenMM](https://github.com/openmm/openmm) | Molecular simulation toolkit with GPU acceleration. |
 | [OpenModelica](https://github.com/OpenModelica/OpenModelica) | Modelica-based modeling and simulation environment. |
+| [openmodelicaup](https://github.com/OpenModelica/openmodelicaup) | Installs, updates and switches between OpenModelica nightly builds on Windows, Linux and macOS. |
 | [OpenMolcas](https://github.com/Molcas/OpenMolcas) | Quantum chemistry software for electronic-structure calculations. |
 | [Open MPI](https://www.open-mpi.org/) | Message Passing Interface implementation for parallel applications across processes and computing nodes. |
 | [OpenMS](https://github.com/OpenMS/OpenMS) | Mass-spectrometry data management and analysis tools. |
