@@ -28,11 +28,16 @@ def build(output):
             continue
         n,verb,function,note = NOTES.get(p['name'], ('—','Inspect',p['description'],''))
         art=p['artwork'];pid=escape(p['id'])
-        exhibits.append(f'''<article class="exhibit exhibit-{n}" aria-labelledby="ex-name-{pid}">
+        exhibits.append(f'''<article class="exhibit exhibit-{n}" data-project-id="{pid}" aria-labelledby="ex-name-{pid}">
         <div class="plate-head"><span>{n} / {escape(verb)}</span><span>OP-{pid[:8].upper()}</span></div>
         <a class="plate-image" href="#project-{pid}" data-inspect="{pid}" aria-label="Inspect {escape(p['name'])}"><img src="{escape(art['path'])}" alt="{escape(art['alt'])}" width="{art['width']}" height="{art['height']}" decoding="async"><span class="plate-cross" aria-hidden="true">+</span></a>
         <div class="plate-label"><div><p class="plate-function">{escape(function)}</p><h2 id="ex-name-{pid}">{escape(p['name'])}</h2></div><a class="inspect-link" href="#project-{pid}" data-inspect="{pid}">Inspect <span aria-hidden="true">↗</span></a></div>
         <p class="art-note"><span aria-hidden="true">↳</span> {escape(note)}</p></article>''')
+    display_count = len(exhibits)
+    specimen_label = 'specimen' if display_count == 1 else 'specimens'
+    leader_label = 'leader' if display_count == 1 else 'leaders'
+    caption = (f'{display_count} illustrated category {leader_label} by cached GitHub stars. Drawings interpret their functions.'
+               if display_count else 'No illustrated category leaders. All category records are in the ledger below.')
     rows='\n'.join(project_html(p,categories,catalog,i+1) for i,p in enumerate(projects))
     # Category links leave this bounded prototype and open the complete directory.
     import re
@@ -51,10 +56,10 @@ def build(output):
     <nav aria-label="Guide"><a href="index.html">All projects ↗</a><span class="preview-stamp">Preview 01</span></nav></header>
     <main class="ex-main"><section class="ex-entrance" aria-labelledby="page-title"><div class="entrance-index"><span>03</span><p>Table of contents</p></div>
     <div class="entrance-title"><p class="eyebrow">Awesome Open / Specimen exhibition</p><h1 id="page-title">Infrastructure<br><span>& DevOps</span></h1></div>
-    <div class="entrance-note"><p>Observe systems.<br>Serve requests.<br>Provision infrastructure.</p><span>{len(projects):02d} projects · 03 on display</span></div></section>
+    <div class="entrance-note"><p>Observe systems.<br>Serve requests.<br>Provision infrastructure.</p><span>{len(projects):02d} projects · {display_count:02d} on display</span></div></section>
     <div class="ex-control-strip"><p><span class="red-mark" aria-hidden="true">●</span> Infrastructure & DevOps</p><div class="view-switch" role="group" aria-label="Browse view" hidden><button data-view="exhibition" aria-pressed="true">Exhibition</button><button data-view="ledger" aria-pressed="false">Ledger</button></div><a href="#ex-ledger">Category ledger ↓</a></div>
-    <section class="ex-hall" id="ex-hall" aria-label="Three exhibited specimens">{''.join(exhibits)}</section>
-    <p class="hall-caption" id="hall-caption">Three category leaders by cached GitHub stars. Drawings interpret their functions.</p>
+    <section class="ex-hall" id="ex-hall" aria-label="{display_count} exhibited {specimen_label}">{''.join(exhibits)}</section>
+    <p class="hall-caption" id="hall-caption">{caption}</p>
     <section class="ex-ledger" id="ex-ledger" aria-labelledby="ledger-title"><div class="ex-ledger-heading"><div><p class="eyebrow">Complete category</p><h2 id="ledger-title">The ledger<span>.</span></h2></div><p id="ex-count" role="status" aria-live="polite">{len(projects)} projects</p></div>
     <form class="ex-filter-form" id="ex-filters" hidden><label>License<select id="ex-license"><option value="all">Any / unknown</option><option value="unknown">Unknown</option>{options}</select></label><label>Order<select id="ex-sort"><option value="name">Name A–Z</option><option value="stars">Most stars</option><option value="pushed">Latest push</option></select></label><button id="ex-reset" type="button">Reset filters ↺</button><p>Snapshot {escape(catalog['metrics_as_of'])} UTC</p></form>
     <noscript><p>All category records are below. Open any row to inspect its evidence.</p></noscript>
