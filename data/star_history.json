@@ -2,8 +2,8 @@
   "budget": {
     "limit": 400,
     "paused_reason": "GitHub history HTTP 403",
-    "requests_used": 18,
-    "utc_date": "2026-12-11"
+    "requests_used": 9,
+    "utc_date": "2026-12-12"
   },
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
   "metric": "Stars retained on the repository at fetch time, grouped by the month their stars were created. Removed stars are absent and past buckets can change.",
@@ -606473,11 +606473,11 @@
   "schema_version": 1,
   "selection_report": {
     "attempted_repositories": 0,
-    "due_repositories": 8,
-    "eligible_repositories": 566,
-    "unattempted_repositories": 1
+    "due_repositories": 18,
+    "eligible_repositories": 567,
+    "unattempted_repositories": 2
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "1de7831e472d866b0df550c1789d8c03f8571233",
-  "updated_at": "2026-12-11T21:14:19.287496+00:00"
+  "source_sha": "cae644501a0b40afa569466f6129bb6065ed4299",
+  "updated_at": "2026-12-12T00:44:43.826069+00:00"
 }
