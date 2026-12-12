@@ -639,6 +639,7 @@
 | [OpenPNM](https://github.com/PMEAL/OpenPNM) | Python framework for pore-network modeling and simulations of porous materials. |
 | [OpenQuake Engine](https://github.com/gem/oq-engine) | Seismic hazard and risk analysis. |
 | [OpenRadioss](https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906) | Finite-element solver for nonlinear dynamic, crash, and impact simulation. |
+| [OPENResearch](https://absurd.website/openresearch/) | Hosted AI-assisted service for investigating scientific questions and publishing source-linked public reports. |
 | [OpenRoads Designer](https://www.bentley.com/products/openroads-designer/) | Road and highway design software with terrain and corridor modeling, drainage tools, and synchronized 2D plans and 3D models. |
 | [OpenRocket](https://github.com/openrocket/openrocket) | Design model rockets and simulate their aerodynamics and flight trajectories. |
 | [OpenSCAD](https://github.com/openscad/openscad) | Script-based solid 3D CAD modeling. |
