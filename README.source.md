@@ -60,6 +60,7 @@
 | [open-cot](https://github.com/minimAluminiumalism/open-CoT) | Research scripts for eliciting and evaluating reasoning text from language-model APIs. |
 | [OpenCV](https://github.com/opencv/opencv) | Computer vision library. |
 | [Open Deep Research](https://github.com/langchain-ai/open_deep_research) | Configurable research agent supporting multiple model providers, search tools, and MCP servers. |
+| [Open Docy](https://github.com/opendocyai/Open-Docy) | Self-hosted visual AI workflow builder for document extraction, rule checks, human review, and generated outputs. |
 | [Open Dot](https://github.com/composio-community/open-dot) | Mac application for persistent personal AI agents with browsers, app integrations, and scheduled tasks. |
 | [OpenDots](https://github.com/CopilotKit/OpenDots) | Self-hostable template for persistent AI agents with individual computers, document workspaces, text, calls, and Slack. |
 | [Open Duet](https://github.com/Anil-matcha/open-duet) | Workspace for AI-agent teams with persistent memory, scheduled routines, shared tasks, and configurable model engines. |
@@ -461,6 +462,7 @@
 | [Open Editor](https://github.com/yuno3311/OpenEditor) | Windows video editor with multitrack timelines, transcript-based cutting, color and audio tools, and MCP control. |
 | [OpenEXR](https://github.com/AcademySoftwareFoundation/openexr) | Libraries and tools for high dynamic range EXR images. |
 | [OpenFilm](https://github.com/openfilm/openfilm) | Local video-making toolkit with an HTML-based film format, timeline editor, rendering tools, and coding-agent integration. |
+| [OpenFilmora](https://github.com/Kali-Prem/OpenFilmora) | Desktop video editor for Linux and Windows with multi-track editing, effects, color grading, and FFmpeg export. |
 | [openFrameworks](https://github.com/openframeworks/openFrameworks) | Cross-platform C++ toolkit for creative coding. |
 | [OpenH264](https://github.com/cisco/openh264) | H.264 video encoding and decoding library for real-time applications such as WebRTC. |
 | [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO) | Image reading, writing, and processing library for visual effects. |
