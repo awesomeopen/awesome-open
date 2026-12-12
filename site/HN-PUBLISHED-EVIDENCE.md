@@ -32,6 +32,14 @@ of recovery queue objects must decode schema 3 before expecting inline projects;
 collector imports must use the reconstructed source document. Reconstruction
 preserves JSON values and array order, rather than source whitespace or key order.
 
+## Editorial scope update — December 5, 2026
+
+The accepted [667-project ceiling](../PRD/2026-12-05_Catalog-ceiling-and-field-notes.md)
+replaces the earlier editorial target of roughly 1,000 and its prospective
+pruning assumption. The dated 1,000-project calculations below remain capacity
+scenarios and historical rationale. No evidence, retention, query window, budget
+or publisher behavior changes here; membership moves require the later rollout.
+
 ## Multi-year capacity plan (November 21, 2026)
 
 The HN-only allowance is **96 KiB per catalog record**: 57,704,448 bytes

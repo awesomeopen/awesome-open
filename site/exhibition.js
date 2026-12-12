@@ -52,7 +52,8 @@
   function restore() {
     const params=new URL(location.href).searchParams;
     const current=OpenCatalog.normalizeState(params,data);
-    search.value=current.q;license.value=current.license;sort.value=current.sort;
+    // Omitted order is name. The select lists name, stars, and pushed.
+    search.value=current.q;license.value=current.license;sort.value=['name','stars','pushed'].includes(current.sort)?current.sort:'name';
     view=params.get('view')==='ledger'?'ledger':'exhibition';
     render(false);openLinked(Boolean(location.hash));
   }

@@ -1130,18 +1130,6 @@ def build(output, source_sha=None, root=ROOT, qr_cache=None, scoreboard_preview=
     (output / "vendor").mkdir(exist_ok=True)
     for name in ("fonts.css", "FONT-LICENSE.txt", "FONT-PROVENANCE.json", "commit-mono.woff2"):
         shutil.copyfile(root / "site/vendor" / name, output / "vendor" / name)
-    for old in (
-        "serif-preview.js", "serif-preview.css", "vendor/fraunces.woff2",
-        "vendor/serif-preview/instrument.woff2",
-        "vendor/serif-preview/instrument-METADATA.pb",
-        "vendor/serif-preview/instrument-OFL.txt",
-        "motion.js",
-        "vendor/gsap.min.js",
-        "vendor/ScrollTrigger.min.js",
-        "vendor/GSAP-PROVENANCE.txt",
-        "standalone.html",
-    ):
-        (output / old).unlink(missing_ok=True)
     shutil.rmtree(output / "specimens", ignore_errors=True)
     for project in catalog["projects"]:
         if "artwork" in project:

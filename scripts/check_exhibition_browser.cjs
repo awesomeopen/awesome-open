@@ -14,13 +14,33 @@ const fs=require('node:fs');
  try {
  await page.goto(url);await ready();await fits();
  const data=await page.locator('#exhibition-data').evaluate(n=>JSON.parse(n.textContent));
- assert.equal(await page.locator('.exhibit').count(),3);
+ assert.equal(await page.locator('#ex-sort').inputValue(),'name');
+ assert.deepEqual(await page.locator('#ex-list>.project-card').evaluateAll(ns=>ns.map(n=>n.dataset.projectId)),await page.evaluate(()=>{const d=JSON.parse(document.getElementById('exhibition-data').textContent);return OpenCatalog.selectProjects(d.projects,{...OpenCatalog.DEFAULTS,sort:'name'},d).map(p=>p.id);}));
+ const expectedExhibitIds=data.projects.filter(p=>p.leader_categories.includes('infrastructure--devops') && p.artwork).map(p=>p.id).sort();
+ const checkExhibits=async view=>{
+   assert.deepEqual(await view.locator('.exhibit').evaluateAll(nodes=>nodes.map(n=>n.dataset.projectId).sort()),expectedExhibitIds,'Exactly the illustrated category leaders are exhibited');
+   assert.match(await view.locator('.entrance-note').innerText(),new RegExp(String(expectedExhibitIds.length).padStart(2,'0')+' on display'));
+   assert.equal(await view.locator('#ex-hall').getAttribute('aria-label'),`${expectedExhibitIds.length} exhibited ${expectedExhibitIds.length===1?'specimen':'specimens'}`);
+   const count=expectedExhibitIds.length;
+   assert.equal(await view.locator('#hall-caption').innerText(),count ? `${count} illustrated category ${count===1?'leader':'leaders'} by cached GitHub stars. Drawings interpret their functions.` : 'No illustrated category leaders. All category records are in the ledger below.');
+   for(const id of expectedExhibitIds){
+     const exhibit=view.locator(`.exhibit[data-project-id="${id}"]`);
+     for(const link of await exhibit.locator('[data-inspect]').all()){
+       assert.equal(await link.getAttribute('data-inspect'),id);
+       assert.equal(await link.getAttribute('href'),'#project-'+id);
+     }
+   }
+ };
+ await checkExhibits(page);
  assert.equal(await page.locator('#ex-list .project-card').count(),data.projects.length);
  await page.locator('.ex-hall img').evaluateAll(imgs=>Promise.all(imgs.map(img=>img.decode())));
  await capture('exhibition-desktop.png');
- await page.locator('.exhibit-01 .inspect-link').click();
- const target=await page.locator('.exhibit-01 .inspect-link').getAttribute('data-inspect');
- assert.ok(await page.locator('#project-'+target+' > .specimen-drawer').evaluate(n=>n.open));
+ for(const target of expectedExhibitIds){
+   const link=page.locator(`.exhibit[data-project-id="${target}"] .inspect-link`);
+   await link.click();
+   assert.ok(await page.locator('#project-'+target+' > .specimen-drawer').evaluate(n=>n.open));
+   assert.equal(new URL(page.url()).hash,'#project-'+target);
+ }
  await capture('exhibition-record.png');
  await page.goto(url);await ready();await page.locator('#ex-search').fill('OpenTofu');
  assert.equal(await page.locator('#ex-hall').isVisible(),false);
@@ -36,7 +56,7 @@ const fs=require('node:fs');
  const visibleSearchIds=await page.locator('#ex-list .project-card:visible')
    .evaluateAll(cards=>cards.map(card=>card.dataset.projectId).sort());
  assert.deepEqual(visibleSearchIds,expectedSearchIds,'Search shows exactly the matching project identities');
- await page.locator('#ex-reset').click();assert.equal(await page.locator('#ex-hall').isVisible(),true);
+ await page.locator('#ex-reset').click();assert.equal(await page.locator('#ex-hall').evaluate(n=>n.hidden),false);assert.equal(await page.locator('#hall-caption').isVisible(),true);
  await page.locator('[data-view=ledger]').click();assert.equal(await page.locator('#ex-hall').isVisible(),false);
  await page.reload();await ready();assert.equal(await page.locator('[data-view=ledger]').getAttribute('aria-pressed'),'true');
  await page.locator('[data-view=exhibition]').click();
@@ -56,7 +76,15 @@ const fs=require('node:fs');
  await page.keyboard.press('Tab');assert.equal(await page.locator(':focus').getAttribute('class'),'skip-link');
  await page.keyboard.press('Enter');assert.equal(new URL(page.url()).hash,'#ex-ledger');
  const fallback=await browser.newPage({javaScriptEnabled:false,viewport:{width:390,height:900}});await fallback.goto(url);
- assert.equal(await fallback.locator('.exhibit').count(),3);assert.equal(await fallback.locator('#ex-search-form').isVisible(),false);
+ await checkExhibits(fallback);assert.equal(await fallback.locator('#ex-search-form').isVisible(),false);
+ for(const target of expectedExhibitIds){
+   await fallback.locator(`.exhibit[data-project-id="${target}"] .inspect-link`).click();
+   assert.equal(new URL(fallback.url()).hash,'#project-'+target);
+   const drawer=fallback.locator('#project-'+target+' > .specimen-drawer');
+   await drawer.locator(':scope > summary').click();
+   assert.ok(await drawer.evaluate(n=>n.open));
+ }
+ await fallback.reload();
  await fallback.locator('#ex-list summary').first().click();assert.ok(await fallback.locator('#ex-list details').first().evaluate(n=>n.open));await fallback.close();
  assert.deepEqual(errors,[]);console.log('Exhibition preview: desktop/mobile, artwork, inspect, search, filters, sort, view URL, missing art, keyboard and no-JS checks pass.');
  }catch(e){await capture('exhibition-failure.png').catch(()=>{});throw e;}finally{await browser.close();}
