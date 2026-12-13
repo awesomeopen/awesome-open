@@ -2,6 +2,40 @@
    Full-width geometry is checked on the static record pages; the Catalog pane is checked at the end. */
 const assert=require('node:assert/strict');
 module.exports=async({page,url,data,capture})=>{
+ // Successful empty and populated responses must remain visible across reopen.
+ const historyProject=data.projects.find(p=>!p.artwork);
+ const historyPattern='**/collection/'+historyProject.id+'.json';
+ const historyType=['hn','HN evidence collected','https://github.com/awesomeopen/awesome-open/blob/main/data/chart_observations.json'];
+ for(const fixture of [
+  {label:'empty',types:[],events:[],undated:{},empty:true},
+  {label:'dated',types:[historyType],events:[['2026-01-01',0,'fixture']],undated:{},empty:false},
+  {label:'undated',types:[],events:[],undated:{hn:2},empty:false}
+ ]){
+  let requests=0;
+  await page.route(historyPattern,route=>{requests++;return route.fulfill({json:{version:1,types:fixture.types,events:fixture.events,undated:fixture.undated}})});
+  await page.goto(new URL('records/'+historyProject.id+'.html',url).href);
+  const trigger=page.locator('.collection-trigger'),dialog=page.locator('.collection-overview');
+  const history=dialog.locator('.collection-history[data-loaded="true"]');
+  assert.equal(requests,0,fixture.label+': no fetch before opening');
+  for(let opening=0;opening<2;opening++){
+   await trigger.focus();await page.keyboard.press(opening?'Space':'Enter');
+   await history.waitFor({state:'visible'});
+   assert.ok(await dialog.evaluate(n=>n.open),fixture.label+': modal remains open');
+   assert.ok((await history.boundingBox()).height>0,fixture.label+': visible history geometry');
+   assert.equal(await history.locator('.collection-empty').count(),fixture.empty?1:0);
+   if(fixture.empty)assert.equal(await history.locator('.collection-empty').textContent(),'No retained collection records are available for this project.');
+   assert.equal(await history.locator('.collection-events li').count(),fixture.events.length);
+   if(fixture.label==='undated')assert.ok((await history.textContent()).includes('2 retained observations without a collection date.'));
+   if(fixture.label==='dated')assert.equal(await history.locator('a').getAttribute('href'),historyType[2]);
+   assert.equal(requests,1,fixture.label+': reopening does not refetch');
+   await page.keyboard.press('Tab');
+   assert.ok(await page.evaluate(()=>document.activeElement===document.body||!!document.activeElement.closest('dialog')),'Modal retains keyboard focus');
+   await page.keyboard.press('Escape');
+   assert.ok(!await dialog.evaluate(n=>n.open));
+   assert.ok(await trigger.evaluate(n=>n===document.activeElement),'Focus returns to trigger');
+  }
+  await page.unroute(historyPattern);
+ }
  const names=['OpenTofu','OpenRefine','Open WebUI',data.projects.find(p=>!p.artwork).name];
  for(const width of [1600,1440,768,390,320]){
   await page.setViewportSize({width,height:1000});

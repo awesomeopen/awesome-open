@@ -41,6 +41,7 @@
 | [OpenAmika](https://github.com/zeekk0/OpenAmika) | AI companion with a Live2D avatar, voice and text conversations, persistent memory, and local or hosted language models. |
 | [open-annie](https://github.com/rehan-remade/open-annie) | Browser-based 3D character that combines spoken AI conversations with model-directed facial expressions and gestures. |
 | [OpenArchEvo](https://github.com/Optima-CityU/OpenArchEvo) | Neural architecture search framework that combines LLM-written model programs with population-based evolution. |
+| [Open Artifacts](https://github.com/openartifactsai/open-artifacts) | Local workspace for editing, commenting on, and exporting documents, slides, spreadsheets, and other artifacts created by coding agents. |
 | [OpenAssistant](https://github.com/LAION-AI/Open-Assistant) | Chat assistant that handles tasks, interacts with external systems, and retrieves information.<br>Alternative to: [ChatGPT](https://projects.laion.ai/Open-Assistant/blog/we-need-your-help) |
 | [OpenAttention](https://github.com/hyunwoo137/OpenAttention) | Sparse-attention implementation that combines selected key-value tokens with cluster proxies during language-model inference. |
 | [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | AI models and framework for phone automation. |
@@ -60,6 +61,7 @@
 | [open-cot](https://github.com/minimAluminiumalism/open-CoT) | Research scripts for eliciting and evaluating reasoning text from language-model APIs. |
 | [OpenCV](https://github.com/opencv/opencv) | Computer vision library. |
 | [Open Deep Research](https://github.com/langchain-ai/open_deep_research) | Configurable research agent supporting multiple model providers, search tools, and MCP servers. |
+| [Open Docy](https://github.com/opendocyai/Open-Docy) | Self-hosted visual AI workflow builder for document extraction, rule checks, human review, and generated outputs. |
 | [Open Dot](https://github.com/composio-community/open-dot) | Mac application for persistent personal AI agents with browsers, app integrations, and scheduled tasks. |
 | [OpenDots](https://github.com/CopilotKit/OpenDots) | Self-hostable template for persistent AI agents with individual computers, document workspaces, text, calls, and Slack. |
 | [Open Duet](https://github.com/Anil-matcha/open-duet) | Workspace for AI-agent teams with persistent memory, scheduled routines, shared tasks, and configurable model engines. |
@@ -365,6 +367,7 @@
 | [OpenEduCat](https://github.com/openeducat/openeducat_erp) | ERP for educational institutions. |
 | [OpenEMM](https://github.com/agnitas-org/openemm) | Email marketing and automation software for newsletters, campaigns, and transactional messages. |
 | [OpenEvents](https://github.com/clawnify/OpenEvents) | Event-networking app template for agent-assisted attendee research, approved outreach, reply tracking, and meeting records. |
+| [OpenExplee](https://github.com/vikasvardhanv/openexplee) | Self-hosted sales outreach application with lead discovery, mailbox verification, AI-assisted message drafting, and multi-inbox email campaigns. |
 | [openheard](https://github.com/Heilonng23/openheard) | Customer feedback boards with voting, roadmaps, and changelog publishing.<br>Alternative to: [Canny](https://github.com/Heilonng23/openheard), [Featurebase](https://github.com/Heilonng23/openheard) |
 | [OpenImport](https://github.com/iranimij/openimport) | Magento 2 extension for scheduled imports and exports with field mapping, transformations, previews, and run history. |
 | [OpenInvento](https://github.com/openinvento/openinvento) | Self-hosted inventory manager with shared inventories, custom fields, item images and attachments, and QR and barcode support. |
@@ -461,6 +464,7 @@
 | [Open Editor](https://github.com/yuno3311/OpenEditor) | Windows video editor with multitrack timelines, transcript-based cutting, color and audio tools, and MCP control. |
 | [OpenEXR](https://github.com/AcademySoftwareFoundation/openexr) | Libraries and tools for high dynamic range EXR images. |
 | [OpenFilm](https://github.com/openfilm/openfilm) | Local video-making toolkit with an HTML-based film format, timeline editor, rendering tools, and coding-agent integration. |
+| [OpenFilmora](https://github.com/Kali-Prem/OpenFilmora) | Desktop video editor for Linux and Windows with multi-track editing, effects, color grading, and FFmpeg export. |
 | [openFrameworks](https://github.com/openframeworks/openFrameworks) | Cross-platform C++ toolkit for creative coding. |
 | [OpenH264](https://github.com/cisco/openh264) | H.264 video encoding and decoding library for real-time applications such as WebRTC. |
 | [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO) | Image reading, writing, and processing library for visual effects. |
@@ -499,6 +503,7 @@
 | [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | Libraries and tools for composing, exchanging, and rendering complex 3D scene descriptions. |
 | [OpenUtau](https://github.com/openutau/OpenUtau) | Singing synthesis platform and UTAU successor. |
 | [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb) | Sparse volume data structures and tools. |
+| [OpenVibeCut](https://github.com/manoswe/OpenVibeCut) | Local video editor with coding-agent control, browser-based timeline editing, captions, motion graphics, and video export. |
 | [OpenVid](https://github.com/CristianOlivera1/openvid) | Browser-based screen recording and video editing tool for demos with zooms, device mockups, and 3D effects. |
 | [Open Video Craft](https://github.com/Reubencfernandes/Open-Video-Craft) | Desktop screen, camera, and audio recorder with timeline editing, subtitles, mixing, and local video export. |
 | [OPEN VIDEO EDIT](https://github.com/kevinbadi/open-edits) | Python tools and Claude Code skills for editing videos with animated graphics, captions, and local rendering. |
@@ -527,6 +532,7 @@
 | [OpenDungeons](https://github.com/OpenDungeons/OpenDungeons) | Dungeon management game inspired by Dungeon Keeper. |
 | [OpenEmu](https://github.com/OpenEmu/OpenEmu) | Retro game emulation for macOS. |
 | [OpenFront.io](https://github.com/openfrontio/OpenFrontIO) | Browser-based real-time strategy game with territorial control, structures, and alliances. |
+| [OpenGameLink](https://github.com/yfCheng-fdu/OpenGameLink) | Self-hosted multiplayer arcade and TypeScript toolkit for cooperative browser games, with private rooms and computer teammates. |
 | [OpenGangsters](https://github.com/daleeb/OpenGangsters) | Windows reimplementation of Gangsters: Organised Crime that uses files from a copy of the original game. |
 | [Open Hexagon](https://github.com/vittorioromeo/SSVOpenHexagon) | Arcade survival game about dodging incoming walls, with customizable levels and Lua scripting. |
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
