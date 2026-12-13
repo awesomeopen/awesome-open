@@ -3,7 +3,7 @@
     "limit": 400,
     "paused_reason": "GitHub history HTTP 403",
     "requests_used": 9,
-    "utc_date": "2026-12-12"
+    "utc_date": "2026-12-13"
   },
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
   "metric": "Stars retained on the repository at fetch time, grouped by the month their stars were created. Removed stars are absent and past buckets can change.",
@@ -29411,7 +29411,7 @@
       "status": "unavailable"
     },
     "anil-matcha/open-duet": {
-      "checked_at": "2026-12-10T01:22:31.257652+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -31050,7 +31050,7 @@
       "name": "Open Duet",
       "readme_url": "https://github.com/anil-matcha/open-duet",
       "repo": "anil-matcha/open-duet",
-      "source_sha": "dc481ef116d3e820fea084ff5dd0e2ae98e11094",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/anil-matcha/open-duet/stargazers/history",
       "status": "unavailable"
     },
@@ -64270,7 +64270,7 @@
       "status": "ok"
     },
     "copilotkit/openmuse": {
-      "checked_at": "2026-12-10T01:22:31.257652+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -64411,7 +64411,7 @@
       "name": "OpenMuse",
       "readme_url": "https://github.com/copilotkit/openmuse",
       "repo": "copilotkit/openmuse",
-      "source_sha": "dc481ef116d3e820fea084ff5dd0e2ae98e11094",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/copilotkit/openmuse/stargazers/history",
       "status": "unavailable"
     },
@@ -83826,6 +83826,216 @@
       "source_url": "https://api.github.com/repos/elyosh/openxw/stargazers/history",
       "status": "ok"
     },
+    "error-path/opendrs": {
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": true,
+          "newest_week": 1797120000,
+          "oldest_week": 1791676800,
+          "repository_created_at": "2026-10-15T15:06:02+00:00",
+          "terminal_page": 1
+        },
+        "fetched_at": "2026-12-13T11:01:50.405604+00:00",
+        "monthly_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
+        "source_urls": [
+          "https://api.github.com/repos/error-path/opendrs/stargazers/history?per_page=30&page=1"
+        ],
+        "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1797120000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1796515200
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1795910400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1794096000
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "total": 1,
+            "week": 1793491200
+          },
+          {
+            "days": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 1,
+            "week": 1792886400
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1792281600
+          },
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1791676800
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "opendrs",
+      "readme_url": "https://github.com/error-path/opendrs",
+      "repo": "error-path/opendrs",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
+      "source_url": "https://api.github.com/repos/error-path/opendrs/stargazers/history",
+      "status": "ok"
+    },
     "ethereal-developers/openscan": {
       "checked_at": "2026-12-02T02:34:11.909725+00:00",
       "last_good": {
@@ -90572,7 +90782,7 @@
       "status": "ok"
     },
     "facebook/openzl": {
-      "checked_at": "2026-12-10T01:22:31.257652+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -91364,7 +91574,7 @@
       "name": "OpenZL",
       "readme_url": "https://github.com/facebook/openzl",
       "repo": "facebook/openzl",
-      "source_sha": "dc481ef116d3e820fea084ff5dd0e2ae98e11094",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/facebook/openzl/stargazers/history",
       "status": "unavailable"
     },
@@ -151868,7 +152078,7 @@
       "status": "ok"
     },
     "lawlaw09/opendam": {
-      "checked_at": "2026-12-09T08:49:12.640043+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 404",
       "last_good": {
         "coverage": {
@@ -152048,7 +152258,7 @@
       "name": "OpenDAM",
       "readme_url": "https://github.com/lawlaw09/opendam",
       "repo": "lawlaw09/opendam",
-      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/lawlaw09/opendam/stargazers/history",
       "status": "unavailable"
     },
@@ -163958,6 +164168,333 @@
       "repo": "mightypirates/opencomputers",
       "source_sha": "953f9803faee56c832b2ee7e4f0f4fc17a2c73c7",
       "source_url": "https://api.github.com/repos/mightypirates/opencomputers/stargazers/history",
+      "status": "ok"
+    },
+    "milind-soni/openmausbot": {
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
+      "last_good": {
+        "coverage": {
+          "creation_week_reached": true,
+          "newest_week": 1797120000,
+          "oldest_week": 1786233600,
+          "repository_created_at": "2026-08-11T18:58:55+00:00",
+          "terminal_page": 1
+        },
+        "fetched_at": "2026-12-13T11:01:50.405604+00:00",
+        "monthly_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1897,
+          1888,
+          5948,
+          19661
+        ],
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
+        "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
+        "source_urls": [
+          "https://api.github.com/repos/milind-soni/openmausbot/stargazers/history?per_page=30&page=1"
+        ],
+        "weeks": [
+          {
+            "days": [
+              20,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 20,
+            "week": 1797120000
+          },
+          {
+            "days": [
+              215,
+              226,
+              183,
+              161,
+              172,
+              209,
+              129
+            ],
+            "total": 1295,
+            "week": 1796515200
+          },
+          {
+            "days": [
+              287,
+              360,
+              364,
+              284,
+              272,
+              294,
+              209
+            ],
+            "total": 2070,
+            "week": 1795910400
+          },
+          {
+            "days": [
+              352,
+              337,
+              359,
+              311,
+              350,
+              359,
+              264
+            ],
+            "total": 2332,
+            "week": 1795305600
+          },
+          {
+            "days": [
+              803,
+              684,
+              645,
+              528,
+              430,
+              343,
+              314
+            ],
+            "total": 3747,
+            "week": 1794700800
+          },
+          {
+            "days": [
+              1466,
+              1278,
+              724,
+              543,
+              457,
+              485,
+              570
+            ],
+            "total": 5523,
+            "week": 1794096000
+          },
+          {
+            "days": [
+              954,
+              566,
+              374,
+              508,
+              1579,
+              1998,
+              1433
+            ],
+            "total": 7412,
+            "week": 1793491200
+          },
+          {
+            "days": [
+              57,
+              84,
+              82,
+              1081,
+              814,
+              1215,
+              928
+            ],
+            "total": 4261,
+            "week": 1792886400
+          },
+          {
+            "days": [
+              72,
+              80,
+              85,
+              78,
+              69,
+              54,
+              51
+            ],
+            "total": 489,
+            "week": 1792281600
+          },
+          {
+            "days": [
+              121,
+              120,
+              144,
+              81,
+              76,
+              51,
+              61
+            ],
+            "total": 654,
+            "week": 1791676800
+          },
+          {
+            "days": [
+              33,
+              28,
+              47,
+              45,
+              66,
+              56,
+              128
+            ],
+            "total": 403,
+            "week": 1791072000
+          },
+          {
+            "days": [
+              39,
+              29,
+              53,
+              158,
+              54,
+              55,
+              32
+            ],
+            "total": 420,
+            "week": 1790467200
+          },
+          {
+            "days": [
+              23,
+              26,
+              73,
+              209,
+              47,
+              20,
+              16
+            ],
+            "total": 414,
+            "week": 1789862400
+          },
+          {
+            "days": [
+              62,
+              50,
+              244,
+              60,
+              66,
+              48,
+              52
+            ],
+            "total": 582,
+            "week": 1789257600
+          },
+          {
+            "days": [
+              46,
+              40,
+              51,
+              120,
+              25,
+              40,
+              50
+            ],
+            "total": 372,
+            "week": 1788652800
+          },
+          {
+            "days": [
+              36,
+              58,
+              42,
+              49,
+              35,
+              27,
+              88
+            ],
+            "total": 335,
+            "week": 1788048000
+          },
+          {
+            "days": [
+              68,
+              52,
+              98,
+              94,
+              42,
+              30,
+              38
+            ],
+            "total": 422,
+            "week": 1787443200
+          },
+          {
+            "days": [
+              87,
+              50,
+              40,
+              71,
+              41,
+              34,
+              48
+            ],
+            "total": 371,
+            "week": 1786838400
+          },
+          {
+            "days": [
+              0,
+              0,
+              192,
+              451,
+              172,
+              87,
+              108
+            ],
+            "total": 1010,
+            "week": 1786233600
+          }
+        ],
+        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
+        "window_start": "2024-12-01T00:00:00+00:00"
+      },
+      "name": "OpenMausBot",
+      "readme_url": "https://github.com/milind-soni/openmausbot",
+      "repo": "milind-soni/openmausbot",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
+      "source_url": "https://api.github.com/repos/milind-soni/openmausbot/stargazers/history",
       "status": "ok"
     },
     "minimaluminiumalism/open-cot": {
@@ -177542,7 +178079,7 @@
       "status": "ok"
     },
     "nvidia/openshell": {
-      "checked_at": "2026-12-10T01:22:31.257652+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -178126,7 +178663,7 @@
       "name": "OpenShell",
       "readme_url": "https://github.com/nvidia/openshell",
       "repo": "nvidia/openshell",
-      "source_sha": "dc481ef116d3e820fea084ff5dd0e2ae98e11094",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/nvidia/openshell/stargazers/history",
       "status": "unavailable"
     },
@@ -389138,7 +389675,7 @@
       "status": "ok"
     },
     "openpipe/openpipe": {
-      "checked_at": "2026-12-10T01:22:31.257652+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 403",
       "last_good": {
         "coverage": {
@@ -390777,7 +391314,7 @@
       "name": "OpenPipe",
       "readme_url": "https://github.com/openpipe/openpipe",
       "repo": "openpipe/openpipe",
-      "source_sha": "dc481ef116d3e820fea084ff5dd0e2ae98e11094",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/openpipe/openpipe/stargazers/history",
       "status": "unavailable"
     },
@@ -589365,7 +589902,7 @@
       "status": "ok"
     },
     "virtastic/openmw-web": {
-      "checked_at": "2026-12-09T08:49:12.640043+00:00",
+      "checked_at": "2026-12-13T11:01:50.405604+00:00",
       "error": "GitHub history HTTP 301",
       "last_good": {
         "coverage": {
@@ -589727,7 +590264,7 @@
       "name": "openmw-web",
       "readme_url": "https://github.com/virtastic/openmw-web",
       "repo": "virtastic/openmw-web",
-      "source_sha": "47221e1e2518055efcb06581af34ee601e17aae9",
+      "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
       "source_url": "https://api.github.com/repos/virtastic/openmw-web/stargazers/history",
       "status": "unavailable"
     },
@@ -606472,12 +607009,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 0,
+    "attempted_repositories": 9,
     "due_repositories": 18,
     "eligible_repositories": 567,
-    "unattempted_repositories": 2
+    "unattempted_repositories": 0
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "b5992fe9ac250f3667df1b5fe2a7b58abdb24fed",
-  "updated_at": "2026-12-12T13:36:18.676990+00:00"
+  "source_sha": "623fe55e06e1a682bf443305779fa8e43cfc8078",
+  "updated_at": "2026-12-13T11:01:50.405604+00:00"
 }
