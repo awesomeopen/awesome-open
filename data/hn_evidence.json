@@ -427,6 +427,420 @@
       "broad_stories": []
     },
     {
+      "active_months": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1,
+        3,
+        3,
+        1,
+        2,
+        1
+      ],
+      "broad_queries": [
+        "Open Artifacts",
+        "github.com/openartifactsai/open-artifacts"
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenartifactsai%2Fopen-artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=Open+Artifacts&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_story_count": 16,
+      "coverage": "catalog-url-only",
+      "domains": [],
+      "eligible": false,
+      "exact_urls": [],
+      "identity_sources": [
+        "https://github.com/openartifactsai/open-artifacts"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "name": "Open Artifacts",
+      "queries": [
+        "github.com/openartifactsai/open-artifacts"
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenartifactsai%2Fopen-artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "readme_url": "https://github.com/openartifactsai/open-artifacts",
+      "repositories": [
+        "openartifactsai/open-artifacts"
+      ],
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopenartifactsai%2Fopen-artifacts&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "slug": "catalog-f142c2bdfb13f8ee",
+      "story_count": 0,
+      "title_aliases": [],
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "created_at": "2025-05-16T03:40:26+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=44001637",
+          "id": "44001637",
+          "month": "2025-05",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/44001637",
+          "title": "New artifacts supporting molecular property prediction and neuroscience",
+          "url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/?_fb_noscript=1"
+        },
+        {
+          "created_at": "2026-02-06T04:12:59+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=46909037",
+          "id": "46909037",
+          "month": "2026-02",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/46909037",
+          "title": "Show HN: Artifact Keeper – Open-Source Artifactory/Nexus Alternative in Rust",
+          "url": "https://github.com/artifact-keeper"
+        },
+        {
+          "created_at": "2026-02-09T08:06:52+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=46942811",
+          "id": "46942811",
+          "month": "2026-02",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/46942811",
+          "title": "ntsc-rs, open-source video effect which emulates analog TV and VHS artifacts",
+          "url": "https://ntsc.rs/"
+        },
+        {
+          "created_at": "2026-03-12T17:48:51+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=47354626",
+          "id": "47354626",
+          "month": "2026-03",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/47354626",
+          "title": "An Open Letter to Anthropic Leadership",
+          "url": "https://claude.ai/public/artifacts/4b1e7231-41fe-4833-be0d-98cdae617320"
+        },
+        {
+          "created_at": "2026-03-20T17:28:54+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=47457794",
+          "id": "47457794",
+          "month": "2026-03",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/47457794",
+          "title": "Kache: An sccache alternative that deduplicates artifacts across worktrees",
+          "url": "https://kunobi.ninja/blog/open-sourcing-kache"
+        },
+        {
+          "created_at": "2026-06-06T19:17:46+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=48428025",
+          "id": "48428025",
+          "month": "2026-06",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/48428025",
+          "title": "Ntsc-rs – open-source video emulation of analog TV and VHS artifacts",
+          "url": "https://ntsc.rs/"
+        },
+        {
+          "created_at": "2026-07-21T04:48:32+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=48988158",
+          "id": "48988158",
+          "month": "2026-07",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/48988158",
+          "title": "Show HN: Ex Situ – Open-source spatial index of displaced cultural artifacts",
+          "url": "https://exsitu.app/map"
+        },
+        {
+          "created_at": "2026-07-23T20:03:44+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49027280",
+          "id": "49027280",
+          "month": "2026-07",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/49027280",
+          "title": "Show HN: Open-artifact – view and share your LLM docs and artifacts",
+          "url": "https://github.com/iBala/open-artifact"
+        },
+        {
+          "created_at": "2026-07-25T04:26:29+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49044520",
+          "id": "49044520",
+          "month": "2026-07",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/49044520",
+          "title": "Best Open-Weight LLMs by Memory Required (July 2026)",
+          "url": "https://claude.ai/public/artifacts/4b74e194-a4b2-414f-a313-8d4b98a92b0b"
+        },
+        {
+          "created_at": "2026-08-05T08:08:46+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49179927",
+          "id": "49179927",
+          "month": "2026-08",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/49179927",
+          "title": "kkrepo – an open-source artifact repository",
+          "url": "https://github.com/klboke/kkrepo"
+        },
+        {
+          "created_at": "2026-08-21T13:54:37+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49388124",
+          "id": "49388124",
+          "month": "2026-08",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/49388124",
+          "title": "MAK4I – An open protocol for reusable AI artifacts across AI systems",
+          "url": "https://github.com/talvikai/mak4i-protocol"
+        },
+        {
+          "created_at": "2026-08-27T13:02:46+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49464236",
+          "id": "49464236",
+          "month": "2026-08",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/49464236",
+          "title": "Show HN: Derive – An open home for AI artifacts and workflows",
+          "url": "https://github.com/derive-to/derive"
+        },
+        {
+          "created_at": "2026-09-03T18:44:59+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49554724",
+          "id": "49554724",
+          "month": "2026-09",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/49554724",
+          "title": "Artifact Server: open-source Claude Artifacts alternative",
+          "url": "https://github.com/plannotator/artifact-server"
+        },
+        {
+          "created_at": "2026-10-19T04:20:38+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50148333",
+          "id": "50148333",
+          "month": "2026-10",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/50148333",
+          "title": "Show HN: Open Artifacts – host AI artifacts on your own Cloudflare account",
+          "url": "https://open-artifacts.com/"
+        },
+        {
+          "created_at": "2026-10-20T19:01:14+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50171054",
+          "id": "50171054",
+          "month": "2026-10",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/50171054",
+          "title": "Latest open artifacts (#25): DeepSeek v4.1 Flash 1017, American-made models",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek"
+        },
+        {
+          "created_at": "2026-11-17T19:50:27+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50537152",
+          "id": "50537152",
+          "month": "2026-11",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/50537152",
+          "title": "Show HN: Open-source multi-player artifacts that update themselves",
+          "url": "https://rallywith.ai/"
+        }
+      ],
+      "broad_stories": [
+        {
+          "created_at": "2025-05-16T03:40:26+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=44001637",
+          "id": "44001637",
+          "month": "2025-05",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/44001637",
+          "title": "New artifacts supporting molecular property prediction and neuroscience",
+          "url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/?_fb_noscript=1"
+        },
+        {
+          "created_at": "2026-02-06T04:12:59+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=46909037",
+          "id": "46909037",
+          "month": "2026-02",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/46909037",
+          "title": "Show HN: Artifact Keeper – Open-Source Artifactory/Nexus Alternative in Rust",
+          "url": "https://github.com/artifact-keeper"
+        },
+        {
+          "created_at": "2026-02-09T08:06:52+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=46942811",
+          "id": "46942811",
+          "month": "2026-02",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/46942811",
+          "title": "ntsc-rs, open-source video effect which emulates analog TV and VHS artifacts",
+          "url": "https://ntsc.rs/"
+        },
+        {
+          "created_at": "2026-03-12T17:48:51+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=47354626",
+          "id": "47354626",
+          "month": "2026-03",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/47354626",
+          "title": "An Open Letter to Anthropic Leadership",
+          "url": "https://claude.ai/public/artifacts/4b1e7231-41fe-4833-be0d-98cdae617320"
+        },
+        {
+          "created_at": "2026-03-20T17:28:54+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=47457794",
+          "id": "47457794",
+          "month": "2026-03",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/47457794",
+          "title": "Kache: An sccache alternative that deduplicates artifacts across worktrees",
+          "url": "https://kunobi.ninja/blog/open-sourcing-kache"
+        },
+        {
+          "created_at": "2026-06-06T19:17:46+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=48428025",
+          "id": "48428025",
+          "month": "2026-06",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/48428025",
+          "title": "Ntsc-rs – open-source video emulation of analog TV and VHS artifacts",
+          "url": "https://ntsc.rs/"
+        },
+        {
+          "created_at": "2026-07-21T04:48:32+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=48988158",
+          "id": "48988158",
+          "month": "2026-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/48988158",
+          "title": "Show HN: Ex Situ – Open-source spatial index of displaced cultural artifacts",
+          "url": "https://exsitu.app/map"
+        },
+        {
+          "created_at": "2026-07-23T20:03:44+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49027280",
+          "id": "49027280",
+          "month": "2026-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49027280",
+          "title": "Show HN: Open-artifact – view and share your LLM docs and artifacts",
+          "url": "https://github.com/iBala/open-artifact"
+        },
+        {
+          "created_at": "2026-07-25T04:26:29+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49044520",
+          "id": "49044520",
+          "month": "2026-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49044520",
+          "title": "Best Open-Weight LLMs by Memory Required (July 2026)",
+          "url": "https://claude.ai/public/artifacts/4b74e194-a4b2-414f-a313-8d4b98a92b0b"
+        },
+        {
+          "created_at": "2026-08-05T08:08:46+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49179927",
+          "id": "49179927",
+          "month": "2026-08",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49179927",
+          "title": "kkrepo – an open-source artifact repository",
+          "url": "https://github.com/klboke/kkrepo"
+        },
+        {
+          "created_at": "2026-08-21T13:54:37+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49388124",
+          "id": "49388124",
+          "month": "2026-08",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49388124",
+          "title": "MAK4I – An open protocol for reusable AI artifacts across AI systems",
+          "url": "https://github.com/talvikai/mak4i-protocol"
+        },
+        {
+          "created_at": "2026-08-27T13:02:46+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49464236",
+          "id": "49464236",
+          "month": "2026-08",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49464236",
+          "title": "Show HN: Derive – An open home for AI artifacts and workflows",
+          "url": "https://github.com/derive-to/derive"
+        },
+        {
+          "created_at": "2026-09-03T18:44:59+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=49554724",
+          "id": "49554724",
+          "month": "2026-09",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/49554724",
+          "title": "Artifact Server: open-source Claude Artifacts alternative",
+          "url": "https://github.com/plannotator/artifact-server"
+        },
+        {
+          "created_at": "2026-10-19T04:20:38+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50148333",
+          "id": "50148333",
+          "month": "2026-10",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/50148333",
+          "title": "Show HN: Open Artifacts – host AI artifacts on your own Cloudflare account",
+          "url": "https://open-artifacts.com/"
+        },
+        {
+          "created_at": "2026-10-20T19:01:14+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50171054",
+          "id": "50171054",
+          "month": "2026-10",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/50171054",
+          "title": "Latest open artifacts (#25): DeepSeek v4.1 Flash 1017, American-made models",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek"
+        },
+        {
+          "created_at": "2026-11-17T19:50:27+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50537152",
+          "id": "50537152",
+          "month": "2026-11",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/50537152",
+          "title": "Show HN: Open-source multi-player artifacts that update themselves",
+          "url": "https://rallywith.ai/"
+        }
+      ]
+    },
+    {
       "name": "OpenAssistant",
       "slug": "catalog-c1c999537ac0a733",
       "readme_url": "https://github.com/LAION-AI/Open-Assistant",
@@ -44398,6 +44812,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Flangchain-ai%2Fopen_deep_research&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=Open+Deep+Research&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "Open Docy",
+      "slug": "catalog-9d86fcba9d9841af",
+      "readme_url": "https://github.com/opendocyai/Open-Docy",
+      "repositories": [
+        "opendocyai/Open-Docy"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/opendocyai/Open-Docy"
+      ],
+      "identity_sources": [
+        "https://github.com/opendocyai/Open-Docy"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "Open Docy",
+        "github.com/opendocyai/Open-Docy"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopendocyai%2FOpen-Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopendocyai%2FOpen-Docy&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open+Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopendocyai%2FOpen-Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=Open+Docy&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "Open Dot",
@@ -117748,6 +118254,120 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenEvents&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "active_months": 1,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "broad_queries": [
+        "OpenExplee",
+        "github.com/vikasvardhanv/openexplee"
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenExplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fvikasvardhanv%2Fopenexplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenExplee&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_story_count": 1,
+      "coverage": "catalog-url-only",
+      "domains": [],
+      "eligible": false,
+      "exact_urls": [],
+      "identity_sources": [
+        "https://github.com/vikasvardhanv/openexplee"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "name": "OpenExplee",
+      "queries": [
+        "github.com/vikasvardhanv/openexplee"
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenExplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fvikasvardhanv%2Fopenexplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "readme_url": "https://github.com/vikasvardhanv/openexplee",
+      "repositories": [
+        "vikasvardhanv/openexplee"
+      ],
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fvikasvardhanv%2Fopenexplee&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "slug": "catalog-36784c6c607e215d",
+      "story_count": 1,
+      "title_aliases": [],
+      "stories": [
+        {
+          "created_at": "2026-11-12T19:33:27+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50472936",
+          "id": "50472936",
+          "month": "2026-11",
+          "reason": "repository: vikasvardhanv/openexplee",
+          "source_url": "https://hn.algolia.com/api/v1/items/50472936",
+          "title": "OpenExplee – Free, self-hosted alternative to Explee, Apollo and Instantly",
+          "url": "https://github.com/vikasvardhanv/openexplee"
+        }
+      ],
+      "excluded_candidates": [],
+      "broad_stories": [
+        {
+          "created_at": "2026-11-12T19:33:27+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=50472936",
+          "id": "50472936",
+          "month": "2026-11",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/50472936",
+          "title": "OpenExplee – Free, self-hosted alternative to Explee, Apollo and Instantly",
+          "url": "https://github.com/vikasvardhanv/openexplee"
+        }
+      ]
+    },
+    {
       "name": "openheard",
       "slug": "catalog-3858d712cc68982b",
       "readme_url": "https://github.com/Heilonng23/openheard",
@@ -132824,6 +133444,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "Open Asset Import Library",
+        "assimp",
         "github.com/assimp/assimp"
       ],
       "monthly_counts": [
@@ -132859,6 +133480,7 @@
       "excluded_candidates": [],
       "query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=Open+Asset+Import+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=assimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fassimp%2Fassimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2Fassimp%2Fassimp&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
@@ -132892,6 +133514,7 @@
       ],
       "broad_query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=Open+Asset+Import+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=assimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fassimp%2Fassimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=Open+Asset+Import+Library&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
@@ -139575,6 +140198,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenfilm%2Fopenfilm&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenFilm&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "name": "OpenFilmora",
+      "slug": "catalog-97dfc17ce86d1fc6",
+      "readme_url": "https://github.com/Kali-Prem/OpenFilmora",
+      "repositories": [
+        "Kali-Prem/OpenFilmora"
+      ],
+      "domains": [],
+      "title_aliases": [],
+      "exact_urls": [],
+      "queries": [
+        "github.com/Kali-Prem/OpenFilmora"
+      ],
+      "identity_sources": [
+        "https://github.com/Kali-Prem/OpenFilmora"
+      ],
+      "coverage": "catalog-url-only",
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "broad_queries": [
+        "OpenFilmora",
+        "github.com/Kali-Prem/OpenFilmora"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "eligible": false,
+      "story_count": 0,
+      "active_months": 0,
+      "stories": [],
+      "excluded_candidates": [],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FKali-Prem%2FOpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "search_url": "https://hn.algolia.com/?q=github.com%2FKali-Prem%2FOpenFilmora&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_stories": [],
+      "broad_story_count": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FKali-Prem%2FOpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenFilmora&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
       "name": "openFrameworks",
@@ -159173,6 +159888,8 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenDSS",
+        "Open-Source Distribution System Simulator",
+        "DSS",
         "opendss.epri.com"
       ],
       "monthly_counts": [
@@ -159205,15 +159922,388 @@
       "story_count": 0,
       "active_months": 0,
       "stories": [],
-      "excluded_candidates": [],
+      "excluded_candidates": [
+        {
+          "id": "42427827",
+          "title": "PCI DSS Compliance",
+          "url": "",
+          "created_at": "2024-12-16T03:39:56+00:00",
+          "month": "2024-12",
+          "hn_url": "https://news.ycombinator.com/item?id=42427827",
+          "source_url": "https://hn.algolia.com/api/v1/items/42427827",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "42434348",
+          "title": "What's new in the payments industry? PCI/DSS 4.0",
+          "url": "https://cybershow.uk/episodes.php?id=36",
+          "created_at": "2024-12-16T19:22:42+00:00",
+          "month": "2024-12",
+          "hn_url": "https://news.ycombinator.com/item?id=42434348",
+          "source_url": "https://hn.algolia.com/api/v1/items/42434348",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "42628422",
+          "title": "PCI DSS 4.0 deadline 31 March 2025 – what are you doing about it?",
+          "url": "https://www.symmetry-systems.com/blog/pci-dss-4-0-a-comprehensive-guide/",
+          "created_at": "2025-01-07T22:26:07+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42628422",
+          "source_url": "https://hn.algolia.com/api/v1/items/42628422",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43192533",
+          "title": "Ask HN: How do you validate hosting providers for PCI-DSS 4.0 compliance?",
+          "url": "",
+          "created_at": "2025-02-27T08:56:43+00:00",
+          "month": "2025-02",
+          "hn_url": "https://news.ycombinator.com/item?id=43192533",
+          "source_url": "https://hn.algolia.com/api/v1/items/43192533",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43617370",
+          "title": "PCI DSS 4.0.1: A Cybersecurity Blueprint by the Industry, for the Industry",
+          "url": "https://www.securityweek.com/pci-dss-4-0-1-a-cybersecurity-blueprint-by-the-industry-for-the-industry/",
+          "created_at": "2025-04-08T00:52:08+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43617370",
+          "source_url": "https://hn.algolia.com/api/v1/items/43617370",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43669475",
+          "title": "European Commission: DSS Demonstration WebApp",
+          "url": "https://ec.europa.eu/digital-building-blocks/DSS/webapp-demo/validation",
+          "created_at": "2025-04-13T02:10:05+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43669475",
+          "source_url": "https://hn.algolia.com/api/v1/items/43669475",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44845122",
+          "title": "Linux laptop PCI dss at ovhcloud",
+          "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+          "created_at": "2025-08-09T09:16:43+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44845122",
+          "source_url": "https://hn.algolia.com/api/v1/items/44845122",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44852195",
+          "title": "Introduction to the Linux Laptop PCI-DSS at OVHcloud",
+          "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+          "created_at": "2025-08-10T02:01:39+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44852195",
+          "source_url": "https://hn.algolia.com/api/v1/items/44852195",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47783198",
+          "title": "Show HN: EmbedIQ – Claude Code Compliance Config for HIPAA/PCI-DSS/SOC2",
+          "url": "https://github.com/asq-sheriff/embediq",
+          "created_at": "2026-04-15T18:30:44+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47783198",
+          "source_url": "https://hn.algolia.com/api/v1/items/47783198",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47810141",
+          "title": "FP-DSS: Floating Point Divider State Sampling",
+          "url": "https://roots.ec/blog/fpdss",
+          "created_at": "2026-04-17T20:19:10+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47810141",
+          "source_url": "https://hn.algolia.com/api/v1/items/47810141",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47845552",
+          "title": "Show HN: DSS, a new human-readable and plain format for XLS and spreadsheets",
+          "url": "https://github.com/Datastripes/DataSheetStandard/",
+          "created_at": "2026-04-21T07:16:01+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47845552",
+          "source_url": "https://hn.algolia.com/api/v1/items/47845552",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47908834",
+          "title": "Show HN: DSS, a lightweight TUI spreadsheet editor and dashboard in Go",
+          "url": "https://github.com/VincenzoManto/DSSGo",
+          "created_at": "2026-04-26T09:32:31+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47908834",
+          "source_url": "https://hn.algolia.com/api/v1/items/47908834",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48310657",
+          "title": "VS Code extension that generates SOX/FINRA/PCI-DSS-aware code documentation",
+          "url": "https://marketplace.visualstudio.com/items?itemName=compliance-documenter.compliance-documenter-healthcare",
+          "created_at": "2026-05-28T15:46:14+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48310657",
+          "source_url": "https://hn.algolia.com/api/v1/items/48310657",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48838068",
+          "title": "DSS Code Prime",
+          "url": "https://github.com/dailysoftwaresystems/dss-code-prime",
+          "created_at": "2026-07-08T22:11:15+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48838068",
+          "source_url": "https://hn.algolia.com/api/v1/items/48838068",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49035563",
+          "title": "PCI DSS DMARC Requirement: What Section 5.4.1 Requires",
+          "url": "https://dmarcguard.io/blog/pci-dss/",
+          "created_at": "2026-07-24T13:47:21+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=49035563",
+          "source_url": "https://hn.algolia.com/api/v1/items/49035563",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49150180",
+          "title": "Deep Space Station 14 (DSS-14) Azimuth Over-Rotation Mishap [pdf]",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/dss14-mishap-investigation-board-report-signed-final-redacted-hm-tagged-508.pdf",
+          "created_at": "2026-08-03T01:23:04+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49150180",
+          "source_url": "https://hn.algolia.com/api/v1/items/49150180",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49769887",
+          "title": "Show HN: Play DSS and DS2 dictation files online without uploading your audio",
+          "url": "https://speechtext.ai/online-dss-player",
+          "created_at": "2026-09-19T20:34:34+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49769887",
+          "source_url": "https://hn.algolia.com/api/v1/items/49769887",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50549041",
+          "title": "Virginia State IG is investigating $52M failed child support IT project",
+          "url": "https://www.vpm.org/news/2026-11-12/osig-investigation-child-support-it-spanberger-young-dss-cgi/",
+          "created_at": "2026-11-18T17:17:36+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50549041",
+          "source_url": "https://hn.algolia.com/api/v1/items/50549041",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=DSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open-Source+Distribution+System+Simulator&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenDSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=opendss.epri.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=opendss.epri.com&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
+      "broad_stories": [
+        {
+          "id": "42427827",
+          "title": "PCI DSS Compliance",
+          "url": "",
+          "created_at": "2024-12-16T03:39:56+00:00",
+          "month": "2024-12",
+          "hn_url": "https://news.ycombinator.com/item?id=42427827",
+          "source_url": "https://hn.algolia.com/api/v1/items/42427827",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "42434348",
+          "title": "What's new in the payments industry? PCI/DSS 4.0",
+          "url": "https://cybershow.uk/episodes.php?id=36",
+          "created_at": "2024-12-16T19:22:42+00:00",
+          "month": "2024-12",
+          "hn_url": "https://news.ycombinator.com/item?id=42434348",
+          "source_url": "https://hn.algolia.com/api/v1/items/42434348",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "42628422",
+          "title": "PCI DSS 4.0 deadline 31 March 2025 – what are you doing about it?",
+          "url": "https://www.symmetry-systems.com/blog/pci-dss-4-0-a-comprehensive-guide/",
+          "created_at": "2025-01-07T22:26:07+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42628422",
+          "source_url": "https://hn.algolia.com/api/v1/items/42628422",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43192533",
+          "title": "Ask HN: How do you validate hosting providers for PCI-DSS 4.0 compliance?",
+          "url": "",
+          "created_at": "2025-02-27T08:56:43+00:00",
+          "month": "2025-02",
+          "hn_url": "https://news.ycombinator.com/item?id=43192533",
+          "source_url": "https://hn.algolia.com/api/v1/items/43192533",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43617370",
+          "title": "PCI DSS 4.0.1: A Cybersecurity Blueprint by the Industry, for the Industry",
+          "url": "https://www.securityweek.com/pci-dss-4-0-1-a-cybersecurity-blueprint-by-the-industry-for-the-industry/",
+          "created_at": "2025-04-08T00:52:08+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43617370",
+          "source_url": "https://hn.algolia.com/api/v1/items/43617370",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43669475",
+          "title": "European Commission: DSS Demonstration WebApp",
+          "url": "https://ec.europa.eu/digital-building-blocks/DSS/webapp-demo/validation",
+          "created_at": "2025-04-13T02:10:05+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43669475",
+          "source_url": "https://hn.algolia.com/api/v1/items/43669475",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44845122",
+          "title": "Linux laptop PCI dss at ovhcloud",
+          "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+          "created_at": "2025-08-09T09:16:43+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44845122",
+          "source_url": "https://hn.algolia.com/api/v1/items/44845122",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44852195",
+          "title": "Introduction to the Linux Laptop PCI-DSS at OVHcloud",
+          "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+          "created_at": "2025-08-10T02:01:39+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44852195",
+          "source_url": "https://hn.algolia.com/api/v1/items/44852195",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47783198",
+          "title": "Show HN: EmbedIQ – Claude Code Compliance Config for HIPAA/PCI-DSS/SOC2",
+          "url": "https://github.com/asq-sheriff/embediq",
+          "created_at": "2026-04-15T18:30:44+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47783198",
+          "source_url": "https://hn.algolia.com/api/v1/items/47783198",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47810141",
+          "title": "FP-DSS: Floating Point Divider State Sampling",
+          "url": "https://roots.ec/blog/fpdss",
+          "created_at": "2026-04-17T20:19:10+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47810141",
+          "source_url": "https://hn.algolia.com/api/v1/items/47810141",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47845552",
+          "title": "Show HN: DSS, a new human-readable and plain format for XLS and spreadsheets",
+          "url": "https://github.com/Datastripes/DataSheetStandard/",
+          "created_at": "2026-04-21T07:16:01+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47845552",
+          "source_url": "https://hn.algolia.com/api/v1/items/47845552",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47908834",
+          "title": "Show HN: DSS, a lightweight TUI spreadsheet editor and dashboard in Go",
+          "url": "https://github.com/VincenzoManto/DSSGo",
+          "created_at": "2026-04-26T09:32:31+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47908834",
+          "source_url": "https://hn.algolia.com/api/v1/items/47908834",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48310657",
+          "title": "VS Code extension that generates SOX/FINRA/PCI-DSS-aware code documentation",
+          "url": "https://marketplace.visualstudio.com/items?itemName=compliance-documenter.compliance-documenter-healthcare",
+          "created_at": "2026-05-28T15:46:14+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48310657",
+          "source_url": "https://hn.algolia.com/api/v1/items/48310657",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48838068",
+          "title": "DSS Code Prime",
+          "url": "https://github.com/dailysoftwaresystems/dss-code-prime",
+          "created_at": "2026-07-08T22:11:15+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48838068",
+          "source_url": "https://hn.algolia.com/api/v1/items/48838068",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49035563",
+          "title": "PCI DSS DMARC Requirement: What Section 5.4.1 Requires",
+          "url": "https://dmarcguard.io/blog/pci-dss/",
+          "created_at": "2026-07-24T13:47:21+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=49035563",
+          "source_url": "https://hn.algolia.com/api/v1/items/49035563",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49150180",
+          "title": "Deep Space Station 14 (DSS-14) Azimuth Over-Rotation Mishap [pdf]",
+          "url": "https://www.nasa.gov/wp-content/uploads/2026/06/dss14-mishap-investigation-board-report-signed-final-redacted-hm-tagged-508.pdf",
+          "created_at": "2026-08-03T01:23:04+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49150180",
+          "source_url": "https://hn.algolia.com/api/v1/items/49150180",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49769887",
+          "title": "Show HN: Play DSS and DS2 dictation files online without uploading your audio",
+          "url": "https://speechtext.ai/online-dss-player",
+          "created_at": "2026-09-19T20:34:34+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49769887",
+          "source_url": "https://hn.algolia.com/api/v1/items/49769887",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50549041",
+          "title": "Virginia State IG is investigating $52M failed child support IT project",
+          "url": "https://www.vpm.org/news/2026-11-12/osig-investigation-child-support-it-spanberger-young-dss-cgi/",
+          "created_at": "2026-11-18T17:17:36+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50549041",
+          "source_url": "https://hn.algolia.com/api/v1/items/50549041",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 18,
       "broad_monthly_counts": [
+        2,
+        1,
+        1,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
         0,
         0,
         0,
@@ -159221,25 +160311,18 @@
         0,
         0,
         0,
+        4,
+        1,
         0,
+        2,
+        1,
+        1,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        1
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=DSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=Open-Source+Distribution+System+Simulator&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenDSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=opendss.epri.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -406259,7 +407342,7 @@
     },
     "https://opendss.epri.com": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-13T18:52:14.124118+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -406287,7 +407370,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "901149922088febb0766501c7771e6dc7b6012501c0a28cdb52fab35d8e9520a",
+        "identity_key": "3212f1b0302f5ecc668d09faf15fe0bd9d77d5e5ee8bd1056ffb5ee6f841e272",
         "project": {
           "name": "OpenDSS",
           "slug": "catalog-5302907b521d495f",
@@ -406308,6 +407391,8 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenDSS",
+            "Open-Source Distribution System Simulator",
+            "DSS",
             "opendss.epri.com"
           ],
           "monthly_counts": [
@@ -406340,15 +407425,388 @@
           "story_count": 0,
           "active_months": 0,
           "stories": [],
-          "excluded_candidates": [],
+          "excluded_candidates": [
+            {
+              "id": "42427827",
+              "title": "PCI DSS Compliance",
+              "url": "",
+              "created_at": "2024-12-16T03:39:56+00:00",
+              "month": "2024-12",
+              "hn_url": "https://news.ycombinator.com/item?id=42427827",
+              "source_url": "https://hn.algolia.com/api/v1/items/42427827",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "42434348",
+              "title": "What's new in the payments industry? PCI/DSS 4.0",
+              "url": "https://cybershow.uk/episodes.php?id=36",
+              "created_at": "2024-12-16T19:22:42+00:00",
+              "month": "2024-12",
+              "hn_url": "https://news.ycombinator.com/item?id=42434348",
+              "source_url": "https://hn.algolia.com/api/v1/items/42434348",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "42628422",
+              "title": "PCI DSS 4.0 deadline 31 March 2025 – what are you doing about it?",
+              "url": "https://www.symmetry-systems.com/blog/pci-dss-4-0-a-comprehensive-guide/",
+              "created_at": "2025-01-07T22:26:07+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42628422",
+              "source_url": "https://hn.algolia.com/api/v1/items/42628422",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43192533",
+              "title": "Ask HN: How do you validate hosting providers for PCI-DSS 4.0 compliance?",
+              "url": "",
+              "created_at": "2025-02-27T08:56:43+00:00",
+              "month": "2025-02",
+              "hn_url": "https://news.ycombinator.com/item?id=43192533",
+              "source_url": "https://hn.algolia.com/api/v1/items/43192533",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43617370",
+              "title": "PCI DSS 4.0.1: A Cybersecurity Blueprint by the Industry, for the Industry",
+              "url": "https://www.securityweek.com/pci-dss-4-0-1-a-cybersecurity-blueprint-by-the-industry-for-the-industry/",
+              "created_at": "2025-04-08T00:52:08+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43617370",
+              "source_url": "https://hn.algolia.com/api/v1/items/43617370",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43669475",
+              "title": "European Commission: DSS Demonstration WebApp",
+              "url": "https://ec.europa.eu/digital-building-blocks/DSS/webapp-demo/validation",
+              "created_at": "2025-04-13T02:10:05+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43669475",
+              "source_url": "https://hn.algolia.com/api/v1/items/43669475",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44845122",
+              "title": "Linux laptop PCI dss at ovhcloud",
+              "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+              "created_at": "2025-08-09T09:16:43+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44845122",
+              "source_url": "https://hn.algolia.com/api/v1/items/44845122",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44852195",
+              "title": "Introduction to the Linux Laptop PCI-DSS at OVHcloud",
+              "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+              "created_at": "2025-08-10T02:01:39+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44852195",
+              "source_url": "https://hn.algolia.com/api/v1/items/44852195",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47783198",
+              "title": "Show HN: EmbedIQ – Claude Code Compliance Config for HIPAA/PCI-DSS/SOC2",
+              "url": "https://github.com/asq-sheriff/embediq",
+              "created_at": "2026-04-15T18:30:44+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47783198",
+              "source_url": "https://hn.algolia.com/api/v1/items/47783198",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47810141",
+              "title": "FP-DSS: Floating Point Divider State Sampling",
+              "url": "https://roots.ec/blog/fpdss",
+              "created_at": "2026-04-17T20:19:10+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47810141",
+              "source_url": "https://hn.algolia.com/api/v1/items/47810141",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47845552",
+              "title": "Show HN: DSS, a new human-readable and plain format for XLS and spreadsheets",
+              "url": "https://github.com/Datastripes/DataSheetStandard/",
+              "created_at": "2026-04-21T07:16:01+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47845552",
+              "source_url": "https://hn.algolia.com/api/v1/items/47845552",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47908834",
+              "title": "Show HN: DSS, a lightweight TUI spreadsheet editor and dashboard in Go",
+              "url": "https://github.com/VincenzoManto/DSSGo",
+              "created_at": "2026-04-26T09:32:31+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47908834",
+              "source_url": "https://hn.algolia.com/api/v1/items/47908834",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48310657",
+              "title": "VS Code extension that generates SOX/FINRA/PCI-DSS-aware code documentation",
+              "url": "https://marketplace.visualstudio.com/items?itemName=compliance-documenter.compliance-documenter-healthcare",
+              "created_at": "2026-05-28T15:46:14+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48310657",
+              "source_url": "https://hn.algolia.com/api/v1/items/48310657",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48838068",
+              "title": "DSS Code Prime",
+              "url": "https://github.com/dailysoftwaresystems/dss-code-prime",
+              "created_at": "2026-07-08T22:11:15+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48838068",
+              "source_url": "https://hn.algolia.com/api/v1/items/48838068",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49035563",
+              "title": "PCI DSS DMARC Requirement: What Section 5.4.1 Requires",
+              "url": "https://dmarcguard.io/blog/pci-dss/",
+              "created_at": "2026-07-24T13:47:21+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=49035563",
+              "source_url": "https://hn.algolia.com/api/v1/items/49035563",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49150180",
+              "title": "Deep Space Station 14 (DSS-14) Azimuth Over-Rotation Mishap [pdf]",
+              "url": "https://www.nasa.gov/wp-content/uploads/2026/06/dss14-mishap-investigation-board-report-signed-final-redacted-hm-tagged-508.pdf",
+              "created_at": "2026-08-03T01:23:04+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49150180",
+              "source_url": "https://hn.algolia.com/api/v1/items/49150180",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49769887",
+              "title": "Show HN: Play DSS and DS2 dictation files online without uploading your audio",
+              "url": "https://speechtext.ai/online-dss-player",
+              "created_at": "2026-09-19T20:34:34+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49769887",
+              "source_url": "https://hn.algolia.com/api/v1/items/49769887",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50549041",
+              "title": "Virginia State IG is investigating $52M failed child support IT project",
+              "url": "https://www.vpm.org/news/2026-11-12/osig-investigation-child-support-it-spanberger-young-dss-cgi/",
+              "created_at": "2026-11-18T17:17:36+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50549041",
+              "source_url": "https://hn.algolia.com/api/v1/items/50549041",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=DSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open-Source+Distribution+System+Simulator&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenDSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=opendss.epri.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=opendss.epri.com&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-          "broad_stories": [],
-          "broad_story_count": 0,
+          "broad_stories": [
+            {
+              "id": "42427827",
+              "title": "PCI DSS Compliance",
+              "url": "",
+              "created_at": "2024-12-16T03:39:56+00:00",
+              "month": "2024-12",
+              "hn_url": "https://news.ycombinator.com/item?id=42427827",
+              "source_url": "https://hn.algolia.com/api/v1/items/42427827",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "42434348",
+              "title": "What's new in the payments industry? PCI/DSS 4.0",
+              "url": "https://cybershow.uk/episodes.php?id=36",
+              "created_at": "2024-12-16T19:22:42+00:00",
+              "month": "2024-12",
+              "hn_url": "https://news.ycombinator.com/item?id=42434348",
+              "source_url": "https://hn.algolia.com/api/v1/items/42434348",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "42628422",
+              "title": "PCI DSS 4.0 deadline 31 March 2025 – what are you doing about it?",
+              "url": "https://www.symmetry-systems.com/blog/pci-dss-4-0-a-comprehensive-guide/",
+              "created_at": "2025-01-07T22:26:07+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42628422",
+              "source_url": "https://hn.algolia.com/api/v1/items/42628422",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43192533",
+              "title": "Ask HN: How do you validate hosting providers for PCI-DSS 4.0 compliance?",
+              "url": "",
+              "created_at": "2025-02-27T08:56:43+00:00",
+              "month": "2025-02",
+              "hn_url": "https://news.ycombinator.com/item?id=43192533",
+              "source_url": "https://hn.algolia.com/api/v1/items/43192533",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43617370",
+              "title": "PCI DSS 4.0.1: A Cybersecurity Blueprint by the Industry, for the Industry",
+              "url": "https://www.securityweek.com/pci-dss-4-0-1-a-cybersecurity-blueprint-by-the-industry-for-the-industry/",
+              "created_at": "2025-04-08T00:52:08+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43617370",
+              "source_url": "https://hn.algolia.com/api/v1/items/43617370",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43669475",
+              "title": "European Commission: DSS Demonstration WebApp",
+              "url": "https://ec.europa.eu/digital-building-blocks/DSS/webapp-demo/validation",
+              "created_at": "2025-04-13T02:10:05+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43669475",
+              "source_url": "https://hn.algolia.com/api/v1/items/43669475",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44845122",
+              "title": "Linux laptop PCI dss at ovhcloud",
+              "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+              "created_at": "2025-08-09T09:16:43+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44845122",
+              "source_url": "https://hn.algolia.com/api/v1/items/44845122",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44852195",
+              "title": "Introduction to the Linux Laptop PCI-DSS at OVHcloud",
+              "url": "https://blog.ovhcloud.com/introduction-to-the-linux-laptop-pci-dss-at-ovhcloud/",
+              "created_at": "2025-08-10T02:01:39+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44852195",
+              "source_url": "https://hn.algolia.com/api/v1/items/44852195",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47783198",
+              "title": "Show HN: EmbedIQ – Claude Code Compliance Config for HIPAA/PCI-DSS/SOC2",
+              "url": "https://github.com/asq-sheriff/embediq",
+              "created_at": "2026-04-15T18:30:44+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47783198",
+              "source_url": "https://hn.algolia.com/api/v1/items/47783198",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47810141",
+              "title": "FP-DSS: Floating Point Divider State Sampling",
+              "url": "https://roots.ec/blog/fpdss",
+              "created_at": "2026-04-17T20:19:10+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47810141",
+              "source_url": "https://hn.algolia.com/api/v1/items/47810141",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47845552",
+              "title": "Show HN: DSS, a new human-readable and plain format for XLS and spreadsheets",
+              "url": "https://github.com/Datastripes/DataSheetStandard/",
+              "created_at": "2026-04-21T07:16:01+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47845552",
+              "source_url": "https://hn.algolia.com/api/v1/items/47845552",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47908834",
+              "title": "Show HN: DSS, a lightweight TUI spreadsheet editor and dashboard in Go",
+              "url": "https://github.com/VincenzoManto/DSSGo",
+              "created_at": "2026-04-26T09:32:31+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47908834",
+              "source_url": "https://hn.algolia.com/api/v1/items/47908834",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48310657",
+              "title": "VS Code extension that generates SOX/FINRA/PCI-DSS-aware code documentation",
+              "url": "https://marketplace.visualstudio.com/items?itemName=compliance-documenter.compliance-documenter-healthcare",
+              "created_at": "2026-05-28T15:46:14+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48310657",
+              "source_url": "https://hn.algolia.com/api/v1/items/48310657",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48838068",
+              "title": "DSS Code Prime",
+              "url": "https://github.com/dailysoftwaresystems/dss-code-prime",
+              "created_at": "2026-07-08T22:11:15+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48838068",
+              "source_url": "https://hn.algolia.com/api/v1/items/48838068",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49035563",
+              "title": "PCI DSS DMARC Requirement: What Section 5.4.1 Requires",
+              "url": "https://dmarcguard.io/blog/pci-dss/",
+              "created_at": "2026-07-24T13:47:21+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=49035563",
+              "source_url": "https://hn.algolia.com/api/v1/items/49035563",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49150180",
+              "title": "Deep Space Station 14 (DSS-14) Azimuth Over-Rotation Mishap [pdf]",
+              "url": "https://www.nasa.gov/wp-content/uploads/2026/06/dss14-mishap-investigation-board-report-signed-final-redacted-hm-tagged-508.pdf",
+              "created_at": "2026-08-03T01:23:04+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49150180",
+              "source_url": "https://hn.algolia.com/api/v1/items/49150180",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49769887",
+              "title": "Show HN: Play DSS and DS2 dictation files online without uploading your audio",
+              "url": "https://speechtext.ai/online-dss-player",
+              "created_at": "2026-09-19T20:34:34+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49769887",
+              "source_url": "https://hn.algolia.com/api/v1/items/49769887",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50549041",
+              "title": "Virginia State IG is investigating $52M failed child support IT project",
+              "url": "https://www.vpm.org/news/2026-11-12/osig-investigation-child-support-it-spanberger-young-dss-cgi/",
+              "created_at": "2026-11-18T17:17:36+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50549041",
+              "source_url": "https://hn.algolia.com/api/v1/items/50549041",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 18,
           "broad_monthly_counts": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
             0,
             0,
             0,
@@ -406356,34 +407814,27 @@
             0,
             0,
             0,
+            4,
+            1,
             0,
+            2,
+            1,
+            1,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            1
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=DSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open-Source+Distribution+System+Simulator&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenDSS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=opendss.epri.com&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenDSS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-13T18:52:14.124118+00:00"
       },
       "pending": {},
-      "pending_identity_key": "901149922088febb0766501c7771e6dc7b6012501c0a28cdb52fab35d8e9520a",
+      "pending_identity_key": "3212f1b0302f5ecc668d09faf15fe0bd9d77d5e5ee8bd1056ffb5ee6f841e272",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -421759,7 +423210,7 @@
     },
     "https://github.com/assimp/assimp": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-13T18:52:14.124118+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -421787,7 +423238,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "dc930dca47c67a16f2c18fadf26191e1df9667339837353add98dcc8b60a0961",
+        "identity_key": "2543ed8122040da3a2b0654d694de2651cf455cd8ff3d249d795e38306649962",
         "project": {
           "name": "Open Asset Import Library",
           "slug": "catalog-52d3461c43c42b1a",
@@ -421808,6 +423259,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "Open Asset Import Library",
+            "assimp",
             "github.com/assimp/assimp"
           ],
           "monthly_counts": [
@@ -421843,6 +423295,7 @@
           "excluded_candidates": [],
           "query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=Open+Asset+Import+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=assimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fassimp%2Fassimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2Fassimp%2Fassimp&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
@@ -421876,14 +423329,15 @@
           ],
           "broad_query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=Open+Asset+Import+Library&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=assimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fassimp%2Fassimp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Asset+Import+Library&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-13T18:52:14.124118+00:00"
       },
       "pending": {},
-      "pending_identity_key": "dc930dca47c67a16f2c18fadf26191e1df9667339837353add98dcc8b60a0961",
+      "pending_identity_key": "2543ed8122040da3a2b0654d694de2651cf455cd8ff3d249d795e38306649962",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -804942,14 +806396,920 @@
         "collected_at": "2026-12-13T10:56:44.434807+00:00"
       },
       "status": "ok"
+    },
+    "https://github.com/vikasvardhanv/openexplee": {
+      "status": "ok",
+      "checked_at": "2026-12-13T18:46:17.275811+00:00",
+      "last_good": {
+        "identity_key": "b21dbdb41eb2e38648fda21a261f0a273052ff6f203ec6736de2f7dc6154e6ae",
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "project": {
+          "active_months": 1,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "broad_queries": [
+            "OpenExplee",
+            "github.com/vikasvardhanv/openexplee"
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenExplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fvikasvardhanv%2Fopenexplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenExplee&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_story_count": 1,
+          "coverage": "catalog-url-only",
+          "domains": [],
+          "eligible": false,
+          "exact_urls": [],
+          "identity_sources": [
+            "https://github.com/vikasvardhanv/openexplee"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "name": "OpenExplee",
+          "queries": [
+            "github.com/vikasvardhanv/openexplee"
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenExplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fvikasvardhanv%2Fopenexplee&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "readme_url": "https://github.com/vikasvardhanv/openexplee",
+          "repositories": [
+            "vikasvardhanv/openexplee"
+          ],
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fvikasvardhanv%2Fopenexplee&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "slug": "catalog-36784c6c607e215d",
+          "story_count": 1,
+          "title_aliases": [],
+          "stories": [
+            {
+              "created_at": "2026-11-12T19:33:27+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50472936",
+              "id": "50472936",
+              "month": "2026-11",
+              "reason": "repository: vikasvardhanv/openexplee",
+              "source_url": "https://hn.algolia.com/api/v1/items/50472936",
+              "title": "OpenExplee – Free, self-hosted alternative to Explee, Apollo and Instantly",
+              "url": "https://github.com/vikasvardhanv/openexplee"
+            }
+          ],
+          "excluded_candidates": [],
+          "broad_stories": [
+            {
+              "created_at": "2026-11-12T19:33:27+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50472936",
+              "id": "50472936",
+              "month": "2026-11",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/50472936",
+              "title": "OpenExplee – Free, self-hosted alternative to Explee, Apollo and Instantly",
+              "url": "https://github.com/vikasvardhanv/openexplee"
+            }
+          ]
+        },
+        "collected_at": "2026-12-13T18:46:17.275811+00:00"
+      },
+      "pending": {}
+    },
+    "https://github.com/openartifactsai/open-artifacts": {
+      "status": "ok",
+      "checked_at": "2026-12-13T18:46:17.275811+00:00",
+      "last_good": {
+        "identity_key": "f15455721fb746bed0bd4f26b9b3b66993ea0f1e8fb84eefa810206c735a1d6c",
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "project": {
+          "active_months": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            1,
+            3,
+            3,
+            1,
+            2,
+            1
+          ],
+          "broad_queries": [
+            "Open Artifacts",
+            "github.com/openartifactsai/open-artifacts"
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenartifactsai%2Fopen-artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=Open+Artifacts&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_story_count": 16,
+          "coverage": "catalog-url-only",
+          "domains": [],
+          "eligible": false,
+          "exact_urls": [],
+          "identity_sources": [
+            "https://github.com/openartifactsai/open-artifacts"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "Open Artifacts",
+          "queries": [
+            "github.com/openartifactsai/open-artifacts"
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenartifactsai%2Fopen-artifacts&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "readme_url": "https://github.com/openartifactsai/open-artifacts",
+          "repositories": [
+            "openartifactsai/open-artifacts"
+          ],
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopenartifactsai%2Fopen-artifacts&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "slug": "catalog-f142c2bdfb13f8ee",
+          "story_count": 0,
+          "title_aliases": [],
+          "stories": [],
+          "excluded_candidates": [
+            {
+              "created_at": "2025-05-16T03:40:26+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=44001637",
+              "id": "44001637",
+              "month": "2025-05",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/44001637",
+              "title": "New artifacts supporting molecular property prediction and neuroscience",
+              "url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/?_fb_noscript=1"
+            },
+            {
+              "created_at": "2026-02-06T04:12:59+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=46909037",
+              "id": "46909037",
+              "month": "2026-02",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/46909037",
+              "title": "Show HN: Artifact Keeper – Open-Source Artifactory/Nexus Alternative in Rust",
+              "url": "https://github.com/artifact-keeper"
+            },
+            {
+              "created_at": "2026-02-09T08:06:52+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=46942811",
+              "id": "46942811",
+              "month": "2026-02",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/46942811",
+              "title": "ntsc-rs, open-source video effect which emulates analog TV and VHS artifacts",
+              "url": "https://ntsc.rs/"
+            },
+            {
+              "created_at": "2026-03-12T17:48:51+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=47354626",
+              "id": "47354626",
+              "month": "2026-03",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/47354626",
+              "title": "An Open Letter to Anthropic Leadership",
+              "url": "https://claude.ai/public/artifacts/4b1e7231-41fe-4833-be0d-98cdae617320"
+            },
+            {
+              "created_at": "2026-03-20T17:28:54+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=47457794",
+              "id": "47457794",
+              "month": "2026-03",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/47457794",
+              "title": "Kache: An sccache alternative that deduplicates artifacts across worktrees",
+              "url": "https://kunobi.ninja/blog/open-sourcing-kache"
+            },
+            {
+              "created_at": "2026-06-06T19:17:46+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=48428025",
+              "id": "48428025",
+              "month": "2026-06",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/48428025",
+              "title": "Ntsc-rs – open-source video emulation of analog TV and VHS artifacts",
+              "url": "https://ntsc.rs/"
+            },
+            {
+              "created_at": "2026-07-21T04:48:32+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=48988158",
+              "id": "48988158",
+              "month": "2026-07",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/48988158",
+              "title": "Show HN: Ex Situ – Open-source spatial index of displaced cultural artifacts",
+              "url": "https://exsitu.app/map"
+            },
+            {
+              "created_at": "2026-07-23T20:03:44+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49027280",
+              "id": "49027280",
+              "month": "2026-07",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/49027280",
+              "title": "Show HN: Open-artifact – view and share your LLM docs and artifacts",
+              "url": "https://github.com/iBala/open-artifact"
+            },
+            {
+              "created_at": "2026-07-25T04:26:29+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49044520",
+              "id": "49044520",
+              "month": "2026-07",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/49044520",
+              "title": "Best Open-Weight LLMs by Memory Required (July 2026)",
+              "url": "https://claude.ai/public/artifacts/4b74e194-a4b2-414f-a313-8d4b98a92b0b"
+            },
+            {
+              "created_at": "2026-08-05T08:08:46+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49179927",
+              "id": "49179927",
+              "month": "2026-08",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/49179927",
+              "title": "kkrepo – an open-source artifact repository",
+              "url": "https://github.com/klboke/kkrepo"
+            },
+            {
+              "created_at": "2026-08-21T13:54:37+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49388124",
+              "id": "49388124",
+              "month": "2026-08",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/49388124",
+              "title": "MAK4I – An open protocol for reusable AI artifacts across AI systems",
+              "url": "https://github.com/talvikai/mak4i-protocol"
+            },
+            {
+              "created_at": "2026-08-27T13:02:46+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49464236",
+              "id": "49464236",
+              "month": "2026-08",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/49464236",
+              "title": "Show HN: Derive – An open home for AI artifacts and workflows",
+              "url": "https://github.com/derive-to/derive"
+            },
+            {
+              "created_at": "2026-09-03T18:44:59+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49554724",
+              "id": "49554724",
+              "month": "2026-09",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/49554724",
+              "title": "Artifact Server: open-source Claude Artifacts alternative",
+              "url": "https://github.com/plannotator/artifact-server"
+            },
+            {
+              "created_at": "2026-10-19T04:20:38+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50148333",
+              "id": "50148333",
+              "month": "2026-10",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/50148333",
+              "title": "Show HN: Open Artifacts – host AI artifacts on your own Cloudflare account",
+              "url": "https://open-artifacts.com/"
+            },
+            {
+              "created_at": "2026-10-20T19:01:14+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50171054",
+              "id": "50171054",
+              "month": "2026-10",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/50171054",
+              "title": "Latest open artifacts (#25): DeepSeek v4.1 Flash 1017, American-made models",
+              "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek"
+            },
+            {
+              "created_at": "2026-11-17T19:50:27+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50537152",
+              "id": "50537152",
+              "month": "2026-11",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/50537152",
+              "title": "Show HN: Open-source multi-player artifacts that update themselves",
+              "url": "https://rallywith.ai/"
+            }
+          ],
+          "broad_stories": [
+            {
+              "created_at": "2025-05-16T03:40:26+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=44001637",
+              "id": "44001637",
+              "month": "2025-05",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/44001637",
+              "title": "New artifacts supporting molecular property prediction and neuroscience",
+              "url": "https://ai.meta.com/blog/meta-fair-science-new-open-source-releases/?_fb_noscript=1"
+            },
+            {
+              "created_at": "2026-02-06T04:12:59+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=46909037",
+              "id": "46909037",
+              "month": "2026-02",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/46909037",
+              "title": "Show HN: Artifact Keeper – Open-Source Artifactory/Nexus Alternative in Rust",
+              "url": "https://github.com/artifact-keeper"
+            },
+            {
+              "created_at": "2026-02-09T08:06:52+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=46942811",
+              "id": "46942811",
+              "month": "2026-02",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/46942811",
+              "title": "ntsc-rs, open-source video effect which emulates analog TV and VHS artifacts",
+              "url": "https://ntsc.rs/"
+            },
+            {
+              "created_at": "2026-03-12T17:48:51+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=47354626",
+              "id": "47354626",
+              "month": "2026-03",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/47354626",
+              "title": "An Open Letter to Anthropic Leadership",
+              "url": "https://claude.ai/public/artifacts/4b1e7231-41fe-4833-be0d-98cdae617320"
+            },
+            {
+              "created_at": "2026-03-20T17:28:54+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=47457794",
+              "id": "47457794",
+              "month": "2026-03",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/47457794",
+              "title": "Kache: An sccache alternative that deduplicates artifacts across worktrees",
+              "url": "https://kunobi.ninja/blog/open-sourcing-kache"
+            },
+            {
+              "created_at": "2026-06-06T19:17:46+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=48428025",
+              "id": "48428025",
+              "month": "2026-06",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/48428025",
+              "title": "Ntsc-rs – open-source video emulation of analog TV and VHS artifacts",
+              "url": "https://ntsc.rs/"
+            },
+            {
+              "created_at": "2026-07-21T04:48:32+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=48988158",
+              "id": "48988158",
+              "month": "2026-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/48988158",
+              "title": "Show HN: Ex Situ – Open-source spatial index of displaced cultural artifacts",
+              "url": "https://exsitu.app/map"
+            },
+            {
+              "created_at": "2026-07-23T20:03:44+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49027280",
+              "id": "49027280",
+              "month": "2026-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49027280",
+              "title": "Show HN: Open-artifact – view and share your LLM docs and artifacts",
+              "url": "https://github.com/iBala/open-artifact"
+            },
+            {
+              "created_at": "2026-07-25T04:26:29+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49044520",
+              "id": "49044520",
+              "month": "2026-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49044520",
+              "title": "Best Open-Weight LLMs by Memory Required (July 2026)",
+              "url": "https://claude.ai/public/artifacts/4b74e194-a4b2-414f-a313-8d4b98a92b0b"
+            },
+            {
+              "created_at": "2026-08-05T08:08:46+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49179927",
+              "id": "49179927",
+              "month": "2026-08",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49179927",
+              "title": "kkrepo – an open-source artifact repository",
+              "url": "https://github.com/klboke/kkrepo"
+            },
+            {
+              "created_at": "2026-08-21T13:54:37+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49388124",
+              "id": "49388124",
+              "month": "2026-08",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49388124",
+              "title": "MAK4I – An open protocol for reusable AI artifacts across AI systems",
+              "url": "https://github.com/talvikai/mak4i-protocol"
+            },
+            {
+              "created_at": "2026-08-27T13:02:46+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49464236",
+              "id": "49464236",
+              "month": "2026-08",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49464236",
+              "title": "Show HN: Derive – An open home for AI artifacts and workflows",
+              "url": "https://github.com/derive-to/derive"
+            },
+            {
+              "created_at": "2026-09-03T18:44:59+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=49554724",
+              "id": "49554724",
+              "month": "2026-09",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/49554724",
+              "title": "Artifact Server: open-source Claude Artifacts alternative",
+              "url": "https://github.com/plannotator/artifact-server"
+            },
+            {
+              "created_at": "2026-10-19T04:20:38+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50148333",
+              "id": "50148333",
+              "month": "2026-10",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/50148333",
+              "title": "Show HN: Open Artifacts – host AI artifacts on your own Cloudflare account",
+              "url": "https://open-artifacts.com/"
+            },
+            {
+              "created_at": "2026-10-20T19:01:14+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50171054",
+              "id": "50171054",
+              "month": "2026-10",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/50171054",
+              "title": "Latest open artifacts (#25): DeepSeek v4.1 Flash 1017, American-made models",
+              "url": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek"
+            },
+            {
+              "created_at": "2026-11-17T19:50:27+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=50537152",
+              "id": "50537152",
+              "month": "2026-11",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/50537152",
+              "title": "Show HN: Open-source multi-player artifacts that update themselves",
+              "url": "https://rallywith.ai/"
+            }
+          ]
+        },
+        "collected_at": "2026-12-13T18:46:17.275811+00:00"
+      },
+      "pending": {}
+    },
+    "https://github.com/opendocyai/open-docy": {
+      "pending": {},
+      "pending_identity_key": "fc2a37ce56862e785fdc9f28ec16680827bd1d7e882446dc54dd5c945ae6f8d2",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "checked_at": "2026-12-13T18:52:14.124118+00:00",
+      "last_good": {
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "identity_key": "fc2a37ce56862e785fdc9f28ec16680827bd1d7e882446dc54dd5c945ae6f8d2",
+        "project": {
+          "name": "Open Docy",
+          "slug": "catalog-9d86fcba9d9841af",
+          "readme_url": "https://github.com/opendocyai/Open-Docy",
+          "repositories": [
+            "opendocyai/Open-Docy"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/opendocyai/Open-Docy"
+          ],
+          "identity_sources": [
+            "https://github.com/opendocyai/Open-Docy"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "Open Docy",
+            "github.com/opendocyai/Open-Docy"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopendocyai%2FOpen-Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopendocyai%2FOpen-Docy&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Open+Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopendocyai%2FOpen-Docy&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=Open+Docy&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+        },
+        "collected_at": "2026-12-13T18:52:14.124118+00:00"
+      },
+      "status": "ok"
+    },
+    "https://github.com/kali-prem/openfilmora": {
+      "pending": {},
+      "pending_identity_key": "56b807a5cccb40fd69d9a89f9a3ad199ddf9b42c9499b8a5939aa396bdbe4001",
+      "pending_months": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10",
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02",
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10",
+        "2026-11"
+      ],
+      "checked_at": "2026-12-13T18:52:14.124118+00:00",
+      "last_good": {
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "identity_key": "56b807a5cccb40fd69d9a89f9a3ad199ddf9b42c9499b8a5939aa396bdbe4001",
+        "project": {
+          "name": "OpenFilmora",
+          "slug": "catalog-97dfc17ce86d1fc6",
+          "readme_url": "https://github.com/Kali-Prem/OpenFilmora",
+          "repositories": [
+            "Kali-Prem/OpenFilmora"
+          ],
+          "domains": [],
+          "title_aliases": [],
+          "exact_urls": [],
+          "queries": [
+            "github.com/Kali-Prem/OpenFilmora"
+          ],
+          "identity_sources": [
+            "https://github.com/Kali-Prem/OpenFilmora"
+          ],
+          "coverage": "catalog-url-only",
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "broad_queries": [
+            "OpenFilmora",
+            "github.com/Kali-Prem/OpenFilmora"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "eligible": false,
+          "story_count": 0,
+          "active_months": 0,
+          "stories": [],
+          "excluded_candidates": [],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FKali-Prem%2FOpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "search_url": "https://hn.algolia.com/?q=github.com%2FKali-Prem%2FOpenFilmora&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_stories": [],
+          "broad_story_count": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FKali-Prem%2FOpenFilmora&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenFilmora&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+        },
+        "collected_at": "2026-12-13T18:52:14.124118+00:00"
+      },
+      "status": "ok"
     }
   },
   "budget": {
     "utc_date": "2026-12-13",
-    "requests_used": 88,
+    "requests_used": 103,
     "limit": 160,
     "paused": false,
-    "projects_used": 29,
+    "projects_used": 35,
     "project_limit": 50,
     "attempted_urls": [
       "https://absurd.website/openresearch/",
@@ -804965,6 +807325,7 @@
       "https://github.com/jpzk/opensidian",
       "https://github.com/mightypirates/opencomputers",
       "https://github.com/openaec-foundation/open-heatloss-studio",
+      "https://github.com/openartifactsai/open-artifacts",
       "https://github.com/openpcc/openpcc",
       "https://github.com/opensourcerisk/engine",
       "https://github.com/openstrand-mod/openstrand",
@@ -804978,26 +807339,31 @@
       "https://github.com/scoheart/openrar",
       "https://github.com/sindresorhus/open",
       "https://github.com/solucetechnologies/openmailbox",
+      "https://github.com/vikasvardhanv/openexplee",
       "https://github.com/xenetdev/openaeo",
       "https://github.com/ysetbon/openstrandstudio",
-      "https://m11.ai/openmarket"
+      "https://m11.ai/openmarket",
+      "https://github.com/opendocyai/open-docy",
+      "https://github.com/assimp/assimp",
+      "https://opendss.epri.com",
+      "https://github.com/kali-prem/openfilmora"
     ],
     "lane_projects": {
-      "new": 1,
-      "refresh": 28,
+      "new": 5,
+      "refresh": 30,
       "continuation": 0
     },
     "lane_requests": {
-      "new": 2,
-      "refresh": 86,
+      "new": 10,
+      "refresh": 93,
       "continuation": 0
     }
   },
   "selection_report": {
-    "catalog_projects": 623,
-    "due_projects": 1,
-    "attempted_projects": 0,
-    "current_window_projects": 622,
+    "catalog_projects": 627,
+    "due_projects": 5,
+    "attempted_projects": 4,
+    "current_window_projects": 626,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
@@ -806258,6 +808624,18 @@
     },
     "https://github.com/opensourcerisk/engine": {
       "observation": "e8edd786ea40d425d97813b9897151864538f663d5223e7e9d282662e27a8b12",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openartifactsai/open-artifacts": {
+      "observation": "066525a2ce9d47d734812388d1e1e24bd957ada3b888638d261df1856238ac8e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/vikasvardhanv/openexplee": {
+      "observation": "9699b540ed78a9ece24f6db61772cfc68311e5f8f8bf873ef6f95ca159e23158",
+      "monthly_maximum": 608
+    },
+    "https://opendss.epri.com": {
+      "observation": "4c94bb5c59a09ec1b1e6435f1bac6428a5c941d5f064d75c1fe0edb3c2e1bb6d",
       "monthly_maximum": 608
     }
   }
