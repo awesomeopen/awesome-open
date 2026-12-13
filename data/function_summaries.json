@@ -15893,6 +15893,59 @@
         }
       ]
     },
+    "a9b556051dc6e32709418e76f99e215cd5b13c02997692b557ba83f85f546844": {
+      "project_url": "https://github.com/milind-soni/OpenMausBot",
+      "text": "OpenMausBot is a desktop chat application for managing a team of AI agents. Each bot can have its own model, instructions, conversations and connected apps. It runs supported agent engines through a local harness and offers computer access through cloud desktops or a local Mac. Users organize bots into channels, inspect their work and respond to approval or question cards in chat.",
+      "sources": [
+        {
+          "url": "https://github.com/milind-soni/OpenMausBot/blob/7ba542e05ee533c97db254984ba2e2b185a483f3/README.md",
+          "title": "OpenMausBot official README",
+          "revision": "7ba542e05ee533c97db254984ba2e2b185a483f3"
+        }
+      ],
+      "checked_at": "2026-12-13",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "AI review against the linked official source checked the summary and feature claims. Proposed for owner review; no individual owner review claimed.",
+      "features": [
+        {
+          "title": "Models per bot",
+          "text": "Choose a bot’s model and switch it during a conversation.",
+          "source_url": "https://github.com/milind-soni/OpenMausBot/blob/7ba542e05ee533c97db254984ba2e2b185a483f3/README.md"
+        },
+        {
+          "title": "Approval cards",
+          "text": "Respond to command, file-edit and question cards from the chat interface.",
+          "source_url": "https://github.com/milind-soni/OpenMausBot/blob/7ba542e05ee533c97db254984ba2e2b185a483f3/README.md"
+        }
+      ]
+    },
+    "a74babe3928285e6a6ec23567b100eeda5bf8bc507b55f5bbb337e0b6e845487": {
+      "project_url": "https://absurd.website/openresearch/",
+      "text": "OPENResearch is an experimental hosted service for investigating scientific questions with AI-assisted reviews of public evidence. It organizes a question into research passes, compares sources and publishes a report with an evidence library, limitations and related follow-up questions. Visitors can browse completed investigations, fund a question or submit scientific questions and corrections for review.",
+      "sources": [
+        {
+          "url": "https://absurd.website/openresearch/",
+          "title": "OPENResearch official website"
+        }
+      ],
+      "checked_at": "2026-12-13",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "AI review against the linked official source checked the summary and feature claims. Proposed for owner review; no individual owner review claimed.",
+      "features": [
+        {
+          "title": "Public research reports",
+          "text": "Browse completed investigations with source records, limitations and connected follow-up questions.",
+          "source_url": "https://absurd.website/openresearch/"
+        },
+        {
+          "title": "Question submissions",
+          "text": "Propose scientific questions and submit missing evidence or corrections for review.",
+          "source_url": "https://absurd.website/openresearch/"
+        }
+      ]
+    },
     "13cb7a54206bfbafe9488454ff8c97459f5de03b7edecfabdfedc1000a63114c": {
       "project_url": "https://openfile.to",
       "text": "OpenFile is a hosted file-sharing service used through a web browser. It can upload files individually with separate links or group multiple files into a collection with one shared link. Upload controls let users choose an expiration period and download limit. The service also provides media streaming, allowing recipients to play supported files without first downloading them.",
