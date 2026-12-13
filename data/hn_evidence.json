@@ -175533,6 +175533,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenELIS Global",
+        "OpenELIS Global 2",
         "github.com/DIGI-UW/OpenELIS-Global-2"
       ],
       "monthly_counts": [
@@ -175568,6 +175569,7 @@
       "excluded_candidates": [],
       "query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global+2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FDIGI-UW%2FOpenELIS-Global-2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2FDIGI-UW%2FOpenELIS-Global-2&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
@@ -175601,6 +175603,7 @@
       ],
       "broad_query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global+2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FDIGI-UW%2FOpenELIS-Global-2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenELIS+Global&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
@@ -367399,7 +367402,7 @@
     },
     "https://github.com/digi-uw/openelis-global-2": {
       "pending": {},
-      "pending_identity_key": "91e4c709268e33417494404ec0a160f82ec0a94641deeac2e9f0064dcc08eb75",
+      "pending_identity_key": "69454f6ba1d8e5cbe6fbfee9fc87b3e342c6ef4090c39cbcda50ced7ab61c545",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -367426,7 +367429,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-09T08:43:33.561466+00:00",
+      "checked_at": "2026-12-13T22:57:15.384570+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -367454,7 +367457,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "91e4c709268e33417494404ec0a160f82ec0a94641deeac2e9f0064dcc08eb75",
+        "identity_key": "69454f6ba1d8e5cbe6fbfee9fc87b3e342c6ef4090c39cbcda50ced7ab61c545",
         "project": {
           "name": "OpenELIS Global",
           "slug": "catalog-55c710587c566430",
@@ -367475,6 +367478,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenELIS Global",
+            "OpenELIS Global 2",
             "github.com/DIGI-UW/OpenELIS-Global-2"
           ],
           "monthly_counts": [
@@ -367510,6 +367514,7 @@
           "excluded_candidates": [],
           "query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global+2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FDIGI-UW%2FOpenELIS-Global-2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2FDIGI-UW%2FOpenELIS-Global-2&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
@@ -367543,11 +367548,12 @@
           ],
           "broad_query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenELIS+Global+2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FDIGI-UW%2FOpenELIS-Global-2&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenELIS+Global&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-09T08:43:33.561466+00:00"
+        "collected_at": "2026-12-13T22:57:15.384570+00:00"
       },
       "status": "ok"
     },
@@ -807798,10 +807804,10 @@
   },
   "budget": {
     "utc_date": "2026-12-13",
-    "requests_used": 107,
+    "requests_used": 110,
     "limit": 160,
     "paused": false,
-    "projects_used": 37,
+    "projects_used": 38,
     "project_limit": 50,
     "attempted_urls": [
       "https://absurd.website/openresearch/",
@@ -807817,6 +807823,7 @@
       "https://github.com/habzg/opencomputers-modernized",
       "https://github.com/jpzk/opensidian",
       "https://github.com/kali-prem/openfilmora",
+      "https://github.com/manoswe/openvibecut",
       "https://github.com/mightypirates/opencomputers",
       "https://github.com/openaec-foundation/open-heatloss-studio",
       "https://github.com/openartifactsai/open-artifacts",
@@ -807836,27 +807843,27 @@
       "https://github.com/solucetechnologies/openmailbox",
       "https://github.com/vikasvardhanv/openexplee",
       "https://github.com/xenetdev/openaeo",
+      "https://github.com/yfcheng-fdu/opengamelink",
       "https://github.com/ysetbon/openstrandstudio",
       "https://m11.ai/openmarket",
       "https://opendss.epri.com",
-      "https://github.com/manoswe/openvibecut",
-      "https://github.com/yfcheng-fdu/opengamelink"
+      "https://github.com/digi-uw/openelis-global-2"
     ],
     "lane_projects": {
       "new": 7,
-      "refresh": 30,
+      "refresh": 31,
       "continuation": 0
     },
     "lane_requests": {
       "new": 14,
-      "refresh": 93,
+      "refresh": 96,
       "continuation": 0
     }
   },
   "selection_report": {
     "catalog_projects": 629,
-    "due_projects": 3,
-    "attempted_projects": 2,
+    "due_projects": 2,
+    "attempted_projects": 1,
     "current_window_projects": 628,
     "never_attempted_projects": 0
   },
