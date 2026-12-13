@@ -15892,6 +15892,63 @@
           "source_url": "https://github.com/openinvento/openinvento/blob/62ce8fa695bf0012e0ef06c501f1c24389ac4b5e/README.md"
         }
       ]
+    },
+    "13cb7a54206bfbafe9488454ff8c97459f5de03b7edecfabdfedc1000a63114c": {
+      "project_url": "https://openfile.to",
+      "text": "OpenFile is a hosted file-sharing service used through a web browser. It can upload files individually with separate links or group multiple files into a collection with one shared link. Upload controls let users choose an expiration period and download limit. The service also provides media streaming, allowing recipients to play supported files without first downloading them.",
+      "sources": [
+        {
+          "url": "https://openfile.to/",
+          "title": "OpenFile upload interface"
+        },
+        {
+          "url": "https://openfile.to/faq",
+          "title": "OpenFile official FAQ"
+        }
+      ],
+      "checked_at": "2026-12-12",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "AI review checked the summary and feature claims against the cited official sources; no candidate software was installed or executed.",
+      "features": [
+        {
+          "title": "Single files and collections",
+          "text": "Create a separate link for each file or one shared link for a named collection.",
+          "source_url": "https://openfile.to/"
+        },
+        {
+          "title": "Upload controls",
+          "text": "Choose an expiration period and download limit when preparing an upload.",
+          "source_url": "https://openfile.to/"
+        }
+      ]
+    },
+    "c39fcf3e9a59bb9f9a50d4ae9f6465ed4b3efa8f4f2b446552f49df745515f62": {
+      "project_url": "https://github.com/error-path/opendrs",
+      "text": "opendrs analyzes pull-request changes using repository history, file dependencies, change size, author experience and configured critical paths. It produces risk scores, review briefs and file-level explanations to help teams prioritize review. It runs as a command-line tool, GitHub Action or MCP server against a Git repository. Teams can configure approval policies, calibrate the model from local history and compare its results through backtesting.",
+      "sources": [
+        {
+          "url": "https://github.com/error-path/opendrs/blob/eede5a161ecfcee2bf8841add8fd1eeba74eedd6/README.md",
+          "title": "opendrs official README",
+          "revision": "eede5a161ecfcee2bf8841add8fd1eeba74eedd6"
+        }
+      ],
+      "checked_at": "2026-12-12",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "AI review checked the summary and feature claims against the cited official sources; no candidate software was installed or executed.",
+      "features": [
+        {
+          "title": "Review prioritization",
+          "text": "Generates review briefs, file-risk explanations and hotspot rankings from change and repository signals.",
+          "source_url": "https://github.com/error-path/opendrs/blob/eede5a161ecfcee2bf8841add8fd1eeba74eedd6/README.md"
+        },
+        {
+          "title": "History calibration",
+          "text": "Provides commands to fit its scoring model to repository history and backtest the results.",
+          "source_url": "https://github.com/error-path/opendrs/blob/eede5a161ecfcee2bf8841add8fd1eeba74eedd6/README.md"
+        }
+      ]
     }
   }
 }
