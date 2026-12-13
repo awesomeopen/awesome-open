@@ -21,8 +21,9 @@ See GitHub's [secure-use guidance](https://docs.github.com/en/actions/reference/
 | `update-stats.yml` / `publish-readme` | Pin checkout, setup and recovery/Pages uploads | Main-only publication, daily schedule, opt-in bounded history repair, single-writer concurrency, generated commits and accepted-revision validation |
 | `update-stats.yml` / `deploy-pages` | Pin deployment | Dependency on successful publication, same-run-attempt artifact gate, `github-pages` environment, Pages/OIDC permissions, and no checkout or contents-write grant |
 
-The direct pins were resolved from the existing major tags on 2026-12-13. Tag
-objects were dereferenced to commits and matched to official release tags:
+The direct pins were resolved from the existing major tags on 2026-12-13 and
+matched to official release tags. All inspected refs pointed directly to commits;
+no annotated tag object needed dereferencing in this set:
 
 | Action | Existing tag | Resolved release | Commit |
 | --- | --- | --- | --- |
