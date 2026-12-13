@@ -528,6 +528,11 @@
           p.textContent = (kind === 'hn' ? 'HN' : 'Star history') + ': ' + data.undated[kind] + ' retained observations without a collection date.';
           target.append(p);
         });
+        if (!data.events.length && !Object.keys(data.undated || {}).some(function (kind) { return data.undated[kind] > 0; })) {
+          var empty = document.createElement('p'); empty.className = 'collection-empty';
+          empty.textContent = 'No retained collection records are available for this project.';
+          target.append(empty);
+        }
         target.dataset.loaded = 'true';
       }).catch(function () {
         target.textContent = 'Records could not be loaded. Close and reopen to retry.';
