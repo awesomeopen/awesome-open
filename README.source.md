@@ -503,6 +503,7 @@
 | [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD) | Libraries and tools for composing, exchanging, and rendering complex 3D scene descriptions. |
 | [OpenUtau](https://github.com/openutau/OpenUtau) | Singing synthesis platform and UTAU successor. |
 | [OpenVDB](https://github.com/AcademySoftwareFoundation/openvdb) | Sparse volume data structures and tools. |
+| [OpenVibeCut](https://github.com/manoswe/OpenVibeCut) | Local video editor with coding-agent control, browser-based timeline editing, captions, motion graphics, and video export. |
 | [OpenVid](https://github.com/CristianOlivera1/openvid) | Browser-based screen recording and video editing tool for demos with zooms, device mockups, and 3D effects. |
 | [Open Video Craft](https://github.com/Reubencfernandes/Open-Video-Craft) | Desktop screen, camera, and audio recorder with timeline editing, subtitles, mixing, and local video export. |
 | [OPEN VIDEO EDIT](https://github.com/kevinbadi/open-edits) | Python tools and Claude Code skills for editing videos with animated graphics, captions, and local rendering. |
@@ -531,6 +532,7 @@
 | [OpenDungeons](https://github.com/OpenDungeons/OpenDungeons) | Dungeon management game inspired by Dungeon Keeper. |
 | [OpenEmu](https://github.com/OpenEmu/OpenEmu) | Retro game emulation for macOS. |
 | [OpenFront.io](https://github.com/openfrontio/OpenFrontIO) | Browser-based real-time strategy game with territorial control, structures, and alliances. |
+| [OpenGameLink](https://github.com/yfCheng-fdu/OpenGameLink) | Self-hosted multiplayer arcade and TypeScript toolkit for cooperative browser games, with private rooms and computer teammates. |
 | [OpenGangsters](https://github.com/daleeb/OpenGangsters) | Windows reimplementation of Gangsters: Organised Crime that uses files from a copy of the original game. |
 | [Open Hexagon](https://github.com/vittorioromeo/SSVOpenHexagon) | Arcade survival game about dodging incoming walls, with customizable levels and Lua scripting. |
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
