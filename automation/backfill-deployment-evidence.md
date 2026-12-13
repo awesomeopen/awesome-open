@@ -552,7 +552,8 @@ before the build (`export GITHUB_SHA="$(git rev-parse HEAD)"`). The site build
 records only the SHA given to `--source-sha`. The observatory suite fails when
 that value is missing. `build_exhibition_preview.py` writes `exhibition.html`,
 and `build_jar_preview.py` writes the jar page; the exhibition and jar suites
-open those pages.
+open those pages. Check the production size budget before adding these browser
+test previews to `tmp/site`.
 
 These are the check commands from
 [`.github/workflows/check-updaters.yml`](../.github/workflows/check-updaters.yml).
@@ -567,9 +568,9 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 python3 scripts/check_brand.py
 python3 scripts/render_readme.py --output tmp/readme-preview/README.md
 python3 scripts/build_site.py --output tmp/site --source-sha "$GITHUB_SHA" --production --qr-cache tmp/qr-cache
+python3 scripts/check_budget.py tmp/site
 python3 scripts/build_exhibition_preview.py --output tmp/site
 python3 scripts/build_jar_preview.py --output tmp/site
-python3 scripts/check_budget.py tmp/site
 python3 scripts/select_deployment_backfill.py validate --catalog tmp/site/catalog.json --state tmp/ledger.json
 python3 scripts/select_deployment_backfill.py coverage --catalog tmp/site/catalog.json --state tmp/ledger.json --date "$DAY"
 ```
