@@ -142,7 +142,7 @@ def build(base, site):
                 '</head><body class="app"><!-- jar-hall --></body></html>')
             current_jars.build(stress, production=True)
             (stress / 'source.json').write_text(json.dumps({
-                'purpose': 'Review-only shape outliers; not a saved Spotlight draw.',
+                'purpose': 'Review-only shape outliers. Spotlight draw records stay unchanged.',
                 'projects': [{'id': p['id'], 'name': p['name']} for p in selected]}, indent=2))
 
 

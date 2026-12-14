@@ -493,7 +493,7 @@ const path = require('node:path');
             const box = card.locator(`[data-signal="${signal}"]`);
             await box.locator('.pg-info > summary').click();
             const expected = signal === 'hn' ? (state === 'partial' ? '3 matched' : 'Not recorded') :
-              state === 'empty' ? 'Not recorded' : state === 'rollover' ? 'Stale cached result' : 'History unavailable; no zero values inferred';
+              state === 'empty' ? 'Not recorded' : state === 'rollover' ? 'Stale cached result' : 'History unavailable. The chart has no monthly counts.';
             assert.ok((await box.innerText()).includes(expected), `${state}: ${signal} disclosure`);
             await box.locator('.pg-info > summary').click();
           }
