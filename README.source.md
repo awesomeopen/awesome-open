@@ -702,6 +702,7 @@
 
 | Project | Description |
 | --- | --- |
+| [OpenASHA](https://github.com/rhematt/OpenASHA) | Streams Windows stereo audio to compatible ASHA Bluetooth hearing aids using supported Bluetooth hardware. |
 | [OpenBoxes](https://github.com/openboxes/openboxes) | Warehouse inventory and stock movement management for healthcare facilities. |
 | [OpenClinica](https://github.com/OpenClinica/OpenClinica) | Electronic data capture and clinical trial data management. |
 | [Open Dental](https://www.opendental.com) | Dental practice management software. |
