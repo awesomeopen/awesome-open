@@ -150,7 +150,7 @@ class HistoryTests(unittest.TestCase):
             self.assertEqual(timeline(None, None, None, history_view.timeline_events(events)), '')
             evidence = history_view.evidence(events)
             self.assertIn('First observed 2026-10-19', evidence)
-            self.assertIn('Rename date unknown' if occurrence is None else 'not plotted', evidence)
+            self.assertIn('Rename date unknown' if occurrence is None else f"({occurrence['precision']} precision).", evidence)
             self.projects[canonical_url(PROJECT['url'])].pop('history')
 
     def test_rename_label_opens_details_with_source(self):
