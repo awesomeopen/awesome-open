@@ -37,7 +37,7 @@ def specimen_html(project, output, root, categories, current_ids):
     link = '../#project-' + pid if pid in current_ids else project['url']
     domains = ', '.join(categories.get(c, c) for c in project['categories'])
     return (
-        f'<li class="draw-specimen {"has-art" if image else "no-art"}">{image}'
+        f'<li class="draw-specimen{"" if image else " no-art"}">{image}'
         f'<h3><a href="{escape(link, quote=True)}">{escape(project["name"])}</a></h3>'
         f'<p class="draw-meta">{escape(domains)}</p></li>'
     )
@@ -46,7 +46,7 @@ def specimen_html(project, output, root, categories, current_ids):
 def edition_html(edition, rows, latest):
     week = week_label(edition['display_week'])
     label = 'This week' if latest else 'Earlier edition'
-    return f'''<section id="{week}" class="draw-edition{" is-latest" if latest else ""}" aria-labelledby="{week}-heading">
+    return f'''<section id="{week}" class="draw-edition" aria-labelledby="{week}-heading">
 <p><span class="obs-label">{label}</span></p>
 <h2 id="{week}-heading"><a href="#{week}">{week}</a></h2>
 <ol class="draw-projects">{''.join(rows)}</ol>
@@ -83,7 +83,7 @@ def build(catalog, doc, output, root):
         rendered.append(edition_html(edition, rows, number == len(editions) - 1))
     sections = list(reversed(rendered))
     if not sections:
-        sections = ['<section class="draw-edition draw-empty"><p><span class="obs-label">This week</span></p><p class="draw-empty-text">The first saved draw appears here when its display week begins. Until then, the original seven stay in the ledger header.</p></section>']
+        sections = ['<section class="draw-edition"><p><span class="obs-label">This week</span></p><p class="draw-empty-text">The first saved draw appears here when its display week begins. Until then, the original seven stay in the ledger header.</p></section>']
     revision = catalog.get('source_sha')
     stamp = (
         f'<a href="{REPOSITORY}/commit/{revision}">{revision[:12]}</a>'
