@@ -466,6 +466,44 @@ class TransportTests(unittest.TestCase):
                 self.assertEqual(budget.used, 1)
                 self.assertEqual(budget.remaining, 0)
 
+    def test_explicit_access_denial_does_not_pause_other_repositories(self):
+        budget = stars.RequestBudget()
+        def opener(request, timeout):
+            raise HTTPError(request.full_url, 403, 'Forbidden',
+                            {'X-RateLimit-Remaining': '100'},
+                            io.BytesIO(b'{"message":"Resource not accessible by integration"}'))
+        url = stars.history_source_url('org/example') + '?per_page=30&page=1'
+        with self.assertRaises(stars.HistoryError) as raised:
+            stars.request_page(url, None, budget, opener, lambda _: None)
+        self.assertFalse(raised.exception.halt)
+        self.assertEqual(raised.exception.status, 'unavailable')
+        self.assertEqual(budget.used, 1)
+        self.assertIsNone(budget.paused_reason)
+        other = stars.history_source_url('org/other') + '?per_page=30&page=1'
+        self.assertEqual(stars.request_page(other, None, budget,
+                         lambda *a, **k: Response([]), lambda _: None), [])
+        self.assertEqual(budget.used, 2)
+
+    def test_ambiguous_or_throttled_forbidden_still_pauses(self):
+        for headers, message in [
+            ({'X-RateLimit-Remaining': '100'}, 'secondary rate limit'),
+            ({'X-RateLimit-Remaining': '0'}, 'Resource not accessible by integration'),
+            ({'X-RateLimit-Remaining': '20'}, 'Resource not accessible by integration'),
+            ({'X-RateLimit-Remaining': '100', 'Retry-After': '120'}, 'Resource not accessible by integration'),
+            ({}, 'Resource not accessible by integration'),
+        ]:
+            with self.subTest(headers=headers, message=message):
+                budget = stars.RequestBudget()
+                def opener(request, timeout):
+                    raise HTTPError(request.full_url, 403, 'Forbidden', headers,
+                                    io.BytesIO(json.dumps({'message': message}).encode()))
+                with self.assertRaises(stars.HistoryError) as raised:
+                    stars.request_page(stars.history_source_url('org/example') + '?per_page=30&page=1',
+                                       None, budget, opener, lambda _: None)
+                self.assertTrue(raised.exception.halt)
+                self.assertEqual(budget.remaining, 0)
+                self.assertEqual(budget.used, 1)
+
     def test_rate_reserve_stops_next_request_and_persists(self):
         budget = stars.RequestBudget()
         stars.request_page(stars.API + 'org/example/stargazers/history?per_page=30&page=1', None, budget, lambda *a, **k: Response([], remaining=20))
