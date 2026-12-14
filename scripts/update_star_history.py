@@ -258,6 +258,28 @@ def monthly_counts(weeks, months):
     return list(counts.values())
 
 
+def repository_access_denied(error):
+    """Only explicitly identified access denials may bypass the global pause."""
+    if error.code != 403 or error.headers.get('Retry-After') is not None:
+        return False
+    try:
+        if int(error.headers.get('X-RateLimit-Remaining', '0')) <= 20:
+            return False
+        body = json.loads(error.read(16385))
+    except (ValueError, TypeError, OSError, AttributeError):
+        return False
+    if not isinstance(body, dict):
+        return False
+    message = body.get('message')
+    # Exact known access-denial messages; unknown or throttling responses
+    # retain the conservative global pause. Never persist the response body.
+    return message in {
+        'Resource not accessible by integration',
+        'Resource not accessible by personal access token',
+        'Repository access blocked',
+    }
+
+
 def request_page(url, token, budget, opener=None, sleeper=time.sleep):
     """At most two attempts, both budgeted. Never log headers or token values."""
     opener = opener or build_opener(NoRedirect).open
@@ -285,7 +307,10 @@ def request_page(url, token, budget, opener=None, sleeper=time.sleep):
                     raise HistoryError('Aggregate history response exceeds size limit')
                 return json.loads(body)
         except HTTPError as error:
-            # A permission or rate-limit response must not trigger a retry storm.
+            # Explicit access denials rotate behind other work until next UTC day.
+            if repository_access_denied(error):
+                raise HistoryError('GitHub history HTTP 403 (access denied)', 'unavailable') from error
+            # Ambiguous permission or rate-limit responses retain global backoff.
             if error.code in {403, 429} or error.headers.get("Retry-After") is not None:
                 budget.pause('GitHub history HTTP ' + str(error.code))
                 raise HistoryError('GitHub history HTTP ' + str(error.code), 'unavailable', True) from error
