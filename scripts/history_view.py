@@ -56,7 +56,7 @@ def evidence(events):
             timing = 'Rename date unknown' if event['kind'] != 'owner_transfer' else 'Transfer date unknown'
         else:
             timing = (f"{BASES[occurred['basis']].capitalize()} {occurred['value']}"
-                      f" ({occurred['precision']} precision; not plotted)")
+                      f" ({occurred['precision']} precision)")
         observed = f" · First observed {event['first_observed_at']}" if 'first_observed_at' in event else ''
         rows.append(f'<li><p>{escape(event_title(event))}. {escape(timing)}.</p><p>{escape(event["note"])}</p>'
                     f'<p>{sources(event)}</p><p>Reviewed {event["checked_at"]} · {escape(event["reviewed_by"])}{escape(observed)}</p></li>')

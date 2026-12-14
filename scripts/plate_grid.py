@@ -141,7 +141,7 @@ def stars_box(project):
                  f"Independent square-root scale: 0–{max(1, *counts):,} stars/month.</p>" + sources)
     else:
         body = empty_chart()
-        popup = state(status) + "<p>History unavailable; no zero values inferred.</p>" + sources
+        popup = state(status) + "<p>History unavailable. The chart has no monthly counts.</p>" + sources
     return box(title, body, label=label, popup=popup, signal="star-history")
 
 

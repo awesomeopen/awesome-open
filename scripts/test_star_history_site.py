@@ -70,7 +70,7 @@ class StarSiteTests(unittest.TestCase):
         record.update(status='partial',last_good=None)
         project=next(p for p in self.catalog()['projects'] if p.get('star_history'))
         self.assertIsNone(project['star_history']['chart_url'])
-        self.assertIn('no zero values inferred',plate_grid.stars_box(project))
+        self.assertIn('History unavailable. The chart has no monthly counts.',plate_grid.stars_box(project))
         record['last_good']=self.good
         # A validated previous window keeps its own period beside current HN.
         self.hn = self.hn_window(datetime(2026, 11, 1, tzinfo=timezone.utc))
