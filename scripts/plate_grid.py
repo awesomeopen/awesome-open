@@ -214,7 +214,7 @@ def signal_box(project, provider):
     body = (value(esc(aggregate), True)
             + f'<p class="pg-sub">Scanned <span class="metric-value">{esc(good["observed_at"][:10])}</span> · '
               f"{scored} scored / {len(checks)} returned</p>")
-    popup = (status + f'<ul class="pg-checks">{rows}</ul>'
+    popup = (status + f'<ul>{rows}</ul>'
              f'<p class="fine-print">Repository commit <a href="https://github.com/{esc(repo)}/commit/{esc(commit)}">{esc(commit[:12])}</a>'
              f" · Scorecard {esc(good['tool_version'])}</p>" + trail)
     return box(title, body, popup=popup, signal=provider, **kwargs)
