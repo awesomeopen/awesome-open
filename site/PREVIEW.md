@@ -46,7 +46,7 @@ The current branch migrates the working catalog. Review `/` for the ledger, `/de
 
 ### Exhibition preview 01
 
-Open `/exhibition.html` for Infrastructure & DevOps: three illustrated category leaders, the complete category ledger, and expandable evidence records. `/` remains the complete directory for comparison. Only the preview builder and PR checks include this route; the production publisher does not. The proposed design is not approved for production.
+Open `/exhibition.html` for Infrastructure & DevOps: the illustrated subset of the category’s top three by cached stars (zero to three exhibits), the complete category ledger, and expandable evidence records. Bold ledger names identify all of the category’s top-three leaders. `/` remains the complete directory for comparison. Only the preview builder and PR checks include this route; the production publisher does not. The proposed design is not approved for production.
 
 ### Jar study / preview 02
 
