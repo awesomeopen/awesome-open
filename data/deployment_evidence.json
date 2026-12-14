@@ -30778,6 +30778,531 @@
           ]
         }
       ]
+    },
+    "4942d538aa80608180f41ac2193e0542b6e39df8f9b962bdf5def7c095948369": {
+      "project_url": "https://github.com/openturns/openturns",
+      "review_status": "approved",
+      "checked_at": "2026-12-14",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "AI-reviewed primary-source facts prepared for owner review; approval means evidence eligibility. No software was installed or executed. Install options come from the 1.28 documentation page; package ownership of third-party channels was not established.",
+      "sources": {
+        "install": {
+          "url": "https://openturns.github.io/openturns/latest/install.html",
+          "title": "OpenTURNS installation (1.28 documentation)",
+          "kind": "upstream_docs"
+        },
+        "readme": {
+          "url": "https://github.com/openturns/openturns/blob/31c56871cae551366ba9421ca3fe3f70b026ecd0/README.rst",
+          "title": "OpenTURNS README",
+          "kind": "upstream_repository",
+          "revision": "31c56871cae551366ba9421ca3fe3f70b026ecd0"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "C++ and Python library for uncertainty treatment; the Python module is installed with pip or conda.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Documented through pip, conda, Debian/Ubuntu, RPM-based, Arch, FreeBSD, NixOS, Homebrew, vcpkg, Spack, Guix and MSYS2.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Source builds are documented under the library development section.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / macOS",
+          "scope": "Installation options listed are pip and conda.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "Linux / FreeBSD",
+          "scope": "Distribution repositories and port or package managers listed on the installation page.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openturns",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Installed with pip3 install openturns; upstream ownership of the PyPI project was not established here.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "ecosystem": "conda-forge",
+          "coordinate": "openturns",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Documented with conda from conda-forge (Miniforge); not compatible with the default Anaconda channel.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "conda packages from conda-forge do not work on top of the default Anaconda channel.",
+          "scope": "Conda installation as described in the 1.28 documentation.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "ab564d6b3533815914a90494914372404d43d500b966d600c8c46c65e8b24e36": {
+      "project_url": "https://github.com/aous72/openjph",
+      "review_status": "approved",
+      "checked_at": "2026-12-14",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "AI-reviewed primary-source facts prepared for owner review; approval means evidence eligibility. No software was installed or executed. The README links the compiling and Docker pages; no package-manager install is documented by upstream in those pages.",
+      "sources": {
+        "compiling": {
+          "url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/compiling.md",
+          "title": "OpenJPH: Compiling",
+          "kind": "upstream_repository",
+          "revision": "27f647d8ef494a95cfa03669a7ef93821f59112d"
+        },
+        "docker": {
+          "url": "https://github.com/aous72/OpenJPH/blob/27f647d8ef494a95cfa03669a7ef93821f59112d/docs/docker.md",
+          "title": "OpenJPH: Compiling and Running in Docker",
+          "kind": "upstream_repository",
+          "revision": "27f647d8ef494a95cfa03669a7ef93821f59112d"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Build with CMake on Linux, Windows (Visual Studio) and macOS.",
+          "source_ids": [
+            "compiling"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Build your own image from the repository Dockerfile, then run it; no prebuilt image is documented.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux / Windows / macOS",
+          "scope": "CMake build instructions are given for each; the macOS path is described by the author as not tested recently.",
+          "source_ids": [
+            "compiling"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "libtiff is needed to build; a precompiled Windows libtiff with all features is not provided.",
+          "scope": "Compiling on Linux and Windows per the compiling page.",
+          "source_ids": [
+            "compiling"
+          ]
+        }
+      ]
+    },
+    "66e4ec289f88b66740134a7947fa0ef380cb5c0a5ee1dd0014badc87637b3bc8": {
+      "project_url": "https://github.com/open-feature/js-sdk",
+      "review_status": "approved",
+      "checked_at": "2026-12-14",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "AI-reviewed primary-source facts prepared for owner review; approval means evidence eligibility. No software was installed or executed. Covers the server (Node.js) and web SDK packages in this repository; the NestJS and React distributions were not reviewed. npm ownership of the packages was not established here.",
+      "sources": {
+        "server": {
+          "url": "https://github.com/open-feature/js-sdk/blob/81e21dfa6e7fb98c453ec091909aca9a731c1592/packages/server/README.md",
+          "title": "OpenFeature Node.js SDK README",
+          "kind": "upstream_repository",
+          "revision": "81e21dfa6e7fb98c453ec091909aca9a731c1592"
+        },
+        "web": {
+          "url": "https://github.com/open-feature/js-sdk/blob/81e21dfa6e7fb98c453ec091909aca9a731c1592/packages/web/README.md",
+          "title": "OpenFeature Web SDK README",
+          "kind": "upstream_repository",
+          "revision": "81e21dfa6e7fb98c453ec091909aca9a731c1592"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "Server SDK for Node.js and similar runtimes, and a web SDK for the browser.",
+          "source_ids": [
+            "server",
+            "web"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Install with npm or yarn; yarn needs @openfeature/core added manually.",
+          "source_ids": [
+            "server",
+            "web"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Node.js 18+ / ES2015-compatible web browsers",
+          "scope": "Node.js for the server SDK; a browser for the web SDK.",
+          "source_ids": [
+            "server",
+            "web"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "@openfeature/server-sdk",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Server SDK; npm ownership not established here.",
+          "source_ids": [
+            "server"
+          ]
+        },
+        {
+          "ecosystem": "npm",
+          "coordinate": "@openfeature/web-sdk",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Web SDK; npm ownership not established here.",
+          "source_ids": [
+            "web"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js version 18+.",
+          "scope": "Server SDK per its README.",
+          "source_ids": [
+            "server"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "An ES2015-compatible web browser.",
+          "scope": "Web SDK per its README.",
+          "source_ids": [
+            "web"
+          ]
+        }
+      ]
+    },
+    "83954af81500457b38b160ae7230cd76cbec10fcb4995a3d19ef635e6b28ed68": {
+      "project_url": "https://github.com/eclecticiq/opentaxii",
+      "review_status": "approved",
+      "checked_at": "2026-12-14",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "AI-reviewed primary-source facts prepared for owner review; approval means evidence eligibility. No software was installed or executed. Documentation pages are for release 0.9.3 (docs copyright 2016-2022); the stated Python range may be older than the code.",
+      "sources": {
+        "install": {
+          "url": "https://opentaxii.readthedocs.io/en/stable/installation/",
+          "title": "OpenTAXII installation",
+          "kind": "upstream_docs"
+        },
+        "docker": {
+          "url": "https://opentaxii.readthedocs.io/en/stable/docker/",
+          "title": "OpenTAXII Docker",
+          "kind": "upstream_docs"
+        },
+        "readme": {
+          "url": "https://github.com/eclecticiq/OpenTAXII/blob/1506bb7f54c2da3e839ccdfd5c5bcd16c928a9ac/README.md",
+          "title": "OpenTAXII README",
+          "kind": "upstream_repository",
+          "revision": "1506bb7f54c2da3e839ccdfd5c5bcd16c928a9ac"
+        },
+        "pypi": {
+          "url": "https://pypi.org/project/opentaxii/",
+          "title": "opentaxii on PyPI",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "TAXII server; the default Docker instance listens on port 9000.",
+          "source_ids": [
+            "docker",
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "pip install opentaxii, optionally inside a virtualenv.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "docker run -d -p 9000:9000 eclecticiq/opentaxii gives a default development instance.",
+          "source_ids": [
+            "docker",
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Install from a downloaded source tarball.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL database",
+          "requirement": "configuration-dependent",
+          "scope": "The Docker image uses SQLite by default; PostgreSQL is configured with DATABASE_HOST and related variables.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "opentaxii",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Documented install route; the README lists PyPI as its download.",
+          "source_ids": [
+            "install",
+            "readme",
+            "pypi"
+          ]
+        },
+        {
+          "ecosystem": "Docker Hub",
+          "coordinate": "eclecticiq/opentaxii",
+          "channel": "default image tag",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Image named in the upstream Docker documentation.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Python versions 3.6 to 3.10.",
+          "scope": "Stated on the installation page of the 0.9.3 documentation.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "kind": "default",
+          "note": "The default container stores data in SQLite under /data and is described as a development instance.",
+          "scope": "Docker image without PostgreSQL variables.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ]
+    },
+    "a5a7aca91287bca4194c9ec1b6a29d54855a3fa4c95854138cc83cfbe527d2e8": {
+      "project_url": "https://github.com/os4ed/opensis-classic",
+      "review_status": "approved",
+      "checked_at": "2026-12-14",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "AI-reviewed primary-source facts prepared for owner review; approval means evidence eligibility. No software was installed or executed. Only the README requirements were used; the linked PDF installation guide was not read. The README notes PHP security-patched releases for October 2026 advisories.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OS4ED/openSIS-Classic/blob/fc2aac6d4ea04f4fb0e834a73eecadb1d6f864ef/README.md",
+          "title": "openSIS Classic README",
+          "kind": "upstream_repository",
+          "revision": "fc2aac6d4ea04f4fb0e834a73eecadb1d6f864ef"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Web application hosted on a server running Apache, a database and PHP.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Apache 2.4 or above; MySQL 5.7, 8.0 or MariaDB 10.4.x; PHP 8.x (a supported, security-patched release).",
+          "scope": "Community Edition 9.3 requirements stated in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "PHP 8.3.36+, 8.4.27+ or 8.5.12+ because of the PHP vulnerabilities disclosed on 2026-10-21.",
+          "scope": "The PHP runtime on the hosting server, per the README security notice.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "f3d86f73003859527ee568b177bc46894c9e3c18719038234c695346a48717b3": {
+      "project_url": "https://github.com/jinjinov/openhabittracker",
+      "review_status": "approved",
+      "checked_at": "2026-12-14",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "AI-reviewed primary-source facts prepared for owner review; approval means evidence eligibility. No software was installed or executed. Store pages were not opened; availability is as listed in the README. The Docker image is described as a Blazor Server app for one person or a household.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Jinjinov/OpenHabitTracker/blob/279c4808f04ebaabe5653d890f0cf882547df6ea/README.md",
+          "title": "OpenHabitTracker README",
+          "kind": "upstream_repository",
+          "revision": "279c4808f04ebaabe5653d890f0cf882547df6ea"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Apps for Windows, Linux and macOS are listed.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "Self-hosted Docker image that can also sync desktop and mobile apps.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "winget (installs the Microsoft Store version), Flathub and Snap Store are listed.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "docker-compose with the jinjinov/openhabittracker image.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / Linux / macOS / Android / iOS",
+          "scope": "Availability stated in the README, plus a web app and a self-hosted server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "winget",
+          "coordinate": "OpenHabitTracker",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Installs the Microsoft Store version.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "Flathub",
+          "coordinate": "net.openhabittracker.OpenHabitTracker",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Linux store listing linked from the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "Snap Store",
+          "coordinate": "openhabittracker",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Linux store listing linked from the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "Docker Hub",
+          "coordinate": "jinjinov/openhabittracker",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "Image used in the documented docker-compose.yml.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "default",
+          "note": "The documented compose file maps host port 5050 to container port 8080.",
+          "scope": "Docker self-hosting example in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Administrator username, email, password and a JWT secret are set through environment variables.",
+          "scope": "Docker self-hosting per the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
     }
   }
 }
