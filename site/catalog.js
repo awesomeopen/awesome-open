@@ -79,7 +79,6 @@
     return "";
   }
 
-  // The summary and filter share these predicates.
   function diagnosticCounts(projects, snapshot) {
     var counts = { recent: 0, older: 0, unknown: 0, "metrics-present": 0, "metrics-missing": 0 };
     projects.forEach(function (project) {
