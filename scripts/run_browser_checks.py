@@ -65,19 +65,18 @@ def make_plan(catalog, comparison=None):
                 timeout_minutes=minutes)
 
 
-def run_suite(suite, output, command=None, cwd=ROOT):
+def run_suite(suite, output):
     started = time.monotonic()
     result = dict(name=suite['name'], limitSeconds=suite['seconds'], status='failed')
-    argv = command or ['node', str(ROOT / 'scripts' / suite['script']), *suite.get('args', [])]
+    argv = ['node', str(ROOT / 'scripts' / suite['script']), *suite.get('args', [])]
     env = dict(os.environ, JAR_PAGE='index.html', BROWSER_SUITE=suite['name'],
                BROWSER_TIMING_FILE=str(output.resolve() / (suite['name'] + '-timings.json')))
     if suite.get('capturePlan'):
         env.update(BROWSER_CAPTURE_PLAN=suite['capturePlan'], SITE_SOURCE_SHA=suite['sourceSha'])
-    if command is None:
-        argv[1:1] = ['--require', str(ROOT / 'scripts/browser_timings.cjs')]
+    argv[1:1] = ['--require', str(ROOT / 'scripts/browser_timings.cjs')]
     with (output / (suite['name'] + '.log')).open('w') as log:
         try:
-            process = subprocess.Popen(argv, cwd=cwd, env=env, stdout=log,
+            process = subprocess.Popen(argv, cwd=ROOT, env=env, stdout=log,
                                        stderr=subprocess.STDOUT, start_new_session=True)
             try:
                 code = process.wait(timeout=suite['seconds'])

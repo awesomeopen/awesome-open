@@ -4,7 +4,6 @@ from html import escape
 
 from project_history import BASES, KINDS, exact_events
 
-# Short timeline labels; the full kind stays in the details and evidence text.
 TIMELINE_KINDS = {'software_rename': 'Renamed', 'repository_rename': 'Repository renamed',
                   'owner_transfer': 'Transferred'}
 
