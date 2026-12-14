@@ -40,15 +40,14 @@ from category_art import (
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "https://github.com/awesomeopen/awesome-open"
 FOOTER_PATTERN = "patterns/navypattern2.png"
-BRAND_ASSETS = {
-    "botanical-128.png": "image/png",
-    "search-loupe.png": "image/png",
-    "favicon.ico": "image/x-icon",
-    "fruit-16.png": "image/png",
-    "fruit-32.png": "image/png",
-    "fruit-96.png": "image/png",
-    "awesome-open-logo.png": "image/png",
-}
+BRAND_ASSETS = (
+    "botanical-128.png",
+    "search-loupe.png",
+    "favicon.ico",
+    "fruit-16.png",
+    "fruit-32.png",
+    "fruit-96.png",
+)
 
 
 def escape(value):
@@ -244,13 +243,6 @@ def origin_trial_meta():
 def webmcplet_list(catalog):
     """The catalog as a WebMCPlet list document, loaded at the first tool call or panel use."""
     return compact_json(build_webmcplet_list.build(catalog, SITE_URL))
-
-
-def split_name(name):
-    """The prefix treatment never changes the canonical name or identity."""
-    if name[:4].lower() == "open":
-        return f'<span class="name-prefix">{escape(name[:4])}</span><span class="name-stem">{escape(name[4:])}</span>'
-    return f'<span class="name-stem">{escape(name)}</span>'
 
 
 def attach_specimen_art(catalog, root):
@@ -735,7 +727,7 @@ def project_html(project, categories, catalog, number=0, cutouts=None, position=
     interior = plate_html(project, categories, catalog, number, cutouts, variants)
     return f'''<article class="project-card" data-leader="{"true" if leader_categories else "false"}" id="project-{pid}" data-project-id="{pid}">
  <details class="specimen-drawer">
-  <summary><span class="folio" title="Position in current results" aria-hidden="true">{position:03d}</span><span class="name-cell"><span class="specimen-name" id="name-{pid}">{split_name(project["name"])}</span>{inline_chart}</span><span class="description">{escape(project["description"])}</span><span class="license-readout">{escape(license_text)}</span><span class="drawer-sign" aria-hidden="true"></span></summary>
+  <summary><span class="folio" title="Position in current results" aria-hidden="true">{position:03d}</span><span class="name-cell"><span class="specimen-name" id="name-{pid}">{escape(project["name"])}</span>{inline_chart}</span><span class="description">{escape(project["description"])}</span><span class="license-readout">{escape(license_text)}</span><span class="drawer-sign" aria-hidden="true"></span></summary>
 {interior}
  </details>
 </article>'''
@@ -819,7 +811,7 @@ def render_html(catalog, script_url="catalog.js", root=ROOT):
         leader = "true" if project.get("leader_categories") else "false"
         return (f'<li class="row" data-id="{pid}" data-leader="{leader}"><a href="records/{pid}.html">'
                 f'<span class="row-n" aria-hidden="true">{position:03d}</span>'
-                f'<span class="row-title"><span class="specimen-name">{split_name(project["name"])}</span>{spark}</span>'
+                f'<span class="row-title"><span class="specimen-name">{escape(project["name"])}</span>{spark}</span>'
                 f'<span class="row-desc">{escape(project["description"])}</span></a></li>')
 
     rows = "\n".join(row(p, i) for i, p in enumerate(sorted(catalog["projects"], key=star_order), 1))
