@@ -113,7 +113,6 @@ def select_plan(catalog, summaries, *, job, day, slot, limit=MAX_BATCH,
     reserve = min(len(queues["unillustrated"]), (limit + 3) // 4) if limit > 1 else 0
     illustrated_count = min(len(queues["illustrated"]), limit - reserve)
     unillustrated_count = min(len(queues["unillustrated"]), limit - illustrated_count)
-    illustrated_count = min(len(queues["illustrated"]), limit - unillustrated_count)
     selected = {"illustrated": queues["illustrated"][:illustrated_count],
                 "unillustrated": queues["unillustrated"][:unillustrated_count]}
     candidates = [{"id": pid, "name": projects[pid]["name"], "url": projects[pid]["url"],

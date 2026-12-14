@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Probe every canonical URL in a catalog and record only observed HTTP facts.
+"""Record only observed HTTP facts.
 
 Implements Phase 1 (offline implementation) of the Canonical URL health
 audit contract in ``automation/canonical-url-health.md``. Python standard
@@ -7,12 +7,8 @@ library only. No network access in tests: the probe takes an injectable
 ``fetch`` callable, and the test suite replays recorded redirect chains
 through it.
 
-Owner decisions are recorded in ``automation/canonical-url-health.md``.
-
 The checker never edits the catalog, a name, a URL, an alias, or a history
-record. It writes the ``--output`` evidence file (changed-only records plus
-a sweep summary). A dry run writes that file only when ``--write-output``
-is given; without ``--fixtures`` it prints probe order and writes nothing.
+record.
 """
 
 import argparse
