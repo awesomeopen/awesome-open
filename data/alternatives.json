@@ -598,8 +598,8 @@
         {
           "name": "Granola",
           "source_url": "https://github.com/OpenWhispr/openwhispr/blob/main/README.md",
-          "checked_utc_date": "2026-10-19",
-          "scope": "Meeting transcription and notes. The README explicitly names Granola and describes meeting capture; Intel Macs lack live speaker identification and voice fingerprinting.",
+          "checked_utc_date": "2026-12-14",
+          "scope": "Meeting transcription and notes. The README explicitly names Granola and describes meeting capture. On Intel Macs, on-device speaker identification and local voice fingerprinting are unavailable; OpenWhispr Cloud meetings can still separate live remote speakers.",
           "source_quote": "The open-source and free alternative to WisprFlow and Granola.",
           "confidence": "high"
         }
