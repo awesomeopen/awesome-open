@@ -16002,6 +16002,60 @@
           "source_url": "https://github.com/error-path/opendrs/blob/eede5a161ecfcee2bf8841add8fd1eeba74eedd6/README.md"
         }
       ]
+    },
+    "58b707c94f41f68593ce781477a32001fcf66d336843ffee0f0d7362ba7be516": {
+      "project_url": "https://github.com/yfCheng-fdu/OpenGameLink",
+      "text": "OpenGameLink provides a self-hosted arcade and TypeScript toolkit for small cooperative games. Players join private rooms through a link, QR code or room code without creating accounts, and can switch games between rounds or practice with computer teammates. Developers can scaffold, validate and simulate game modules. Rooms remain in memory and end when the server restarts.",
+      "sources": [
+        {
+          "url": "https://github.com/yfCheng-fdu/OpenGameLink/blob/5e68d978c11298367cc2dd85dd4951ce09ec1efe/README.md",
+          "title": "OpenGameLink official README",
+          "revision": "5e68d978c11298367cc2dd85dd4951ce09ec1efe"
+        }
+      ],
+      "checked_at": "2026-12-14",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the summary and feature claims against the official README at the verified full Git commit. Capability and deployment statements are paraphrased from that source; candidate software was not installed or executed. Proposed for owner merge review.",
+      "features": [
+        {
+          "title": "Private cooperative rooms",
+          "text": "Invite players by link, QR code or room code, switch games between rounds, and add computer teammates for practice.",
+          "source_url": "https://github.com/yfCheng-fdu/OpenGameLink/blob/5e68d978c11298367cc2dd85dd4951ce09ec1efe/README.md"
+        },
+        {
+          "title": "Game development tools",
+          "text": "Scaffold game modules, validate their manifests and run seeded simulations using the TypeScript toolkit.",
+          "source_url": "https://github.com/yfCheng-fdu/OpenGameLink/blob/5e68d978c11298367cc2dd85dd4951ce09ec1efe/README.md"
+        }
+      ]
+    },
+    "834d66c1c1a15a62120c4c4cba77d67b2f6f0dfec306bfae1df622f11f74d264": {
+      "project_url": "https://github.com/manoswe/OpenVibeCut",
+      "text": "OpenVibeCut runs a local video editor in a browser and connects to a coding agent for editing footage. Users can trim clips, adjust word-timed captions, arrange separate media tracks, add camera moves and graphics, then revise the result manually. Exports render locally in MP4, WebM, MOV or GIF formats. Material read by the connected agent is sent to its provider.",
+      "sources": [
+        {
+          "url": "https://github.com/manoswe/OpenVibeCut/blob/359a80f1a669d7c5a65cbc9fe28a4e0464526475/README.md",
+          "title": "OpenVibeCut official README",
+          "revision": "359a80f1a669d7c5a65cbc9fe28a4e0464526475"
+        }
+      ],
+      "checked_at": "2026-12-14",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the summary and feature claims against the official README at the verified full Git commit. Capability and deployment statements are paraphrased from that source; candidate software was not installed or executed. Proposed for owner merge review.",
+      "features": [
+        {
+          "title": "Editable media tracks",
+          "text": "Arrange video, captions, graphics, camera moves, sound and music on separate tracks, with manual editing in the browser.",
+          "source_url": "https://github.com/manoswe/OpenVibeCut/blob/359a80f1a669d7c5a65cbc9fe28a4e0464526475/README.md"
+        },
+        {
+          "title": "Local exports",
+          "text": "Render edited projects on the computer as MP4, WebM, MOV or GIF files.",
+          "source_url": "https://github.com/manoswe/OpenVibeCut/blob/359a80f1a669d7c5a65cbc9fe28a4e0464526475/README.md"
+        }
+      ]
     }
   }
 }
