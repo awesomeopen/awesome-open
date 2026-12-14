@@ -40,14 +40,15 @@ from category_art import (
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "https://github.com/awesomeopen/awesome-open"
 FOOTER_PATTERN = "patterns/navypattern2.png"
-BRAND_ASSETS = (
-    "botanical-128.png",
-    "search-loupe.png",
-    "favicon.ico",
-    "fruit-16.png",
-    "fruit-32.png",
-    "fruit-96.png",
-)
+BRAND_ASSETS = {
+    "botanical-128.png": "image/png",
+    "search-loupe.png": "image/png",
+    "favicon.ico": "image/x-icon",
+    "fruit-16.png": "image/png",
+    "fruit-32.png": "image/png",
+    "fruit-96.png": "image/png",
+    "awesome-open-logo.png": "image/png",
+}
 
 
 def escape(value):
