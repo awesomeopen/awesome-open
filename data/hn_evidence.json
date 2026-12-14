@@ -169792,6 +169792,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "Open Monograph Press",
+        "OMP",
         "github.com/pkp/omp"
       ],
       "monthly_counts": [
@@ -169824,14 +169825,237 @@
       "story_count": 0,
       "active_months": 0,
       "stories": [],
-      "excluded_candidates": [],
+      "excluded_candidates": [
+        {
+          "id": "47625601",
+          "title": "I filed an IETF draft for multi-radio proximity mesh standard-gap real?",
+          "url": "https://datatracker.ietf.org/doc/draft-patel-omp-proximity-mesh/",
+          "created_at": "2026-04-03T11:48:53+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47625601",
+          "source_url": "https://hn.algolia.com/api/v1/items/47625601",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47822783",
+          "title": "Monitor your Pi / OMP sessions",
+          "url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard",
+          "created_at": "2026-04-19T08:42:09+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47822783",
+          "source_url": "https://hn.algolia.com/api/v1/items/47822783",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48343158",
+          "title": "OMP – pi agent with batteries included and a coding agent with the IDE wired in",
+          "url": "https://omp.sh/",
+          "created_at": "2026-05-31T04:57:59+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48343158",
+          "source_url": "https://hn.algolia.com/api/v1/items/48343158",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48828449",
+          "title": "Omp",
+          "url": "https://omp.sh/",
+          "created_at": "2026-07-08T06:48:36+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48828449",
+          "source_url": "https://hn.algolia.com/api/v1/items/48828449",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48994611",
+          "title": "Oh-my-pi: A coding agent with the IDE wired in",
+          "url": "https://omp.sh/",
+          "created_at": "2026-07-21T16:32:45+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48994611",
+          "source_url": "https://hn.algolia.com/api/v1/items/48994611",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49119034",
+          "title": "Send your VSCode context to OMP",
+          "url": "https://github.com/klondikemarlen/omp-send-context/tree/main",
+          "created_at": "2026-07-31T04:31:52+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=49119034",
+          "source_url": "https://hn.algolia.com/api/v1/items/49119034",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49145463",
+          "title": "Having fun with oh my pi, DeepSeek-V4-Flash, GPT-5.6 Luna and Antigravity CLI",
+          "url": "https://flashblaze.xyz/posts/having-fun-with-omp-deepseek-luna-and-agy/",
+          "created_at": "2026-08-02T15:23:59+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49145463",
+          "source_url": "https://hn.algolia.com/api/v1/items/49145463",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49526765",
+          "title": "Pi vs. OMP (Oh My Pi Agent)",
+          "url": "https://composio.dev/content/pi-vs-omp",
+          "created_at": "2026-09-01T19:23:10+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49526765",
+          "source_url": "https://hn.algolia.com/api/v1/items/49526765",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49788876",
+          "title": "Using Jev as an LLM Linter for OMP (Pi) Agent",
+          "url": "https://github.com/goulinkh/omp-semantic-policy",
+          "created_at": "2026-09-21T15:52:56+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49788876",
+          "source_url": "https://hn.algolia.com/api/v1/items/49788876",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50281121",
+          "title": "An Ode to OMP",
+          "url": "https://probsteide.com/notes/oh-my-pi.html",
+          "created_at": "2026-10-28T21:25:25+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50281121",
+          "source_url": "https://hn.algolia.com/api/v1/items/50281121",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50431613",
+          "title": "OMP disables Google Antigravity subs due to Google disabling accounts",
+          "url": "https://github.com/can1357/oh-my-pi/pull/18622",
+          "created_at": "2026-11-09T20:31:48+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50431613",
+          "source_url": "https://hn.algolia.com/api/v1/items/50431613",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2Fpkp%2Fomp&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
+      "broad_stories": [
+        {
+          "id": "47625601",
+          "title": "I filed an IETF draft for multi-radio proximity mesh standard-gap real?",
+          "url": "https://datatracker.ietf.org/doc/draft-patel-omp-proximity-mesh/",
+          "created_at": "2026-04-03T11:48:53+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47625601",
+          "source_url": "https://hn.algolia.com/api/v1/items/47625601",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47822783",
+          "title": "Monitor your Pi / OMP sessions",
+          "url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard",
+          "created_at": "2026-04-19T08:42:09+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47822783",
+          "source_url": "https://hn.algolia.com/api/v1/items/47822783",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48343158",
+          "title": "OMP – pi agent with batteries included and a coding agent with the IDE wired in",
+          "url": "https://omp.sh/",
+          "created_at": "2026-05-31T04:57:59+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48343158",
+          "source_url": "https://hn.algolia.com/api/v1/items/48343158",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48828449",
+          "title": "Omp",
+          "url": "https://omp.sh/",
+          "created_at": "2026-07-08T06:48:36+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48828449",
+          "source_url": "https://hn.algolia.com/api/v1/items/48828449",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48994611",
+          "title": "Oh-my-pi: A coding agent with the IDE wired in",
+          "url": "https://omp.sh/",
+          "created_at": "2026-07-21T16:32:45+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48994611",
+          "source_url": "https://hn.algolia.com/api/v1/items/48994611",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49119034",
+          "title": "Send your VSCode context to OMP",
+          "url": "https://github.com/klondikemarlen/omp-send-context/tree/main",
+          "created_at": "2026-07-31T04:31:52+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=49119034",
+          "source_url": "https://hn.algolia.com/api/v1/items/49119034",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49145463",
+          "title": "Having fun with oh my pi, DeepSeek-V4-Flash, GPT-5.6 Luna and Antigravity CLI",
+          "url": "https://flashblaze.xyz/posts/having-fun-with-omp-deepseek-luna-and-agy/",
+          "created_at": "2026-08-02T15:23:59+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49145463",
+          "source_url": "https://hn.algolia.com/api/v1/items/49145463",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49526765",
+          "title": "Pi vs. OMP (Oh My Pi Agent)",
+          "url": "https://composio.dev/content/pi-vs-omp",
+          "created_at": "2026-09-01T19:23:10+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49526765",
+          "source_url": "https://hn.algolia.com/api/v1/items/49526765",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49788876",
+          "title": "Using Jev as an LLM Linter for OMP (Pi) Agent",
+          "url": "https://github.com/goulinkh/omp-semantic-policy",
+          "created_at": "2026-09-21T15:52:56+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49788876",
+          "source_url": "https://hn.algolia.com/api/v1/items/49788876",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50281121",
+          "title": "An Ode to OMP",
+          "url": "https://probsteide.com/notes/oh-my-pi.html",
+          "created_at": "2026-10-28T21:25:25+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50281121",
+          "source_url": "https://hn.algolia.com/api/v1/items/50281121",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50431613",
+          "title": "OMP disables Google Antigravity subs due to Google disabling accounts",
+          "url": "https://github.com/can1357/oh-my-pi/pull/18622",
+          "created_at": "2026-11-09T20:31:48+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50431613",
+          "source_url": "https://hn.algolia.com/api/v1/items/50431613",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 11,
       "broad_monthly_counts": [
         0,
         0,
@@ -169849,16 +170073,17 @@
         0,
         0,
         0,
+        2,
+        1,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        3,
+        1,
+        2,
+        1,
+        1
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -175328,6 +175553,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=openSIS+Community+Edition&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=openSIS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "active_months": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_queries": [
+        "OpenASHA",
+        "github.com/rhematt/OpenASHA"
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Frhematt%2FOpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenASHA&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_story_count": 0,
+      "coverage": "catalog-url-only",
+      "domains": [],
+      "eligible": false,
+      "exact_urls": [],
+      "identity_sources": [
+        "https://github.com/rhematt/OpenASHA"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "name": "OpenASHA",
+      "queries": [
+        "github.com/rhematt/OpenASHA"
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Frhematt%2FOpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "readme_url": "https://github.com/rhematt/OpenASHA",
+      "repositories": [
+        "rhematt/OpenASHA"
+      ],
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "search_url": "https://hn.algolia.com/?q=github.com%2Frhematt%2FOpenASHA&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "slug": "catalog-6ffc27164658c313",
+      "story_count": 0,
+      "title_aliases": [],
+      "stories": [],
+      "excluded_candidates": [],
+      "broad_stories": []
     },
     {
       "name": "OpenClinica",
@@ -372887,7 +373204,7 @@
     },
     "https://github.com/pkp/omp": {
       "pending": {},
-      "pending_identity_key": "9ed86ee2bb218786097739dd7d91db65946c51435446e0df32d382bd1d541de1",
+      "pending_identity_key": "a28f0f4239f319e4526759de9625379b2964d68e810cb495eba54b8297953728",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -372914,7 +373231,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-09T14:24:48.706797+00:00",
+      "checked_at": "2026-12-14T19:34:47.345291+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -372942,7 +373259,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "9ed86ee2bb218786097739dd7d91db65946c51435446e0df32d382bd1d541de1",
+        "identity_key": "a28f0f4239f319e4526759de9625379b2964d68e810cb495eba54b8297953728",
         "project": {
           "name": "Open Monograph Press",
           "slug": "catalog-5a544a968dec704f",
@@ -372963,6 +373280,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "Open Monograph Press",
+            "OMP",
             "github.com/pkp/omp"
           ],
           "monthly_counts": [
@@ -372995,14 +373313,237 @@
           "story_count": 0,
           "active_months": 0,
           "stories": [],
-          "excluded_candidates": [],
+          "excluded_candidates": [
+            {
+              "id": "47625601",
+              "title": "I filed an IETF draft for multi-radio proximity mesh standard-gap real?",
+              "url": "https://datatracker.ietf.org/doc/draft-patel-omp-proximity-mesh/",
+              "created_at": "2026-04-03T11:48:53+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47625601",
+              "source_url": "https://hn.algolia.com/api/v1/items/47625601",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47822783",
+              "title": "Monitor your Pi / OMP sessions",
+              "url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard",
+              "created_at": "2026-04-19T08:42:09+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47822783",
+              "source_url": "https://hn.algolia.com/api/v1/items/47822783",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48343158",
+              "title": "OMP – pi agent with batteries included and a coding agent with the IDE wired in",
+              "url": "https://omp.sh/",
+              "created_at": "2026-05-31T04:57:59+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48343158",
+              "source_url": "https://hn.algolia.com/api/v1/items/48343158",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48828449",
+              "title": "Omp",
+              "url": "https://omp.sh/",
+              "created_at": "2026-07-08T06:48:36+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48828449",
+              "source_url": "https://hn.algolia.com/api/v1/items/48828449",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48994611",
+              "title": "Oh-my-pi: A coding agent with the IDE wired in",
+              "url": "https://omp.sh/",
+              "created_at": "2026-07-21T16:32:45+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48994611",
+              "source_url": "https://hn.algolia.com/api/v1/items/48994611",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49119034",
+              "title": "Send your VSCode context to OMP",
+              "url": "https://github.com/klondikemarlen/omp-send-context/tree/main",
+              "created_at": "2026-07-31T04:31:52+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=49119034",
+              "source_url": "https://hn.algolia.com/api/v1/items/49119034",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49145463",
+              "title": "Having fun with oh my pi, DeepSeek-V4-Flash, GPT-5.6 Luna and Antigravity CLI",
+              "url": "https://flashblaze.xyz/posts/having-fun-with-omp-deepseek-luna-and-agy/",
+              "created_at": "2026-08-02T15:23:59+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49145463",
+              "source_url": "https://hn.algolia.com/api/v1/items/49145463",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49526765",
+              "title": "Pi vs. OMP (Oh My Pi Agent)",
+              "url": "https://composio.dev/content/pi-vs-omp",
+              "created_at": "2026-09-01T19:23:10+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49526765",
+              "source_url": "https://hn.algolia.com/api/v1/items/49526765",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49788876",
+              "title": "Using Jev as an LLM Linter for OMP (Pi) Agent",
+              "url": "https://github.com/goulinkh/omp-semantic-policy",
+              "created_at": "2026-09-21T15:52:56+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49788876",
+              "source_url": "https://hn.algolia.com/api/v1/items/49788876",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50281121",
+              "title": "An Ode to OMP",
+              "url": "https://probsteide.com/notes/oh-my-pi.html",
+              "created_at": "2026-10-28T21:25:25+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50281121",
+              "source_url": "https://hn.algolia.com/api/v1/items/50281121",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50431613",
+              "title": "OMP disables Google Antigravity subs due to Google disabling accounts",
+              "url": "https://github.com/can1357/oh-my-pi/pull/18622",
+              "created_at": "2026-11-09T20:31:48+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50431613",
+              "source_url": "https://hn.algolia.com/api/v1/items/50431613",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2Fpkp%2Fomp&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-          "broad_stories": [],
-          "broad_story_count": 0,
+          "broad_stories": [
+            {
+              "id": "47625601",
+              "title": "I filed an IETF draft for multi-radio proximity mesh standard-gap real?",
+              "url": "https://datatracker.ietf.org/doc/draft-patel-omp-proximity-mesh/",
+              "created_at": "2026-04-03T11:48:53+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47625601",
+              "source_url": "https://hn.algolia.com/api/v1/items/47625601",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47822783",
+              "title": "Monitor your Pi / OMP sessions",
+              "url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard",
+              "created_at": "2026-04-19T08:42:09+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47822783",
+              "source_url": "https://hn.algolia.com/api/v1/items/47822783",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48343158",
+              "title": "OMP – pi agent with batteries included and a coding agent with the IDE wired in",
+              "url": "https://omp.sh/",
+              "created_at": "2026-05-31T04:57:59+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48343158",
+              "source_url": "https://hn.algolia.com/api/v1/items/48343158",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48828449",
+              "title": "Omp",
+              "url": "https://omp.sh/",
+              "created_at": "2026-07-08T06:48:36+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48828449",
+              "source_url": "https://hn.algolia.com/api/v1/items/48828449",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48994611",
+              "title": "Oh-my-pi: A coding agent with the IDE wired in",
+              "url": "https://omp.sh/",
+              "created_at": "2026-07-21T16:32:45+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48994611",
+              "source_url": "https://hn.algolia.com/api/v1/items/48994611",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49119034",
+              "title": "Send your VSCode context to OMP",
+              "url": "https://github.com/klondikemarlen/omp-send-context/tree/main",
+              "created_at": "2026-07-31T04:31:52+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=49119034",
+              "source_url": "https://hn.algolia.com/api/v1/items/49119034",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49145463",
+              "title": "Having fun with oh my pi, DeepSeek-V4-Flash, GPT-5.6 Luna and Antigravity CLI",
+              "url": "https://flashblaze.xyz/posts/having-fun-with-omp-deepseek-luna-and-agy/",
+              "created_at": "2026-08-02T15:23:59+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49145463",
+              "source_url": "https://hn.algolia.com/api/v1/items/49145463",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49526765",
+              "title": "Pi vs. OMP (Oh My Pi Agent)",
+              "url": "https://composio.dev/content/pi-vs-omp",
+              "created_at": "2026-09-01T19:23:10+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49526765",
+              "source_url": "https://hn.algolia.com/api/v1/items/49526765",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49788876",
+              "title": "Using Jev as an LLM Linter for OMP (Pi) Agent",
+              "url": "https://github.com/goulinkh/omp-semantic-policy",
+              "created_at": "2026-09-21T15:52:56+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49788876",
+              "source_url": "https://hn.algolia.com/api/v1/items/49788876",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50281121",
+              "title": "An Ode to OMP",
+              "url": "https://probsteide.com/notes/oh-my-pi.html",
+              "created_at": "2026-10-28T21:25:25+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50281121",
+              "source_url": "https://hn.algolia.com/api/v1/items/50281121",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50431613",
+              "title": "OMP disables Google Antigravity subs due to Google disabling accounts",
+              "url": "https://github.com/can1357/oh-my-pi/pull/18622",
+              "created_at": "2026-11-09T20:31:48+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50431613",
+              "source_url": "https://hn.algolia.com/api/v1/items/50431613",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 11,
           "broad_monthly_counts": [
             0,
             0,
@@ -373020,22 +373561,23 @@
             0,
             0,
             0,
+            2,
+            1,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            3,
+            1,
+            2,
+            1,
+            1
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OMP&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=Open+Monograph+Press&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fpkp%2Fomp&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Monograph+Press&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-09T14:24:48.706797+00:00"
+        "collected_at": "2026-12-14T19:34:47.345291+00:00"
       },
       "status": "ok"
     },
@@ -821762,34 +822304,163 @@
         "collected_at": "2026-12-13T20:35:52.314997+00:00"
       },
       "status": "ok"
+    },
+    "https://github.com/rhematt/openasha": {
+      "status": "ok",
+      "checked_at": "2026-12-14T19:28:17.662749+00:00",
+      "last_good": {
+        "identity_key": "403c6b9e3e2662d553335785f3459bffcb9fb2fe1cb4189597f8f12652f01313",
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "project": {
+          "active_months": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_queries": [
+            "OpenASHA",
+            "github.com/rhematt/OpenASHA"
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Frhematt%2FOpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenASHA&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_story_count": 0,
+          "coverage": "catalog-url-only",
+          "domains": [],
+          "eligible": false,
+          "exact_urls": [],
+          "identity_sources": [
+            "https://github.com/rhematt/OpenASHA"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "OpenASHA",
+          "queries": [
+            "github.com/rhematt/OpenASHA"
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Frhematt%2FOpenASHA&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "readme_url": "https://github.com/rhematt/OpenASHA",
+          "repositories": [
+            "rhematt/OpenASHA"
+          ],
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Frhematt%2FOpenASHA&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "slug": "catalog-6ffc27164658c313",
+          "story_count": 0,
+          "title_aliases": [],
+          "stories": [],
+          "excluded_candidates": [],
+          "broad_stories": []
+        },
+        "collected_at": "2026-12-14T19:28:17.662749+00:00"
+      },
+      "pending": {}
     }
   },
   "budget": {
     "utc_date": "2026-12-14",
-    "requests_used": 24,
+    "requests_used": 29,
     "limit": 160,
     "paused": false,
-    "projects_used": 1,
+    "projects_used": 3,
     "project_limit": 50,
     "attempted_urls": [
-      "https://github.com/sindresorhus/open"
+      "https://github.com/rhematt/openasha",
+      "https://github.com/sindresorhus/open",
+      "https://github.com/pkp/omp"
     ],
     "lane_projects": {
-      "new": 0,
-      "refresh": 0,
+      "new": 1,
+      "refresh": 1,
       "continuation": 1
     },
     "lane_requests": {
-      "new": 0,
-      "refresh": 0,
+      "new": 2,
+      "refresh": 3,
       "continuation": 24
     }
   },
   "selection_report": {
-    "catalog_projects": 629,
-    "due_projects": 1,
-    "attempted_projects": 0,
-    "current_window_projects": 628,
+    "catalog_projects": 630,
+    "due_projects": 2,
+    "attempted_projects": 1,
+    "current_window_projects": 629,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
@@ -823062,6 +823733,10 @@
     },
     "https://opendss.epri.com": {
       "observation": "4c94bb5c59a09ec1b1e6435f1bac6428a5c941d5f064d75c1fe0edb3c2e1bb6d",
+      "monthly_maximum": 608
+    },
+    "https://github.com/pkp/omp": {
+      "observation": "2d4f6deed43e7626ff6f9b44c602f41a6d07373c2de6bb946348976de0da7cb5",
       "monthly_maximum": 608
     }
   }
