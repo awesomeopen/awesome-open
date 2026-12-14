@@ -82,7 +82,6 @@ def identity_reason(story, project):
         prefix = '/' + repo.lower()
         if host == 'github.com' and (path == prefix or path.startswith(prefix + '/')):
             return 'repository: ' + repo
-    title = story.get('title') or ''
     for alias in project['title_aliases']:
         if re.search(r'(?<!\w)' + re.escape(alias) + r'(?!\w)', title, re.I):
             context = project.get('title_context_pattern')
