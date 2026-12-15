@@ -189,6 +189,7 @@
 | [Open Walnut](https://github.com/EvanZhang008/open-walnut) | Self-hosted web workspace for local and remote Claude Code sessions, change review, tasks, notes, and memory. |
 | [Open Watcom v2](https://github.com/open-watcom/open-watcom-v2) | Suite of C, C++, and Fortran compilers and development tools continuing Open Watcom. |
 | [OpenWhisk](https://github.com/apache/openwhisk) | Serverless cloud platform for event-driven functions. |
+| [Unique Interface](https://github.com/uniqueopensource/unique-interface) | Turn Python functions into browser interfaces with file uploads and streaming outputs. |
 
 ## Infrastructure
 
