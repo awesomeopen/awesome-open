@@ -1,10 +1,11 @@
 # Awesome List Builder
 
-The [Expert workbench](https://github.com/awesomeopen/awesome-open/pull/512) opens on **Form AL–01**. Choose **Run example** to watch four project blocks become a list. The example uses the local index and simulates agent activity. Decide whether Gazebo belongs in Simulation, correct a recommendation and replay the example. **Read draft** shows the decisions the next agent can retrieve.
+The [Expert workbench](https://github.com/awesomeopen/awesome-open/pull/512) opens on **Form AL–01**. Under **The Expert**, choose **Run example** to watch four project blocks become a list. The example uses the local index and simulates agent activity. Use **Stop** to return to the starting view. Choose **Keep** or **No** for Gazebo, correct a recommendation and run the example again. **Read draft** shows the decisions the next agent can retrieve.
 
 For a personal list, type in the title or brief on the sheet or use **New list**. Include a title, a brief, or project names and links. **Build list** uses only those inputs and the local index. **Open draft** reopens a saved edition.
 
-- **Overview** shows the ruled form, or a section outline for a longer collection. **List** shows recommendations in context. **Close-up** opens the selected item with evidence and its history. Select the surrounding desk or press Escape to return.
+- **List** folds the form into readable recommendations. **Form** is the starting distance. Select any numbered field to enter **Close-up** on that project. The sheet recedes and the same fields become editable. Apply the changes or press Escape to return to your previous distance.
+- A blue outline identifies a prefilled value. Typing your own correction clears it. **Why include this** holds your private recommendation rationale. The **ⓘ** button in Close-up opens source rows, history, related candidates and **Revisit when**. The Builder suggests a review trigger from link status and review cadence. A WebMCP agent can refine it. Your override stays in the private draft.
 - Research stays on the left and forms stay on the right. Light blue marks lookups, blue marks form proposals and purple identifies agent activity. A yellow question points to a decision for **The Expert**. Like cases can be reviewed together. Use **Undo** to reverse a decision.
 - The **pink glasses** preview the included public records and WebMCPlet search. Return to the workbench to resume an unfinished edit. Apply the edit before saving or publishing.
 - Use **Publish** to review a specific edition. The exported README includes **Ready for your agent to style** with directions for restyling semantic HTML and preserving search and citations.

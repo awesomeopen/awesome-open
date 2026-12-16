@@ -1,5 +1,5 @@
 import {bindReaderSearch} from './bridge.mjs'
-import {esc as h,draft,examples,validate,safe} from './model.mjs'
+import {esc as h,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
 import {publication,project} from './output.mjs'
 import {icon} from './icons.mjs'
 
@@ -7,6 +7,7 @@ export const subjects={robotics:'Industrial robotics',video:'Video editing',data
 export function specimen(key,index){
   const d=draft(examples[key],index)
   d.example=key
+  for(const item of d.items)item.manual=[]
   // One genuine scope decision, confined to the example. A personal brief keeps its own seeds.
   const x=d.items.find(x=>x.name===({robotics:'Gazebo',video:'Blender',data:'PostgreSQL'})[key])
   if(x)x.status='review'
@@ -27,21 +28,49 @@ export function decisions(d){
   const ready=review.filter(x=>x.url)
   return {review,missing,ready,count:missing.length+Number(ready.length>0)}
 }
-const field=(label,value,kind='')=>`<span class="cell ${kind}"><small>${h(label)}</small><span>${h(value)}</span></span>`
+// The sheet and its active form share field order, numbering and labels.
+const columns=[
+  ['name','Project',160],['section','Section'],['url','Project URL',1400],
+  ['description','Recommendation',1500],['evidence','Evidence URL',1400]
+]
 const urlText=url=>safe(url)?url.slice(8).replace(/\/$/,''):''
+function grid(x,n,sections,empty){
+  const own=manualFields(x)
+  return columns.map(([key,label,max],i)=>{
+    const value=empty&&key!=='name'?'':x[key]||''
+    const title=`<small><span>2.${n}${'abcde'[i]}</span> ${label}</small>`
+    const attrs=`class="cell ${key}" data-field="${key}"${value&&!own.includes(key)?' data-auto':''}`
+    const url=key==='url'||key==='evidence'
+    if(!sections){
+      return `<span ${attrs}>${title}<span class="value">${h(url?urlText(value):value)}</span></span>`
+    }
+    const props=`name="${key}" aria-label="${label}"${max?' maxlength="'+max+'"':''}`
+    let control
+    if(key==='section')control=`<select ${props}>${sections.map(s=>`<option value="${s.id}" ${s.id===value?'selected':''}>${h(s.title)}</option>`).join('')}</select>`
+    else if(key==='description')control=`<textarea ${props} rows="2">${h(value)}</textarea>`
+    else control=`<input ${props} ${url?'type="url" placeholder="https://"':'required'} value="${h(value)}">`
+    return `<label ${attrs}>${title}${control}</label>`
+  }).join('')
+}
 export function sheetRow(x,s,n,empty){
-  const show=value=>empty?'':value
-  const key='2.'+n
-  return `<div class="record" id="p-${x.id}">
-   <button type="button" class="ruled editable" data-act="entry" data-v="${x.id}" aria-label="Edit ${h(x.name)}">
-    ${field(key+'a  Project',x.name,'project')}
-    ${field(key+'b  Section',show(s.title))}
-    ${field(key+'c  Project URL',show(urlText(x.url)))}
-    ${field(key+'d  Recommendation',show(x.description),'summary')}
-    ${field(key+'e  Evidence URL',show(urlText(x.evidence)))}
-   </button>
-   ${empty?'':`<div class="footnote"><span>${x.refs.length} source rows · ${h(x.date)}</span><span>${x.misses===2?'Unavailable':x.status==='review'?'Pending':'Included'}</span></div>`}
-   <div id="slot-${x.id}"></div></div>`
+  return `<button type="button" class="ruled editable" data-act="entry" data-v="${x.id}" aria-label="Edit ${h(x.name)}">
+    ${grid({...x,section:s.title},n,null,empty)}
+  </button>`
+}
+export function entryFields(d,x,n,options){
+  const statuses=Object.entries(options).map(([k,t])=>`<option value="${k}" ${k===x.status?'selected':''}>${t}</option>`).join('')
+  return `<div class="ruled">${grid(x,n,d.sections,false)}</div>
+    <div class="judgment">
+      <label>Why include this <small>· private</small><textarea rows="1" name="reason" maxlength="1500" placeholder="What would you tell a colleague?">${h(x.reason)}</textarea></label>
+      <label>Decision<select name="status">${statuses}</select></label>
+    </div>
+    <dialog id="entryInfo" aria-labelledby="infoTitle">
+      <div class="row"><h2 id="infoTitle">${h(x.name||'Project details')}</h2><button type="button" data-act="dismiss-info" aria-label="Close details">${icon('close')}</button></div>
+      <div class="stack">
+        <label>Revisit when <small>· private</small><input name="revisit" maxlength="5000" value="${h(revisitHint(d,x))}" toolparamdescription="Prefill a concrete review trigger based on the project evidence or the list cadence. Keep any Expert correction." ${manualFields(x).includes('revisit')?'':'data-auto'}></label>
+        <div id="support"></div>
+      </div>
+    </dialog>`
 }
 
 export function instruments({d,index,locked,starter,changes,ranks,needs}){
@@ -63,6 +92,7 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
     tool('publish','Settings','note',disabled)+
     `<div class="expert">
      ${block('The Expert','(you)','edit')}
+     <div id="run"></div>
      ${!starter&&d?`<div class="issues">
        ${changes?tool('refresh',changes+' source changes','repeat',disabled):''}
        ${needs.count?tool('resolve',jump?'Review '+h(jump.name):'Review '+needs.review.length+' entries','help',disabled,jump?.id||''):''}

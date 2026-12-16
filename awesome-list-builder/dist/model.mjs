@@ -74,6 +74,7 @@ export function add(d,x,group,origin='The Expert',status='included'){
   if(existing)return existing
   const item={id:id(),name:x.name.slice(0,160),url:safe(x.url),description:x.description||'',section:section(d,group||'Projects'),origin,status,refs:[],evidence:'',reason:'',revisit:'',date:today(),...x}
   item.url=safe(item.url)
+  item.manual=origin==='The Expert'?['name','url','section','description','evidence']:[]
   if(!item.url)item.status='review'
   d.items.push(item)
   return item
@@ -115,7 +116,7 @@ export function draft(brief,data,attachments=''){
     const match=new RegExp('(?:^|[^a-z0-9])'+name.replaceAll(' ','\\s*')+'(?:$|[^a-z0-9])','i').test(all)
     if(match){
       const url='https://'+host
-      add(d,{name,url,description,seed:true,evidence:url},group,'Brief')
+      add(d,{name,url,description,seed:true,evidence:url},group,'Brief').manual=['name']
     }
   }
   const links=[...all.matchAll(/(?:\[([^\]\n]+)\]\()?(https:\/\/[^\s<>)"']+)/g)]
@@ -126,7 +127,8 @@ export function draft(brief,data,attachments=''){
     const source=data.sources.find(s=>canonical(s.url)===canonical(url))
     if(source){if(!d.citations.includes(source.repo))d.citations.push(source.repo);continue}
     const name=label||u.pathname.split('/').filter(Boolean).at(-1)||u.hostname
-    add(d,{name:name.slice(0,155),url,seed:true},'Projects','Brief')
+    const linked=add(d,{name:name.slice(0,155),url,seed:true},'Projects','Brief')
+    linked.manual=[...new Set([...linked.manual,'url',...(label?['name']:[])])]
   }
   const list=brief.match(/\b(?:include|including|start with|seeds?|already know|such as)\s*:?\s+(.+?)(?:[.!?](?:\s|$)|\n|$)/i)?.[1]||''
   const attached=attachments.split('\n').filter(s=>s&&!s.includes('https://')).slice(0,50)
@@ -136,7 +138,7 @@ export function draft(brief,data,attachments=''){
     if(!name||name.length>85||name.includes('://')||d.items.some(e=>key(e.name)===key(name)))continue
     const rows=data.sources.flatMap(s=>s.entries.filter(e=>key(e.name)===key(name)))
     const e=rows[0],unique=new Set(rows.map(e=>canonical(e.url))).size===1
-    add(d,{name,url:unique?e.url:'',seed:true},e?.section||'Projects','Brief','review')
+    add(d,{name,url:unique?e.url:'',seed:true},e?.section||'Projects','Brief','review').manual=['name']
   }
   if(!d.items.length&&typical){
     for(const [name,host,group,description] of seeds.slice(...typical)){
@@ -159,6 +161,17 @@ export function merge(d,from,to){
   d.items.filter(x=>x.section===from).forEach(x=>x.section=to)
   d.sections=d.sections.filter(s=>s.id!==from)
 }
+export const entryKeys=['name','section','url','description','evidence','reason','revisit']
+export function manualFields(x){
+  // Older drafts recorded authorship per entry.
+  return x.manual??(['Founder','The Expert'].includes(x.origin)?entryKeys.filter(k=>x[k]):[])
+}
+export function revisitHint(d,x){
+  if(x.revisit)return x.revisit
+  if(x.misses)return 'When the project link is checked again'
+  if(!x.url&&x.id)return 'When a project URL is available'
+  return d.cadence?d.cadence+' review or when the source changes':'When the source changes'
+}
 export function validate(d){
   const list=Array.isArray,validId=s=>/^a[a-f0-9]{16}$/.test(s)
   if(!d||d.version!==1||!validId(d.id)||!Number.isSafeInteger(d.rev)||!list(d.items)||!list(d.sections)||!list(d.audit)||!list(d.history)||!list(d.ignored)||!list(d.citations)||!d.sections.length||d.sections.length>500||d.items.length>2500||!d.checks||typeof d.checks!=='object')throw Error('Choose a valid Builder draft.')
@@ -179,6 +192,7 @@ export function validate(d){
     if(!s.title.trim()||s.title.length>110)throw Error('Enter a short section title.')
   }
   for(const x of d.items){
+    if(x.manual!==undefined&&(!list(x.manual)||!x.manual.every(k=>entryKeys.includes(k))))throw Error('Check field ownership.')
     strings(x,'name url description section origin status evidence reason revisit date')
     if(!x.name.trim()||x.name.length>160||x.refs?.length>100||x.description.length>1500||![x.url,x.evidence].every(u=>!u||safe(u))||!list(x.refs)||!d.sections.some(s=>s.id===x.section)||!['included','review','deferred','excluded'].includes(x.status))throw Error('Check the project name, section and HTTPS links.')
     if(x.status==='included'&&!safe(x.url))throw Error('Add a public HTTPS project URL before including '+x.name+'.')

@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import {specimen,personal,decisions,sheetRow,subjects} from '../dist/workbench.mjs'
-import {validate,add} from '../dist/model.mjs'
+import {specimen,personal,decisions,sheetRow,subjects,entryFields} from '../dist/workbench.mjs'
+import {validate,add,revisitHint} from '../dist/model.mjs'
 import {project,publication} from '../dist/output.mjs'
 
 const index=JSON.parse(fs.readFileSync(new URL('../dist/sources.json',import.meta.url),'utf8'))
@@ -50,4 +50,21 @@ test('reader and ZIP share sanitized public records and the styling handoff',()=
   assert.match(blank,/ROS 2/)
   assert.doesNotMatch(blank,/alert/)
   assert.match(sheetRow(d.items[0],d.sections[0],1,false),/&lt;script&gt;/)
+})
+
+test('Form and Close-up share field labels and respect per-field corrections',()=>{
+  const d=specimen('robotics',index),x=d.items[0],s=d.sections[0]
+  const labels=html=>Array.from(html.matchAll(/data-field="(\w+)"/g),m=>m[1])
+  const row=sheetRow(x,s,1,false)
+  assert.deepEqual(labels(row),labels(entryFields(d,x,1,{})))
+  assert.equal(row.match(/data-auto/g).length,5)
+  x.manual=['url','description']
+  const copy=validate(structuredClone(d))
+  assert.equal(sheetRow(copy.items[0],s,1,false).match(/data-auto/g).length,3)
+  assert.match(revisitHint(d,x),/Monthly/)
+  x.revisit='After the trial'
+  assert.equal(revisitHint(d,x),'After the trial')
+  assert.doesNotMatch(JSON.stringify(project(d)),/After the trial|manual/)
+  x.manual='url'
+  assert.throws(()=>validate(d))
 })
