@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-16T09:53:38Z",
+  "collected_at": "2026-12-16T10:40:59Z",
   "method_version": "1",
   "provider_retry_after": {
-    "languages": null,
-    "release": null,
+    "languages": "2026-12-16T11:40:59Z",
+    "release": "2026-12-16T11:40:59Z",
     "scorecard": null
   },
   "repositories": {
@@ -5845,14 +5845,14 @@
     "cveburak/openwaap": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T08:48:39Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": null,
-        "etag": "\"f35872698a3ecd1da88412028638968ae628bcb96ab3aa0ceb7a744fcfef4bde\"",
+        "etag": "\"fa4eeb11a91c3db3c10dff712c35bf20b58d6b41abb3aaec8dda7948fab1f5f1\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-09T08:48:39Z",
-          "observed_at": "2026-12-09T08:48:39Z",
+          "fetched_at": "2026-12-16T10:40:59Z",
+          "observed_at": "2026-12-16T10:40:59Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5860,7 +5860,7 @@
             "Go": 529712
           }
         },
-        "last_success_at": "2026-12-09T08:48:39Z",
+        "last_success_at": "2026-12-16T10:40:59Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cveburak/openwaap/languages",
         "status": "available",
@@ -6146,7 +6146,7 @@
     "dev-krish-xyz/openstore": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T01:22:05Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -8176,7 +8176,7 @@
     "facebook/openzl": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T01:22:05Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -9737,7 +9737,7 @@
     "gptchatly/openbrender": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T12:13:57Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -10733,7 +10733,7 @@
     "hzdavy/openmijia": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T13:48:20Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -13565,7 +13565,7 @@
     "lawlaw09/opendam": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T20:31:34Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -15540,7 +15540,7 @@
     "multi-applications/opentunes": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T20:37:38Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -16292,7 +16292,7 @@
     "noemauser/openfeed": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T20:37:38Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -16420,7 +16420,7 @@
     "nvidia/openshell": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-10T20:37:38Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -25373,30 +25373,31 @@
     "openfilm/openfilm": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T19:00:39Z",
-        "error": "not_found",
-        "etag": null,
-        "fetch_status": "not_found",
-        "http_status": 404,
+        "checked_at": "2026-12-16T10:40:59Z",
+        "error": null,
+        "etag": "\"de95ab825f4d5cd731b4bd7adc49ff7a30b8bd196aee84f51e0bb14f4076778d\"",
+        "fetch_status": "ok",
+        "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-30T14:00:50Z",
-          "observed_at": "2026-11-30T14:00:50Z",
+          "fetched_at": "2026-12-16T10:40:59Z",
+          "observed_at": "2026-12-16T10:40:59Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "CSS": 480679,
-            "HTML": 78140,
-            "JavaScript": 9666146,
-            "NSIS": 8481,
-            "Python": 40032,
-            "TypeScript": 10466215
+            "CSS": 660363,
+            "HTML": 80034,
+            "JavaScript": 13686374,
+            "NSIS": 36456,
+            "Python": 57629,
+            "Swift": 34961,
+            "TypeScript": 12344091
           }
         },
-        "last_success_at": "2026-11-30T14:00:50Z",
+        "last_success_at": "2026-12-16T10:40:59Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openfilm/openfilm/languages",
-        "status": "stale",
+        "status": "available",
         "success_time_precision": "second"
       },
       "release": {
@@ -25651,7 +25652,7 @@
     "opengamma/og-platform": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T19:00:39Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -27066,7 +27067,7 @@
     "openkuasa/openkuasaos": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T19:00:39Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -30575,7 +30576,7 @@
     "openomsi-project/openomsi": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T22:57:26Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -31103,14 +31104,14 @@
     "openpipe/openpipe": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T22:57:26Z",
+        "checked_at": "2026-12-16T10:40:59Z",
         "error": "http_403",
         "etag": null,
         "fetch_status": "error",
         "http_status": 403,
         "last_good": null,
         "last_success_at": null,
-        "retry_after": "2026-12-13T23:57:26Z",
+        "retry_after": "2026-12-16T11:40:59Z",
         "source_url": "https://api.github.com/repos/openpipe/openpipe/languages",
         "status": "unavailable"
       },
@@ -46662,5 +46663,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "52713f5c19711961b8432aa6a74a557a427f2246"
+  "source_sha": "e5b91dc028cee3609b24844477a7e5ffdaedbedc"
 }
