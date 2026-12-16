@@ -77,15 +77,34 @@ const fs=require('node:fs');
  await page.keyboard.press('Enter');assert.equal(new URL(page.url()).hash,'#ex-ledger');
  const fallback=await browser.newPage({javaScriptEnabled:false,viewport:{width:390,height:900}});await fallback.goto(url);
  await checkExhibits(fallback);assert.equal(await fallback.locator('#ex-search-form').isVisible(),false);
+ const clickSettledSummary=async summary=>{
+   // Native anchor scrolling continues after the inspect click. With page scripts
+   // disabled, an actionability retry can stall on its in-page callback. Observe
+   // settling from Node before the normal pointer click; keep one 30-second budget.
+   const deadline=performance.now()+30000;
+   let previous=null,stable=0;
+   while(stable<4 && performance.now()<deadline){
+     const box=await summary.boundingBox({timeout:Math.max(1,deadline-performance.now())});
+     const current=box && JSON.stringify(box);
+     stable=current && current===previous ? stable+1 : 0;
+     previous=current;
+     if(stable<4)await new Promise(resolve=>setTimeout(resolve,Math.min(50,Math.max(0,deadline-performance.now()))));
+   }
+   assert.equal(stable,4,'The no-JavaScript drawer settles after native anchor navigation');
+   assert.ok(performance.now()<deadline,'The drawer interaction stays within its 30-second budget');
+   await summary.click({timeout:deadline-performance.now()});
+ };
  for(const target of expectedExhibitIds){
    await fallback.locator(`.exhibit[data-project-id="${target}"] .inspect-link`).click();
    assert.equal(new URL(fallback.url()).hash,'#project-'+target);
    const drawer=fallback.locator('#project-'+target+' > .specimen-drawer');
-   await drawer.locator(':scope > summary').click();
+   const summary=drawer.locator(':scope > summary');
+   await clickSettledSummary(summary);
    assert.ok(await drawer.evaluate(n=>n.open));
+   assert.equal(new URL(fallback.url()).hash,'#project-'+target);
  }
  await fallback.reload();
- await fallback.locator('#ex-list summary').first().click();assert.ok(await fallback.locator('#ex-list details').first().evaluate(n=>n.open));await fallback.close();
+ await clickSettledSummary(fallback.locator('#ex-list summary').first());assert.ok(await fallback.locator('#ex-list details').first().evaluate(n=>n.open));await fallback.close();
  assert.deepEqual(errors,[]);console.log('Exhibition preview: desktop/mobile, artwork, inspect, search, filters, sort, view URL, missing art, keyboard and no-JS checks pass.');
  }catch(e){await capture('exhibition-failure.png').catch(()=>{});throw e;}finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
