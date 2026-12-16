@@ -106,7 +106,7 @@ function help(){
   show('How it works',`<p>Run the robotics example to see the project blocks turn into a list. Playback simulates WebMCP with local records. Use New list to start with your own title, brief or links.</p>
     <p>Form shows each project’s fields. Click a field to edit it in place. The information button opens sources, review timing and history. Press Escape to return. List folds the fields into readable recommendations.</p>
     <p>Light blue marks research, blue outlines mark prefilled fields in Close-up and purple marks agent activity. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
-    <p>Local matching searches ${index.sources.length} sampled Awesome Lists. Review suggestions and source rows. Save a draft in this browser or download it privately. Publish prepares the files for your approval.</p>
+    <p>Local matching searches ${index.sources.length} sampled Awesome Lists. Matching projects appear in Preview immediately. Exclude any you want to leave out. Save a draft in this browser or download it privately. Publish prepares the files for your approval.</p>
     <p><b>Browser agent</b> · ${toolState?.registered.length?toolState.registered.length+' read tools registered via '+toolState.provider+'.':'Manual editing available. WebMCP registration '+(toolState?.provider||'pending')+'.'} Ask a compatible browser agent to research the draft and fill an open form. Only share what you want the agent to see.</p>
     <small>Source sample · ${h(index.date)}. Entries may include hosted products. Check eligibility and upstream licenses before publication.</small>`)
 }
@@ -302,7 +302,7 @@ function render(){
     (starter?`<div class="exampleline">${button('examples','Other examples','book','compact')}<span>Simulated WebMCP · Local data</span></div>`:
     `<div class="divide line bottomtools">${button('section','Add section','add','compact')}
       ${hidden?button('hidden',hidden+' excluded or deferred','','compact'):''}
-      ${button('review','Review entries','check','compact')+button('rehearse','Try search','search','compact')}</div>`)
+      ${button('rehearse','Try search','search','compact')}</div>`)
   if(!starter&&pending.length===1)$('#p-'+pending[0].id).insertAdjacentHTML('beforeend',questions())
   if(query)filter()
   labelActivity(starter?'Run the example or type your own title and brief.':sampleName()?sampleName()+' example · Simulated WebMCP':'Local draft · '+(toolState?.registered.length?'WebMCP tools ready':'Manual editing'))
@@ -406,6 +406,7 @@ async function play(simulated){
     $('#run button').focus({preventScroll:true})
     $('#research [data-act=sources]').classList.add('active')
   }
+  $('#progress').textContent='Finding source rows…'
   labelActivity(prefix+'Finding source rows')
   const refs=rows.flatMap(x=>x.refs.filter(r=>!d.ignored.includes(r.repo)))
   $('#results').innerHTML=`<b>${refs.length} source matches</b><p>${[...new Set(refs.map(r=>h(r.repo)))].slice(0,3).join('<br>')}</p>`
@@ -414,11 +415,16 @@ async function play(simulated){
   if(simulated)$('#forms [data-act=entries]').classList.add('active')
   for(const [i,row] of Array.from(paper.querySelectorAll('.record')).entries()){
     row.classList.add('filled')
-    labelActivity(prefix+'Filling '+row.querySelector('.name .value').textContent)
+    const name=row.querySelector('.name .value').textContent
+    const number=row.querySelector('.name small span').textContent
+    $('#progress').innerHTML=`<span>Now completing</span><strong>${h(number)}–e · ${h(name)}</strong>
+      <progress aria-label="Projects filled" value="${i+1}" max="${rows.length}"></progress>`
+    labelActivity(prefix+'Filling '+name)
     $('#tally').textContent=(i+1)+' of '+rows.length+' projects'
     await step(1500/rows.length)
     if(controller.signal.aborted)return
   }
+  $('#progress').textContent='Preparing preview…'
   await step(480)
   if(!controller.signal.aborted)finish()
 }
@@ -606,7 +612,7 @@ function discover(repo='',url=''){
   if(d.ignored.includes(repo))throw Error('Allow this source before adding its suggestions.')
   show('Find projects',`<p class="muted">${h(repo||'Search across all enabled sources. Empty searches use the publication brief.')}</p>
     <input type="search" id="terms" aria-label="Search candidates" placeholder="Project, topic or section">
-    <div id="choices" class="stack"></div><div class="line">${button('collect','Add to review','add','primary')}${button('sources','Explore sources','','outline')}</div>`)
+    <div id="choices" class="stack"></div><div class="line">${button('collect','Add to list','add','primary')}${button('sources','Explore sources','','outline')}</div>`)
   function results(){
     suggestions=suggest(d,index,$('#terms').value,repo,repo?200:40)
     if(url)suggestions=suggestions.filter(x=>x.url===url)
@@ -621,8 +627,8 @@ function discover(repo='',url=''){
 function review(mode='review'){
   const items=mode==='decisions'?d.items:mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
   const pending=items.filter(x=>x.status==='review'&&x.url)
-  const title={decisions:'Review decisions',hidden:'Excluded and deferred',review:'Review entries'}[mode]
-  show(title,`<p>Choose projects to change together. Inspect evidence before accepting a group. Entries with missing URLs need a correction.</p>
+  const title={decisions:'Edit selection',hidden:'Excluded and deferred',review:'Entries'}[mode]
+  show(title,`<p>Select projects to include or exclude together. Edit a project to change its details.</p>
     <form class="stack" id="batch">
     ${yn('all','Select all with a project URL')}
     <p id="decisionCount" class="muted" aria-live="polite"></p><div class="line"><button class="primary" name="action" value="included">Include selected</button><button class="outline" name="action" value="excluded">Exclude selected</button></div>
@@ -874,8 +880,11 @@ async function act(a,v,focusField){
     case 'collect':{
       const selected=suggestions.filter((x,i)=>$('[name=pick'+i+']')?.checked)
       if(!selected.length)throw Error('Select a project first.')
-      change('Added '+selected.length+' candidates',()=>selected.forEach(x=>candidate(d,x)))
-      close();return review()
+      const label='Added '+selected.length+' project'+(selected.length===1?'':'s')
+      change(label,()=>selected.forEach(x=>candidate(d,x)))
+      close()
+      if(query){$('#filter').value='';filter()}
+      return notify(label+'. Undo is available.')
     }
     case 'refresh':return refresh()
     case 'keep':case 'rebase':{
@@ -927,6 +936,11 @@ document.addEventListener('keydown',e=>{
   }
   if(e.key==='Escape'&&editing&&!panel.open&&!reader.open)cancelEdit()
   if(e.target.matches('#create textarea')&&(e.ctrlKey||e.metaKey)&&e.key==='Enter')$('#create').requestSubmit()
+})
+document.addEventListener('focusin',e=>{
+  if(editing?.kind!=='entry'||e.target.form!==editing.form)return
+  const label=e.target.closest('.cell')?.querySelector('small')
+  $('#progress').textContent=label?'Editing '+label.textContent:''
 })
 document.addEventListener('input',e=>{
   if(editing?.kind==='entry'&&e.target.form===editing.form&&(e.isTrusted||!editing.form.querySelector('.agent-note'))){

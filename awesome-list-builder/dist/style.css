@@ -137,6 +137,9 @@ aside button[aria-disabled=true]:focus-visible:after{content:attr(data-reason);f
 #results:not(:empty){padding:8px 0}
 #results button{font-size:.86rem;color:#234883;font-weight:500}
 .expert{--cue:var(--human);margin-top:26px}
+#progress:not(:empty){display:grid;gap:4px;font-size:.87rem;overflow-wrap:anywhere}
+#progress progress{width:100%;height:6px;accent-color:var(--agent)}
+#progress:not(:empty)~:is(.decisions,.issues){display:none}
 .decisions{display:grid;gap:3px;font-size:.85rem;color:var(--muted);overflow-wrap:anywhere;margin-top:4px}
 .decisions strong{color:var(--ink)}
 .decisions button{justify-content:flex-start;padding:5px 0;font-size:.85rem;text-align:left}

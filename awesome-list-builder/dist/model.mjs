@@ -106,10 +106,24 @@ export function suggest(d,data,query='',scope='',limit=30){
   }
   return [...hits.values()].sort((a,b)=>b.score-a.score).slice(0,limit)
 }
-export function candidate(d,x,status='review'){
+// Build list and Add to list are the inclusion actions. A missing or
+// ambiguous URL still needs attention. Publishing remains a separate action.
+export function candidate(d,x){
   const {name,url,group,refs}=x
-  const item=add(d,{name,url,refs,description:'Listed under “'+group+'” by '+refs[0].repo+'.'},group,'Source index',status)
-  return item
+  return add(d,{name,url,refs,description:'Listed under “'+group+'” by '+refs[0].repo+'.'},group,'Source index')
+}
+// Start with three pairs when there is enough material to show an outline.
+// Preserve the ranked results for narrower topics and manual discovery.
+function startingRows(rows){
+  const groups=new Map()
+  for(const row of rows){
+    const key=row.group.toLowerCase()
+    if(!groups.has(key))groups.set(key,[])
+    const pair=groups.get(key)
+    if(pair.length<2)pair.push(row)
+  }
+  const pairs=[...groups.values()].filter(pair=>pair.length===2)
+  return pairs.length>=3?pairs.slice(0,3).flat():rows.slice(0,6)
 }
 export function draft(brief,data,attachments='',explicitTitle=''){
   const title=explicitTitle||titleFor(brief)
@@ -146,11 +160,11 @@ export function draft(brief,data,attachments='',explicitTitle=''){
     if(!name||name.length>85||name.includes('://')||d.items.some(e=>key(e.name)===key(name)))continue
     const rows=data.sources.flatMap(s=>s.entries.filter(e=>key(e.name)===key(name)))
     const e=rows[0],unique=new Set(rows.map(e=>canonical(e.url))).size===1
-    add(d,{name,url:unique?e.url:'',seed:true},e?.section||'Projects','Brief','review').manual=['name']
+    add(d,{name,url:unique?e.url:'',seed:true},e?.section||'Projects','Brief').manual=['name']
   }
   if(!d.items.length&&typical){
     for(const [name,host,group,description] of seeds.slice(...typical)){
-      add(d,{name,url:'https://'+host,description,evidence:'https://'+host},group,'Suggested','review')
+      add(d,{name,url:'https://'+host,description,evidence:'https://'+host},group,'Suggested')
     }
   }
   for(const x of d.items){
@@ -159,7 +173,7 @@ export function draft(brief,data,attachments='',explicitTitle=''){
   }
   if(!d.items.length){
     const scope=d.citations[0]||''
-    for(const x of suggest(d,data,'',scope,6))candidate(d,x)
+    for(const x of startingRows(suggest(d,data,'',scope,100)))candidate(d,x)
   }
   if(!d.sections.length)section(d,'Projects')
   return d

@@ -1,6 +1,6 @@
 import {bindReaderSearch} from './bridge.mjs'
 import {esc as h,add,canonical,section,ref,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
-import {publication,project} from './output.mjs'
+import {available,publication,project} from './output.mjs'
 import {icon} from './icons.mjs'
 
 export const subjects={robotics:'Industrial robotics',video:'Video editing',data:'Data engineering'}
@@ -113,12 +113,14 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
   const disabled=locked?edit:!d?first:''
   const block=(name,label,i)=>`<div class="railhead">${icon(i)}<h2>${name}</h2></div><p>${label}</p>`
   const jump=needs?.count===1&&needs.review.length===1?needs.review[0]:undefined
+  const included=d?.items.filter(available).length||0
   const summary=!starter&&d?.items.length?[
-    ['included','included'],['review','pending'],['excluded','excluded'],['deferred','deferred']
-  ].flatMap(([key,label])=>{
-    const n=d.items.filter(x=>x.status===key).length
-    return n||key==='included'?[n+' '+label]:[]
-  }).join(' · '):''
+    included+' included',
+    ...['review','excluded','deferred','unavailable'].flatMap(key=>{
+      const n=d.items.filter(x=>(x.status==='included'&&!available(x)?'unavailable':x.status)===key).length
+      return n?[n+' '+(key==='review'?'pending':key)]:[]
+    })
+  ].join(' · '):''
   const last=d?.audit.at(-1)?.label
   const read=block('Research','Imperative WebMCP','search')+
     tool('sources','Find lists','book',disabled)+tool('discover','Find projects','search',disabled)+
@@ -133,6 +135,7 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
     `<div class="expert">
      ${block('The Expert','(you)','edit')}
      <div id="run"></div>
+     <div id="progress"></div>
      ${!starter&&d?`<div class="issues">
        ${changes?tool('refresh',changes+' source changes','repeat',disabled):''}
        ${needs.count?tool('resolve',jump?'Review '+h(jump.name):'Review '+needs.review.length+' entries','help',disabled,jump?.id||''):''}
@@ -140,7 +143,7 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
      ${summary?`<div class="decisions" aria-live="polite">
        ${last?`<strong>${h(last)}</strong>`:''}
        <span>${summary}</span>
-       ${tool('decisions','Review decisions','list',disabled)}
+       ${included<d.items.length?tool('decisions','Edit selection','list',disabled):''}
      </div>`:''}
     </div>`
   return {read,forms}
@@ -151,7 +154,12 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
 export function readerView(root,doc){
   const p=project(doc)
   if(!p.doc.items.length){
-    root.innerHTML='<article style="max-width:40rem;margin:10vh auto;padding:24px"><h2>Nothing included yet</h2><p>Include a project with a public URL to see the reader edition here.</p></article>'
+    const {missing,ready}=decisions(doc)
+    const hint=ready.length?'Open Entries to include projects marked as pending.':
+      missing.length?'Add the missing project URL in the workbench.':
+      doc.items.some(x=>x.misses===2)?'Check the unavailable links in the workbench.':
+      doc.items.length?'Use Edit selection to bring a project back.':'Add a project in the workbench to start this list.'
+    root.innerHTML=`<article style="max-width:40rem;margin:10vh auto;padding:24px"><h1>${h(doc.title)}</h1><p>${hint}</p></article>`
     return
   }
   const {css,body}=publication(p)

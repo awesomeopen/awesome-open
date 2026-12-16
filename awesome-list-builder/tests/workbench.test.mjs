@@ -41,15 +41,38 @@ test('a shared word cannot turn German learning into machine learning',()=>{
   for(const brief of ['','For students using machine learning to study vocabulary.']){
     const result=personal({title,brief},index)
     assert.equal(result.items.length,6)
+    assert.deepEqual(result.sections.map(s=>result.items.filter(x=>x.section===s.id).length),[2,2,2])
     for(const item of result.items){
-      assert.equal(item.status,'review')
+      assert.equal(item.status,'included')
       assert.deepEqual(item.refs.map(r=>r.repo),[repo])
     }
   }
   const ml=personal({title:'Awesome Machine Learning'},index)
+  assert.deepEqual(ml.sections.map(s=>ml.items.filter(x=>x.section===s.id).length),[2,2,2])
   assert.ok(ml.items.length&&ml.items.every(x=>x.refs[0].repo==='josephmisiti/awesome-machine-learning'))
   const links='https://example.org/lernen'
   assert.deepEqual(personal({title,links},index).items.map(x=>x.url),[links])
+})
+
+test('a new list goes directly to the reader and export with only real exceptions held back',()=>{
+  for(const title of ['Awesome Machine Learning','Awesome German Learning','Awesome Robotics','Awesome Video Editing','Awesome Data Engineering']){
+    const d=personal({title},index)
+    assert.equal(decisions(d).count,0)
+    const edition=project(d)
+    assert.ok(edition.doc.items.length>=4)
+    assert.deepEqual(edition.doc.items.map(x=>x.url).sort(),d.items.map(x=>x.url).sort())
+    const {body,readme}=publication(edition)
+    assert.ok(d.items.every(x=>body.includes(x.url)&&readme.includes(x.url)))
+  }
+  const d=personal({title:'Awesome Machine Learning'},index)
+  for(const [i,status] of ['review','deferred','excluded'].entries())d.items[i].status=status
+  d.items[3].misses=2
+  const reopened=validate(JSON.parse(JSON.stringify(d)))
+  assert.equal(decisions(reopened).count,1)
+  assert.equal(project(reopened).doc.items.length,2)
+  const mixed=personal({title:'Awesome Robotics',links:'YARP\nUnlisted simulator'},index)
+  assert.deepEqual(project(mixed).doc.items.map(x=>x.name),['YARP'])
+  assert.equal(decisions(mixed).missing[0].name,'Unlisted simulator')
 })
 
 test('ten and a hundred entries with the same exception ask the same question',()=>{
