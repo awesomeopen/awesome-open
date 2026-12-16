@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-16T10:40:59Z",
+  "collected_at": "2026-12-16T14:08:15Z",
   "method_version": "1",
   "provider_retry_after": {
-    "languages": "2026-12-16T11:40:59Z",
-    "release": "2026-12-16T11:40:59Z",
+    "languages": null,
+    "release": null,
     "scorecard": null
   },
   "repositories": {
@@ -23587,7 +23587,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-02T14:00:35Z",
+        "checked_at": "2026-12-16T14:08:15Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -31839,7 +31839,7 @@
     "openremote/openremote": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-14T06:57:06Z",
+        "checked_at": "2026-12-16T14:08:15Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -46663,5 +46663,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "e5b91dc028cee3609b24844477a7e5ffdaedbedc"
+  "source_sha": "e802275ff80665af7e7b7029499cbad4015ddd0b"
 }
