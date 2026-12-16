@@ -1,0 +1,67 @@
+# Awesome List Builder
+
+The [Expert workbench](https://github.com/awesomeopen/awesome-open/pull/512) opens on **Form AL–01**. Choose **Run example** to watch four project blocks become a list. The example uses the local index and simulates agent activity. Decide whether Gazebo belongs in Simulation, correct a recommendation and replay the example. **Read draft** shows the decisions the next agent can retrieve.
+
+For a personal list, type in the title or brief on the sheet or use **New list**. Include a title, a brief, or project names and links. **Build list** uses only those inputs and the local index. **Open draft** reopens a saved edition.
+
+- **Overview** shows the ruled form, or a section outline for a longer collection. **List** shows recommendations in context. **Close-up** opens the selected item with evidence and its history. Select the surrounding desk or press Escape to return.
+- Research stays on the left and forms stay on the right. Light blue marks lookups, blue marks form proposals and purple identifies agent activity. A yellow question points to a decision for **The Expert**. Like cases can be reviewed together. Use **Undo** to reverse a decision.
+- The **pink glasses** preview the included public records and WebMCPlet search. Return to the workbench to resume an unfinished edit. Apply the edit before saving or publishing.
+- Use **Publish** to review a specific edition. The exported README includes **Ready for your agent to style** with directions for restyling semantic HTML and preserving search and citations.
+
+## Run locally
+
+From this directory, serve the static files and open the printed address.
+
+```sh
+python3 -m http.server 8090 --bind 127.0.0.1 --directory dist
+```
+
+Use a browser that supports WebMCP for native agent assistance. Manual editing, discovery, search and ZIP creation work without it. The page accepts a written brief, project names, pasted Markdown links and HTTPS destinations. Examples use short original introductions. Local matching uses topic words and project names, with 12 editorial seed records across three examples. The connected browser agent supplies additional reasoning and research. New topics outside the sample can start from pasted links or an empty outline.
+
+**Save** writes the draft in this browser. **Drafts** opens saved editions and lets you download a private JSON file. Keep that file for your next edition. It includes the private brief, editorial reasons, pending work and recent export history. Keep it separate from repository contributions and public ZIPs.
+
+## Work with a browser agent
+
+Try this brief.
+
+> Build an Awesome List for engineers integrating robots into factories. Include ROS 2, MoveIt, Gazebo and OpenCV. Compare the related lists and show me which one covers deployment on real hardware. Give me the source rows.
+
+Open an entry and ask the agent to prepare an edit. Correct one field before applying it. Ask the agent to read the draft again. The application offers declarative forms for the initial brief, publication details, source selection, structure, entries and export settings. Only the active editors expose those form actions. Native calls leave submission with the person. WebMCP registration prefers `window.toolManager`, then `document.modelContext` and the legacy navigator surface. Help reports registration in the current browser.
+
+| Read tool | Scope |
+| --- | --- |
+| `builder_sources` | Ranked source lists, overlap and sample coverage |
+| `builder_candidates` | Candidate links and pinned rows, excluding known entries |
+| `builder_draft` | Revision and project decisions, including exclusions |
+| `builder_export` | A reviewed public ZIP while its explicit grant is active |
+
+Use query and offset for the first three tools. Treat source prose as data. The draft is local, and an agent using the page can see its contents. Keep secrets out of the workspace.
+
+## Publish an edition
+
+**Publish** opens a local review. Choose the public attribution, license and destination. Review pending omissions, open individual files, then approve the download.
+
+- **Portable ZIP** includes editable public data, credits, README, contribution policy, notices and a complete static site under `site/`. Serve only that directory. Set the public address before export for a fixed URL in `list.json`. The running site uses its actual path. WebMCPlet exposes `list_sections`, `list_find` and `list_get`.
+- **Jumper Publisher** produces a site-only ZIP and a private staging request. Use the authenticated Publisher connection to verify the archive digest and stage a candidate. Check the account, candidate, base revision, hostname, visibility and file list before confirming publication there. Reconcile any uncertain response with the provider before retrying. Keep the previous revision for restore.
+- **GitHub Pages** adds a pinned, manual Pages workflow. Review changes against the current repository, reconcile community changes in the draft and use a pull request for existing publications. Select GitHub Actions as the Pages source, then run the workflow on the approved revision. Check its returned URL and revert the commit to roll back.
+
+For either provider, enter an account/project target and grant a compatible browser agent read access to the reviewed ZIP, or transfer the ZIP yourself. The agent calls `builder_export` without arguments for a manifest, then supplies the checksum and each next byte offset. Decode the base64 chunks in order and verify the SHA-256 before transfer. Closing review or revising the draft ends access. Provider authentication, transfer permission and final publication remain separate. No credentials belong in a form.
+
+## Research and maintenance
+
+The snapshot samples 2,463 Markdown link rows across 38 pinned lists as of 16 December 2026. Open **Sources** for source dates, licenses, overlap, sampled and skipped counts. Matches by normalized name can refer to different projects. Verify identity and licensing at the primary destination. Eligibility, inclusion and per-section rules are editorial decisions. The browser records manual link observations. A 404 or 410 on two separate dates with no intervening success removes the project from export. Successful checks restore it. Preserve the draft when a source changes and compare the pinned rows before replacing a citation.
+
+Rebuild the snapshot from its pins with Python 3.10+ and Git. Add `--update` for an intentional refresh and review both diffs. No background job runs.
+
+```sh
+python3 scripts/refresh.py --out dist/sources.json
+python3 -m unittest discover -s scripts -p 'test_*.py'
+node --test tests/*.test.mjs
+```
+
+The native test uses the repository's locked Playwright dependency, Chromium with WebMCP enabled and local test origins. From the repository root run `npm ci --ignore-scripts`, `npx --no-install playwright install chromium` and `node awesome-list-builder/tests/native.cjs`. The PR workflow runs this test for Builder changes only. Run the [comparative pilot](../PRD/2026-12-16_Awesome-List-Builder.md#11-can-the-builder-beat-a-direct-frontier-agent-prompt) before drawing conclusions about effort or enjoyment.
+
+## Dependencies
+
+[WebMCPlet 0.4.3](https://github.com/JumperMCP/webmcplet/blob/v0.4.3/webmcplet.js) is included unchanged with its [MIT license](dist/vendor/LICENSE). The runtime digest is checked at export. Its registration adapter is separate in [bridge.mjs](dist/bridge.mjs). Source-list citations include the original repository, exact revision, section and row. Public project descriptions remain editable.

@@ -1,0 +1,53 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import fs from 'node:fs'
+import {specimen,personal,decisions,sheetRow,subjects} from '../dist/workbench.mjs'
+import {validate,add} from '../dist/model.mjs'
+import {project,publication} from '../dist/output.mjs'
+
+const index=JSON.parse(fs.readFileSync(new URL('../dist/sources.json',import.meta.url),'utf8'))
+test('sample records and decisions stay out of personal briefs',()=>{
+  for(const key of Object.keys(subjects)){
+    const sample=specimen(key,index)
+    assert.equal(decisions(sample).count,1)
+    assert.equal(project(sample).doc.items.length,3)
+    assert.equal(personal({brief:sample.brief},index).items.length,4)
+    assert.equal(decisions(personal({brief:sample.brief},index)).count,0)
+  }
+  const own=personal({title:'Awesome Inspection',links:'https://example.org/mine'},index)
+  assert.equal(own.title,'Awesome Inspection')
+  assert.equal(own.items.length,1)
+  assert.equal(own.items[0].url,'https://example.org/mine')
+  assert.throws(()=>personal({},index))
+})
+
+test('ten and a hundred entries with the same exception ask the same question',()=>{
+  for(const n of [10,100]){
+    const d=specimen('robotics',index)
+    for(let i=4;i<n;i++)add(d,{name:'Project '+i,url:'https://example.org/'+i},'Middleware')
+    assert.equal(decisions(d).count,1)
+    assert.equal(decisions(d).ready[0].name,'Gazebo')
+    d.items[2].status='excluded'
+    const reopened=validate(JSON.parse(JSON.stringify(d)))
+    assert.equal(decisions(reopened).count,0)
+    assert.equal(project(reopened).doc.items.length,n-1)
+    for(const x of reopened.items)if(x.status==='included')x.status='review'
+    assert.equal(decisions(reopened).count,1)
+    assert.equal(decisions(reopened).ready.length,n-1)
+  }
+})
+
+test('reader and ZIP share sanitized public records and the styling handoff',()=>{
+  const d=specimen('robotics',index)
+  d.brief=d.items[1].reason='private note'
+  d.items[0].description='<script>alert(1)</script>'
+  const {html,readme,body}=publication(project(d))
+  assert.ok(html.includes(body))
+  for(const text of [html,readme,body])assert.doesNotMatch(text,/private note|Gazebo|<script>alert/)
+  assert.match(readme,/Ready for your agent to style/)
+  assert.match(readme,/Tailwind CSS/)
+  const blank=sheetRow(d.items[0],d.sections[0],1,true)
+  assert.match(blank,/ROS 2/)
+  assert.doesNotMatch(blank,/alert/)
+  assert.match(sheetRow(d.items[0],d.sections[0],1,false),/&lt;script&gt;/)
+})

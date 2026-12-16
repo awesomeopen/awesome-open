@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "repo": "kiloreux/awesome-robotics",
+      "name": "Awesome Robotics",
+      "tags": [
+        "robotics",
+        "industrial",
+        "simulation"
+      ],
+      "revision": "067f76e8c2cbacfef976523dd6bd3c11480900ad",
+      "cap": 125
+    },
+    {
+      "repo": "jslee02/awesome-robotics-libraries",
+      "name": "Awesome Robotics Libraries",
+      "tags": [
+        "robotics",
+        "industrial",
+        "motion planning",
+        "simulation",
+        "ROS 2",
+        "integration",
+        "manufacturing"
+      ],
+      "revision": "98c7b979a2bab7363a0444d1ecfecfbe45ba3c5a",
+      "cap": 210
+    },
+    {
+      "repo": "mjyc/awesome-robotics-projects",
+      "name": "Awesome Robotics Projects",
+      "tags": [
+        "robotics",
+        "industrial",
+        "hardware",
+        "deployment",
+        "automation"
+      ],
+      "revision": "9943f0ea0c829dda834c3597128f3137cea205fd",
+      "cap": 210
+    },
+    {
+      "repo": "ps-micro/awesome-ros",
+      "name": "Awesome ROS",
+      "tags": [
+        "robotics",
+        "ROS",
+        "integration"
+      ],
+      "revision": "c0e0fa11eedbc929784b27192bac41f2382d1a71",
+      "cap": 125
+    },
+    {
+      "repo": "ros-wg-delib/awesome-ros-deliberation",
+      "name": "Awesome ROS Deliberation",
+      "tags": [
+        "robotics",
+        "ROS",
+        "planning",
+        "automation",
+        "warehouse"
+      ],
+      "revision": "f42a2cb53c39d9f68632cd6b23dc59d651454ac0",
+      "cap": 125
+    },
+    {
+      "repo": "kaiaai/awesome-micro-ros-projects",
+      "name": "Awesome micro-ROS Projects",
+      "tags": [
+        "robotics",
+        "ROS",
+        "embedded",
+        "hardware"
+      ],
+      "revision": "4fd5c80bc37e0d3204b3bbef03b109aaa7248d20",
+      "cap": 125
+    },
+    {
+      "repo": "oleg-Shipitko/awesome-ros-tools",
+      "name": "Awesome ROS Tools",
+      "tags": [
+        "robotics",
+        "ROS",
+        "developer tools"
+      ],
+      "revision": "a3e0cb6b17fe1ebe9fb4ff06452e7a3361034641",
+      "cap": 125
+    },
+    {
+      "repo": "tzutalin/awesome-visual-slam",
+      "name": "Awesome Visual SLAM",
+      "tags": [
+        "robotics",
+        "navigation",
+        "computer vision",
+        "SLAM"
+      ],
+      "revision": "f07c5a3faa9dc94d5d028f4d7f05aa42da0e0433",
+      "cap": 125
+    },
+    {
+      "repo": "awelist/awesome-warehouse-management",
+      "name": "Awesome Warehouse Management",
+      "tags": [
+        "warehouse",
+        "logistics",
+        "automation"
+      ],
+      "revision": "c1c5641933e617bee3dbcb5e4de9e263793a8f0f",
+      "cap": 48
+    },
+    {
+      "repo": "jbhuang0604/awesome-computer-vision",
+      "name": "Awesome Computer Vision",
+      "tags": [
+        "computer vision",
+        "OpenCV",
+        "image processing"
+      ],
+      "revision": "9b82b1645aecdc9b895fc378d5209a9f6672bb15",
+      "cap": 90
+    },
+    {
+      "repo": "awesome-selfhosted/awesome-selfhosted",
+      "name": "Awesome Selfhosted",
+      "tags": [
+        "self-hosted",
+        "servers",
+        "web"
+      ],
+      "revision": "8e8acc9bb0161c8f17b5a0da57432571eb68bff8",
+      "cap": 90
+    },
+    {
+      "repo": "awesome-foss/awesome-sysadmin",
+      "name": "Awesome Sysadmin",
+      "tags": [
+        "self-hosted",
+        "systems",
+        "automation"
+      ],
+      "revision": "ed63cb4d7d63dc8ea84bbd6a1770683d3d3e4f64",
+      "cap": 48
+    },
+    {
+      "repo": "sindresorhus/awesome-nodejs",
+      "name": "Awesome Node.js",
+      "tags": [
+        "node",
+        "JavaScript",
+        "developer tools"
+      ],
+      "revision": "b8e1c0c3879544e32dca7d381d8275ceff267e46",
+      "cap": 90
+    },
+    {
+      "repo": "vuejs/awesome-vue",
+      "name": "Awesome Vue",
+      "tags": [
+        "web",
+        "Vue",
+        "JavaScript"
+      ],
+      "revision": "cb2c2314e5e25e2c24aeac3083e052499bb959d6",
+      "cap": 48
+    },
+    {
+      "repo": "vitejs/awesome-vite",
+      "name": "Awesome Vite",
+      "tags": [
+        "web",
+        "JavaScript",
+        "developer tools"
+      ],
+      "revision": "ec6b41d8295ed4a18a58778a1219aa430bb55963",
+      "cap": 48
+    },
+    {
+      "repo": "enaqx/awesome-react",
+      "name": "Awesome React",
+      "tags": [
+        "web",
+        "React",
+        "JavaScript"
+      ],
+      "revision": "e6fd973eefe57d288a60e6d21bb9d8f343addfe9",
+      "cap": 48
+    },
+    {
+      "repo": "vinta/awesome-python",
+      "name": "Awesome Python",
+      "tags": [
+        "Python",
+        "developer tools"
+      ],
+      "revision": "f2af461e0d43c89e5999f8c9c4fc3671fe8b0f90",
+      "cap": 90
+    },
+    {
+      "repo": "rust-unofficial/awesome-rust",
+      "name": "Awesome Rust",
+      "tags": [
+        "Rust",
+        "developer tools"
+      ],
+      "revision": "d49da8940a29229e731534b66d01445516e2d96a",
+      "cap": 48
+    },
+    {
+      "repo": "fffaraz/awesome-cpp",
+      "name": "Awesome C++",
+      "tags": [
+        "C++",
+        "developer tools",
+        "embedded"
+      ],
+      "revision": "0b9c6c18b95e214fc2e48e2df1743e870cf9642f",
+      "cap": 90
+    },
+    {
+      "repo": "rothgar/awesome-tuis",
+      "name": "Awesome TUIs",
+      "tags": [
+        "terminal",
+        "command line",
+        "developer tools"
+      ],
+      "revision": "95d2da5f9c7d5dc8961f942f9a64b661987e7ccc",
+      "cap": 48
+    },
+    {
+      "repo": "agarrharr/awesome-cli-apps",
+      "name": "Awesome CLI Apps",
+      "tags": [
+        "terminal",
+        "command line",
+        "developer tools"
+      ],
+      "revision": "1f85964177eefd08469005b0c47d09c7c729cfd6",
+      "cap": 48
+    },
+    {
+      "repo": "veggiemonk/awesome-docker",
+      "name": "Awesome Docker",
+      "tags": [
+        "Docker",
+        "containers",
+        "deployment"
+      ],
+      "revision": "497c18e9b5032bc62d839f9bcd1808240e75a4e9",
+      "cap": 90
+    },
+    {
+      "repo": "josephmisiti/awesome-machine-learning",
+      "name": "Awesome Machine Learning",
+      "tags": [
+        "machine learning",
+        "AI",
+        "data science"
+      ],
+      "revision": "ce02046275145a93a28a3fa303235ca48fc4f497",
+      "cap": 48
+    },
+    {
+      "repo": "terkelg/awesome-creative-coding",
+      "name": "Awesome Creative Coding",
+      "tags": [
+        "creative",
+        "design",
+        "graphics",
+        "art"
+      ],
+      "revision": "9643124b4a883e20dfb1b79df69505418728dbeb",
+      "cap": 90
+    },
+    {
+      "repo": "brillout/awesome-react-components",
+      "name": "Awesome React Components",
+      "tags": [
+        "web",
+        "React",
+        "design"
+      ],
+      "revision": "66b2758c4808d62cfe7c2a1dc0c48f7d51153cf5",
+      "cap": 48
+    },
+    {
+      "repo": "ellisonleao/magictools",
+      "name": "Awesome Game Development",
+      "tags": [
+        "games",
+        "creative",
+        "graphics"
+      ],
+      "revision": "9f5f0b4fd6553a2c89d892050b942fb5f65782a0",
+      "cap": 48
+    },
+    {
+      "repo": "sindresorhus/awesome-electron",
+      "name": "Awesome Electron",
+      "tags": [
+        "desktop",
+        "JavaScript",
+        "developer tools"
+      ],
+      "revision": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+      "cap": 48
+    },
+    {
+      "repo": "avelino/awesome-go",
+      "name": "Awesome Go",
+      "tags": [
+        "Go",
+        "developer tools"
+      ],
+      "revision": "befecb8c6cbce47a758f131ecaab3bb76d7727e8",
+      "cap": 48
+    },
+    {
+      "repo": "krzemienski/awesome-video",
+      "name": "Awesome Video",
+      "tags": [
+        "video",
+        "streaming",
+        "creative",
+        "editing"
+      ],
+      "revision": "392e8fefaea9badf60bb5c7e29b878d673248552",
+      "cap": 48
+    },
+    {
+      "repo": "transitive-bullshit/awesome-ffmpeg",
+      "name": "Awesome FFmpeg",
+      "tags": [
+        "video",
+        "audio",
+        "editing",
+        "creative"
+      ],
+      "revision": "44d65523b752787446737f4fee182c6be06ab15b",
+      "cap": 48
+    },
+    {
+      "repo": "agmmnn/awesome-blender",
+      "name": "Awesome Blender",
+      "tags": [
+        "creative",
+        "3D",
+        "Blender",
+        "animation"
+      ],
+      "revision": "98d437a090f8c799fd4b2dc05dcf611f08ae5c27",
+      "cap": 48
+    },
+    {
+      "repo": "awelist/awesome-logistics",
+      "name": "Awesome Logistics",
+      "tags": [
+        "logistics",
+        "warehouse",
+        "supply chain"
+      ],
+      "revision": "c3665157344114ccaa43d88388bb98683fca29a8",
+      "cap": 48
+    },
+    {
+      "repo": "Exokern/awesome-ros2-robot-drivers",
+      "name": "Awesome ROS 2 Robot Drivers",
+      "tags": [
+        "robotics",
+        "ROS 2",
+        "hardware",
+        "drivers",
+        "industrial",
+        "integration",
+        "warehouse"
+      ],
+      "revision": "008af26483c2cb505e13ea7909d70fc4618d6f1c",
+      "cap": 125
+    },
+    {
+      "repo": "bruno-dogancic/awesome-foss-manufacturing",
+      "name": "Awesome FOSS Manufacturing",
+      "tags": [
+        "industrial",
+        "manufacturing",
+        "warehouse",
+        "hardware"
+      ],
+      "revision": "bdb0ce3becbd792d3d132addb154bc6779be7d56",
+      "cap": 210
+    },
+    {
+      "repo": "Growbotics-AI/awesome-digital-manufacturing",
+      "name": "Awesome Digital Manufacturing",
+      "tags": [
+        "industrial",
+        "manufacturing",
+        "integration"
+      ],
+      "revision": "13a88c4e8aec41bff8eaacc739c1b45f2a400833",
+      "cap": 125
+    },
+    {
+      "repo": "punkpeye/awesome-mcp-servers",
+      "name": "Awesome MCP Servers",
+      "tags": [
+        "AI",
+        "agents",
+        "MCP",
+        "developer tools"
+      ],
+      "revision": "6438e2c22786c171bbfe2943d6911d0c2bd70549",
+      "cap": 48
+    },
+    {
+      "repo": "pracdata/awesome-open-source-data-engineering",
+      "name": "Awesome Open-Source Data Engineering",
+      "tags": [
+        "data engineering",
+        "analytics",
+        "database",
+        "ETL",
+        "pipelines"
+      ],
+      "revision": "5737495beee3ce8475fe0276fecb3c3d136745ae",
+      "cap": 120
+    },
+    {
+      "repo": "igorbarinov/awesome-data-engineering",
+      "name": "Awesome Data Engineering",
+      "tags": [
+        "data engineering",
+        "analytics",
+        "database",
+        "ETL",
+        "pipelines"
+      ],
+      "revision": "7c8f75b824b27f40da545f008cd7026014bd22c4",
+      "cap": 310
+    }
+  ]
+}
