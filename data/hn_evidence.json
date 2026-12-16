@@ -133790,6 +133790,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenBRender",
+        "DrawPlotia",
         "github.com/GPTchatly/OpenBRender"
       ],
       "monthly_counts": [
@@ -133824,6 +133825,7 @@
       "stories": [],
       "excluded_candidates": [],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=DrawPlotia&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGPTchatly%2FOpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -133857,6 +133859,7 @@
         0
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=DrawPlotia&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGPTchatly%2FOpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -380382,7 +380385,7 @@
     },
     "https://github.com/gptchatly/openbrender": {
       "status": "ok",
-      "checked_at": "2026-12-10T01:17:20.102697+00:00",
+      "checked_at": "2026-12-16T21:18:56.864157+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -380410,7 +380413,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "9590e18e2d3902d16b205721a0325e56f5266b7f1540e2feca048f33558c2305",
+        "identity_key": "4fda2a942a46085cad048eb6e53e8962415767d78e90359b9e73c76aea94281b",
         "project": {
           "name": "OpenBRender",
           "slug": "catalog-76a37e514147ed94",
@@ -380431,6 +380434,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenBRender",
+            "DrawPlotia",
             "github.com/GPTchatly/OpenBRender"
           ],
           "monthly_counts": [
@@ -380465,6 +380469,7 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=DrawPlotia&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGPTchatly%2FOpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
@@ -380498,15 +380503,16 @@
             0
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=DrawPlotia&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FGPTchatly%2FOpenBRender&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenBRender&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-10T01:17:20.102697+00:00"
+        "collected_at": "2026-12-16T21:18:56.864157+00:00"
       },
       "pending": {},
-      "pending_identity_key": "9590e18e2d3902d16b205721a0325e56f5266b7f1540e2feca048f33558c2305",
+      "pending_identity_key": "4fda2a942a46085cad048eb6e53e8962415767d78e90359b9e73c76aea94281b",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -850370,31 +850376,32 @@
   },
   "budget": {
     "utc_date": "2026-12-16",
-    "requests_used": 29,
+    "requests_used": 32,
     "limit": 160,
     "paused": false,
-    "projects_used": 3,
+    "projects_used": 4,
     "project_limit": 50,
     "attempted_urls": [
       "https://github.com/opensanctions/opensanctions",
       "https://github.com/openvswitch/ovs",
-      "https://github.com/sindresorhus/open"
+      "https://github.com/sindresorhus/open",
+      "https://github.com/gptchatly/openbrender"
     ],
     "lane_projects": {
       "new": 1,
-      "refresh": 1,
+      "refresh": 2,
       "continuation": 1
     },
     "lane_requests": {
       "new": 2,
-      "refresh": 3,
+      "refresh": 6,
       "continuation": 24
     }
   },
   "selection_report": {
     "catalog_projects": 631,
-    "due_projects": 1,
-    "attempted_projects": 0,
+    "due_projects": 2,
+    "attempted_projects": 1,
     "current_window_projects": 630,
     "never_attempted_projects": 0
   },
