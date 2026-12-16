@@ -16083,6 +16083,37 @@
           "source_url": "https://github.com/rhematt/OpenASHA/blob/564927ec84c8f1e87311d3855ef12528b6290a91/README.md"
         }
       ]
+    },
+    "35506c2af4c890501d6c515f5741fcaa02feabe019975f959f1daf7e2688b061": {
+      "project_url": "https://github.com/opensanctions/opensanctions",
+      "text": "OpenSanctions provides crawlers and a data-processing pipeline for sanctions, politically exposed persons and related entities. It parses source material, standardizes records using the FollowTheMoney schema, removes duplicates and exports results, including optional CSV output. The repository houses zavod, which can run through Docker or as a Python application for operating and developing crawlers. Published datasets and the hosted API are separate ways to consume the project’s data.",
+      "sources": [
+        {
+          "url": "https://github.com/opensanctions/opensanctions/blob/4c6d8053041c95c1189c2445aa34cb24f90393d2/README.md",
+          "title": "OpenSanctions README",
+          "revision": "4c6d8053041c95c1189c2445aa34cb24f90393d2"
+        },
+        {
+          "url": "https://zavod.opensanctions.org/install/",
+          "title": "zavod installation"
+        }
+      ],
+      "checked_at": "2026-12-16",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Junge (AI) reviewed the summary and features against the pinned repository README and official zavod installation guide. Scope is the crawler and processing pipeline; no dataset records accessed or candidate software executed.",
+      "features": [
+        {
+          "title": "Common data schema",
+          "text": "Clean and standardize crawler output using the JSON-focused FollowTheMoney data model.",
+          "source_url": "https://github.com/opensanctions/opensanctions/blob/4c6d8053041c95c1189c2445aa34cb24f90393d2/README.md"
+        },
+        {
+          "title": "Deduplication and export",
+          "text": "Deduplicate collected data and export it in multiple formats, with optional simplified CSV output.",
+          "source_url": "https://github.com/opensanctions/opensanctions/blob/4c6d8053041c95c1189c2445aa34cb24f90393d2/README.md"
+        }
+      ]
     }
   }
 }
