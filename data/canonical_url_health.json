@@ -1,29 +1,30 @@
 {
   "last_sweep": {
-    "catalog_source_sha": "c39bfae8b9464fd9724a58134fc02d0698d1dff5",
+    "catalog_source_sha": "9622bad6ed5fd0c1d0c62d99d8259e6c7d51ca7f",
     "changed_ids": [
-      "0092b9bbc696273433ce71d5772f97bd63b6f23e515bb1269ee5bb18af8b5528",
-      "628661bb2c25021e8b16783a467954aa69183ccf80cce78e698234e99086eb12",
+      "75e8bdc44fa873e763574526c72cbc95b74cfd7cebece7fddf40245c254df27d",
       "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb",
-      "a214d26181e7040cb7dfb55a955995bc4f65fccbe41c9864314b4ab5fae3b249"
+      "be793f916139b4f2936353ebc55b3de10f484b5267e33b3e94e6e268fc1523dd",
+      "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f",
+      "cb975411c255d6fc0d11fb366470d33a479ee387ad5e232badf2f77c9975f83f"
     ],
-    "checked": 611,
+    "checked": 630,
     "counts": {
-      "blocked": 1,
-      "client-error": 6,
-      "reachable": 579,
-      "redirect-permanent": 22,
+      "blocked": 2,
+      "client-error": 8,
+      "reachable": 595,
+      "redirect-permanent": 23,
       "redirect-temporary": 1,
       "server-error": 0,
-      "transport-error": 2,
+      "transport-error": 1,
       "unknown": 0
     },
-    "date": "2026-12-08",
-    "digest": "e8f1efd836fdae91e326faeda090c031821d555118ff3f662c9405ef296e0cd7",
-    "elapsed_seconds": 1111.7,
+    "date": "2026-12-15",
+    "digest": "53a4e7da596cd8294829127f1fd7bb6913d7436621eee6c0898130859172312a",
+    "elapsed_seconds": 1333.8,
     "limits_hit": [],
     "pruned_ids": [],
-    "requests": 639
+    "requests": 657
   },
   "records": {
     "0056a935b6e84440f3a725975749b355fdb777397c299b2644f7f04831f110f6": {
@@ -455,6 +456,21 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
+    "75e8bdc44fa873e763574526c72cbc95b74cfd7cebece7fddf40245c254df27d": {
+      "attempts": 1,
+      "canonical_url_checked": "https://github.com/jac117/openscan",
+      "checked_at": "2026-12-15",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/jac117/openscan",
+      "http_status": 404,
+      "observations": [],
+      "project_url": "https://github.com/jac117/openscan",
+      "redirect_chain": [],
+      "review_note": "",
+      "review_status": "pending",
+      "status": "client-error"
+    },
     "76a37e514147ed94e2f472e1244be45364674fb02f408283762ad10e2f987702": {
       "attempts": 2,
       "canonical_url_checked": "https://github.com/gptchatly/openbrender",
@@ -479,19 +495,34 @@
       "status": "redirect-permanent"
     },
     "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb": {
-      "attempts": 3,
+      "attempts": 1,
       "canonical_url_checked": "https://www.openbsd.org",
-      "checked_at": "2026-12-08",
+      "checked_at": "2026-12-15",
       "checked_by": "canonical-url-health/1",
-      "error_kind": "connection",
-      "final_url": null,
-      "http_status": null,
-      "observations": [],
+      "error_kind": null,
+      "final_url": "https://www.openbsd.org",
+      "http_status": 200,
+      "observations": [
+        {
+          "attempts": 3,
+          "canonical_url_checked": "https://www.openbsd.org",
+          "checked_at": "2026-12-08",
+          "checked_by": "canonical-url-health/1",
+          "error_kind": "connection",
+          "final_url": null,
+          "http_status": null,
+          "project_url": "https://www.openbsd.org",
+          "redirect_chain": [],
+          "review_note": "HEAD timeout; GET fallback used. GET connection; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
+          "review_status": "pending",
+          "status": "transport-error"
+        }
+      ],
       "project_url": "https://www.openbsd.org",
       "redirect_chain": [],
-      "review_note": "HEAD timeout; GET fallback used. GET connection; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
+      "review_note": "",
       "review_status": "pending",
-      "status": "transport-error"
+      "status": "reachable"
     },
     "7a1a2a439eba0da1add251935597c83df5f752f677068cce04fa072d7e069bcb": {
       "attempts": 1,
@@ -702,6 +733,59 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
+    },
+    "be793f916139b4f2936353ebc55b3de10f484b5267e33b3e94e6e268fc1523dd": {
+      "attempts": 2,
+      "canonical_url_checked": "https://github.com/inkeep/open-knowledge",
+      "checked_at": "2026-12-15",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/inkeep/openknowledge",
+      "github_identity_verified": false,
+      "github_repo_id_after": null,
+      "github_repo_id_before": null,
+      "http_status": 200,
+      "observations": [],
+      "project_url": "https://github.com/inkeep/open-knowledge",
+      "redirect_chain": [
+        {
+          "location": "https://github.com/inkeep/openknowledge",
+          "status": 301
+        }
+      ],
+      "review_note": "GitHub identity unverified: no token available.",
+      "review_status": "pending",
+      "status": "redirect-permanent"
+    },
+    "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f": {
+      "attempts": 1,
+      "canonical_url_checked": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
+      "checked_at": "2026-12-15",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": "rate-limited",
+      "final_url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
+      "http_status": 429,
+      "observations": [],
+      "project_url": "https://gitlab.com/osp-group/flask-nginx-rtmp-manager",
+      "redirect_chain": [],
+      "review_note": "429 rate limit; stopped for this run. Retry-After: 23.",
+      "review_status": "pending",
+      "status": "blocked"
+    },
+    "cb975411c255d6fc0d11fb366470d33a479ee387ad5e232badf2f77c9975f83f": {
+      "attempts": 1,
+      "canonical_url_checked": "https://github.com/ej3mpl0/openpdf",
+      "checked_at": "2026-12-15",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/ej3mpl0/openpdf",
+      "http_status": 404,
+      "observations": [],
+      "project_url": "https://github.com/ej3mpl0/openpdf",
+      "redirect_chain": [],
+      "review_note": "",
+      "review_status": "pending",
+      "status": "client-error"
     },
     "ce8cea0276d0682cb2724ec47e65bf5593e3a197a924c823b51ec9fde4f60cb6": {
       "attempts": 1,
