@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src 'self'">
+<title>Awesome List Builder</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="vendor/webmcplet.js"></script><script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><div class="bar">
+<button class="brand" data-act="home" title="Awesome List Builder"><img alt="" src="mark.svg" width="32" height="32">Awesome List Builder</button>
+<nav id="nav"><button data-act="open"><i data-i="folder"></i>Open draft</button><button data-act="help" aria-label="Help" title="Help"><i data-i="help"></i></button></nav>
+</div></header>
+<main>
+<section id="start">
+<img class="art" src="books.svg" width="304" height="163" alt="">
+<h1>What do you want to <em>create?</em></h1>
+<form id="create" toolname="builder_start" tooldescription="Prepare a private editable Awesome List from a brief and seed project names or links. The user reviews the brief.">
+<textarea required name="brief" aria-label="Describe your Awesome List" maxlength="5000" rows="3" placeholder="Describe your Awesome List, who it’s for, and any projects you already have in mind…"></textarea>
+<div id="attached" hidden></div>
+<div class="actions"><button type="button" data-act="attach"><i data-i="clip"></i>Add sources</button><button class="primary" type="submit"><i data-i="magic"></i>Build list</button></div>
+</form>
+<div class="examples">
+<span>Try an example</span>
+<button data-example="robotics"><i data-i="bot"></i>Industrial robotics</button>
+<button data-example="video"><i data-i="film"></i>Video editing</button>
+<button data-example="data"><i data-i="database"></i>Data engineering</button>
+</div>
+<p id="startError" role="alert"></p>
+</section>
+<section id="workspace" hidden></section>
+</main>
+<footer><a href="https://github.com/JumperMCP/webmcplet" rel="noreferrer" target="_blank"><i data-i="code"></i>Powered by WebMCPlet</a><span><i data-i="lock"></i>Drafts stay in this browser</span></footer>
+<div id="notice" role="status" aria-live="polite"></div>
+<dialog id="panel" aria-labelledby="dialogTitle"></dialog>
+<input hidden type="file" accept=".json" id="file">
+<noscript>Enable JavaScript to build a list in this browser.</noscript>
+</body></html>

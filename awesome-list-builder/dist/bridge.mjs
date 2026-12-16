@@ -1,0 +1,35 @@
+// Use the first available registration API. Each initialization replaces the last.
+const active=new WeakMap()
+export async function register(win,tools){
+  active.get(win)?.abort()
+  const ctrl=new AbortController()
+  active.set(win,ctrl)
+  const current=win.toolManager?.registerTool ? win.toolManager : null
+  const registry=current||win.document?.modelContext||win.navigator?.modelContext
+  const registered=[],failed=[]
+  const provider=current?"window.toolManager":win.document?.modelContext?"document.modelContext":registry?"navigator.modelContext":"unavailable"
+  if(registry?.registerTool)for(const {name,execute,description,inputSchema,annotations} of tools){
+    if(ctrl.signal.aborted)break
+    const props={description,inputSchema,annotations}
+    try{
+      await registry.registerTool(current ? {name,execute,naturalLanguageProperties:props} : {name,execute,...props},{signal:ctrl.signal})
+      registered.push(name)
+    }catch{failed.push(name)}
+  }
+  win.addEventListener?.('pagehide',e=>{if(!e.persisted)ctrl.abort()},{once:true,signal:ctrl.signal})
+  return {provider,registered,failed,stop:()=>ctrl.abort()}
+}
+export function readTool(name,description,read){
+  return {name,description,
+    annotations:{readOnlyHint:true,untrustedContentHint:true},
+    inputSchema:{type:'object',properties:{query:{type:'string',maxLength:150},offset:{type:'integer',minimum:0}},additionalProperties:false},
+    async execute(args={}){
+      if(!args||typeof args!=='object'||Array.isArray(args)||Object.keys(args).some(k=>!['query','offset'].includes(k))||
+         typeof (args.query??'')!=='string'||args.query===null||args.query?.length>150||!Number.isInteger(args.offset??0)||args.offset===null||(args.offset??0)<0)return {ok:false,error:'Use a short text query and a nonnegative integer offset.'}
+      try{
+        const {rows,...meta}=read(args.query||'')
+        const start=args.offset||0,page=rows.slice(start,start+10)
+        return {ok:true,...meta,total:rows.length,rows:page,next_offset:start+page.length<rows.length?start+page.length:null}
+      }catch{return {ok:false,error:'Draft or index unavailable. Retry once the page finishes loading.'}}
+    }}
+}
