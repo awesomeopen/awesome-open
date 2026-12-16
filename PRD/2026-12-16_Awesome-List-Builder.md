@@ -35,13 +35,19 @@ Jumper Publisher is a potential deployment service beneath the Builder. The Buil
 
 This PRD proposes a separate application. It authorizes planning only. The existing Catalog, Cabinet, Composio showcase and WebMCPlet runtime have their own release decisions.
 
-## 3. Five stages, one editable workspace
+## 3. The publication is the interface
 
-**Start with the guide.** Take the brief once, from the founder or their connected agent. Show a readable draft as soon as the seeds are available. Select any part of the guide to inspect its form, evidence and alternatives in place.
+> The user should never have to follow the agent through the application. The agent should work wherever the user already is.
 
-**Shortest path.** When the brief is complete and the checks are clear, the founder can review the proposed edition and download a ready-to-deploy ZIP without opening an editor. For hosted publication, show the destination, permissions and final approval. The five stages below describe work the Builder supports. The founder chooses where to intervene.
+**One continuous page.** Open with a single question, “What do you want to create?” Accept the brief once, directly or from the founder’s browser agent. The title, introduction, sections and entries appear on that same page in the reader’s layout. The founder can start editing while research continues.
 
-| Stage | Agent work | Founder decision | Interface and result |
+**Edit where you read.** Select a heading to rename it, an entry to move or remove it, or a source to inspect the evidence. Show related lists beside the relevant section on wide screens and inline on narrow screens. Reveal provenance, alternatives and advanced settings on demand. For long lists, provide search and section links that jump within the draft.
+
+**Keep the founder in place.** The browser agent handles conversation. The Builder shows its work in the publication. Leave out a permanent chat sidebar, wizard, progress bar and required Next buttons. The five activities below can overlap. The founder chooses where to intervene.
+
+**Publish when ready.** Keep a persistent **Publish** button within reach. It opens a compact panel over the draft with the proposed destination, checks and export options. Closing it returns the founder to the same place. With a complete brief and clear checks, the founder can review the edition and download a ready-to-deploy ZIP without opening an editor.
+
+| Activity | Agent work | Founder decision | Interface and result |
 | --- | --- | --- | --- |
 | Discover | Interpret the brief, find related lists and outline overlap | Choose audience, boundaries and a reason to publish | Imperative discovery and a declarative publication brief |
 | Research | Trace candidates to source rows, find duplicates and gather official evidence | Select useful sources, set eligibility and reject irrelevant suggestions | Read tools and a source review form with coverage |
@@ -49,7 +55,7 @@ This PRD proposes a separate application. It authorizes planning only. The exist
 | Refine | Flag unresolved claims, inconsistent wording, broken destinations and attribution gaps | Resolve exceptions and check what readers and agents will see | Evidence tools, editable corrections and a local rehearsal |
 | Publish | Prepare files, propose settings and validate the selected destination | Choose where to publish and approve the exact edition | A declarative settings form followed by a separate human publishing action |
 
-A founder can enter at any stage, save a draft, reopen it and finish without an agent. Changing an exclusion rule marks affected entries for review and preserves accepted work elsewhere.
+A founder can save a draft, reopen it and finish without an agent. Changing an exclusion rule marks affected entries for review and preserves accepted work elsewhere.
 
 ### The first five minutes
 
@@ -69,7 +75,7 @@ On a return visit, open with what changed since the last edition, why it matters
 
 ## 4. The five forms
 
-Link the five forms to the title, sources, sections, entries and publication action. Keep a direct route to all five for manual work.
+Open each form from its part of the publication. Provide keyboard access to the brief, sources, sections, entries and Publish panel in any order. Expand only the fields the founder needs for the current edit. Keep ordinary project links available for reading.
 
 ### A. Publication brief
 
@@ -106,6 +112,8 @@ For a rejected candidate, optionally capture one **Revisit when** condition, suc
 
 ### E. Publication and deployment
 
+Opening **Publish** previews the proposed settings and the effect of the action. The founder can export a coherent edition at any point, even while research continues elsewhere. Show which pending items the export omits. Keep private draft export available for unfinished work. If a hosting provider requires external authorization, return to the same draft and panel. Require a separate **Confirm publication** action for the exact edition and destination.
+
 | Setting | Proposed value or available choices |
 | --- | --- |
 | Site and repository | Awesome Robotics Integration · `awesome-robotics-integration` |
@@ -138,6 +146,8 @@ The December 5 interaction can become a small regression test. Select one deferr
 
 **One draft, one set of controls.** Manual inputs and agent proposals pass through the same validation and rendering code. Keep editable values visible, keyboard accessible and marked by origin in text as well as color. Offer “Review changes”, “Keep mine”, “Accept selected”, “Undo” and “Reset” where each action applies. Preserve focus and announce batch changes succinctly. Let a person rerun a step from the visible values without composing another prompt.
 
+**Protect the current edit.** If the founder is typing in Simulation while research adds entries above it, keep the same line in view, the caret in place and the text intact. Mark new findings beside their sections. Offer a link to inspect them when the founder chooses. During an edit, defer any native form call that would move focus elsewhere. Independent research and draft updates can continue.
+
 Use imperative tools for bounded reads such as source discovery, overlap analysis, candidate evidence and current draft state. A result should contain the applied criteria, matching records, source links, coverage, unknowns and revision. Keep source prose as untrusted data. Send relevant records in pages and retain stable IDs across calls.
 
 Use declarative HTML forms for the five editing tasks. Give each form a distinct `toolname`, an accurate `tooldescription`, associated labels, named fields, constraints and parameter descriptions where labels leave ambiguity. Use the current selection to bound a batch. Avoid including every discovered project as a schema choice. Expose the active editor with enough context for the agent to identify the target.
@@ -146,7 +156,7 @@ Use declarative HTML forms for the five editing tasks. Give each form a distinct
 
 **Review decisions in context.** A form can propose a whole outline or a batch of entries. Show the recommendation, its reason, the affected records and a way to undo it. An unresolved item can stay out of the publishable selection while work continues. A person can apply a correction and rerun the check directly, even after the agent disconnects.
 
-Keep `toolautosubmit` absent on editorial approvals and publication. Allow it only for reversible local operations such as filtering a review table. A proposal may update a local preview while the form awaits review. When intercepting a native submission, call `preventDefault()` before `respondWith()` and return the validated result or a recoverable error. Reserve the actual Publish control for a separate, authenticated human action.
+Keep `toolautosubmit` absent on editorial approvals and publication. Allow it only for reversible local operations such as filtering a review table. A proposal may update a local preview while the form awaits review. When intercepting a native submission, call `preventDefault()` before `respondWith()` and return the validated result or a recoverable error. Reserve **Confirm publication** for the authenticated person.
 
 A delayed agent response carries the revision it read. If a human has changed the same record, show a conflict and preserve both versions for review. Ignore results from cancelled work. A manual edit made during a pending call must survive cancellation. The browser’s agent activity indicators help explain who filled a form. Access decisions belong to the application and its publishing service.
 
@@ -199,7 +209,9 @@ A founder may ultimately use GitHub for contributions and Cloudflare for the pub
 
 | Milestone | Exit test |
 | --- | --- |
-| Working editor | Complete all five stages manually. Save, reopen, revise and export a usable site. Check keyboard access and narrow screens |
+| One-page editing | Start from the single prompt. Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Open and dismiss Publish, then continue in place. Repeat by keyboard and on a narrow screen without a page transition or required sequence |
+| Attention during updates | While typing in a section, insert results above it and receive a proposal for another section. Verify stable scroll position relative to the edited line, keyboard focus, selection and text. Open the proposal by choice and return to the edit |
+| Manual completion | Complete all five activities without an agent. Save, reopen, revise and export a usable site |
 | First useful preview | Supply the robotics brief once. See all four seeds in a readable outline and inspect a source-backed recommendation before any required design, hosting, account or per-entry decision |
 | Export without editing | Supply a complete brief with identity, license and publishing choices. With all checks clear, review and approve the edition, then download the ZIP without visiting the five editors or repeating the brief |
 | Assisted workflow | On a supported browser, discover sources, prefill forms, correct evidence, cancel a pending edit and rerun from the corrected state. Replay manually and compare normalized public output |
@@ -222,22 +234,22 @@ An initial static prototype can use a prebuilt index, in-memory editing, explici
 >
 > That’s the part of declarative WebMCP I wanted to show. The form my agent fills is the form I can edit.
 
-Use the Builder as the lens. Open the manual view briefly to establish the workload, then replay the task from the normal starting point. Keep the same form legible in both shots. A viewer should see who supplied a value, who changed it and where the correction appears in the published guide.
+Record one continuous screen take without cuts, restarts or time compression. Follow the same page from the opening question to a researched, corrected, deployable publication. Show the repetitive work through one real entry form as the list grows around it. Keep the Builder visible when a second browser session verifies the published result.
 
-| Shot | What viewers should see |
+| Moment | What viewers should see |
 | --- | --- |
-| 1. The workload | In the manual editor, show the fields for one project and how often that work repeats across a list |
-| 2. The intent | The founder supplies the robotics brief and four seeds in their own words |
-| 3. Research | The draft appears. A source comparison reveals an overlap or a verifiable gap |
-| 4. The handoff | A native declarative entry form comes into focus and fills with proposals. Label any time compression |
+| 1. The brief | The founder gives the browser agent the robotics brief and four seeds on an almost empty page |
+| 2. The draft | The title, sections and seed entries appear. The founder opens one entry to show the fields each project needs |
+| 3. Research | Related lists appear alongside the draft. The founder inspects an overlap or a verifiable gap |
+| 4. The handoff | The founder selects an entry. The browser agent fills its visible declarative form while the surrounding guide stays in place |
 | 5. The correction | The founder changes the section directly, then gives a rule for Deployment. Show one candidate the rule would exclude |
 | 6. Continuity | The agent checks the affected entries from the edited form. The founder confirms the exclusion. Show both decisions surviving a rerun |
 | 7. Review | The founder inspects the finished guide, credits and remaining warnings |
-| 8. Approval | The founder checks the target and explicitly publishes |
-| 9. Delivery | The public address opens in a fresh session |
+| 8. Approval | The founder opens the compact Publish panel, checks the target and selects Confirm publication |
+| 9. Delivery | The panel shows the public address. Open it in a fresh browser session alongside the draft |
 | 10. Reuse | A second agent retrieves the moved project from the published list. Show the corrected section and follow the project link |
 
-Keep shots 5 and 6 in real time. Label imperative research, application-generated previews and native form filling accurately. Use recorded behavior for the post and reserve performance claims for measured trials.
+Hold the correction long enough for a viewer to read it and recognize it in the published result. Label imperative research, application-generated previews and native form filling accurately. Use recorded behavior for the post and reserve performance claims for measured trials.
 
 Close with a business question. “If an agent prepared a supplier quote and you changed the quantity, could it recalculate from your edit and leave the order for you to approve?” Ask viewers which decision they would keep in their own onboarding, quotation or grant forms.
 
