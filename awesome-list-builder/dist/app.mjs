@@ -2,6 +2,7 @@ import {esc as h,examples,id,safe,slug,today,draft,validate,add,section,merge,su
 import {icon,paint} from './icons.mjs'
 import {project,available,assets,output} from './output.mjs'
 import {register,readTool} from './bridge.mjs'
+import {createHandoff} from './handoff.mjs'
 import {zip,digest} from './archive.mjs'
 
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
@@ -9,6 +10,7 @@ const workspace=$('#workspace'),panel=$('#panel'),nav=$('#nav'),start=$('#start'
 paint()
 const firstNav=nav.innerHTML
 let d=null,index={sources:[],date:''},past=[],attachments='',saved='',timer,editing,prepared,toolState
+const handoff=createHandoff(()=>d?.rev)
 const dataReady=fetch('./sources.json').then(r=>r.json()).then(data=>{index=data}).catch(()=>{$('#startError').textContent='Source index unavailable. Add your own project links or reload.'})
 const notify=s=>{clearTimeout(timer);$('#notice').textContent=s;timer=setTimeout(()=>$('#notice').textContent='',3900)}
 const button=(a,t,i='',c='',v='')=>`<button type="button" data-act="${a}" class="${c}" data-v="${h(v)}">${i?icon(i):''}${h(t)}</button>`
@@ -25,11 +27,12 @@ const refs=x=>x.refs.map(r=>`<p>${anchor(r.link,r.repo)} · ${h(r.section)} <sma
 const options={included:'Included',review:'Needs review',excluded:'Excluded',deferred:'Deferred'}
 const header=(title,body)=>`<div class="row"><h2 id="dialogTitle">${h(title)}</h2><button type="button" data-act="close" aria-label="Close">${icon('close')}</button></div><div class="stack">${body}<p role="alert"></p></div>`
 function show(title,body){
+  handoff.revoke()
   panel.innerHTML=header(title,body)
   if(!panel.open)panel.showModal()
   panel.scrollTop=0
 }
-function close(){panel.close();panel.replaceChildren();prepared=null}
+function close(){handoff.revoke();panel.close();panel.replaceChildren();prepared=null}
 panel.addEventListener('cancel',e=>{e.preventDefault();close()})
 function problem(e){
   const msg=e.message||String(e)
@@ -55,6 +58,7 @@ function save(){
   const b=$('[data-act=save] span');if(b)b.textContent='Saved'
 }
 function change(label,fn,actor='Founder'){
+  handoff.revoke()
   const before=structuredClone(d)
   try{
     fn()
@@ -126,7 +130,11 @@ function block(s){
 }
 function sidebar(){
   const ranks=rankSources(index,d.brief,d.items.filter(x=>x.seed)).filter(r=>!d.ignored.includes(r.s.repo))
-  const picks=suggest(d,index,'','',3)
+  for(const repo of d.citations){
+    const s=index.sources.find(s=>s.repo===repo)
+    if(s&&!ranks.some(r=>r.s===s))ranks.unshift({s,overlap:[]})
+  }
+  const picks=suggest(d,index,'',d.citations.find(repo=>!d.ignored.includes(repo))||'',3)
   const overlap=d.items.find(x=>x.seed&&new Set(x.refs.filter(r=>!d.ignored.includes(r.repo)).map(r=>r.repo)).size>1)
   const needs=visible().filter(x=>x.status==='review')
   const changes=freshness(d,index)
@@ -227,7 +235,10 @@ function apply(values,actor){
       if(d.eligibility!==values.eligibility||d.exclusions!==values.exclusions)rule=true
       for(const name of ['title','intro','brief','audience','eligibility','exclusions','cadence'])d[name]=values[name]
     }else if(kind==='section'){
-      if(!k)key=section(d,values.title)
+      if(!k){
+        if(d.sections.some(s=>s.title.toLowerCase()===values.title.toLowerCase()))throw Error('Choose a new section name.')
+        key=section(d,values.title)
+      }
       const s=findSection(key)
       if(values.merge){merge(d,k,values.merge);key=values.merge;rule=!!findSection(key).rule}
       else{
@@ -293,17 +304,23 @@ function discover(repo='',url=''){
   results()
 }
 function review(mode='review'){
-  const items=mode==='hidden'?d.items.filter(x=>!visible().includes(x)):visible()
+  const items=mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
   const pending=items.filter(x=>x.status==='review'&&x.url)
   show(mode==='hidden'?'Excluded and deferred':'Review entries',`<p>Choose projects to change together. Inspect evidence before accepting a group. Entries with missing URLs need a correction.</p>
     <form class="stack" id="batch">
     ${yn('all','Select all with a project URL')}
-    <div class="line"><button class="primary" name="action" value="included">Include selected</button><button class="outline" name="action" value="excluded">Exclude selected</button></div>
+    <p id="decisionCount" class="muted" aria-live="polite"></p><div class="line"><button class="primary" name="action" value="included">Include selected</button><button class="outline" name="action" value="excluded">Exclude selected</button></div>
     ${items.map(x=>`<div class="divide">${yn(x.id,x.name,pending.includes(x))}
       <small>${h(findSection(x.section).title)} · ${options[x.status]} · ${button('entry',visible().includes(x)?'Edit':'Reconsider','','link',x.id)}</small>
       <p>${h(x.description)}</p><p>${h(x.reason)} ${x.revisit?'Revisit when '+h(x.revisit):''}</p>
       <details><summary>Evidence</summary>${anchor(x.url,x.url||'URL needed')}${refs(x)}</details></div>`).join('')||'<p>There are no entries in this group.</p>'}</form>`)
   $('#batch [name=all]').onchange=e=>items.forEach(x=>$('#batch [name='+x.id+']').checked=!!x.url&&e.target.checked)
+  $('#batch').onchange=()=>{
+    const n=items.filter(x=>x.url&&$('#batch [name='+x.id+']').checked).length
+    $('#decisionCount').textContent=n+' selected · Include adds them to the public edition. Exclude keeps them private.'
+    all('#batch button[name=action]').forEach(b=>b.disabled=!n)
+  }
+  $('#batch').onchange()
 }
 function refresh(){
   const changes=freshness(d,index)
@@ -340,6 +357,7 @@ function publish(){
    <form class="stack" id="publication" toolname="builder_settings" tooldescription="Prepare a local publication review. Settings are editable. Only the founder can export.">
    ${select('destination','Destination',d.destination||'zip',[['zip','Portable source and website (.zip)'],['publisher','Jumper Publisher · Cloudflare handoff'],['github','GitHub Pages · repository bundle']])}
    <p class="muted" id="how"></p>
+   <div id="provider">${field('target','Target account and project',d.target||'','maxlength="140" placeholder="owner/project"')}</div>
    <div class="two">${field('publisher','Publisher',d.publisher,'placeholder="Your name or agency" maxlength="140"')}${select('license','Editorial license',d.license,['All rights reserved','CC BY 4.0','CC0 1.0'].map(x=>[x,x]))}</div>
    ${field('address','Site address, if known',d.address,urlAttrs)}
    <details><summary>Credits and contribution settings</summary><div class="stack">
@@ -350,16 +368,21 @@ function publish(){
    ${!included.length?'<p>Include at least one project with a link to export.</p>':''}
    ${button('private','Download private draft','lock','link')}`)
   const dest=$('[name=destination]')
-  dest.onchange=()=>$('#how').textContent=({
+  dest.onchange=()=>{
+    $('#provider').hidden=dest.value==='zip'
+    $('#provider input').disabled=dest.value==='zip'
+    $('#provider input').placeholder=dest.value==='github'?'GitHub owner/repository':'Publisher account/project'
+    $('#how').textContent=({
     zip:'Includes a ready-to-serve site folder. Everything is built in your browser.',
     publisher:'Download a site-only ZIP. Attach it to your connected Publisher chat, stage it privately and confirm the address there.',
     github:'Includes a manual Pages workflow. Review the commit or pull request on GitHub before running it.'
-  })[dest.value]
+  })[dest.value]}
   dest.onchange()
 }
 async function prepare(v,actor){
   const form=$('#publication')
   if(!form||!d)return
+  if(v.target&&!/^[a-zA-Z0-9][a-zA-Z0-9_.-]*\/[a-zA-Z0-9][a-zA-Z0-9_.-]*$/.test(v.target))throw Error('Use account/project, or leave the target blank for a download.')
   if(Object.entries(v).some(([k,val])=>d[k]!==val))change('Publication settings',()=>Object.assign(d,v),actor)
   const snapshot=d,rev=d.rev
   const p=project(d)
@@ -376,7 +399,8 @@ async function prepare(v,actor){
   const msg=v.destination==='publisher'?`Stage ${filename} privately with Jumper Publisher. Match its SHA-256 before import. Show the candidate, exact account, visibility, public file list and destination${v.address?' ('+v.address+')':''}. Ask me to confirm publication. Use a new project unless I select an existing one.`:''
   const payload=zip(files),checksum=await digestBytes(payload)
   if(snapshot!==d||rev!==d.rev||form!==$('#publication')||!panel.open||JSON.stringify(formValues(form))!==JSON.stringify(v))return
-  prepared={files,payload,filename,rev,hash,checksum,items:p.doc.items,destination:v.destination}
+  prepared={files,payload,filename,rev,hash,checksum,items:p.doc.items,destination:v.destination,target:v.target}
+  const share=v.destination!=='zip'&&v.target&&toolState?.registered.includes('builder_export')
   show('Review your export',`<div><b>${h(d.title)}</b><p>${h(d.publisher||'Publisher unspecified')} · ${h(d.license)}</p><small>${h(d.address||'Site address resolves when hosted')} · revision ${d.rev}</small></div>
     <details open><summary>${p.doc.items.length} public projects · ${d.items.length-p.doc.items.length} omitted</summary>
     <div class="review-scroll">${p.doc.sections.map(s=>`<h3>${h(s.title)}</h3>${p.doc.items.filter(x=>x.sections.includes(s.id)).map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)}</p>`).join('')}`).join('')}</div></details>
@@ -385,7 +409,9 @@ async function prepare(v,actor){
     <small>ZIP SHA-256 · ${checksum}</small>
     ${msg?area('handoff','Message for Publisher',msg+' SHA-256 '+checksum,5):''}
     ${v.destination==='github'?'<p>Unzip into a dedicated repository. Review the diff, enable GitHub Actions for Pages, then run Publish reviewed Awesome List. Existing editions should use a pull request.</p>':''}
-    <p>This action downloads files. Hosting requires confirmation with the selected provider.</p>
+    ${v.target?'<p>Proposed target · <b>'+h(v.target)+'</b></p>':''}
+    ${share?'<div class="stack box"><p>Let your browser agent read this exact ZIP while the panel is open. Confirm any transfer and publication separately with your provider.</p>'+button('share','Allow agent to read ZIP','lock','outline')+'<p id="grant" role="status"></p></div>':''}
+    <p>Downloading creates local files. Hosting requires confirmation with the selected provider.</p>
     <div class="actions">${button('publish','Edit settings','','outline')}${button('download','Approve and download','','primary')}</div>`)
 }
 async function digestBytes(b){
@@ -501,7 +527,7 @@ async function act(a,v){
     }
     case 'sources':return sourceList()
     case 'source':return source(v)
-    case 'pick':return discover('',v)
+    case 'pick':return discover(d.citations.find(repo=>!d.ignored.includes(repo))||'',v)
     case 'discover':return discover(v)
     case 'collect':{
       const selected=suggestions.filter((x,i)=>$('[name=pick'+i+']')?.checked)
@@ -523,6 +549,13 @@ async function act(a,v){
     case 'rehearse':return rehearse()
     case 'publish':return publish()
     case 'inspect':$('#textfile').textContent=Object.values(prepared.files)[Number(v)];return
+    case 'share':{
+      if(!prepared||prepared.rev!==d.rev)throw Error('Review this edition again.')
+      handoff.approve(prepared)
+      $('[data-act=share]').disabled=true
+      $('#grant').textContent='Access granted. Ask your browser agent to read builder_export, verify the ZIP and show the proposed '+(prepared.destination==='github'?'pull request':'private candidate')+' for '+prepared.target+'. Close this panel to revoke access.'
+      return
+    }
     case 'download':{
       if(!prepared||prepared.rev!==d.rev)throw Error('Review this edition again.')
       const {payload,filename,hash,items,destination,checksum}=prepared
@@ -541,6 +574,7 @@ document.addEventListener('click',e=>{
     $('#create textarea').value=examples[el.dataset.example]
     $('#create textarea').focus();return
   }
+  if(!e.isTrusted&&['share','download'].includes(el.dataset.act))return
   act(el.dataset.act,el.dataset.v||'').catch(problem)
 })
 document.addEventListener('keydown',e=>{
@@ -571,6 +605,7 @@ $('#file').onchange=async e=>{
 
 
 const reads=[
+  handoff.tool,
   readTool('builder_sources','Find related Awesome Lists in the local sample. Returns source revisions, sample coverage, seed overlap and exclusions.',q=>({
     date:index.date,sample:index.sources.length,revision:d?.rev,rows:rankSources(index,q||d?.brief||'',d?.items.filter(x=>x.seed)).map(({s,overlap,hit})=>({
       url:s.url,revision:s.revision,date:s.date,terms:hit,license:s.license,coverage:s.coverage,overlap:overlap.map(x=>x.name).slice(0,20),excluded:!!d?.ignored.includes(s.repo)

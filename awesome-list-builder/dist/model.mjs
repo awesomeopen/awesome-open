@@ -51,14 +51,14 @@ export function rankSources(data,query,items=[]){
   return data.sources.map(s=>{
     const topic=tokens([s.repo.split('/')[1],...s.tags].join(' '))
     const hit=terms.filter(t=>topic.includes(t))
-    const overlap=items.filter(x=>s.entries.some(e=>matches(x,e)))
+    const overlap=items.filter(x=>x.refs?.length?x.refs.some(r=>r.repo===s.repo):s.entries.some(e=>matches(x,e)))
     const score=hit.length*4+Math.min(6,overlap.length)*3
     return {s,score,overlap,hit}
   }).filter(r=>r.score).sort((a,b)=>b.score-a.score)
 }
 function titleFor(s){
   if(/robot|ros ?2/i.test(s)&&/integrat|industr|factory|manufactur/i.test(s))return 'Awesome Robotics Integration'
-  const phrase=s.split(/[.!?\n]/)[0].replace(/https?:\/\/\S+/g,'').replace(/^.*?\bawesome\s+/i,'').replace(/^(?:(?:please|help|me|compile|make|publish|create|build|a|an|curated|collection|list|of|on|about|for|the|best|i|want|to)\s+)+/i,'').split(/\s+(?:for|that|including|with|featuring|using|aimed)\b/i)[0]
+  const phrase=s.replace(/https?:\/\/\S+/g,'').split(/[.!?\n]/)[0].replace(/^.*?\bawesome\s+/i,'').replace(/^(?:(?:please|help|me|compile|make|publish|create|build|a|an|curated|collection|list|of|on|about|for|the|best|i|want|to)\s+)+/i,'').split(/\s+(?:for|that|including|with|featuring|using|aimed)\b/i)[0]
   return 'Awesome '+(phrase.trim().split(/\s+/).slice(0,7).join(' ').replace(/\b[a-z]/g,c=>c.toUpperCase())||'Projects')
 }
 export function section(d,title){
@@ -82,13 +82,14 @@ export function suggest(d,data,query='',scope='',limit=30){
   const term=tokens(query)
   const known=new Set(d.items.map(x=>canonical(x.url)))
   const hits=new Map()
+  const seedNames=new Set(d.items.filter(x=>x.seed).map(x=>key(x.name)))
   const sources=rankSources(data,d.brief,d.items.filter(x=>x.seed))
   for(const s of data.sources){
     const score=sources.find(r=>r.s.repo===s.repo)?.score||0
     if((scope&&scope!==s.repo)||d.ignored.includes(s.repo)||(!scope&&!score&&!term.length))continue
     for(const e of s.entries){
       const k=canonical(e.url)
-      if(!k||known.has(k)||d.items.some(x=>x.seed&&key(x.name)===key(e.name)))continue
+      if(!k||known.has(k)||seedNames.has(key(e.name)))continue
       const words=[e.name,e.section,s.name,...s.tags].join(' ').toLowerCase()
       if(!term.every(t=>words.includes(t)))continue
       if(hits.has(k)){const h=hits.get(k); h.refs.push(ref(s,e));h.score+=3;continue}
@@ -111,7 +112,7 @@ export function draft(brief,data,attachments=''){
   const all=brief+'\n'+attachments
   const typical=/robotics|robot integration/i.test(brief)?[0,4]:/video edit/i.test(brief)?[4,8]:/data engineer/i.test(brief)?[8,12]:null
   for(const [name,host,group,description] of seeds){
-    const match=key(all).includes(key(name))
+    const match=new RegExp('(?:^|[^a-z0-9])'+name.replaceAll(' ','\\s*')+'(?:$|[^a-z0-9])','i').test(all)
     if(match){
       const url='https://'+host
       add(d,{name,url,description,seed:true,evidence:url},group,'Brief')
@@ -123,7 +124,7 @@ export function draft(brief,data,attachments=''){
     if(!url)continue
     const u=new URL(url)
     const source=data.sources.find(s=>canonical(s.url)===canonical(url))
-    if(source){d.citations.push(source.repo);continue}
+    if(source){if(!d.citations.includes(source.repo))d.citations.push(source.repo);continue}
     const name=label||u.pathname.split('/').filter(Boolean).at(-1)||u.hostname
     add(d,{name:name.slice(0,155),url,seed:true},'Projects','Brief')
   }
@@ -146,7 +147,10 @@ export function draft(brief,data,attachments=''){
     x.refs=data.sources.flatMap(s=>s.entries.filter(e=>matches(x,e)).map(e=>ref(s,e))).slice(0,12)
     if(!x.description&&x.refs.length)x.description='Listed under “'+x.refs[0].section+'” by '+x.refs[0].repo+'.'
   }
-  if(!d.items.length)for(const x of suggest(d,data,'','',6))candidate(d,x)
+  if(!d.items.length){
+    const scope=d.citations[0]||''
+    for(const x of suggest(d,data,'',scope,6))candidate(d,x)
+  }
   if(!d.sections.length)section(d,'Projects')
   return d
 }
@@ -163,6 +167,8 @@ export function validate(d){
   }
   strings(d,'brief title intro audience eligibility exclusions cadence publisher contact homepage license contribution address indexDate')
   if(!d.title.trim()||d.title.length>180||[d.homepage,d.address].some(s=>s&&!safe(s)))throw Error('Check the title and public HTTPS addresses.')
+  if(![...d.citations,...d.ignored].every(x=>typeof x==='string'&&/^[\w.-]+\/[\w.-]+$/.test(x)))throw Error('Check the source repository names.')
+  if(!d.history.every(h=>Array.isArray(h?.items)&&h.items.every(x=>validId(x?.id)))||!d.audit.every(a=>typeof a?.label==='string'))throw Error('Invalid draft history.')
   const ids=new Set(),urls=new Set()
   for(const s of [...d.sections,...d.items]){
     if(!validId(s.id)||ids.has(s.id))throw Error('Invalid or duplicate record ID.')
@@ -174,7 +180,7 @@ export function validate(d){
   }
   for(const x of d.items){
     strings(x,'name url description section origin status evidence reason revisit date')
-    if(!x.name.trim()||x.name.length>160||![x.url,x.evidence].every(u=>!u||safe(u))||!list(x.refs)||!d.sections.some(s=>s.id===x.section)||!['included','review','deferred','excluded'].includes(x.status))throw Error('Check the project name, section and HTTPS links.')
+    if(!x.name.trim()||x.name.length>160||x.refs?.length>100||x.description.length>1500||![x.url,x.evidence].every(u=>!u||safe(u))||!list(x.refs)||!d.sections.some(s=>s.id===x.section)||!['included','review','deferred','excluded'].includes(x.status))throw Error('Check the project name, section and HTTPS links.')
     if(x.status==='included'&&!safe(x.url))throw Error('Add a public HTTPS project URL before including '+x.name+'.')
     if(x.url&&urls.has(canonical(x.url)))throw Error('This project URL is already in your draft.')
     if(x.url)urls.add(canonical(x.url))

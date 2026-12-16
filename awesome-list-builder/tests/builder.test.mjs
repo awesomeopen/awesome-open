@@ -108,3 +108,30 @@ test('registry preference, read bounds, teardown, failure and fallback',async()=
   assert.deepEqual((await register({},[tool])).registered,[])
   assert.deepEqual((await register({toolManager:{registerTool(){throw Error()}}},[tool])).failed,['lookup'])
 })
+
+import {createHandoff} from '../dist/handoff.mjs'
+test('a reviewed ZIP is available only for its own grant and revision',async()=>{
+  let rev=1
+  const grant=createHandoff(()=>rev)
+  const p=project(fresh())
+  const payload=zip(output(p,assets,'publisher'))
+  const checksum=await digest('reviewed')
+  const ask=grant.tool.execute
+  assert.equal((await ask()).ok,false)
+  const offer={payload,rev,target:'demo/robotics',destination:'publisher',checksum,filename:'list.zip'}
+  grant.approve(offer)
+  const chunks=[]
+  let manifest=await ask()
+  assert.equal(manifest.bytes,payload.size)
+  assert.equal((await ask({offset:0,checksum:'stale'})).ok,false)
+  while(manifest.next_offset!==null){
+    manifest=await ask({offset:manifest.next_offset,checksum})
+    chunks.push(Buffer.from(manifest.base64,'base64'))
+  }
+  assert.deepEqual(Buffer.concat(chunks),Buffer.from(await payload.arrayBuffer()))
+  grant.revoke()
+  assert.equal((await ask()).ok,false)
+  grant.approve(offer);rev++
+  assert.equal((await ask()).ok,false)
+  assert.throws(()=>grant.approve(offer))
+})
