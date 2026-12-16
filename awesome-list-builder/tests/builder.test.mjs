@@ -76,6 +76,7 @@ test('WebMCPlet release, manual results and export privacy',async()=>{
   assert.equal((await sections.execute({})).ok,true)
   assert.equal((await find.execute({query:'MoveIt'})).total,0)
   const hit=await find.execute({query:'Gazebo'})
+  assert.equal((await find.execute({query:'Simulation Gazebo'})).total,1)
   assert.equal((await get.execute({id:hit.items[0].id})).name,'Gazebo')
   assert.ok(!(await get.execute({id:'other'})).ok)
   assert.ok(Object.keys(output(p,assets,'publisher')).every(k=>f['site/'+k]))

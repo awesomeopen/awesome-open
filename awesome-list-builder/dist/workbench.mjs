@@ -1,3 +1,4 @@
+import {bindReaderSearch} from './bridge.mjs'
 import {esc as h,draft,examples,validate,safe} from './model.mjs'
 import {publication,project} from './output.mjs'
 import {icon} from './icons.mjs'
@@ -81,28 +82,7 @@ export function readerView(root,doc){
   }
   const {css,body}=publication(p)
   root.innerHTML=`<style>${css.replace('body{','article{')}[hidden]{display:none}section{scroll-margin-top:85px}</style><article>${body}</article>`
-  const engine=WebMCPlet.create(p.doc,{prefix:'list'})
-  const search=root.querySelector('input')
-  const rows=Array.from(root.querySelectorAll('li'))
-  search.oninput=()=>{
-    const query=search.value.trim().slice(0,155)
-    const matches=new Set()
-    if(query){
-      let offset=0
-      for(;;){
-        const result=engine.find({query,offset})
-        for(const item of result.items)matches.add(item.id)
-        offset+=result.items.length
-        if(!result.items.length||offset>=result.total||offset>=rows.length)break
-      }
-    }
-    for(const row of rows)row.hidden=!!query&&!matches.has(row.id)
-    for(const s of root.querySelectorAll('section')){
-      s.hidden=!s.querySelector('li:not([hidden])')
-      root.querySelector('nav a[href="#'+s.id+'"]').hidden=s.hidden
-    }
-    root.querySelector('output').textContent=rows.filter(x=>!x.hidden).length+' of '+rows.length+' projects'
-  }
+  bindReaderSearch(root,p.doc)
   for(const a of root.querySelectorAll('a')){
     if(a.getAttribute('href').startsWith('#'))a.onclick=e=>{
       e.preventDefault()

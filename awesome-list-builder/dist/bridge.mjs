@@ -33,3 +33,29 @@ export function readTool(name,description,read){
       }catch{return {ok:false,error:'Draft or index unavailable. Retry once the page finishes loading.'}}
     }}
 }
+
+// The local preview and the ZIP filter the same public records with WebMCPlet.
+export function bindReaderSearch(root,doc){
+  const engine=WebMCPlet.create(doc,{prefix:'list'})
+  const search=root.querySelector('input')
+  const rows=Array.from(root.querySelectorAll('li'))
+  search.oninput=()=>{
+    const query=search.value.trim().slice(0,160)
+    const matches=new Set()
+    if(query){
+      let offset=0
+      for(;;){
+        const result=engine.find({query,offset})
+        for(const item of result.items)matches.add(item.id)
+        if(result.next_offset==null)break
+        offset=result.next_offset
+      }
+    }
+    for(const row of rows)row.hidden=!!query&&!matches.has(row.id)
+    for(const s of root.querySelectorAll('section')){
+      s.hidden=!s.querySelector('li:not([hidden])')
+      root.querySelector('nav a[href="#'+s.id+'"]').hidden=s.hidden
+    }
+    root.querySelector('output').textContent=rows.filter(x=>!x.hidden).length+' of '+rows.length+' projects'
+  }
+}

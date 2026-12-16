@@ -230,7 +230,7 @@ function controls(){
   $('#stamp').textContent=sampleName()?'Example':d?'Draft · r'+d.rev:'New draft'
   $('#edition').textContent=starter==='example'?sampleName():d?d.items.filter(available).length+' included · '+d.sections.length+' sections':'Awesome List'
   $('#run').innerHTML=personal?button('examples','Examples','book','outline'):
-    starter?button('run','Run example','play','primary'):sampleName()?button('run','Replay example','repeat','outline'):button('read','Read draft','read','outline')
+    starter?button('run','Run example','play','primary'):sampleName()?button('run','Replay example','repeat','outline'):''
   channels()
 }
 function identity(){
@@ -261,7 +261,7 @@ function formSheet(empty){
     return `<button class="group" data-act="jump" data-v="${s.id}"><b>${h(s.title)}</b><span>${entries.length} projects${held?' · '+held+' pending':''}</span></button>`
   }).join(''):rows.map((x,i)=>sheetRow(x,lookup.get(x.section),i+1,empty)).join('')
   const n=rows.reduce((n,x)=>n+x.refs.filter(r=>!d.ignored.includes(r.repo)).length,0)
-  return `<div class="rubric"><b>2 &nbsp; Project declarations</b><span>${grouped?rows.length+' projects':'Complete one block per project'}</span></div>
+  return `<div class="rubric"><b>2 &nbsp; Project declarations</b><span>${grouped?rows.length+' projects':'Complete one block per project.'}</span></div>
     <div class="sheetrows">${body||button('add','Add a project','add','link')}</div>
     <div class="credits"><span>3 &nbsp; Sources &amp; attribution</span><span id="tally">${empty?rows.length+' seed projects':n+' source rows'}</span></div>`
 }
@@ -311,10 +311,15 @@ function locate(k){
 }
 function zoom(value,k=''){
   const key=k||selected
+  if(editing&&value==='detail'){
+    editing.form.scrollIntoView({block:'nearest'})
+    return editing.form.querySelector('input').focus({preventScroll:true})
+  }
   if(editing){if(!cancelEdit())return;editing=null}
   activate()
   if(value==='detail'){
-    const x=findItem(key)||visible()[0]
+    const rows=visible()
+    const x=rows.find(x=>x.id===key)||rows.find(x=>x.section===key)||rows[0]
     return x?edit('entry',x.id,x.section):edit('entry','',d.sections[0].id)
   }
   distance=value
@@ -699,7 +704,11 @@ function filter(){
   query=$('#filter').value.trim()
   const q=query.toLowerCase()
   const decision=$('#decision')
-  if(decision&&decision.parentElement!==paper)paper.insertBefore(decision,$('.findline'))
+  if(decision){
+    const pending=decisions(d).review
+    if(!q&&pending.length===1)$('#p-'+pending[0].id).append(decision)
+    else if(decision.parentElement!==paper)paper.insertBefore(decision,$('.findline'))
+  }
   let count=0
   for(const s of d.sections){
     let hits=0
@@ -860,7 +869,7 @@ const reads=[
     date:index.date,revision:d?.rev,rows:suggest(d||{brief:q,ignored:[],items:[]},index,q,'',2500).map(x=>({...x,refs:x.refs.slice(0,3)}))
   })),
   readTool('builder_draft','Read the visible draft by name or section with revision, current selection, exclusions and evidence. Read again before proposing a form change.',q=>({
-    title:d?.title,edition:d?.id,revision:d?.rev,selection:editing?.k,sections:d?.sections.slice(0,35).map(s=>({id:s.id,title:s.title,rule:s.rule})),
+    title:d?.title,edition:d?.id,revision:d?.rev,selection:editing?.k||selected||undefined,sections:d?.sections.slice(0,35).map(s=>({id:s.id,title:s.title,rule:s.rule})),
     rows:(d?.items||[]).filter(x=>(x.name+' '+x.description+' '+findSection(x.section).title).toLowerCase().includes(q.toLowerCase())).map(x=>({
       id:x.id,name:x.name,url:x.url,description:x.description.slice(0,650),status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
     }))
