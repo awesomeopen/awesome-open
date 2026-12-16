@@ -2,7 +2,7 @@ import {specimen,personal,subjects,sheetRow,decisions,instruments,readerView} fr
 import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl} from './model.mjs'
 import {icon,paint} from './icons.mjs'
 import {project,available,assets,output} from './output.mjs'
-import {register,readTool} from './bridge.mjs'
+import {register,readTool,signalReady,eventTarget} from './bridge.mjs'
 import {createHandoff} from './handoff.mjs'
 import {zip,digest} from './archive.mjs'
 
@@ -906,16 +906,24 @@ const ready=dataReady.then(()=>{
     return result
   }})))
 }).then(state=>{toolState=state})
-try{document.modelContext?.waitForToolsUntil?.(ready)}catch{}
-const events=window.toolManager?.registerTool?window.toolManager:document.modelContext
-events?.addEventListener?.('toolactivated',e=>{
-  const f=all('form[toolname]').find(f=>f.getAttribute('toolname')===e.toolName)
-  if(f){
-    if(f===create&&starter==='example')startPersonal()
-    labelActivity('Browser agent · '+e.toolName)
-    const note=document.createElement('small')
-    f.querySelector('.agent-note')?.remove();note.className='tag agent-note';note.textContent='Agent proposal · review before applying'
-    f.prepend(note);f.querySelectorAll('input,select,textarea').forEach(el=>el.dataset.agent='1')
-  }
+signalReady(window,ready)
+const activeForm=name=>all('form[toolname]').find(f=>f.getAttribute('toolname')===name)
+eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
+  const f=activeForm(e.toolName)
+  if(!f)return
+  if(f===create&&starter==='example')startPersonal()
+  labelActivity('Browser agent · '+e.toolName)
+  clearProposal(f)
+  const note=document.createElement('small')
+  note.className='tag agent-note'
+  note.textContent='Agent proposal · review before applying'
+  f.prepend(note)
+  f.querySelectorAll('input,select,textarea').forEach(el=>el.dataset.agent='1')
 })
-events?.addEventListener?.('toolcancel',()=>notify('Agent action cancelled. Review any edits in the form.'))
+eventTarget(window,'toolcancel').addEventListener('toolcancel',e=>{
+  const f=activeForm(e.toolName)
+  if(!f)return
+  clearProposal(f)
+  labelActivity('Agent proposal cancelled · Manual editing')
+  notify('Agent proposal cancelled. Review the current fields.')
+})

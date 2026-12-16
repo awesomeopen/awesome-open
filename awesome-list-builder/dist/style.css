@@ -159,6 +159,12 @@ input[type=checkbox]{width:17px;height:17px;margin:2px 6px 0 0;vertical-align:to
 .editor :is(input,textarea,select):focus{border-color:var(--human);outline:1px solid var(--human)}
 [data-agent]{background-color:#eaf1ff;border-bottom:2px solid var(--form)}
 .agent-note{justify-self:start}
+@supports selector(form:tool-form-active){
+  form:tool-form-active .agent-note{border-left:3px solid var(--form);color:#1046b0}
+}
+@supports selector(button:tool-submit-active){
+  button:tool-submit-active{box-shadow:inset 0 -3px var(--form)}
+}
 #notice{background:var(--ink);color:white;font-size:.94rem;box-shadow:0 4px 19px #24223d27;padding:12px 20px;border-radius:7px;position:fixed;bottom:24px;z-index:9;left:50%;transform:translateX(-50%);max-width:min(90%,620px);width:max-content;pointer-events:none}
 #notice:empty{display:none}
 [role=alert],.danger{color:#a3313d}#startError:not(:empty){margin:12px 0}

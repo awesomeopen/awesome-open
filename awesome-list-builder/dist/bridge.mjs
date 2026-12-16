@@ -19,6 +19,15 @@ export async function register(win,tools){
   win.addEventListener?.('pagehide',e=>{if(!e.persisted)ctrl.abort()},{once:true,signal:ctrl.signal})
   return {provider,registered,failed,stop:()=>ctrl.abort()}
 }
+// Tool lifecycle events and readiness moved separately during WebMCP rollout.
+export function signalReady(win,ready){
+  const provider=win.toolManager?.waitForToolsUntil?win.toolManager:win.document?.modelContext
+  try{provider?.waitForToolsUntil?.(ready)}catch{} // Manual editing still works.
+}
+export function eventTarget(win,type){
+  const supported=p=>p&&('on'+type in p)
+  return [win.toolManager,win.document?.modelContext].find(supported)||win
+}
 export function readTool(name,description,read){
   return {name,description,
     annotations:{readOnlyHint:true,untrustedContentHint:true},

@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import {execFileSync} from 'node:child_process'
 import {createRequire} from 'node:module'
 import {draft,validate,merge,suggest,examples,safe,section,add,freshness,rankSources} from '../dist/model.mjs'
-import {register,readTool} from '../dist/bridge.mjs'
+import {register,readTool,signalReady,eventTarget} from '../dist/bridge.mjs'
 import {project,output} from '../dist/output.mjs'
 import {digest,zip} from '../dist/archive.mjs'
 const web=createRequire(import.meta.url)('../dist/vendor/webmcplet.js')
@@ -108,6 +108,23 @@ test('registry preference, read bounds, teardown, failure and fallback',async()=
   }
   assert.deepEqual((await register({},[tool])).registered,[])
   assert.deepEqual((await register({toolManager:{registerTool(){throw Error()}}},[tool])).failed,['lookup'])
+})
+
+test('readiness and proposal events follow the supported browser interfaces',()=>{
+  const seen=[],pending=Promise.resolve()
+  const provider=label=>({ontoolactivated:null,ontoolcancel:null,waitForToolsUntil:p=>seen.push([label,p])})
+  const win={document:{modelContext:provider('document')},toolManager:provider('manager')}
+  signalReady(win,pending)
+  assert.equal(eventTarget(win,'toolactivated'),win.toolManager)
+  delete win.toolManager.ontoolcancel
+  assert.equal(eventTarget(win,'toolcancel'),win.document.modelContext)
+  delete win.toolManager
+  signalReady(win,pending)
+  assert.equal(eventTarget(win,'toolactivated'),win.document.modelContext)
+  delete win.document.modelContext
+  signalReady(win,pending)
+  assert.equal(eventTarget(win,'toolcancel'),win)
+  assert.deepEqual(seen,[['manager',pending],['document',pending]])
 })
 
 import {createHandoff} from '../dist/handoff.mjs'

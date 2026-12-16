@@ -129,6 +129,28 @@ async function main(){
     await btn('Edit Gazebo').click()
     await waitFor('builder_entry')
     const current=state.rows.find(x=>x.name==='Gazebo')
+    // Exercise a real pending browser call, including cancellation after a correction.
+    const cancelResult=page.evaluate(async current=>{
+      const bridge=document.modelContext
+      const tool=(await bridge.getTools()).find(t=>t.name==='builder_entry')
+      const ctrl=new AbortController()
+      window.cancelProposal=()=>ctrl.abort()
+      try{
+        await bridge.executeTool(tool,{name:current.name,url:current.url,description:'Temporary proposal',section:current.section,status:'included'},{signal:ctrl.signal})
+        return 'submitted'
+      }catch(err){return err.name}
+    },current)
+    await page.waitForFunction(()=>document.querySelector('#edit [name=description]').value==='Temporary proposal')
+    await page.locator('#edit .agent-note').waitFor()
+    await desc.fill('Keep my correction')
+    await page.evaluate(()=>window.cancelProposal())
+    await page.waitForFunction(()=>!document.querySelector('#edit .agent-note'))
+    assert.equal(await desc.inputValue(),'Keep my correction')
+    assert.equal(await page.locator('#edit [data-agent]').count(),0)
+    assert.notEqual(await cancelResult,'submitted')
+    assert.deepEqual(await use('builder_draft'),{...state,selection:current.id})
+    await btn('Reset').click()
+    console.log('Cancellation cleared the proposal and preserved the edit')
     const propose=use('builder_entry',{name:current.name,url:current.url,description:'A proposed simulator.',section:current.section,status:'included',evidence:current.url})
     await page.waitForFunction(()=>document.querySelector('#edit [name=description]').value==='A proposed simulator.')
     await page.getByLabel('Public evidence URL').fill('https://example.org/robot-evidence')

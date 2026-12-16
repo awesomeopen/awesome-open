@@ -4,6 +4,6 @@
  const actions=WebMCPlet.tools(doc,{prefix:'list',pageUrl:doc.list.page_url})
  const ready=register(window,actions)
  WebMCPlet.ready=ready.then(status=>({...status,tools:actions}))
- document.modelContext?.waitForToolsUntil?.(ready)
+ signalReady(window,ready)
  bindReaderSearch(document,doc)
 })()
