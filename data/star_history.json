@@ -609091,12 +609091,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 37,
-    "due_repositories": 41,
+    "attempted_repositories": 0,
+    "due_repositories": 4,
     "eligible_repositories": 574,
     "unattempted_repositories": 0
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "7b8eebfb115323f6c8c4b3297ed0751a80976b06",
-  "updated_at": "2026-12-16T00:09:08.904030+00:00"
+  "source_sha": "59a803f18e49341c1ec4fab5790e01bef50a3983",
+  "updated_at": "2026-12-16T02:30:33.575131+00:00"
 }

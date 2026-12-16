@@ -93567,6 +93567,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "Open vSwitch",
+        "OVS",
         "github.com/openvswitch/ovs"
       ],
       "monthly_counts": [
@@ -93599,14 +93600,37 @@
       "story_count": 0,
       "active_months": 0,
       "stories": [],
-      "excluded_candidates": [],
+      "excluded_candidates": [
+        {
+          "id": "48888678",
+          "title": "OVS and OVN Explained: The Networking Stack Behind OpenStack",
+          "url": "https://www.openstack.org/blog/ovs-and-ovn-explained-the-networking-stack-behind-openstack/",
+          "created_at": "2026-07-13T06:30:56+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48888678",
+          "source_url": "https://hn.algolia.com/api/v1/items/48888678",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OVS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=Open+vSwitch&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvswitch%2Fovs&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2Fopenvswitch%2Fovs&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
+      "broad_stories": [
+        {
+          "id": "48888678",
+          "title": "OVS and OVN Explained: The Networking Stack Behind OpenStack",
+          "url": "https://www.openstack.org/blog/ovs-and-ovn-explained-the-networking-stack-behind-openstack/",
+          "created_at": "2026-07-13T06:30:56+00:00",
+          "month": "2026-07",
+          "hn_url": "https://news.ycombinator.com/item?id=48888678",
+          "source_url": "https://hn.algolia.com/api/v1/items/48888678",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 1,
       "broad_monthly_counts": [
         0,
         0,
@@ -93627,13 +93651,14 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
         0
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OVS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=Open+vSwitch&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvswitch%2Fovs&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -308705,7 +308730,7 @@
     },
     "https://github.com/openvswitch/ovs": {
       "pending": {},
-      "pending_identity_key": "d9fe4c267214e0d5817316a4da3d122ed314cc27d7f1fc3d7b36155b75959ae5",
+      "pending_identity_key": "bbcd7e480013768561032bf5032b14f41c0532c48f4c48a15d2e98df515efd1d",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -308732,7 +308757,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-05T05:21:43.154463+00:00",
+      "checked_at": "2026-12-16T02:29:48.574888+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -308760,7 +308785,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "d9fe4c267214e0d5817316a4da3d122ed314cc27d7f1fc3d7b36155b75959ae5",
+        "identity_key": "bbcd7e480013768561032bf5032b14f41c0532c48f4c48a15d2e98df515efd1d",
         "project": {
           "name": "Open vSwitch",
           "slug": "catalog-6bd1cb1bc4107eee",
@@ -308781,6 +308806,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "Open vSwitch",
+            "OVS",
             "github.com/openvswitch/ovs"
           ],
           "monthly_counts": [
@@ -308813,14 +308839,37 @@
           "story_count": 0,
           "active_months": 0,
           "stories": [],
-          "excluded_candidates": [],
+          "excluded_candidates": [
+            {
+              "id": "48888678",
+              "title": "OVS and OVN Explained: The Networking Stack Behind OpenStack",
+              "url": "https://www.openstack.org/blog/ovs-and-ovn-explained-the-networking-stack-behind-openstack/",
+              "created_at": "2026-07-13T06:30:56+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48888678",
+              "source_url": "https://hn.algolia.com/api/v1/items/48888678",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OVS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=Open+vSwitch&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvswitch%2Fovs&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2Fopenvswitch%2Fovs&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-          "broad_stories": [],
-          "broad_story_count": 0,
+          "broad_stories": [
+            {
+              "id": "48888678",
+              "title": "OVS and OVN Explained: The Networking Stack Behind OpenStack",
+              "url": "https://www.openstack.org/blog/ovs-and-ovn-explained-the-networking-stack-behind-openstack/",
+              "created_at": "2026-07-13T06:30:56+00:00",
+              "month": "2026-07",
+              "hn_url": "https://news.ycombinator.com/item?id=48888678",
+              "source_url": "https://hn.algolia.com/api/v1/items/48888678",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 1,
           "broad_monthly_counts": [
             0,
             0,
@@ -308841,19 +308890,20 @@
             0,
             0,
             0,
-            0,
+            1,
             0,
             0,
             0,
             0
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OVS&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=Open+vSwitch&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenvswitch%2Fovs&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+vSwitch&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-05T05:21:43.154463+00:00"
+        "collected_at": "2026-12-16T02:29:48.574888+00:00"
       },
       "status": "ok"
     },
@@ -850017,28 +850067,29 @@
   },
   "budget": {
     "utc_date": "2026-12-16",
-    "requests_used": 24,
+    "requests_used": 27,
     "limit": 160,
     "paused": false,
-    "projects_used": 1,
+    "projects_used": 2,
     "project_limit": 50,
     "attempted_urls": [
-      "https://github.com/sindresorhus/open"
+      "https://github.com/sindresorhus/open",
+      "https://github.com/openvswitch/ovs"
     ],
     "lane_projects": {
       "new": 0,
-      "refresh": 0,
+      "refresh": 1,
       "continuation": 1
     },
     "lane_requests": {
       "new": 0,
-      "refresh": 0,
+      "refresh": 3,
       "continuation": 24
     }
   },
   "selection_report": {
     "catalog_projects": 630,
-    "due_projects": 1,
+    "due_projects": 2,
     "attempted_projects": 1,
     "current_window_projects": 629,
     "never_attempted_projects": 0
@@ -851317,6 +851368,10 @@
     },
     "https://github.com/pkp/omp": {
       "observation": "2d4f6deed43e7626ff6f9b44c602f41a6d07373c2de6bb946348976de0da7cb5",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openvswitch/ovs": {
+      "observation": "0a3803a7e1ae572b7d41c752a139775c830683227e4184b8e56516132f287b3c",
       "monthly_maximum": 608
     }
   }
