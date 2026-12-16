@@ -11,6 +11,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 import unittest
 from urllib.parse import urlsplit
 
@@ -331,11 +332,13 @@ class SiteTests(unittest.TestCase):
                            name='Opén </script> \u2028', description='Mixed CASE & punctuation',
                            alternatives=[{'name': 'Café & tools'}])
             catalog['projects'].append(project)
-        result = subprocess.run(['node', '-e', r"""
+        script = r"""
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const api = require('./site/catalog.js');
 const [full, compact] = JSON.parse(fs.readFileSync(0, 'utf8'));
+const sort = process.argv[1];
+assert.ok(['name', 'stars', 'pushed'].includes(sort));
 const inputs = [{}, {q: 'OPEN'}, {q: 'cafe tools'}, {q: '</script>'},
   {q: 'no such project'}, {category: 'invalid'}, {license: 'invalid'},
   {run_mode: 'invalid'}, {install_method: 'invalid'}, {stars: 'invalid'},
@@ -367,15 +370,27 @@ assert.deepEqual(api.alternativeNames(compact.projects), api.alternativeNames(fu
 for (const input of inputs) {
   const expected = api.normalizeState(input, full);
   assert.deepEqual(api.normalizeState(input, compact), expected);
-  for (const sort of ['name', 'stars', 'pushed']) {
-    const state = {...expected, sort};
-    const ids = data => api.selectProjects(data.projects, state, data).map(project => project.id);
-    assert.deepEqual(ids(compact), ids(full), JSON.stringify(state));
-  }
+  const state = {...expected, sort};
+  const ids = data => api.selectProjects(data.projects, state, data).map(project => project.id);
+  assert.deepEqual(ids(compact), ids(full), JSON.stringify(state));
 }
-"""], cwd=ROOT, input=json.dumps([catalog, search_index(catalog)]), text=True,
-                                capture_output=True, timeout=60)
-        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+console.log(JSON.stringify({sort, input_cases: inputs.length,
+  normalization_comparisons: inputs.length, ordered_id_comparisons: inputs.length}));
+"""
+        payload = json.dumps([catalog, search_index(catalog)])
+        # Each sort keeps every raw input and the same subprocess deadline.
+        # subTest records a failed/timeout shard and continues with later sorts.
+        for sort in ('name', 'stars', 'pushed'):
+            with self.subTest(sort=sort):
+                started = time.monotonic()
+                try:
+                    result = subprocess.run(['node', '-e', script, sort], cwd=ROOT,
+                                            input=payload, text=True,
+                                            capture_output=True, timeout=60)
+                finally:
+                    print(f'Compact index {sort}: {time.monotonic() - started:.3f}s (60s limit)', flush=True)
+                self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+                print(result.stdout.strip(), flush=True)
 
     def test_local_assets_evidence_and_portable_paths(self):
         self.assertTrue((self.output / 'styles.css').is_file())
