@@ -44,15 +44,19 @@ export const rowUrl=(s,e)=>s.url+'/blob/'+s.revision+'/'+s.path+'#L'+e.line
 export const ref=(s,e)=>({repo:s.repo,link:rowUrl(s,e),date:s.date,section:e.section,revision:s.revision,license:s.license})
 export const matches=(x,e)=>canonical(x.url)===canonical(e.url)||key(e.name)===key(x.name)
 export function tokens(s){
-  return [...new Set(s.toLowerCase().match(/[\p{L}\d#+]+/gu)||[])].filter(w=>w.length>1&&!/^(an|in|on|at|my|us|to|of|it|by|is|as|the|awesome|from|list|with|open|and|for|include|want|use|that|are|make|create|build|tools|source|projects|this|software|engineering|developer|development)$/.test(w))
+  return [...new Set(s.toLowerCase().match(/[\p{L}\d#+]+/gu)||[])].filter(w=>w.length>1&&!/^(an|in|on|at|my|us|to|of|it|by|is|as|the|awesome|from|list|with|open|and|for|include|want|use|that|are|make|create|build|tools|source|projects|this|software|developer|development)$/.test(w))
 }
-export function rankSources(data,query,items=[]){
+// Automatic discovery needs evidence for the subject. Extra words in the brief
+// can rank matching sources, but a single shared word cannot qualify a list.
+export function rankSources(data,query,items=[],subject=query){
   const terms=tokens(query)
+  const required=tokens(subject.split(/\s+(?:for|with|including)\s+|[.!?]\s/i,1)[0])
   return data.sources.map(s=>{
-    const topic=tokens([s.repo.split('/')[1],...s.tags].join(' '))
-    const hit=terms.filter(t=>topic.includes(t))
+    const topic=tokens([s.name,s.repo.split('/')[1],...s.tags].join(' '))
+    const hit=[...new Set([...required,...terms])].filter(t=>topic.includes(t))
     const overlap=items.filter(x=>x.refs?.length?x.refs.some(r=>r.repo===s.repo):s.entries.some(e=>matches(x,e)))
-    const score=hit.length*4+Math.min(6,overlap.length)*3
+    const relevant=overlap.length||(required.length&&required.every(t=>topic.includes(t)))
+    const score=relevant?hit.length*4+Math.min(6,overlap.length)*3:0
     return {s,score,overlap,hit}
   }).filter(r=>r.score).sort((a,b)=>b.score-a.score)
 }
@@ -84,7 +88,8 @@ export function suggest(d,data,query='',scope='',limit=30){
   const known=new Set(d.items.map(x=>canonical(x.url)))
   const hits=new Map()
   const seedNames=new Set(d.items.filter(x=>x.seed).map(x=>key(x.name)))
-  const sources=rankSources(data,d.brief,d.items.filter(x=>x.seed))
+  const sources=rankSources(data,d.brief,d.items.filter(x=>x.seed),d.title)
+  const topic=tokens(d.title||d.brief)
   for(const s of data.sources){
     const score=sources.find(r=>r.s.repo===s.repo)?.score||0
     if((scope&&scope!==s.repo)||d.ignored.includes(s.repo)||(!scope&&!score&&!term.length))continue
@@ -94,7 +99,8 @@ export function suggest(d,data,query='',scope='',limit=30){
       const words=[e.name,e.section,s.name,...s.tags].join(' ').toLowerCase()
       if(!term.every(t=>words.includes(t)))continue
       if(hits.has(k)){const h=hits.get(k); h.refs.push(ref(s,e));h.score+=3;continue}
-      const bonus=tokens(d.brief).filter(t=>(e.name+' '+e.section).toLowerCase().includes(t)).length
+      const label=tokens(e.name+' '+e.section)
+      const bonus=topic.filter(t=>label.includes(t)).length
       hits.set(k,{name:e.name.slice(0,155),url:e.url,group:e.section.slice(0,100)||'Projects',refs:[ref(s,e)],score:score+bonus*3+(e.url.startsWith('https://github.com/')?1:0)})
     }
   }
@@ -105,13 +111,15 @@ export function candidate(d,x,status='review'){
   const item=add(d,{name,url,refs,description:'Listed under “'+group+'” by '+refs[0].repo+'.'},group,'Source index',status)
   return item
 }
-export function draft(brief,data,attachments=''){
-  const title=titleFor(brief)
+export function draft(brief,data,attachments='',explicitTitle=''){
+  const title=explicitTitle||titleFor(brief)
   const audience=brief.match(/\bfor\s+([^.!?\n]{3,160})/i)?.[1]||''
   const intro=audience?'A curated collection for '+audience+'.':'A curated collection of '+title.slice(8)+'.'
   const d={version:1,id:id(),rev:1,brief,title,intro,audience,eligibility:'',cadence:'Monthly',exclusions:'',publisher:'',homepage:'',contact:'',license:'All rights reserved',contribution:'Suggest a change with a project link and a short reason.',address:'',sections:[],items:[],ignored:[],citations:[],audit:[],indexDate:data.date,history:[],checks:{}}
   const all=brief+'\n'+attachments
-  const typical=/robotics|robot integration/i.test(brief)?[0,4]:/video edit/i.test(brief)?[4,8]:/data engineer/i.test(brief)?[8,12]:null
+  const subject=title.replace(/^awesome\s+/i,'').trim()
+  const typical=/^(?:industrial )?(?:robotics(?: integration)?|robot integration)$/i.test(subject)?[0,4]:
+    /^video editing$/i.test(subject)?[4,8]:/^data engineering$/i.test(subject)?[8,12]:null
   for(const [name,host,group,description] of seeds){
     const match=new RegExp('(?:^|[^a-z0-9])'+name.replaceAll(' ','\\s*')+'(?:$|[^a-z0-9])','i').test(all)
     if(match){

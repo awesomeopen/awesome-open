@@ -1,21 +1,54 @@
 import {bindReaderSearch} from './bridge.mjs'
-import {esc as h,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
+import {esc as h,add,canonical,section,ref,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
 import {publication,project} from './output.mjs'
 import {icon} from './icons.mjs'
 
 export const subjects={robotics:'Industrial robotics',video:'Video editing',data:'Data engineering'}
+// The demonstrations have a full outline. Keep their extra projects separate
+// from the names a personal brief can supply.
+const outlines={
+  robotics:[
+    ['Middleware','ROS 2',['YARP','https://www.yarp.it/','Pass camera frames and sensor readings between processes on different machines.']],
+    ['Simulation','Gazebo',['Webots','https://www.cyberbotics.com/overview','Run a controller against a simulated robot and inspect its sensors.'],
+      ['MuJoCo','https://mujoco.org/','Test contact forces and joint motion in a physics model.']],
+    ['Perception and planning','OpenCV','MoveIt']
+  ],
+  video:[
+    ['Editing and compositing','Kdenlive','Shotcut','Blender'],
+    ['Processing','FFmpeg',['GStreamer','https://gstreamer.freedesktop.org/','Connect capture, decoding and playback in a media pipeline.'],
+      ['ffmpeg-concat','https://github.com/transitive-bullshit/ffmpeg-concat','Join video clips with transitions from a Node.js script.']]
+  ],
+  data:[
+    ['Storage and analytics','DuckDB','PostgreSQL',['ClickHouse','https://github.com/ClickHouse/ClickHouse','Aggregate large event tables for interactive reports.']],
+    ['Pipelines','Apache Airflow','Apache Spark',['Prefect','https://github.com/PrefectHQ/prefect','Schedule Python workflows and retry individual tasks when a run fails.']]
+  ]
+}
 export function specimen(key,index){
   const d=draft(examples[key],index)
   d.example=key
-  for(const item of d.items)item.manual=[]
-  // One genuine scope decision, confined to the example. A personal brief keeps its own seeds.
-  const x=d.items.find(x=>x.name===({robotics:'Gazebo',video:'Blender',data:'PostgreSQL'})[key])
-  if(x)x.status='review'
+  d.sections=[]
+  const pending={robotics:'Gazebo',video:'Blender',data:'PostgreSQL'}[key]
+  for(const [group,...entries] of outlines[key]){
+    const groupId=section(d,group)
+    for(const entry of entries){
+      let item
+      if(typeof entry==='string')item=d.items.find(x=>x.name===entry)
+      else{
+        const [name,url,description]=entry
+        const identity=canonical(url)
+        const refs=index.sources.flatMap(s=>s.entries.filter(e=>canonical(e.url)===identity).map(e=>ref(s,e)))
+        item=add(d,{name,url,description,evidence:url,seed:true,refs},group,'Example')
+      }
+      item.section=groupId
+      item.manual=[]
+      if(item.name===pending)item.status='review'
+    }
+  }
   return d
 }
 export function personal({title='',brief='',links=''},index){
   if(!brief&&!title&&!links)throw Error('Add a title, brief or seed project.')
-  const doc=draft(brief||title||'Awesome Projects',index,links)
+  const doc=draft(brief||title||'Awesome Projects',index,links,title)
   if(title){
     doc.title=title
     if(!doc.audience)doc.intro='A curated collection of '+title.replace(/^awesome\s+/i,'')+'.'
@@ -80,11 +113,18 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
   const disabled=locked?edit:!d?first:''
   const block=(name,label,i)=>`<div class="railhead">${icon(i)}<h2>${name}</h2></div><p>${label}</p>`
   const jump=needs?.count===1&&needs.review.length===1?needs.review[0]:undefined
+  const summary=!starter&&d?.items.length?[
+    ['included','included'],['review','pending'],['excluded','excluded'],['deferred','deferred']
+  ].flatMap(([key,label])=>{
+    const n=d.items.filter(x=>x.status===key).length
+    return n||key==='included'?[n+' '+label]:[]
+  }).join(' · '):''
+  const last=d?.audit.at(-1)?.label
   const read=block('Research','Imperative WebMCP','search')+
     tool('sources','Find lists','book',disabled)+tool('discover','Find projects','search',disabled)+
     tool('read','Read draft','read',!d?first:'')+tool('checks','Check links','link',disabled||(!d.items.some(x=>x.url)?'Add a URL to check a link.':''))+
     `<div class="index"><span>Source index</span><p>${index.sources.length} Awesome Lists</p>
-    ${ranks.length?`<p>${ranks.length} related lists</p>`:''}
+    ${ranks.length?`<p>${ranks.length} related list${ranks.length===1?'':'s'}</p>`:''}
     <div id="results"></div></div>`
   const forms=block('Forms','Declarative WebMCP','rows')+
     tool('brief','Publication','type',locked?edit:'')+tool('outline','Sections','tree',disabled)+
@@ -96,7 +136,11 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
      ${!starter&&d?`<div class="issues">
        ${changes?tool('refresh',changes+' source changes','repeat',disabled):''}
        ${needs.count?tool('resolve',jump?'Review '+h(jump.name):'Review '+needs.review.length+' entries','help',disabled,jump?.id||''):''}
-       ${!changes&&!needs.count?'<small>All decisions made</small>':''}
+     </div>`:''}
+     ${summary?`<div class="decisions" aria-live="polite">
+       ${last?`<strong>${h(last)}</strong>`:''}
+       <span>${summary}</span>
+       ${tool('decisions','Review decisions','list',disabled)}
      </div>`:''}
     </div>`
   return {read,forms}

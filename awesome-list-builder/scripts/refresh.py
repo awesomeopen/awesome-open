@@ -141,6 +141,10 @@ def sample(text, repo, cap):
 def detect_license(text):
     """Detect the list repository license from its root license file."""
     start = " ".join(text[:500].lower().split())
+    # The long-form CC deed places its full title after the introductory notices.
+    if (text.startswith("Attribution 4.0 International\n") and
+            "Creative Commons Attribution 4.0 International Public License" in text[:5000]):
+        return "CC-BY-4.0"
     for label, marker in (
         ("CC0-1.0", "cc0 1.0 universal"),
         ("CC-BY-SA-3.0", "attribution-sharealike 3.0 unported"),

@@ -105,7 +105,7 @@ window.addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.retu
 function help(){
   show('How it works',`<p>Run the robotics example to see the project blocks turn into a list. Playback simulates WebMCP with local records. Use New list to start with your own title, brief or links.</p>
     <p>Form shows each project’s fields. Click a field to edit it in place. The information button opens sources, review timing and history. Press Escape to return. List folds the fields into readable recommendations.</p>
-    <p>Light blue marks research, blue outlines mark prefilled fields and purple marks agent activity. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
+    <p>Light blue marks research, blue outlines mark prefilled fields in Close-up and purple marks agent activity. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
     <p>Local matching searches ${index.sources.length} sampled Awesome Lists. Review suggestions and source rows. Save a draft in this browser or download it privately. Publish prepares the files for your approval.</p>
     <p><b>Browser agent</b> · ${toolState?.registered.length?toolState.registered.length+' read tools registered via '+toolState.provider+'.':'Manual editing available. WebMCP registration '+(toolState?.provider||'pending')+'.'} Ask a compatible browser agent to research the draft and fill an open form. Only share what you want the agent to see.</p>
     <small>Source sample · ${h(index.date)}. Entries may include hosted products. Check eligibility and upstream licenses before publication.</small>`)
@@ -137,7 +137,7 @@ function block(s,counter){
     <div class="row section-title">${titleEdit('h2',s.title,'section',s.id)}<button type="button" class="compact" data-act="add" data-v="${s.id}" aria-label="Add project to ${h(s.title)}" title="Add project">${icon('add')}</button></div>
     ${s.rule?`<p class="muted section-rule">${h(s.rule)}</p>`:''}
     <div id="slot-${s.id}"></div>
-    ${rows.map(x=>entry(x,s,++counter.n)).join('')||'<p class="muted">Add a project or select the heading to merge this section.</p>'}
+    ${rows.map(x=>entry(x,s,++counter.n)).join('')||(d.items.length?'<p class="muted">Add a project or select the heading to merge this section.</p>':'')}
   </section>`
 }
 
@@ -196,7 +196,7 @@ function labelActivity(text){
   $('#activity').textContent=text
 }
 function channels(){
-  const ranks=d?rankSources(index,d.brief,d.items.filter(x=>x.seed)).filter(r=>!d.ignored.includes(r.s.repo)):[]
+  const ranks=d?rankSources(index,d.brief,d.items.filter(x=>x.seed),d.title).filter(r=>!d.ignored.includes(r.s.repo)):[]
   const {read,forms}=instruments({d,index,locked:!!editing,starter,changes:d?freshness(d,index).length:0,ranks,needs:d?decisions(d):null})
   $('#research').innerHTML=read
   $('#forms').innerHTML=forms
@@ -256,6 +256,10 @@ function sheet(){
   const counter={n:0}
   return `<div class="rubric"><b>2 &nbsp; Project declarations</b><span>Complete one block per project.</span></div>
     ${tools()}<div id="slot-new"></div><p id="empty" hidden>No matching projects.</p>
+    ${!d.items.length?`<div class="no-matches">
+      <h2>${index.sources.length?'No matching projects in the '+index.sources.length+' sampled lists':'Source index unavailable'}</h2>
+      <p>Add a project you know or ask your browser agent to research “${h(d.title)}”.</p>
+      ${button('add','Add project','add','outline')}</div>`:''}
     <div class="sheetrows">${d.sections.map(s=>block(s,counter)).join('')}</div>
     <div class="credits"><span>3 &nbsp; Sources &amp; attribution</span><span id="tally">${starter?rows.length+' seed projects':n+' source rows'}</span></div>`
 }
@@ -264,7 +268,13 @@ function tools(){
   <select id="jump" aria-label="Jump to section"><option value="">Jump to section</option>${sections().map(([k,v])=>`<option value="${k}">${h(v)}</option>`).join('')}</select></div>
 `
 }
+// Reserve the extra height for a scaled editor, including a growing recommendation.
+const editorSize=new ResizeObserver(([{target}])=>{
+  const lift=Number(getComputedStyle(target).getPropertyValue('--lift'))
+  target.style.marginBottom=Math.ceil((lift-1)*target.offsetHeight+6)+'px'
+})
 function render(){
+  editorSize.disconnect()
   editing=null
   const personal=starter==='personal'
   workspace.classList.remove('focused')
@@ -406,7 +416,7 @@ async function play(simulated){
     row.classList.add('filled')
     labelActivity(prefix+'Filling '+row.querySelector('.name .value').textContent)
     $('#tally').textContent=(i+1)+' of '+rows.length+' projects'
-    await step(375)
+    await step(1500/rows.length)
     if(controller.signal.aborted)return
   }
   await step(480)
@@ -431,6 +441,7 @@ function cancelEdit(){
 
 const urlAttrs='type="url" maxlength="1400" placeholder="https://"'
 function exitEdit(){
+  editorSize.disconnect()
   const {k,form}=editing
   const host=form.parentElement
   const row=form.closest('.record')
@@ -485,8 +496,8 @@ function edit(kind,k='',targetSection='',focusField='name'){
   }
   close()
   const entry=kind==='entry'
-  if(row){
-    const y=row.getBoundingClientRect().top-workspace.getBoundingClientRect().top
+  if(entry){
+    const y=(row||host).getBoundingClientRect().top-workspace.getBoundingClientRect().top
     workspace.style.setProperty('--pivot',y+'px')
   }
   morph(()=>{
@@ -502,6 +513,7 @@ function edit(kind,k='',targetSection='',focusField='name'){
       </div></form>`
   },k)
   const form=$('#edit')
+  if(entry)editorSize.observe(form)
   editing={kind,k,rev,form,initial:JSON.stringify(formValues(form)),manual:new Set()}
   channels()
   form.onreset=()=>{
@@ -567,7 +579,7 @@ function apply(values,actor){
   notify(rule?'Rule changed. Review the affected projects together.':'Changes applied.')
 }
 function sourceList(){
-  const priority=rankSources(index,d.brief,d.items.filter(x=>x.seed))
+  const priority=rankSources(index,d.brief,d.items.filter(x=>x.seed),d.title)
   const other=index.sources.filter(s=>!priority.find(r=>r.s===s))
   show('Source lists',`<p>Browse ${index.sources.length} pinned lists. The sample covers selected Markdown links. Source licenses describe the lists themselves.</p>
   <input id="sourceFilter" type="search" aria-label="Filter sources" placeholder="Filter by topic or name">
@@ -607,13 +619,14 @@ function discover(repo='',url=''){
   results()
 }
 function review(mode='review'){
-  const items=mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
+  const items=mode==='decisions'?d.items:mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
   const pending=items.filter(x=>x.status==='review'&&x.url)
-  show(mode==='hidden'?'Excluded and deferred':'Review entries',`<p>Choose projects to change together. Inspect evidence before accepting a group. Entries with missing URLs need a correction.</p>
+  const title={decisions:'Review decisions',hidden:'Excluded and deferred',review:'Review entries'}[mode]
+  show(title,`<p>Choose projects to change together. Inspect evidence before accepting a group. Entries with missing URLs need a correction.</p>
     <form class="stack" id="batch">
     ${yn('all','Select all with a project URL')}
     <p id="decisionCount" class="muted" aria-live="polite"></p><div class="line"><button class="primary" name="action" value="included">Include selected</button><button class="outline" name="action" value="excluded">Exclude selected</button></div>
-    ${items.map(x=>`<div class="divide">${yn(x.id,x.name,pending.includes(x))}
+    ${items.map(x=>`<div class="divide">${yn(x.id,x.name,mode==='review'&&pending.includes(x))}
       <small>${h(findSection(x.section).title)} · ${options[x.status]} · ${button('entry',visible().includes(x)?'Edit':'Reconsider','','link',x.id)}</small>
       <p>${h(x.description)}</p><p>${h(x.reason)} ${x.revisit?'Revisit when '+h(x.revisit):''}</p>
       <details><summary>Evidence</summary>${anchor(x.url,x.url||'URL needed')}${refs(x)}</details></div>`).join('')||'<p>There are no entries in this group.</p>'}</form>`)
@@ -836,6 +849,7 @@ async function act(a,v,focusField){
     }
     case 'outline':return show('Sections',button('section','Add section','add','outline')+d.sections.map(s=>`<div class="row divide">${button('jump',s.title,'','link',s.id)}${button('section','Edit','edit','compact',s.id)}</div>`).join(''))
     case 'entries':return review()
+    case 'decisions':return review('decisions')
     case 'jump':close();return zoom('list',v)
     case 'load':return guard(()=>load(JSON.parse(localStorage.getItem('builder:'+v))))
     case 'import':return $('#file').click()
@@ -947,7 +961,7 @@ $('#file').onchange=async e=>{
 const reads=[
   handoff.tool,
   readTool('builder_sources','Find related Awesome Lists in the local sample. Returns source revisions, sample coverage, seed overlap and exclusions.',q=>({
-    date:index.date,sample:index.sources.length,revision:d?.rev,rows:rankSources(index,q||d?.brief||'',d?.items.filter(x=>x.seed)).map(({s,overlap,hit})=>({
+    date:index.date,sample:index.sources.length,revision:d?.rev,rows:rankSources(index,q||d?.brief||'',q?[]:d?.items.filter(x=>x.seed),q||d?.title).map(({s,overlap,hit})=>({
       url:s.url,revision:s.revision,date:s.date,terms:hit,license:s.license,coverage:s.coverage,overlap:overlap.map(x=>x.name).slice(0,20),excluded:!!d?.ignored.includes(s.repo)
     }))
   })),

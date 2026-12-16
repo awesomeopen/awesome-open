@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import {specimen,personal,decisions,sheetRow,subjects,entryFields} from '../dist/workbench.mjs'
-import {validate,add,revisitHint} from '../dist/model.mjs'
+import {validate,add,revisitHint,rankSources,suggest} from '../dist/model.mjs'
 import {project,publication} from '../dist/output.mjs'
 
 const index=JSON.parse(fs.readFileSync(new URL('../dist/sources.json',import.meta.url),'utf8'))
@@ -10,7 +10,15 @@ test('sample records and decisions stay out of personal briefs',()=>{
   for(const key of Object.keys(subjects)){
     const sample=specimen(key,index)
     assert.equal(decisions(sample).count,1)
-    assert.equal(project(sample).doc.items.length,3)
+    const edition=project(sample).doc
+    assert.equal(edition.items.length,sample.items.length-1)
+    assert.ok(sample.sections.length>=2)
+    assert.equal(edition.sections.length,sample.sections.length)
+    for(const s of sample.sections){
+      const included=sample.items.filter(x=>x.section===s.id&&x.status==='included')
+      assert.ok(included.length>=2,s.title)
+      assert.ok(included.every(x=>x.evidence===x.url&&(x.origin!=='Example'||x.refs.length)),s.title)
+    }
     assert.equal(personal({brief:sample.brief},index).items.length,4)
     assert.equal(decisions(personal({brief:sample.brief},index)).count,0)
   }
@@ -21,13 +29,36 @@ test('sample records and decisions stay out of personal briefs',()=>{
   assert.throws(()=>personal({},index))
 })
 
+test('a shared word cannot turn German learning into machine learning',()=>{
+  const title='Awesome German Learning'
+  const repo='awesome-german/learning-tools'
+  const without={...index,sources:index.sources.filter(s=>s.repo!==repo)}
+  const empty=personal({title},without)
+  assert.deepEqual(empty.items,[])
+  assert.deepEqual(rankSources(without,title),[])
+  assert.deepEqual(suggest(empty,without),[])
+  assert.deepEqual(personal({title:'Awesome Finnish Learning'},index).items,[])
+  for(const brief of ['','For students using machine learning to study vocabulary.']){
+    const result=personal({title,brief},index)
+    assert.equal(result.items.length,6)
+    for(const item of result.items){
+      assert.equal(item.status,'review')
+      assert.deepEqual(item.refs.map(r=>r.repo),[repo])
+    }
+  }
+  const ml=personal({title:'Awesome Machine Learning'},index)
+  assert.ok(ml.items.length&&ml.items.every(x=>x.refs[0].repo==='josephmisiti/awesome-machine-learning'))
+  const links='https://example.org/lernen'
+  assert.deepEqual(personal({title,links},index).items.map(x=>x.url),[links])
+})
+
 test('ten and a hundred entries with the same exception ask the same question',()=>{
   for(const n of [10,100]){
     const d=specimen('robotics',index)
-    for(let i=4;i<n;i++)add(d,{name:'Project '+i,url:'https://example.org/'+i},'Middleware')
+    for(let i=d.items.length;i<n;i++)add(d,{name:'Project '+i,url:'https://example.org/'+i},'Middleware')
     assert.equal(decisions(d).count,1)
     assert.equal(decisions(d).ready[0].name,'Gazebo')
-    d.items[2].status='excluded'
+    decisions(d).ready[0].status='excluded'
     const reopened=validate(JSON.parse(JSON.stringify(d)))
     assert.equal(decisions(reopened).count,0)
     assert.equal(project(reopened).doc.items.length,n-1)
