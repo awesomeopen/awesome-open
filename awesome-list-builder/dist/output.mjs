@@ -1,4 +1,5 @@
 import {validate,esc as h,safe,slug} from './model.mjs'
+import {icon} from './icons.mjs'
 import {digest} from './archive.mjs'
 
 const md=s=>String(s).replace(/[\r\n]/g,' ').replace(/[\\*_\x60<>\[\]#!|&~]/g,'\\$&')
@@ -22,14 +23,20 @@ export function project(d){
   return {doc,credits,citations,publisher:d.publisher,homepage:d.homepage,contact:d.contact,license:d.license,contribution:d.contribution}
 }
 
-const css=`*{box-sizing:border-box}body{margin:0 auto;padding:6vh 22px;max-width:860px;background:#f7f8fa;color:#232136;font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2{font:normal clamp(2.5rem,6vw,4.5rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.45em 0}h2{font-size:2rem;margin:1.5em 0 .5em}p{margin:.4em 0 1.2em}ul{list-style:none;margin:0;padding:0}li{padding:1em 0;border-top:1px solid #d8d7e1}a{color:#4e3cc6;text-underline-offset:3px}li>a{font-size:1.15rem;font-weight:630}input{padding:.8rem 1rem;border-radius:10px;border:1px solid #cecbd9;width:100%;font:inherit;margin:8px 0}nav,small,output,footer{display:block;font-size:.9rem;color:#605d70}nav{display:flex;flex-wrap:wrap;gap:5px 16px;margin:18px 0}footer{border-top:1px solid #ddd;margin-top:3em;padding:1em 0}`
+const css=`*{box-sizing:border-box}body{margin:0 auto;padding:6vh 22px;max-width:860px;background:#f7f8fa;color:#232136;font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2{font:normal clamp(2.5rem,6vw,4.5rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.45em 0}h2{font-size:2rem;margin:1.5em 0 .5em}p{margin:.4em 0 1.2em}ul{list-style:none;margin:0;padding:0}li{padding:1em 0;border-top:1px solid #d8d7e1}a{color:#4e3cc6;text-underline-offset:3px}li>a{font-size:1.15rem;font-weight:630}
+.lookup{display:block;position:relative;margin:8px 0}
+.lookup svg{position:absolute;top:50%;left:14px;transform:translateY(-50%);width:20px;height:20px;stroke:#095b83;stroke-width:1.8;fill:none;pointer-events:none}
+input{padding:.8rem 1rem .8rem 44px;border:1px solid #6ac9f5;background:#e8f7ff;color:#232136;border-radius:8px;width:100%;font:inherit}
+input::placeholder{color:#37647c;opacity:1}
+input:focus{outline:2px solid #095b83;outline-offset:1px;background:white}
+nav,small,output,footer{display:block;font-size:.9rem;color:#605d70}nav{display:flex;flex-wrap:wrap;gap:5px 16px;margin:18px 0}footer{border-top:1px solid #ddd;margin-top:3em;padding:1em 0}`
 export function publication(p){
   const {doc,credits,citations,publisher,homepage,contact,license,contribution}=p
   const {list,items,sections}=doc
   let readme='# '+md(list.title)+'\n\n'+md(list.description)+'\n\n'+md(publisher)+'\n'
   let html=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>${h(list.title)}</title><style>${css}</style><body><main>
 <small>${homepage?link(publisher,homepage):h(publisher)}</small><h1>${h(list.title)}</h1><p>${h(list.description)}</p>
-<label>Search this list<input type="search" maxlength="160" placeholder="Search projects and sections"></label><output aria-live="polite">${items.length} project${items.length===1?'':'s'}</output>
+<label>Search this list<span class="lookup">${icon('search')}<input type="search" maxlength="160" placeholder="Search projects and sections"></span></label><output aria-live="polite">${items.length} project${items.length===1?'':'s'}</output>
 <nav>${sections.map(s=>`<a href="#${s.id}">${h(s.title)}</a>`).join('')}</nav>`
   for(const s of sections){
     readme+='\n## '+md(s.title)+'\n\n'

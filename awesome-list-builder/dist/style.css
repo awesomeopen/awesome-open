@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 :root{
   color-scheme:light;--ink:#202533;--muted:#545f70;--line:#cbd1da;--faint:#e5e8ee;
-  --read:#6ac9f5;--form:#205fe9;--human:#e9b710;--agent:#5545d8;--wash:#eeecff;
+  --read:#6ac9f5;--read-fill:#e8f7ff;--read-ink:#095b83;--form:#205fe9;--human:#e9b710;--agent:#5545d8;--wash:#eeecff;
   --mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
   background:#eef0f3;color:var(--ink);
   font:100%/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
@@ -129,13 +129,16 @@ aside{position:sticky;top:145px;max-height:calc(100svh - 165px);overflow:auto;ma
 .railhead+p{margin:4px 0 14px;font-size:.845rem;color:#4d596c}
 aside>button,.issues button{width:100%;justify-content:flex-start;text-align:left;gap:10px;border-radius:0;border-bottom:1px solid #c9d0da;min-height:42px;padding:8px 4px;font-weight:500}
 aside button svg{color:#3e4f69}
+#research :is(.railhead,button) svg,#results button{color:var(--read-ink)}
+#results:has(>b),.searching{color:var(--read-ink);background:var(--read-fill);padding:8px;border-radius:5px}
+.searching{display:flex;align-items:center;gap:7px}
 aside>button.active,aside>button:hover:not(:disabled):not([aria-disabled=true]){background:var(--tint);color:#172541;box-shadow:inset 3px 0 var(--cue);padding-left:9px}
 aside button[aria-disabled=true]:focus-visible:after{content:attr(data-reason);font-size:.8rem}
 .index{font-size:.84rem;color:#4c5669;margin-top:28px}
 .index>span{display:block;text-transform:uppercase;font: .76rem/1.4 var(--mono);letter-spacing:.07em;margin-bottom:5px}
 #results{margin-top:14px;display:grid;gap:9px;overflow-wrap:anywhere}
-#results:not(:empty){padding:8px 0}
-#results button{font-size:.86rem;color:#234883;font-weight:500}
+#results:has(>button){padding:8px 0}
+#results button{font-size:.86rem;font-weight:500}
 .expert{--cue:var(--human);margin-top:26px}
 #progress:not(:empty){display:grid;gap:4px;font-size:.87rem;overflow-wrap:anywhere}
 #progress progress{width:100%;height:6px;accent-color:var(--agent)}
@@ -156,7 +159,12 @@ aside button[aria-disabled=true]:focus-visible:after{content:attr(data-reason);f
 .question button.yes{background:#ffe477;border-color:#e7ba24}
 button.yes:hover:not(:disabled){background:#ffdc56;color:#222}
 .findline{border-block:1px solid var(--line);padding:8px 0;margin:10px 0}
-.findline input{border:none;flex:1;width:120px;padding:6px}
+.findline .lookup{flex:1 1 120px}
+.lookup{position:relative;color:var(--read-ink)}
+.lookup svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);pointer-events:none}
+.lookup input{padding-left:36px;border-color:var(--read);background:var(--read-fill);color:var(--ink)}
+.lookup input::placeholder{color:#37647c;opacity:1}
+.lookup input:focus{outline:2px solid var(--read-ink);outline-offset:1px;background:white}
 .findline select{width:auto;max-width:48%;font-size:.92rem}
 .block{margin:12px 0 0}
 .block+.block{border-top:1px solid var(--faint);padding-top:9px}
@@ -294,7 +302,7 @@ body.reading{overflow:hidden}
  .in-place .end button[data-act=info]{padding:3px}
  .in-place .cell :is(input,textarea,select){font-size:.86rem}
  .two{grid-template-columns:1fr}.editor,.box,dialog{padding:14px}.line{gap:5px}
- .findline select{width:100%;max-width:100%}.findline input{width:100px}
+ .findline select{width:100%;max-width:100%}.findline .lookup{flex-basis:100%}
  .block h2{font-size:1.25rem}#local{display:none}
  .readerbar{font-size:.875rem}
  aside>button{font-size:.875rem}

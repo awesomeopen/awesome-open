@@ -264,7 +264,7 @@ function sheet(){
     <div class="credits"><span>3 &nbsp; Sources &amp; attribution</span><span id="tally">${starter?rows.length+' seed projects':n+' source rows'}</span></div>`
 }
 function tools(){
-  return `<div class="findline">${icon('search')}<input type="search" id="filter" placeholder="Find in this list" aria-label="Find in this list" value="${h(query)}">
+  return `<div class="findline"><div class="lookup">${icon('search')}<input type="search" id="filter" placeholder="Find in this list" aria-label="Find in this list" value="${h(query)}"></div>
   <select id="jump" aria-label="Jump to section"><option value="">Jump to section</option>${sections().map(([k,v])=>`<option value="${k}">${h(v)}</option>`).join('')}</select></div>
 `
 }
@@ -406,7 +406,7 @@ async function play(simulated){
     $('#run button').focus({preventScroll:true})
     $('#research [data-act=sources]').classList.add('active')
   }
-  $('#progress').textContent='Finding source rows…'
+  $('#progress').innerHTML=`<span class="searching">${icon('search')}Finding source rows…</span>`
   labelActivity(prefix+'Finding source rows')
   const refs=rows.flatMap(x=>x.refs.filter(r=>!d.ignored.includes(r.repo)))
   $('#results').innerHTML=`<b>${refs.length} source matches</b><p>${[...new Set(refs.map(r=>h(r.repo)))].slice(0,3).join('<br>')}</p>`
@@ -424,7 +424,7 @@ async function play(simulated){
     await step(1500/rows.length)
     if(controller.signal.aborted)return
   }
-  $('#progress').textContent='Preparing preview…'
+  $('#progress').textContent='Arranging sections…'
   await step(480)
   if(!controller.signal.aborted)finish()
 }
@@ -588,7 +588,7 @@ function sourceList(){
   const priority=rankSources(index,d.brief,d.items.filter(x=>x.seed),d.title)
   const other=index.sources.filter(s=>!priority.find(r=>r.s===s))
   show('Source lists',`<p>Browse ${index.sources.length} pinned lists. The sample covers selected Markdown links. Source licenses describe the lists themselves.</p>
-  <input id="sourceFilter" type="search" aria-label="Filter sources" placeholder="Filter by topic or name">
+  <div class="lookup">${icon('search')}<input id="sourceFilter" type="search" aria-label="Filter sources" placeholder="Filter by topic or name"></div>
   ${[...priority,...other.map(s=>({s,overlap:[],hit:[]}))].map(({s,overlap,hit})=>`<div class="divide src" data-terms="${h(s.tags.join(' ').toLowerCase())}">
     ${button('source',s.repo,'','link',s.repo)}
     <p class="muted">${d.ignored.includes(s.repo)?'Excluded · ':''}${s.entries.length} projects · ${overlap.length} seed matches · ${h(hit.join(', '))}</p></div>`).join('')}`)
@@ -611,7 +611,7 @@ let suggestions=[]
 function discover(repo='',url=''){
   if(d.ignored.includes(repo))throw Error('Allow this source before adding its suggestions.')
   show('Find projects',`<p class="muted">${h(repo||'Search across all enabled sources. Empty searches use the publication brief.')}</p>
-    <input type="search" id="terms" aria-label="Search candidates" placeholder="Project, topic or section">
+    <div class="lookup">${icon('search')}<input type="search" id="terms" aria-label="Search candidates" placeholder="Project, topic or section"></div>
     <div id="choices" class="stack"></div><div class="line">${button('collect','Add to list','add','primary')}${button('sources','Explore sources','','outline')}</div>`)
   function results(){
     suggestions=suggest(d,index,$('#terms').value,repo,repo?200:40)
@@ -657,7 +657,7 @@ function rehearse(){
   if(!p.doc.items.length)throw Error('Include at least one project to try search.')
   const engine=WebMCPlet.create(p.doc,{prefix:'list'})
   show('Search this edition',`<p>Try the same index a visiting agent will use. Only included entries appear.</p>
-    <input id="previewSearch" type="search" placeholder="Search by keyword" aria-label="Search included projects">
+    <div class="lookup">${icon('search')}<input id="previewSearch" type="search" placeholder="Search by keyword" aria-label="Search included projects"></div>
     <div id="hits" class="stack"></div>`)
   const run=()=>{
     const found=engine.find({query:$('#previewSearch').value.slice(0,155)})
