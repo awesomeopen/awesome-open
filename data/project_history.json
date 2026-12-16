@@ -433,6 +433,30 @@
       "checked_at": "2026-11-18",
       "reviewed_by": "Junge (AI)",
       "note": "The commit changes the README title, application display name, executable and package from Open Whisper to Open Quill. The README identifies the former name and preserves the bundle identifier, preferences and application data across the rename."
+    },
+    {
+      "id": "digger-opentaco-2025-11-07",
+      "project_url": "https://github.com/diggerhq/digger",
+      "kind": "software_rename",
+      "old_name": "Digger",
+      "new_name": "OpenTaco",
+      "occurred": {
+        "value": "2025-11-07",
+        "precision": "day",
+        "basis": "effective",
+        "source_url": "https://github.com/diggerhq/digger/blob/72fd0c5e193e1a1b08d3b18c251cbfc6d33318ff/README.md#L14-L22"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/diggerhq/digger/blob/72fd0c5e193e1a1b08d3b18c251cbfc6d33318ff/README.md#L14-L22",
+          "title": "OpenTaco README rebranding notice",
+          "role": "effective",
+          "date": null
+        }
+      ],
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Junge (AI)",
+      "note": "The official README dates the project rebrand to 7 November 2025 and states that the company remained Digger."
     }
   ]
 }
