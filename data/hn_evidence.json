@@ -100947,6 +100947,140 @@
       "broad_search_url": "https://hn.algolia.com/?query=OpenRefine&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
     },
     {
+      "active_months": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_queries": [
+        "OpenSanctions",
+        "github.com/opensanctions/opensanctions"
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopensanctions%2Fopensanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenSanctions&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_story_count": 2,
+      "coverage": "catalog-url-only",
+      "domains": [],
+      "eligible": false,
+      "exact_urls": [],
+      "identity_sources": [
+        "https://github.com/opensanctions/opensanctions"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "name": "OpenSanctions",
+      "queries": [
+        "github.com/opensanctions/opensanctions"
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenSanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopensanctions%2Fopensanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "readme_url": "https://github.com/opensanctions/opensanctions",
+      "repositories": [
+        "opensanctions/opensanctions"
+      ],
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopensanctions%2Fopensanctions&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "slug": "catalog-35506c2af4c89050",
+      "story_count": 0,
+      "title_aliases": [],
+      "stories": [],
+      "excluded_candidates": [
+        {
+          "created_at": "2025-05-28T15:34:24+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=44117135",
+          "id": "44117135",
+          "month": "2025-05",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/44117135",
+          "title": "How Russian Data on Sanctioned Companies is disappearing and how we put it back",
+          "url": "https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia/"
+        },
+        {
+          "created_at": "2025-07-01T13:59:36+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=44433978",
+          "id": "44433978",
+          "month": "2025-07",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+          "source_url": "https://hn.algolia.com/api/v1/items/44433978",
+          "title": "More Than a Technical Problem: Name Matching in Sanctions Screening",
+          "url": "https://www.opensanctions.org/articles/2025-06-24-name-matching/"
+        }
+      ],
+      "broad_stories": [
+        {
+          "created_at": "2025-05-28T15:34:24+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=44117135",
+          "id": "44117135",
+          "month": "2025-05",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/44117135",
+          "title": "How Russian Data on Sanctioned Companies is disappearing and how we put it back",
+          "url": "https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia/"
+        },
+        {
+          "created_at": "2025-07-01T13:59:36+00:00",
+          "hn_url": "https://news.ycombinator.com/item?id=44433978",
+          "id": "44433978",
+          "month": "2025-07",
+          "reason": "Candidate: exact-word title/URL search",
+          "source_url": "https://hn.algolia.com/api/v1/items/44433978",
+          "title": "More Than a Technical Problem: Name Matching in Sanctions Screening",
+          "url": "https://www.opensanctions.org/articles/2025-06-24-name-matching/"
+        }
+      ]
+    },
+    {
       "name": "OpenSearch Dashboards",
       "slug": "catalog-dc771369d5e00c35",
       "readme_url": "https://github.com/opensearch-project/OpenSearch-Dashboards",
@@ -850063,35 +850197,205 @@
         "collected_at": "2026-12-14T19:28:17.662749+00:00"
       },
       "pending": {}
+    },
+    "https://github.com/opensanctions/opensanctions": {
+      "status": "ok",
+      "checked_at": "2026-12-16T09:04:54.209355+00:00",
+      "last_good": {
+        "identity_key": "59115893ff0788a88221ba69bed514b107d0ecb05eee52928e34e3a1f9af63fa",
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "project": {
+          "active_months": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_queries": [
+            "OpenSanctions",
+            "github.com/opensanctions/opensanctions"
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopensanctions%2Fopensanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenSanctions&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_story_count": 2,
+          "coverage": "catalog-url-only",
+          "domains": [],
+          "eligible": false,
+          "exact_urls": [],
+          "identity_sources": [
+            "https://github.com/opensanctions/opensanctions"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "OpenSanctions",
+          "queries": [
+            "github.com/opensanctions/opensanctions"
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenSanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopensanctions%2Fopensanctions&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "readme_url": "https://github.com/opensanctions/opensanctions",
+          "repositories": [
+            "opensanctions/opensanctions"
+          ],
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopensanctions%2Fopensanctions&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "slug": "catalog-35506c2af4c89050",
+          "story_count": 0,
+          "title_aliases": [],
+          "stories": [],
+          "excluded_candidates": [
+            {
+              "created_at": "2025-05-28T15:34:24+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=44117135",
+              "id": "44117135",
+              "month": "2025-05",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/44117135",
+              "title": "How Russian Data on Sanctioned Companies is disappearing and how we put it back",
+              "url": "https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia/"
+            },
+            {
+              "created_at": "2025-07-01T13:59:36+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=44433978",
+              "id": "44433978",
+              "month": "2025-07",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context",
+              "source_url": "https://hn.algolia.com/api/v1/items/44433978",
+              "title": "More Than a Technical Problem: Name Matching in Sanctions Screening",
+              "url": "https://www.opensanctions.org/articles/2025-06-24-name-matching/"
+            }
+          ],
+          "broad_stories": [
+            {
+              "created_at": "2025-05-28T15:34:24+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=44117135",
+              "id": "44117135",
+              "month": "2025-05",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/44117135",
+              "title": "How Russian Data on Sanctioned Companies is disappearing and how we put it back",
+              "url": "https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia/"
+            },
+            {
+              "created_at": "2025-07-01T13:59:36+00:00",
+              "hn_url": "https://news.ycombinator.com/item?id=44433978",
+              "id": "44433978",
+              "month": "2025-07",
+              "reason": "Candidate: exact-word title/URL search",
+              "source_url": "https://hn.algolia.com/api/v1/items/44433978",
+              "title": "More Than a Technical Problem: Name Matching in Sanctions Screening",
+              "url": "https://www.opensanctions.org/articles/2025-06-24-name-matching/"
+            }
+          ]
+        },
+        "collected_at": "2026-12-16T09:04:54.209355+00:00"
+      },
+      "pending": {}
     }
   },
   "budget": {
     "utc_date": "2026-12-16",
-    "requests_used": 27,
+    "requests_used": 29,
     "limit": 160,
     "paused": false,
-    "projects_used": 2,
+    "projects_used": 3,
     "project_limit": 50,
     "attempted_urls": [
+      "https://github.com/opensanctions/opensanctions",
       "https://github.com/openvswitch/ovs",
       "https://github.com/sindresorhus/open"
     ],
     "lane_projects": {
-      "new": 0,
+      "new": 1,
       "refresh": 1,
       "continuation": 1
     },
     "lane_requests": {
-      "new": 0,
+      "new": 2,
       "refresh": 3,
       "continuation": 24
     }
   },
   "selection_report": {
-    "catalog_projects": 630,
+    "catalog_projects": 631,
     "due_projects": 1,
     "attempted_projects": 0,
-    "current_window_projects": 629,
+    "current_window_projects": 630,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
@@ -851372,6 +851676,10 @@
     },
     "https://github.com/openvswitch/ovs": {
       "observation": "0a3803a7e1ae572b7d41c752a139775c830683227e4184b8e56516132f287b3c",
+      "monthly_maximum": 608
+    },
+    "https://github.com/opensanctions/opensanctions": {
+      "observation": "8cad71f3e39063c23d5fb23de80a6a238a43abec17e0b04d3f41b6555ad158a0",
       "monthly_maximum": 608
     }
   }
