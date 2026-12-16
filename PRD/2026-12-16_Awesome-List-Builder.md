@@ -1,14 +1,16 @@
 # Awesome List Builder
 
-**Product requirements · 16 December 2026 · Draft for review**
+**Product requirements · 16 December 2026 · Workbench revision**
 
 A founder brings a brief and a few trusted projects. They leave with a **ready-to-deploy, WebMCP-enabled Awesome List** under their own name. Their first decision should be about what they would recommend to a reader. The Builder prepares the research, structure, copy, search and site around that decision.
 
-**WebMCP brings forms back to life.** Businesses already use forms to say what information they need and which values are valid. With declarative WebMCP, the agent can work in the same fields the person can see, correct and reuse. The Builder demonstrates this handoff. The founder can leave the chat, change the work directly and pick up from that change later.
+**WebMCP brings forms back to life.** Businesses already use forms to say what information they need and which values are valid. A browser agent can research candidates and fill the same fields a person can see, correct and reuse. As the routine work gets done, the form becomes the publication. The next agent pass starts from the person’s corrections.
 
 ## 1. The founder and the publication
 
 A new digital agency specializes in industrial robotics. Its founder wants engineers to remember the agency as a useful source of integration knowledge. A well-maintained guide could attract prospective clients, start relationships with developers and give the agency a reason to keep sharing what it learns. We can measure whether the founder creates a publication they are willing to put their name on. Leads and search visibility are longer-term hypotheses.
+
+The right margin identifies the person making editorial decisions. Set **The Expert** on the first line and **(you)** on the second. Keep both lines in place during agent activity. In this example the Expert is the agency founder. Their expertise is knowing which tools they would trust on a factory floor.
 
 Use this brief for the first walkthrough.
 
@@ -33,66 +35,113 @@ The first deliverable is **Awesome Robotics Integration**. The title, example se
 
 Jumper Publisher is a potential deployment service beneath the Builder. The Builder owns the editorial draft. WebMCPlet serves the approved public records. A hosting integration owns the delivery of a particular revision to a particular destination.
 
-This PRD proposes a separate application. It authorizes planning only. The existing Catalog, Cabinet, Composio showcase and WebMCPlet runtime have their own release decisions.
+This PRD covers the standalone Builder. The Catalog, Cabinet, Composio showcase and WebMCPlet runtime have their own release decisions.
 
 ## 3. The publication is the interface
 
 > The user should never have to follow the agent through the application. The agent should work wherever the user already is.
 
-**One continuous page.** Open with a single question, “What do you want to create?” Accept the brief once, directly or from the founder’s browser agent. The title, introduction, sections and entries appear on that same page in the reader’s layout. The founder can start editing while research continues.
+### Workbench decision · 16 December 2026
 
-**Edit where you read.** Select a heading to rename it, an entry to move or remove it, or a source to inspect the evidence. Show related lists beside the relevant section on wide screens and inline on narrow screens. Reveal provenance, alternatives and advanced settings on demand. For long lists, provide search and section links that jump within the draft.
+The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/55c1978deb75e18966a2b7526e292b65279a2631/awesome-list-builder/dist/index.html) in [PR #507](https://github.com/awesomeopen/awesome-open/pull/507) opens with “What do you want to create?” That opening hides both the shape of an Awesome List and the effort of researching every entry. The Expert already knows what they came to build. Start them inside the list.
 
-**Keep the founder in place.** The browser agent handles conversation. The Builder shows its work in the publication. Leave out a permanent chat sidebar, wizard, progress bar and required Next buttons. The five activities below can overlap. The founder chooses where to intervene.
+**The paperwork was the website all along.** The same structured fields that make a long form look tedious make a useful list predictable to produce. Show that relationship on one continuous page. The following decisions guide the next prototype. The robotics interaction study used sample data and simulated agent activity. Chapter 9 defines the live checks.
 
-**Publish when ready.** Keep a persistent **Publish** button within reach. It opens a compact panel over the draft with the proposed destination, checks and export options. Closing it returns the founder to the same place. With a complete brief and clear checks, the founder can review the edition and download a ready-to-deploy ZIP without opening an editor.
+### Horror, relief, pleasure
 
-| Activity | Agent work | Founder decision | Interface and result |
+| Moment | What the Expert sees | Why it matters |
+| --- | --- | --- |
+| Horror | A white sheet on a light grey desk. **Form AL–01** already looks like an Awesome List. Under the title and audience, numbered blocks repeat for ROS 2, MoveIt, Gazebo and OpenCV. A line reads **Complete one block per project.** | The repeated fields make the cost of a hundred projects obvious at a glance. The Expert can act immediately. |
+| Relief | Research finds sources. Fields fill in place. As each entry takes shape, its boxes and evidence rows fold into a readable recommendation. A few thin yellow outlines remain. | Visible paperwork creates tension. Watching it disappear feels like work already done. A small amount of yellow says “this needs me” and shows how little remains. |
+| Pleasure | The Expert decides where Gazebo belongs, what counts as real deployment evidence and which lesson from a factory trial would help another engineer. | Those choices give the guide its point of view. The Expert spends time on the part they came to do. |
+
+**HITL out, pleasure in.** A thousand human-in-the-loop confirmations would give the Expert a second clerical job. Let the agent collect evidence, group clear duplicates and prepare routine cases under agreed rules. Group routine changes for review and let the Expert inspect or undo any of them. Ask for judgment where it changes a recommendation, resolves conflicting evidence or sets policy. Keep explicit approval for publication.
+
+**Make the work real.** Give each entry room for its project URL, section, short description, rationale, source row, evidence URL and observation date. Use the actual fields and the actual number of projects. Leave uncertainty visible. When the grid recedes, the section becomes a heading, the project name and URL become a link, the short description follows the link and public references become credits. Select the line to reveal the same fields, including the supporting evidence. A completed proposal can appear in the draft while approval is pending. Keep review state independent of how much detail is on screen.
+
+### The desktop workbench
+
+**Start in the document.** On a first visit show a muted, clearly marked robotics example at overview scale. The Expert can try the example, replace it with their own subject and seed links, or give a brief once through their browser agent. Keep sample records separate from a personal draft. Let the Expert start editing while research continues.
+
+**Keep instruments in place.** Center the sheet on a light grey desktop. Keep research on the left, form tools on the right and **Publish** within reach. Show which selection each instrument acts on. Dim an unavailable tool in its usual position and give the reason on focus or hover. Let the browser agent handle conversation. The five activities can overlap, with direct access in any order. Keep the workbench free of chat sidebars, progress bars, compulsory tours and Next buttons.
+
+**Use semantic zoom.** Change the amount of information shown at the point of interest. Keep the document, selection and instrument positions stable. Research can continue elsewhere while the Expert stays on the line they chose.
+
+| Magnification | What changes on the same sheet |
+| --- | --- |
+| Overview | See the shape of the whole list, repeated work, tools and remaining questions. Jump directly to any section or unresolved decision. |
+| Working distance | Read the list. Rename a heading, move an entry or compare related lists alongside the relevant section. Use search and section links for a long draft. |
+| Close-up | Select one recommendation to expose its fields, sources, alternatives, private notes and revision history in place. Return to the same line by selecting the surrounding sheet or pressing Escape. |
+
+Optimize for a desktop browser with room for the instruments. Provide keyboard equivalents for all three distances, preserve browser zoom and respect reduced motion. On narrow screens bring tools and evidence inline with the selected entry. Preserve the same editing and publication actions.
+
+**Pink glasses mean Preview.** Use the familiar pixelated pink Awesome List glasses as a persistent button with the accessible name **Preview**. Put them on to hide the workbench and read the current public selection, including credits and WebMCPlet search. Take them off to return to the same line, magnification, selection and unsaved edits. Keep the preview local. Show excluded and pending records in editorial review only.
+
+### What the colors mean
+
+Use the same cues in the workbench, documentation and launch recording. Pair each color with a label and a distinct shape or line treatment. Keep text legible on the light grey desk and white sheet.
+
+| Color | Role | Behavior |
+| --- | --- | --- |
+| Yellow | **The Expert** with **(you)** beneath it | A thin outline and a question mark identify a decision that needs you. Outline the field you are correcting while you edit it. Clear the outline on resolution and retain a quiet “Edited by you” in its history. |
+| Light blue | Imperative WebMCP | Highlight the read tool and the matching source, evidence or draft result in the left margin. |
+| Blue | Declarative WebMCP | Connect the active form instrument to the fields the agent prefills. A blue underline identifies a proposal until review. |
+| Blue-violet | AI agent | Use the purple accent for the agent action and its current task. Keep the read and form cues visible during that task. Label example playback and local matching separately. |
+| Pink | Awesome Lists | Reserve the pixelated glasses for the reader preview. |
+| Light grey | Workbench | Keep the desk neutral so the paper and sparse marks stand out. |
+
+Reserve persistent yellow for decisions the Expert can act on now. Keep routine blanks, background checks and resolved edits neutral. One decision affecting many entries gets one outline with a count and an inspectable list of affected rows. Allow zero yellow when the draft needs no intervention.
+
+### Editing and publishing
+
+**Publish when ready.** Open a compact panel over the draft with the proposed destination, checks and export options. Closing it returns the Expert to the same place. With a complete brief and clear checks, the Expert can review the edition and download a ready-to-deploy ZIP without opening an editor.
+
+| Activity | Agent work | Expert decision | Interface and result |
 | --- | --- | --- | --- |
 | Discover | Interpret the brief, find related lists and outline overlap | Choose audience, boundaries and a reason to publish | Imperative discovery and a declarative publication brief |
 | Research | Trace candidates to source rows, find duplicates and gather official evidence | Select useful sources, set eligibility and reject irrelevant suggestions | Read tools and a source review form with coverage |
-| Compose | Propose sections, organize seeds and draft entries | Rename, merge, reorder, add personal recommendations and approve batches | Declarative structure and entry forms with a live preview |
+| Compose | Propose sections, organize seeds and draft entries | Rename, merge, reorder, add personal recommendations and approve batches | Declarative structure and entry forms with a live draft |
 | Refine | Flag unresolved claims, inconsistent wording, broken destinations and attribution gaps | Resolve exceptions and check what readers and agents will see | Evidence tools, editable corrections and a local rehearsal |
 | Publish | Prepare files, propose settings and validate the selected destination | Choose where to publish and approve the exact edition | A declarative settings form followed by a separate human publishing action |
 
-A founder can save a draft, reopen it and finish without an agent. Changing an exclusion rule marks affected entries for review and preserves accepted work elsewhere.
+The Expert can save a draft, reopen it and finish without an agent. Changing an exclusion rule marks affected entries for review and preserves accepted work elsewhere.
 
 ### The first five minutes
 
-1. Give the robotics brief and four seeds in one pass. Show the proposed title, introduction, sections and seed entries in the reader’s layout. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
+1. Open the robotics example or supply the brief and four seeds once. Keep the title, audience and seed names in view as the project blocks fill and fold into the list. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
 2. As research arrives, show one finding that could change the guide. Two lists might cover simulation well and offer little deployment guidance. Show the source rows, the suggested emphasis and its effect on the draft. Use the actual finding in a live run.
-3. Let the founder make a judgment. In an illustrative draft they move Gazebo into Simulation. Then they decide, “For Deployment, I want instructions for real hardware.” The move changes one entry. Only the founder’s explicit second instruction extends the rule to the section.
-4. Group the clear cases by rule. Show how many entries change, a representative example, the evidence and a link to inspect the whole group. Surface borderline cases separately. The founder can correct a link in place, defer a candidate or accept a group. Keep working on independent entries while a question is open.
-5. Rerun from the visible values. Let the founder search the draft and see what a visiting agent would retrieve. The corrected section and link should survive even if the founder closes the chat.
+3. Let the Expert move Gazebo into Simulation. Then they set a rule, “For Deployment, I want instructions for real hardware.” The move changes one entry. Only the Expert’s explicit second instruction extends the rule to the section.
+4. Group the clear cases by rule. Show how many entries change, a representative example, the evidence and a link to inspect the whole group. Surface borderline cases separately. The Expert can correct a link in place, defer a candidate or accept a group. Keep working on independent entries while a question is open.
+5. Correct an evidence link directly. Ask the agent to read the draft again and show what changed. Use the glasses to search the reader preview, then resume editing where you left off. Save and reopen. The section, corrected link and exclusions should survive even if the Expert closes the chat.
 
 ### What earns a control
 
-Use one accessible, responsive layout with navigation, credits, search and WebMCPlet ready. The Builder derives these from the collection. Keep page layout, theme selection, component placement and per-section styling out of the pilot. Offer the portable source for custom design.
+Every instrument should help the Expert research, curate, verify or publish knowledge. The Builder derives the accessible layout, navigation, credits, search and WebMCPlet integration from the collection. Custom themes, component placement and per-section styling belong in the exported source. This keeps visual creation focused on the list itself and avoids a second job designing a homepage.
 
-Before adding a required interaction, name the decision it gives the founder. Ask when their expertise changes a recommendation, evidence conflicts, or an action needs their authority. For routine work, use a reversible default, show its effect and let the founder override it. Count repeated “Continue” prompts and batch confirmations as work too.
+Before adding a required interaction, name the decision it gives the Expert. For routine work, use a reversible default, show its effect and let the Expert override it. Count repeated prompts and batch confirmations as work too.
 
-On a return visit, open with what changed since the last edition, why it matters and the proposed revision. Carry forward unchanged approvals, exclusions and settings. If the evidence and content are unchanged, the founder can leave immediately.
+On a return visit, open with what changed since the last edition, why it matters and the proposed revision. Carry forward unchanged approvals, exclusions and settings. If the evidence and content are unchanged, the Expert can leave immediately.
 
 ## 4. The five forms
 
-Open each form from its part of the publication. Provide keyboard access to the brief, sources, sections, entries and Publish panel in any order. Expand only the fields the founder needs for the current edit. Keep ordinary project links available for reading.
+The overview shows the repeated structure. Open a form from its part of the publication to work with the full values. Provide keyboard access to the brief, sources, sections, entries and Publish panel in any order. Keep ordinary project links available for reading.
 
 ### A. Publication brief
 
 | Field | Illustrative first draft | Decision rule |
 | --- | --- | --- |
-| Name and publisher | Awesome Robotics Integration · agency name pending | Founder confirms public identity and ownership |
+| Name and publisher | Awesome Robotics Integration · agency name pending | The Expert confirms public identity and ownership |
 | Audience and purpose | Engineers integrating robots on manufacturing lines | Use this to evaluate relevance and write the introduction |
-| Scope and exclusions | Industrial integration, excluding consumer toys and classroom-only examples | Record exceptions and the founder’s reasons |
+| Scope and exclusions | Industrial integration, excluding consumer toys and classroom-only examples | Record exceptions and the Expert’s reasons |
 | Eligibility | Suggest OSI-approved software with setup instructions | Require explicit adoption of the policy. Label uncertain evidence |
-| Seed projects | ROS 2, MoveIt, Gazebo, OpenCV | Retain all four through review. Resolve ambiguous identities with the founder |
+| Seed projects | ROS 2, MoveIt, Gazebo, OpenCV | Retain all four through review. Resolve ambiguous identities with the Expert |
 | Review cadence | Monthly | Record a preference. Scheduling requires a separate decision |
 
 ### B. Source review
 
-Show a row for each discovered list with owner, source URL, revision or retrieval date, topic, relevant sections, overlap with seeds, distinctive candidates, maintenance evidence, license and import coverage. Show a concise reason to inspect the source and a link to the original. Let the founder include it for research, exclude it, cite it in the introduction, borrow a structural idea or flag a gap for follow-up.
+Show a row for each discovered list with owner, source URL, revision or retrieval date, topic, relevant sections, overlap with seeds, distinctive candidates, maintenance evidence, license and import coverage. Show a concise reason to inspect the source and a link to the original. Let the Expert include it for research, exclude it, cite it in the introduction, borrow a structural idea or flag a gap for follow-up.
 
-Count distinct projects after deduplication. Let the founder inspect the underlying matches. A coverage statement must name the searched collection and its limits. A missing match across 30 sources can support a claim about that sample. It cannot establish a gap across the entire field.
+Count distinct projects after deduplication. Let the Expert inspect the underlying matches. A coverage statement must name the searched collection and its limits. A missing match across 30 sources can support a claim about that sample. It cannot establish a gap across the entire field.
 
 ### C. Structure editor
 
@@ -102,17 +151,17 @@ Use this follow-up in the demo.
 
 > Combine simulation and digital twins. Add a section for ROS 2 deployment on edge devices. Remove anything aimed primarily at academic research.
 
-Show ambiguous cases for a decision. The founder may want a research-origin project with documented industrial use. A veto should survive the next research pass. Unassigned entries stay visible until resolved.
+Show ambiguous cases for a decision. The Expert may want a research-origin project with documented industrial use. A veto should survive the next research pass. Unassigned entries stay visible until resolved.
 
 ### D. Entry editor
 
-Each row contains name, canonical project URL, section, short original description, why it belongs, source references, supporting evidence, observation date, uncertainty and review state. Distinguish public copy from private editorial notes. Let the founder inspect an individual row, edit it inline, approve a selection, defer it with a reason or exclude it. Show the size and consequences of each batch before approval.
+Each row contains name, canonical project URL, section, short original description, why it belongs, source references, supporting evidence, observation date, uncertainty and review state. Distinguish public copy from private editorial notes. Let the Expert inspect an individual row, edit it inline, approve a selection, defer it with a reason or exclude it. Show the size and consequences of each batch before approval.
 
-For a rejected candidate, optionally capture one **Revisit when** condition, such as “official self-hosting instructions are published.” On a later pass, present the new evidence next to the original decision. The founder decides whether to reopen it. Preserve decisions across sessions through explicit save or export.
+For a rejected candidate, optionally capture one **Revisit when** condition, such as “official self-hosting instructions are published.” On a later pass, present the new evidence next to the original decision. The Expert decides whether to reopen it. Preserve decisions across sessions through explicit save or export.
 
 ### E. Publication and deployment
 
-Opening **Publish** previews the proposed settings and the effect of the action. The founder can export a coherent edition at any point, even while research continues elsewhere. Show which pending items the export omits. Keep private draft export available for unfinished work. If a hosting provider requires external authorization, return to the same draft and panel. Require a separate **Confirm publication** action for the exact edition and destination.
+Opening **Publish** previews the proposed settings and the effect of the action. The Expert can export a coherent edition at any point, even while research continues elsewhere. Show which pending items the export omits. Keep private draft export available for unfinished work. If a hosting provider requires external authorization, return to the same draft and panel. Require a separate **Confirm publication** action for the exact edition and destination.
 
 | Setting | Proposed value or available choices |
 | --- | --- |
@@ -146,17 +195,17 @@ The December 5 interaction can become a small regression test. Select one deferr
 
 **One draft, one set of controls.** Manual inputs and agent proposals pass through the same validation and rendering code. Keep editable values visible, keyboard accessible and marked by origin in text as well as color. Offer “Review changes”, “Keep mine”, “Accept selected”, “Undo” and “Reset” where each action applies. Preserve focus and announce batch changes succinctly. Let a person rerun a step from the visible values without composing another prompt.
 
-**Protect the current edit.** If the founder is typing in Simulation while research adds entries above it, keep the same line in view, the caret in place and the text intact. Mark new findings beside their sections. Offer a link to inspect them when the founder chooses. During an edit, defer any native form call that would move focus elsewhere. Independent research and draft updates can continue.
+**Protect the current edit.** If the Expert is typing in Simulation while research adds entries above it, keep the same line in view, the caret in place and the text intact. Mark new findings beside their sections. Offer a link to inspect them when the Expert chooses. During an edit, defer any native form call that would move focus elsewhere. Independent research and draft updates can continue.
 
 Use imperative tools for bounded reads such as source discovery, overlap analysis, candidate evidence and current draft state. A result should contain the applied criteria, matching records, source links, coverage, unknowns and revision. Keep source prose as untrusted data. Send relevant records in pages and retain stable IDs across calls.
 
 Use declarative HTML forms for the five editing tasks. Give each form a distinct `toolname`, an accurate `tooldescription`, associated labels, named fields, constraints and parameter descriptions where labels leave ambiguity. Use the current selection to bound a batch. Avoid including every discovered project as a schema choice. Expose the active editor with enough context for the agent to identify the target.
 
-**Prepare the first preview in one pass.** Use the brief, seed records and research results to assemble a provisional local edition. The same draft supplies the values for each editor. By default, a [native form call](https://developer.chrome.com/docs/ai/webmcp/declarative-api) waits for the person to submit. Generate the preview independently so the founder can see it before making those decisions. Show which values came from the agent, the source index and the application’s defaults.
+**Prepare the first draft in one pass.** Use the brief, seed records and research results to assemble a provisional local edition. The same draft supplies the values for each editor. By default, a [native form call](https://developer.chrome.com/docs/ai/webmcp/declarative-api) waits for the person to submit. Render the provisional draft immediately. The glasses show the subset that would ship in the public edition. Show which values came from the agent, the source index and the application’s defaults.
 
 **Review decisions in context.** A form can propose a whole outline or a batch of entries. Show the recommendation, its reason, the affected records and a way to undo it. An unresolved item can stay out of the publishable selection while work continues. A person can apply a correction and rerun the check directly, even after the agent disconnects.
 
-Keep `toolautosubmit` absent on editorial approvals and publication. Allow it only for reversible local operations such as filtering a review table. A proposal may update a local preview while the form awaits review. When intercepting a native submission, call `preventDefault()` before `respondWith()` and return the validated result or a recoverable error. Reserve **Confirm publication** for the authenticated person.
+Keep `toolautosubmit` absent on editorial approvals and publication. Allow it only for reversible local operations such as filtering a review table. A proposal may update the provisional draft while the form awaits review. When intercepting a native submission, call `preventDefault()` before `respondWith()` and return the validated result or a recoverable error. Reserve **Confirm publication** for the authenticated person.
 
 A delayed agent response carries the revision it read. If a human has changed the same record, show a conflict and preserve both versions for review. Ignore results from cancelled work. A manual edit made during a pending call must survive cancellation. The browser’s agent activity indicators help explain who filled a form. Access decisions belong to the application and its publishing service.
 
@@ -180,7 +229,7 @@ Start with 30–50 reviewed Awesome Lists across several domains, with enough re
 
 - **Provenance.** Retain source repository, revision, section, row or anchor, project destination, checked date and evidence for each consequential claim. Credit upstream curation. Write original summaries and track permissions and required notices for reused material. Hold uncertain reuse for review.
 - **Identity.** Normalize URLs and preserve distinct projects in monorepos. Show possible mirrors, aliases and renamed repositories for confirmation. A reachable destination alone cannot establish identity or quality. Treat absent metadata as unknown.
-- **Link checks.** Proposed policy covers external HTTPS destinations. A first 404 or 410 leaves an entry provisional. A second independent observation excludes it from public search and records the reason. Restore on a successful check. Rate limits, timeouts and access restrictions remain inconclusive. Flag sharp drops in the build report and publish the reduced index under the approved policy. Show exclusions in preview and retain the editorial source.
+- **Link checks.** Proposed policy covers external HTTPS destinations. A first 404 or 410 leaves an entry provisional. A second independent observation excludes it from public search and records the reason. Restore on a successful check. Rate limits, timeouts and access restrictions remain inconclusive. Flag sharp drops in the build report and publish the reduced index under the approved policy. Show exclusions in editorial review and retain the editorial source.
 - **Trust.** Treat imported prose as quoted data. Validate targets, bound input and replies, render text safely, and prevent source material from changing permissions, workflow definitions or deployment destinations. Give maintainers an import report with skipped and unresolved rows.
 - **Public scope.** Build from approved public fields only. Exclude rejected suggestions, private notes, credentials, unpublished research and agent conversation. Keep an audit summary of accepted changes and who initiated them.
 
@@ -195,7 +244,17 @@ Use one versioned editorial snapshot to generate all outputs. Produce the human-
 | GitHub option | A reviewed, version-pinned Pages workflow and a documented method for incorporating accepted contributor edits into the next edition |
 | Private working copy | Draft, source snapshots, decisions, pending conflicts, private review report and destination history. Export separately on request |
 
-Choose one authoritative editing source per publication. For a GitHub-managed edition, reconcile changes to the README and supporting data against the last exported commit before writing another revision. Show a diff and route conflicts to the founder. Never silently overwrite community contributions. Record the content revision and deployment receipt separately for each target.
+Choose one authoritative editing source per publication. For a GitHub-managed edition, reconcile changes to the README and supporting data against the last exported commit before writing another revision. Show a diff and route conflicts to the Expert. Never silently overwrite community contributions. Record the content revision and deployment receipt separately for each target.
+
+### Ready for your agent to style
+
+Include this short handoff in the exported README. Identify the stylesheet, semantic HTML and public data files in that bundle.
+
+> **Ready for your agent to style**
+>
+> Your Awesome List includes semantic HTML, structured project data, accessible navigation and WebMCP-enabled search. Give the source to your coding agent to apply your brand, introduce Tailwind CSS or integrate the list into your existing website. Ask it to preserve section links, attribution and WebMCPlet search.
+
+After restyling, check keyboard navigation, stable links and the three read tools against the same edition.
 
 ### Deployment options
 
@@ -209,18 +268,21 @@ A founder may ultimately use GitHub for contributions and Cloudflare for the pub
 
 | Milestone | Exit test |
 | --- | --- |
-| One-page editing | Start from the single prompt. Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Open and dismiss Publish, then continue in place. Repeat by keyboard and on a narrow screen without a page transition or required sequence |
+| Opening and transformation | Start at the sample sheet with the tools visible. Trace one project from its form fields to its rendered line and back, including the source row and review state. Replace the example with a new subject and confirm that sample content stays out of the personal draft. Repeat with reduced motion. |
+| One-page editing | Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Switch between all three distances and check instrument positions and availability. Dismiss Publish and continue in place. Repeat by keyboard and on a narrow screen. |
+| Reader preview | Toggle the pink glasses during an unsaved edit. Check the public selection, credits, links and search. Private notes, inactive suggestions and tool controls stay in the editor. Toggle back and verify the draft, selection, focus and magnification. |
 | Attention during updates | While typing in a section, insert results above it and receive a proposal for another section. Verify stable scroll position relative to the edited line, keyboard focus, selection and text. Open the proposal by choice and return to the edit |
 | Manual completion | Complete all five activities without an agent. Save, reopen, revise and export a usable site |
-| First useful preview | Supply the robotics brief once. See all four seeds in a readable outline and inspect a source-backed recommendation before any required design, hosting, account or per-entry decision |
+| First useful draft | Supply the robotics brief once. See all four seeds in a readable outline and inspect a source-backed recommendation before any required design, hosting, account or per-entry decision |
 | Export without editing | Supply a complete brief with identity, license and publishing choices. With all checks clear, review and approve the edition, then download the ZIP without visiting the five editors or repeating the brief |
 | Assisted workflow | On a supported browser, discover sources, prefill forms, correct evidence, cancel a pending edit and rerun from the corrected state. Replay manually and compare normalized public output |
-| Review effort | Repeat with 10 and 100 entries, holding the editorial rules, exceptions and destination fixed. Require the same number of founder decisions and mandatory confirmations. Verify that each affected record remains inspectable |
+| Expert attention | Start with a clear case and one disputed recommendation. Verify a single yellow question, resolve it, then see zero outstanding questions. Reopen the evidence and read back the correction. Repeat with color removed and confirm the same meaning from labels and shapes. |
+| Review effort | Repeat with 10 and 100 entries, holding rules, exceptions and destination fixed. Require the same number of Expert decisions and mandatory confirmations, including batch approvals. Count repeated prompts and clicks. Check that the disputed item remains discoverable and all affected records remain inspectable. |
 | Publication pilot | Publish to one authorized test destination. Verify the returned URL, open a source link, retrieve a seed through a fresh browser agent and confirm that private material stayed private. Retry and roll back |
 | Maintenance pilot | Reopen an unchanged edition and verify zero required reviews. Then change an upstream record and a human-authored entry independently. Review only the changes and their effects, resolve conflicts, publish and verify that exclusions persist |
 | Demonstration release | Pass the comparison in chapter 11, identify any mixed results, and use only claims supported by the recorded trials |
 
-An initial static prototype can use a prebuilt index, in-memory editing, explicit local saves and client-side downloads. Connected hosting requires an authenticated integration. Automatic background publication, universal ingestion of every Awesome List and paid hosting plans are separate product decisions.
+Prototype the transition from ruled form to readable list first. Test whether people recognize the output, notice what disappeared and can identify the remaining decision without coaching. An initial static prototype can use a prebuilt index, in-memory editing, explicit local saves and client-side downloads. Label a simulation as an example. Verify actual browser-agent reads and native prefills separately. Connected hosting requires an authenticated integration. Automatic background publication, universal ingestion of every Awesome List and paid hosting plans are separate product decisions.
 
 ## 10. Launch story and demonstration
 
@@ -234,18 +296,28 @@ An initial static prototype can use a prebuilt index, in-memory editing, explici
 >
 > That’s the part of declarative WebMCP I wanted to show. The form my agent fills is the form I can edit.
 
-Record one continuous screen take without cuts, restarts or time compression. Follow the same page from the opening question to a researched, corrected, deployable publication. Show the repetitive work through one real entry form as the list grows around it. Keep the Builder visible when a second browser session verifies the published result.
+### Opening line
+
+> Feel like you’d rather do your taxes? **Watch this.**
+
+Use the line as the opening voiceover in the launch video. Let the viewer see the repeated project blocks before the invitation, then show the first real work disappearing. The visual makes the joke understandable.
+
+**Optional copy test for the example.** Try the question as a small caption beside a **Watch this** action on the first robotics example. Start the example in place and identify simulated activity. Compare it with the same sheet and a plain **Run example** action. Keep the line in the product only if it helps people discover the handoff and they still recognize that they can edit immediately. Keep personal drafts and return visits focused on the list.
+
+### One continuous take
+
+Record without cuts, restarts or time compression. Keep the Builder visible when a second browser session verifies the published result. The camera stays on one sheet as the Expert changes magnification. Use the workbench colors to identify each action.
 
 | Moment | What viewers should see |
 | --- | --- |
-| 1. The brief | The founder gives the browser agent the robotics brief and four seeds on an almost empty page |
-| 2. The draft | The title, sections and seed entries appear. The founder opens one entry to show the fields each project needs |
-| 3. Research | Related lists appear alongside the draft. The founder inspects an overlap or a verifiable gap |
-| 4. The handoff | The founder selects an entry. The browser agent fills its visible declarative form while the surrounding guide stays in place |
-| 5. The correction | The founder changes the section directly, then gives a rule for Deployment. Show one candidate the rule would exclude |
-| 6. Continuity | The agent checks the affected entries from the edited form. The founder confirms the exclusion. Show both decisions surviving a rerun |
-| 7. Review | The founder inspects the finished guide, credits and remaining warnings |
-| 8. Approval | The founder opens the compact Publish panel, checks the target and selects Confirm publication |
+| 1. Horror | Start at overview distance on the ruled list. Hold on “Complete one block per project.” Deliver the opening line. |
+| 2. The brief | The Expert supplies the robotics brief and four seeds once. Keep the title and project names in place as research starts. |
+| 3. Research | Light blue marks a real source lookup. Show the original rows behind an overlap or a verifiable gap. |
+| 4. Relief | Move close to one entry. Show a native form prefill in blue. Pull back as the fields become headings, links and recommendations. Hold long enough to see how little yellow remains. |
+| 5. Pleasure | The Expert moves Gazebo to Simulation and specifies real hardware instructions for Deployment. Show why one candidate needs judgment. |
+| 6. Continuity | The Expert corrects an evidence link and confirms an exclusion. The agent rereads the draft. Show the correction and exclusion surviving the rerun as the yellow mark clears. |
+| 7. Reader view | The pink glasses reveal the guide, credits and search. Toggle back to the same entry and inspect any outstanding warnings. |
+| 8. Approval | The Expert opens Publish, checks the exact edition and destination and selects Confirm publication. |
 | 9. Delivery | The panel shows the public address. Open it in a fresh browser session alongside the draft |
 | 10. Reuse | A second agent retrieves the moved project from the published list. Show the corrected section and follow the project link |
 
@@ -283,8 +355,9 @@ These pinned references cover narrower topics and include hosted products. Score
 | --- | --- |
 | Publication quality, 100 points | Audience fit and distinctive coverage 25, project identity and factual accuracy 25, organization and usefulness of descriptions 20, source traceability and attribution 15, working publication and maintainability 15 |
 | Defects | Check every seed, every corrected item and the same number of randomly sampled entries per edition. Record duplicates, broken or misdirected links, unsupported claims, omissions and unresolved reuse questions |
-| Founder effort | Record time to the first useful draft and first editorial decision. Separate active minutes spent on judgment from data entry, navigation, configuration, repeated prompts and routine confirmations. Count interruptions and corrections. Repeat for the next edition. Track elapsed time, model cost and hosting cost separately |
-| Enjoyment and control | Ask at the start, first useful draft and final revision. Rate anticipated or experienced tedium, enjoyment and control from 1–7. Ask “Which part did you want to do yourself?” and “Which workflow would you use next month, and why?” |
+| Expert effort | Record time to the first useful draft and first editorial decision. Separate active minutes spent on judgment from data entry, navigation, configuration, repeated prompts and routine confirmations. Count interruptions and corrections. Repeat for the next edition. Track elapsed time, model cost and hosting cost separately. |
+| Relief | Before assistance, ask what work the participant expects to do. After the first pass, ask “What still needs you?” Compare their answer with the actual exceptions. Count missed questions and unnecessary interruptions. Verify that fewer visible fields correspond to less clerical work. |
+| Enjoyment and control | At the start, first useful draft and final revision, rate tedium, enjoyment and control from 1–7. Ask “Which part did you want to do yourself?” and “Which workflow would you use next month, and why?” Record a concrete decision they enjoyed and any work they wished the agent had handled. |
 | Operational success | Record successful deployment, correct public scope, preserved corrections, valid agent retrieval and rollback. Report completion rates alongside scores |
 
 Set the thresholds before testing. A proposed pilot win against **B** requires successful public delivery, preserved explicit corrections and no unauthorized publication, confidential disclosure or fabricated seed identity.
