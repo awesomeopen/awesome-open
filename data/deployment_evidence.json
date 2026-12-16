@@ -31303,6 +31303,1856 @@
           ]
         }
       ]
+    },
+    "35506c2af4c890501d6c515f5741fcaa02feabe019975f959f1daf7e2688b061": {
+      "project_url": "https://github.com/opensanctions/opensanctions",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The install page activates zavod/.venv after checkout, and its only uv sync commands are the macOS arm64 pyICU step and a development upgrade.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/opensanctions/opensanctions/blob/e28466956101ced076e9eb7401e79427568af65e/README.md",
+          "title": "OpenSanctions README",
+          "kind": "upstream_repository",
+          "revision": "e28466956101ced076e9eb7401e79427568af65e"
+        },
+        "install": {
+          "url": "https://zavod.opensanctions.org/install/",
+          "title": "zavod installation",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The install page runs zavod as a command-line tool in Docker and in the virtualenv.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "From a checkout, the documented Docker command is docker compose run --rm app zavod --help.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The page also installs zavod as a Python application in the checkout virtualenv at zavod/.venv.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS arm64",
+          "scope": "Named only where pyICU has no pre-built wheel and must be compiled against system ICU.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Google Cloud",
+          "requirement": "configuration-dependent",
+          "scope": "Credentials are required only when ZAVOD_ARCHIVE_BACKEND is GoogleCloudBackend.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "default",
+          "note": "sqlite.",
+          "scope": "The install page states that Zavod uses sqlite by default.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Use Postgres when concurrent database access is needed.",
+          "scope": "Documented when concurrent database access is needed.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "On macOS arm64, compile pyICU from source against system ICU.",
+          "scope": "The install page says pyICU has no pre-built macOS arm64 wheel and shows brew install icu4c.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "99cdd4eb137f25ef6cf9e8cd493bb6197699cfb1836405a5091f49a39d64fc52": {
+      "project_url": "https://github.com/andylizf/open-daytona",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The pip text names Linux x86_64; Requirements also name aarch64.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/andylizf/open-daytona/blob/c7a3d54fca715a41d3ae55cf9edddd4e421e9c4a/README.md",
+          "title": "open-daytona README",
+          "kind": "upstream_repository",
+          "revision": "c7a3d54fca715a41d3ae55cf9edddd4e421e9c4a"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/open-daytona/json",
+          "title": "PyPI open-daytona package",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The open-daytona command runs a one-node pool.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "The gateway serves the sandbox API.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "The one-node quickstart is pip install open-daytona, then open-daytona up.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "A git checkout can start sbxd.py and gateway.py, including a Slurm pool.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux x86_64 or aarch64",
+          "scope": "Requirements name Linux x86_64 and aarch64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "open-daytona",
+          "channel": "0.3.2",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "PyPI 0.3.2 description links this GitHub repository and documents the open-daytona command.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.10 or newer, plus curl, bzip2, tar, and lz4.",
+          "scope": "Applies to the open-daytona command; the README also names Python 3.9 for other code.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "unshare -Ur true must work, with no root and no Docker.",
+          "scope": "Stated for every node, including the one-node quickstart.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Tens of GB of local disk; a pool also needs Slurm and a shared filesystem.",
+          "scope": "Disk is for nodes, and Slurm plus the shared filesystem are for a pool.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "58a7ad8e5dc5e4b25619533c51ac376e175755310784dc2c6547c4885ff41a3e": {
+      "project_url": "https://github.com/prophesee-ai/openeb",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README documents source builds only, and Linux names pybind11 2.11.0 while the Windows vcpkg list names 2.11.1, so no single pybind11 minimum is recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/prophesee-ai/openeb/blob/9003b5416676e78ba994d912087486cfa94fae73/README.md",
+          "title": "OpenEB README",
+          "kind": "upstream_repository",
+          "revision": "9003b5416676e78ba994d912087486cfa94fae73"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "OpenEB is the open modules of Metavision SDK, compiled and installed from this repository.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "The README documents compiling from a git clone or a Full.Source.Code archive on Linux and Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Ubuntu 22.04 or 24.04 amd64",
+          "scope": "Compilation and execution were tested on these 64-bit Ubuntu releases; other distributions and ARM were not tested.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Windows 11 (64-bit)",
+          "scope": "The README supports only Windows 11, and the compile steps use 64-bit MSVC and the x64-windows vcpkg triplet.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "A graphic card with OpenGL 3.0 minimum.",
+          "scope": "Listed among the tested Linux compilation and execution requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Python API: 3.9 and 3.10 on Ubuntu 22.04; 3.11 and 3.12 on Ubuntu 24.04; Windows lists 3.10, 3.11, or 3.12.",
+          "scope": "Applies to the Python API; Linux bindings can be disabled with -DCOMPILE_PYTHON3_BINDINGS=OFF.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Windows compilation needs NTFS, Win32 long paths, CMake 3.26, 64-bit MSVC, vcpkg 2024.11.16, and ffmpeg.",
+          "scope": "Stated for the Windows compile procedure; some steps do not work on FAT32 or exFAT.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "55c710587c5664300e5a37080b3d9019eda15c2fbe30fab0e2988bcb074f29a7": {
+      "project_url": "https://github.com/digi-uw/openelis-global-2",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The cited README is the develop branch and says not to use development tags for production, and it names macOS and Linux only as places mkcert is not installed by default, so no host platform is recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/digi-uw/openelis-global-2/blob/a362f638194dc8e0f818dd1fbff6b41c74180b3f/README.md",
+          "title": "OpenELIS Global README",
+          "kind": "upstream_repository",
+          "revision": "a362f638194dc8e0f818dd1fbff6b41c74180b3f"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "The published release runs the laboratory system as a Docker Compose stack.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "The from-source dev-stack prints a browser address, for example https://localhost:55095.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Published releases start with Docker Compose; current offline packages are loaded with docker image load first.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "From this repository's root, scripts/dev-stack up builds the backend from the checkout and starts the stack.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "FHIR server and Analyzer Bridge",
+          "requirement": "optional",
+          "scope": "Needed only for exchanges with other systems; lab workflows run from the OpenELIS database alone.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Docker and Docker Compose.",
+          "scope": "The Requirements section says both must be installed.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "Java 21.",
+          "scope": "Stated for development, separate from the published Docker release.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Do not use development tags for production.",
+          "scope": "Stated for the published-release path; historical offline packages keep their own tagged instructions.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "08446798d7cadc99c24d5dd33c84de442e1700d4587205379cd0311bd0a18ac6": {
+      "project_url": "https://github.com/openrac/openrac",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. This GitHub repository is a read-only mirror of https://git.openrac.dev/OpenRAC/OpenRAC, and the tagline names Windows, macOS, Linux, and Android while the Play steps do not, so no platform fact is recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openrac/openrac/blob/74ba0b196bb63195392d938452421d8d4f011e4e/README.md",
+          "title": "OpenRAC README",
+          "kind": "upstream_repository",
+          "revision": "74ba0b196bb63195392d938452421d8d4f011e4e"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Play is the OpenRAC launcher: open it, choose a folder of disc images, and press Play.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The Play section says to download the launcher from GitHub Releases and install it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The launcher needs the user's own disc images (.iso or .chd), and no game is downloaded.",
+          "scope": "Stated for the Play path; models, textures, sound, and levels come from the user's disc.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "4cab0c6b0f0875638c6a34d54de25e132f06ba4c26cd538631ad9c347ffd8b11": {
+      "project_url": "https://github.com/opendocman/opendocman",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. PHP 8.4 is listed under Technologies without a range, and the README names neither a host operating system nor a published container image.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/opendocman/opendocman/blob/fc92fa9bcdb7c4b8dd09c6ca603af52c0135fdda/README.md",
+          "title": "OpenDocMan README",
+          "kind": "upstream_repository",
+          "revision": "fc92fa9bcdb7c4b8dd09c6ca603af52c0135fdda"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Web-based PHP document management system used in a browser, from Docker or a PHP web server.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "application/installer/cli.php manages database migrations and snapshots without the web installer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker-compose up -d --build, or make up, runs the database and the app in one deployment.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "The web-server sections say to untar or unzip the files and point the document root at /public.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "MySQL 8+ or MariaDB 10.0+.",
+          "scope": "Listed under Technologies as the database for the application.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Technologies lists PHP 8.4.",
+          "scope": "Named beside MySQL 8+ or MariaDB 10.0+, not as a tested range.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "A PHP-capable web server.",
+          "scope": "Named under Technologies, and the feature list says it installs on most web servers with PHP.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ed240c9f5ffc88a851033369e23117976593ab562edfe051d9117828f5a67140": {
+      "project_url": "https://github.com/greendelta/olca-app",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. JDK 25 is only for compiling and running from source: the 2.7.1 page gives no desktop Java minimum, its Java 25 line is for the Collaboration Server, 2.4.0 notes Java 21, and the Linux tab says ZIP for a tar.gz.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/greendelta/olca-app/blob/dc68e43cc514e282dc3fe9de787b87f9fe33123e/README.md",
+          "title": "openLCA README",
+          "kind": "upstream_repository",
+          "revision": "dc68e43cc514e282dc3fe9de787b87f9fe33123e"
+        },
+        "download": {
+          "url": "https://www.openlca.org/download/",
+          "title": "openLCA download",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Eclipse RCP desktop application with Windows, macOS, and Linux builds.",
+          "source_ids": [
+            "readme",
+            "download"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "openLCA 2.7.1 Windows zip openLCA_Windows_x64.zip and Linux tar.gz openLCA_Linux_x64.tar.gz.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "openLCA 2.7.1 Windows exe openLCA_Windows_x64.exe and macOS DMG openLCA_macOS_x64.dmg.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Compile and run from source, with build scripts that create Windows, Linux, and macOS packages.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows x64",
+          "scope": "openLCA 2.7.1 zip archive and installer.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "macOS x64",
+          "scope": "openLCA 2.7.1 DMG, dragged into the Applications folder.",
+          "source_ids": [
+            "download"
+          ]
+        },
+        {
+          "value": "Linux x64",
+          "scope": "openLCA 2.7.1 tar.gz, tested on Ubuntu 24.04.",
+          "source_ids": [
+            "download"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "JDK 25 or newer to compile and run from source.",
+          "scope": "Source path in the README, not a runtime minimum for the 2.7.1 downloads.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Maven, the Eclipse RCP developer package, and Node.js.",
+          "scope": "Also required to compile and run from source; Python and uv are only for building distribution packages.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "17e47f9bdfe68b28aa5c6c0ff98fc08c24a9dfdd3323f099d47fd4a621da250d": {
+      "project_url": "https://github.com/openwisp/openwisp-network-topology",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The stable installation page is a developer setup titled for OpenWISP 26.09, InfluxDB and Redis appear only as test-project dependencies for WiFi Mesh tests, and the linked general quickstart was not used.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openwisp/openwisp-network-topology/blob/8c26b1942081530f4345182d566e236721ad4290/README.rst",
+          "title": "OpenWISP Network Topology README",
+          "kind": "upstream_repository",
+          "revision": "8c26b1942081530f4345182d566e236721ad4290"
+        },
+        "install": {
+          "url": "https://openwisp.io/docs/stable/network-topology/developer/installation.html",
+          "title": "OpenWISP Network Topology installation instructions",
+          "kind": "upstream_docs"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/openwisp-network-topology/json",
+          "title": "PyPI openwisp-network-topology JSON",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Web application and API; the developer install opens an admin at http://127.0.0.1:8000/admin/.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "pip install openwisp-network-topology, including an editable install from a clone.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "pip install openwisp-network-topology, called the latest PyPI release.",
+          "source_ids": [
+            "install",
+            "pypi"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone the repository for development, or pip-install the GitHub tarball.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openwisp-network-topology",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The installation page and the PyPI JSON both name openwisp-network-topology.",
+          "source_ids": [
+            "install",
+            "pypi"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "sqlite3, libsqlite3-dev, libspatialite-dev, and libsqlite3-mod-spatialite.",
+          "scope": "Developer installation apt packages, with Spatialite required for integration tests.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "6281c94c51c5744b81ea5959140c0016add9e5a945a4477f00b6c3895c02657a": {
+      "project_url": "https://github.com/nexaflowfrance/openfamily",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Catalog, Compose, and manual npm installs are also documented, the APK has no store name, and the Docker Hub link is not recorded as another coordinate.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/nexaflowfrance/openfamily/blob/c5b3cc67f536e590a5837b20e753ef94fa43f629/README.md",
+          "title": "OpenFamily README",
+          "kind": "upstream_repository",
+          "revision": "c5b3cc67f536e590a5837b20e753ef94fa43f629"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Self-hosted organizer in a browser, from the container or the Windows installer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker run ghcr.io/nexaflowfrance/openfamily:latest on port 3000, including the database.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "OpenFamily-Setup.exe bundles Node.js and PostgreSQL and does not use Docker.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "OpenFamily.apk from GitHub releases, a client of your own server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "amd64 and arm64",
+          "scope": "Published container image, including Raspberry Pi 4 and 5 and most NAS.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Windows",
+          "scope": "OpenFamily-Setup.exe opens http://localhost:3000.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Android",
+          "scope": "APK client that hosts nothing itself.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / GitHub Container Registry",
+          "coordinate": "ghcr.io/nexaflowfrance/openfamily:latest",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Published for amd64 and arm64 by the quick-start docker run.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "The Windows installer bundles Node.js and PostgreSQL.",
+          "scope": "The Windows installer bundles both and does not use Docker.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "4a547953988b93f4b4c3bd98d7b1be32475659c7665d235b3fd80845a3e53884": {
+      "project_url": "https://github.com/a-funk/open-appleremote",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Other Linux machines are described as untested.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/a-funk/open-appleremote/blob/1e6e190c3c29a3d2d8cad2c38c09f8953e9633e3/README.md",
+          "title": "open-appleremote README",
+          "kind": "upstream_repository",
+          "revision": "1e6e190c3c29a3d2d8cad2c38c09f8953e9633e3"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Python commands run as python3 -m appleremote from a clone, including list, monitor, gestures, and keys.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "python3 -m appleremote lab serves a page at http://127.0.0.1:8791.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "The quick start says there is nothing to install: clone the repository and run it from the top directory.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux 6.17 (arm64)",
+          "scope": "Tested with Siri Remote model A1962, BlueZ 5.72, and a MediaTek MT7925 adapter.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.8 or newer, and Linux with BlueZ.",
+          "scope": "Named in the quick start. The tested machine is Linux 6.17 arm64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "18408b2908bef7cd4eabd599dc0e9b73302b44e0165dc5c0467ac0270a9bb4ee": {
+      "project_url": "https://github.com/openarena/engine",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The TODO lists FreeBSD and Mac OS X builds still to do, and Windows build fixes that wait on ioquake3.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openarena/engine/blob/fd74931a3cc76277647a64ff849910eea27e2fbb/README.md",
+          "title": "OpenArena engine README",
+          "kind": "upstream_repository",
+          "revision": "fd74931a3cc76277647a64ff849910eea27e2fbb"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Desktop client. The OpenArena section starts ./openarena.x86_64 and selects the renderer with cl_renderer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Ubuntu or Debian compile path: ioquake3 build dependencies, libsdl1.2-dev, libxmp-dev, then make.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Ubuntu, Debian, and Windows",
+          "scope": "Ubuntu or Debian has the compile steps. Status reports initial testing on Debian and Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "On Ubuntu or Debian, install the ioquake3 package build dependencies plus libsdl1.2-dev and libxmp-dev before make.",
+          "scope": "OpenArena Building section. The build is not autotools-based and stops if those dependencies are missing.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Keep the binary and the renderer .so or .dll files in the same directory.",
+          "scope": "Default modular renderer. The documented start command is ./openarena.x86_64 with cl_renderer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "40ae56d013ef96a015bd1f7e36bc839e39c5ea8ab2b93f8d9d2360b5931d4032": {
+      "project_url": "https://github.com/alibaba/open-guardrail",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README calls the preview v1alpha1; the native page names release v0.1.0-alpha.1.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/alibaba/open-guardrail/blob/5e05285b85c7b0dc651d66703a70ac52b662ac27/README.md",
+          "title": "OpenGuardrail README",
+          "kind": "upstream_repository",
+          "revision": "5e05285b85c7b0dc651d66703a70ac52b662ac27"
+        },
+        "native": {
+          "url": "https://github.com/alibaba/open-guardrail/blob/5e05285b85c7b0dc651d66703a70ac52b662ac27/docs/native-install.md",
+          "title": "Native install",
+          "kind": "upstream_docs",
+          "revision": "5e05285b85c7b0dc651d66703a70ac52b662ac27"
+        },
+        "docker": {
+          "url": "https://github.com/alibaba/open-guardrail/blob/5e05285b85c7b0dc651d66703a70ac52b662ac27/docs/docker.md",
+          "title": "Docker deployment",
+          "kind": "upstream_docs",
+          "revision": "5e05285b85c7b0dc651d66703a70ac52b662ac27"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "./open-guardrail serve, or the Compose service behind its TLS proxy.",
+          "source_ids": [
+            "native",
+            "docker"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The native page says the CLI runs directly on Linux or macOS.",
+          "source_ids": [
+            "native"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "v0.1.0-alpha.1 archive for macOS or Linux, amd64 or arm64.",
+          "source_ids": [
+            "native"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Docker Compose builds the distribution and publishes the TLS proxy port.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux or macOS, amd64 or arm64",
+          "scope": "Platforms named for the native archives.",
+          "source_ids": [
+            "native"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "configuration-dependent",
+          "scope": "PostgreSQL needs the postgres driver and DATABASE_URL. Compose defaults to SQLite.",
+          "source_ids": [
+            "readme",
+            "docker"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Docker Engine, Compose v2, OpenSSL, and an HTTPS public origin.",
+          "scope": "Compose path, including the localhost example.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ]
+    },
+    "624db2e3ad3b09db9acb563fd240d7aed9cfb213a239df2930d130c2224a113c": {
+      "project_url": "https://github.com/openworkers/openworkers-runner",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The single-runner README names no host operating system, and this deployment does not use nginx, NATS, openworkers-logs, or openworkers-scheduler.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openworkers/openworkers-runner/blob/bf1409b7cce51a9ff66f831381a34ceae9c28319/README.md",
+          "title": "OpenWorkers runner README",
+          "kind": "upstream_repository",
+          "revision": "bf1409b7cce51a9ff66f831381a34ceae9c28319"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "One runner per database serves public HTTP and HTTPS, workers, crons, and console logs.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Build with Cargo. The run section starts the runner with cargo run --features v8 after .env is present.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "DATABASE_URL is the required PostgreSQL connection string. Run one runner per database.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "S3",
+          "requirement": "configuration-dependent",
+          "scope": "D1 files are copied to an S3 bucket only when the D1_ARCHIVE endpoint, bucket, and keys are set.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Rust 1.94 or later.",
+          "scope": "Required to build the runner, for sqlx 0.9.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "Release build with Cargo features v8 and wasm.",
+          "scope": "Marked recommended for production. One JavaScript engine per build; none or two is a compile error.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Create the PostgreSQL role and database, apply openworkers-cli migrations, and set DATABASE_URL before starting.",
+          "scope": "Documented database prep. An empty database needs a manual step at migration 28.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "59b039d85e48add22ec2e0e5db5d63c0e267960d8646e650b74297388ae3a93b": {
+      "project_url": "https://github.com/chanyouhi/openwsa",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. English v2.3.0 multi-GPU zero-copy was verified on the author's Intel UHD 630 and NVIDIA GTX 1650.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/chanyouhi/openwsa/blob/52f8d56a0a883c4cf642b58707841d024a3e5505/README.md",
+          "title": "OpenWsa README",
+          "kind": "upstream_repository",
+          "revision": "52f8d56a0a883c4cf642b58707841d024a3e5505"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Windows 11 desktop host for the Android 15 subsystem, launched from OpenWsa Settings after install.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "v2.3.0 x64 zip archives from GitHub Releases, checked against SHA256SUMS.txt.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "Run-Install.cmd imports OpenWsa.cer, enables sideloading, and registers AppxManifest.xml.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 11 x64",
+          "scope": "English section: x86_64 Windows 11 only. The v2.3.0 packages are x64 zip archives.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Windows 11 64-bit x64 Build 22000/22H2+; x86_64 CPU with Intel VT-x or AMD-V; Virtual Machine Platform / Hyper-V; 8 GB RAM (OpenWsa memory 2–4 GB); Direct3D 11 / WDDM 2.0+ GPU; 6 GB free space, SSD strongly recommended.",
+          "scope": "Minimum column of the English v2.3.0 requirements table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "Windows 11 23H2, 24H2, or 26H2 x64; 4+ cores / 8+ threads; Virtual Machine Platform and Hyper-V in BIOS and Windows; 16 GB+ RAM (12 GB runs smoothly with 4–6 GB allocated); dedicated NVIDIA/AMD GPU or modern Intel iGPU; 15 GB+ on NVMe or SATA SSD.",
+          "scope": "Recommended column of the English v2.3.0 requirements table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "x86_64 Windows 11 only. Do not move or rename the extracted OpenWSA folder after Run-Install.cmd.",
+          "scope": "English compatibility notes. ARM64 Windows is stated as unsupported.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "6384593816ca9f199bdfb1d513773675c28053604f1427ec7b189ab9519d308a": {
+      "project_url": "https://github.com/cloudgeni-ai/opengeni",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. A hosted service is also described at app.opengeni.ai.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/cloudgeni-ai/opengeni/blob/522e001efaacdc5ef992fe06d1747eea21478976/README.md",
+          "title": "Opengeni README",
+          "kind": "upstream_repository",
+          "revision": "522e001efaacdc5ef992fe06d1747eea21478976"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Helm chart on your own Kubernetes. bun run dev also starts the API, workers, and web app.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "bun run dev, then open http://127.0.0.1:3000.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "Native app for macOS, Windows, and Linux, against any Opengeni server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "git clone, copy .env.example to .env, then bun run dev.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "macOS desktop app: brew install --cask cloudgeni-ai/tap/opengeni.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "macOS or Linux deb, rpm, or AppImage via install script, plus a Windows desktop-v exe.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS, Windows, and Linux",
+          "scope": "Desktop app platforms named in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Model provider",
+          "requirement": "configuration-dependent",
+          "scope": "Local setup needs an OpenAI or Azure OpenAI key. A deployment can use those, Anthropic, OpenRouter, or an OpenAI-compatible server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Bun at the exact version in .bun-version, plus Git, curl, Docker, rustup, and a C compiler.",
+          "scope": "Local bun run dev path. C compiler examples are Xcode CLT on macOS or build-essential on Debian/Ubuntu.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "default",
+          "note": "The local API and web app listen only on 127.0.0.1.",
+          "scope": "Default for the on-machine sandbox. OPENGENI_SANDBOX_BACKEND=docker selects the sandbox image.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "99ea5ec09827eeb394574262c92c3d8fef90c6aff13597530a0bc94f13bbe933": {
+      "project_url": "https://github.com/shadowwalker2014/open-sunsama",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. GitHub redirects shadowwalker2014/open-sunsama to kaijiabo/open-sunsama, which opensunsama.com links to.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/kaijiabo/open-sunsama/blob/a9d52b32ff5b936aa2aa79377e1a34a54db02353/README.md",
+          "title": "Open Sunsama README",
+          "kind": "upstream_repository",
+          "revision": "a9d52b32ff5b936aa2aa79377e1a34a54db02353"
+        },
+        "selfhost": {
+          "url": "https://opensunsama.com/docs/self-hosting/docker",
+          "title": "Open Sunsama Docker deployment",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "The web app is at http://localhost:3000 and the API is on port 3001.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "The server path uses your domain and an HTTPS reverse proxy.",
+          "source_ids": [
+            "selfhost"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "macOS, Windows, and Linux desktop apps connect only to opensunsama.com.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker compose up -d --build starts PostgreSQL 16, Redis, the API, and the web app.",
+          "source_ids": [
+            "selfhost",
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Bun 1.4.2, PostgreSQL 15+, mise install, bun install, and bun run dev:local.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS / Windows / Linux",
+          "scope": "Desktop apps only, not the Docker or source paths.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "opensunsama.com",
+          "requirement": "configuration-dependent",
+          "scope": "Required by the desktop and mobile apps, not by the self-hosted web app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Docker 20.10+ with Docker Compose 2.24+.",
+          "scope": "Docker self-host path.",
+          "source_ids": [
+            "selfhost"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "2 GB of RAM or more.",
+          "scope": "For building the web app on the Docker path.",
+          "source_ids": [
+            "selfhost"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "Bun 1.4.2 and PostgreSQL 15+.",
+          "scope": "Source path only, local or hosted such as Neon or Supabase.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "097bec88e11b8196dae0f714b5bcb12ba8d8b540443a45ce4d2e9e3b6207a0a8": {
+      "project_url": "https://github.com/open-chat-labs/open-chat",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README documents local testing, and the public app is https://oc.app.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/open-chat-labs/open-chat/blob/49f549f19fc148ee2c74282c3e4a210222c6e239/README.md",
+          "title": "OpenChat README",
+          "kind": "upstream_repository",
+          "revision": "49f549f19fc148ee2c74282c3e4a210222c6e239"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "The README's local testing section serves the website at http://localhost:5001/.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Local testing runs dfx start --clean, ./scripts/deploy-local.sh, then npm --prefix frontend run dev.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "DFX 0.31.0-beta.1.",
+          "scope": "Named prerequisite for local testing, installed with DFX_VERSION=0.31.0-beta.1.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Rust and npm are required, and no versions are stated.",
+          "scope": "Prerequisites beside DFX, with Rust installed through rustup and npm downloaded from nodejs.org.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "718913b67a3670dbad056f5881e31bac6d791ac5e2a46480e8cee8a34944fa16": {
+      "project_url": "https://github.com/gizcesi/opentricky",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The release and the source build both require the user's own USA Xbox disc image of SSX Tricky, which the project does not distribute.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/gizcesi/opentricky/blob/a6bf40c5085be9039191cec4c584926e0411ab33/README.md",
+          "title": "OpenTricky README",
+          "kind": "upstream_repository",
+          "revision": "a6bf40c5085be9039191cec4c584926e0411ab33"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The win64 launcher is OpenTricky.exe, and on Linux and Steam Deck the README says to run that release with Proton.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download OpenTricky-<version>-win64.zip from Releases and extract it into a new, empty folder.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "build.bat, or build.sh in the MSYS2 UCRT64 shell, compiles the user's disc image into dist/OpenTricky/OpenTricky.exe.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10 or 11 (64-bit), or Linux / Steam Deck with Proton",
+          "scope": "Named in Install and play for the win64 release, while the source steps use MSYS2 and a Windows command prompt.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Discord",
+          "requirement": "optional",
+          "scope": "Online public beta can sign in with Discord, or a room code joins as a guest, and offline play does not use Discord.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "A disc image (.iso or .xiso) of SSX Tricky for the original Xbox, USA release, supplied by the user.",
+          "scope": "The project distributes no game disc, the source build reads the user's USA Xbox image, and PS2, GameCube, PAL, and Japanese discs will not work.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "A Direct3D 11 graphics card.",
+          "scope": "Listed with the play requirements for the win64 release.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "7fd27cb42b6fad8566246627f9e73c0208f1e8844379285e40e119e11ca35bad": {
+      "project_url": "https://github.com/cpc/openasip",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. openasip.org's download page points to the README for the install steps, and that README states both SQLite 3.25+ and sqlite3 3.2.0+, so no SQLite minimum is recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/cpc/openasip/blob/e2d97baef889abf708d6b84564391722ac32128b/README.md",
+          "title": "OpenASIP README",
+          "kind": "upstream_repository",
+          "revision": "e2d97baef889abf708d6b84564391722ac32128b"
+        },
+        "download": {
+          "url": "https://openasip.org/download.html",
+          "title": "OpenASIP download",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "After installation the README says OpenASIP commands such as ttasim should work.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "git clone, then ./autogen.sh, ./configure --prefix=$HOME/local, make, and make install, which is the README section the download page points to.",
+          "source_ids": [
+            "readme",
+            "download"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Unix-style OS such as Linux; macOS experimental",
+          "scope": "The README says macOS support is experimental, and package commands cover Ubuntu 24.04, 20.04 and 22.04, Debian 11 and 10, and RHEL 8 and clones.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "GCC 9.0+.",
+          "scope": "Host compiler row in the README prerequisite table for building OpenASIP.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "LLVM and Clang 21 or 22. The README's easy path is tools/scripts/install_llvm_22.sh.",
+          "scope": "Needed to compile C or C++ programs with OpenASIP, and the table's supported versions are 21 or 22.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Ubuntu 18.04 LTS and older, and Debian 9 and older, are not supported.",
+          "scope": "The install section says this because their SQLite is too low, while the prerequisite table lists sqlite3 3.2.0+.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "3858d712cc68982beda266d15457403365e1ceea971f39e5f3e4e7c0b793d485": {
+      "project_url": "https://github.com/heilonng23/openheard",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The Cloud section is a hosted service at openheard.com with no run mode here, and the widget and CLI are omitted because the license section says they will ship later.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/heilonng23/openheard/blob/43768281ebf2b27c44fb91f950f9498e69f3c827/README.md",
+          "title": "openheard README",
+          "kind": "upstream_repository",
+          "revision": "43768281ebf2b27c44fb91f950f9498e69f3c827"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "bun run deploy provisions a Cloudflare Worker, D1, KV, and an R2 bucket, then prints a URL.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "bun run dev:local serves http://localhost:3001 with SQLite, and does not need a Cloudflare account.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Self-host uses git clone, bun install, bunx alchemy login --configure, and bun run deploy; local uses bun install, bun run db:push:local, and bun run dev:local.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Cloudflare",
+          "requirement": "configuration-dependent",
+          "scope": "Required for the self-host path (Worker, D1, KV, and R2), while the local SQLite run does not need a Cloudflare account.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "A Cloudflare account, with R2 switched on once in the Cloudflare dashboard before the first deploy.",
+          "scope": "Self-host path only, and the local SQLite run does not need a Cloudflare account.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Set BETTER_AUTH_SECRET in packages/infra/.env before deploy.",
+          "scope": "Named in the self-host .env step, and not in the local run section.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "bun is required on both paths, and no version is stated.",
+          "scope": "Named without a version for bun install, bun run deploy, and bun run dev:local.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "dbb0cc5c01f9d54dacb377475e10b7ff50debb0ce7100a41f3cd16e50d36e238": {
+      "project_url": "https://github.com/goalgorilla/open_social",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Docker on the install page is the contributing checkout of goalgorilla/drupal_social.",
+      "sources": {
+        "template": {
+          "url": "https://github.com/goalgorilla/social_template/blob/0a21d104d7cbc3666a7120a33b0248edececd640/README.md",
+          "title": "Open Social template README",
+          "kind": "upstream_repository",
+          "revision": "0a21d104d7cbc3666a7120a33b0248edececd640"
+        },
+        "install": {
+          "url": "https://www.drupal.org/docs/drupal-distributions/open-social/installing-open-social",
+          "title": "Installing Open Social",
+          "kind": "upstream_docs"
+        },
+        "guide": {
+          "url": "https://www.drupal.org/docs/getting-started/drupal-distributions/distribution-documentation/open-social",
+          "title": "Open Social distribution documentation",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "The recommended path installs an Open Social Drupal site.",
+          "source_ids": [
+            "template",
+            "install",
+            "guide"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Recommended install is composer create-project goalgorilla/social_template:dev-master, then the browser or drush.",
+          "source_ids": [
+            "template",
+            "install"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The contributing section clones github.com/goalgorilla/drupal_social and then runs composer install.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Composer",
+          "coordinate": "goalgorilla/social_template",
+          "channel": "dev-master",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The recommended create-project command names goalgorilla/social_template at dev-master.",
+          "source_ids": [
+            "template",
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Composer is required to install and update Open Social.",
+          "scope": "Stated on the install page and listed as the prerequisite in the template README.",
+          "source_ids": [
+            "template",
+            "install"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The PHP webp extension is required from Open Social 11.5.x.",
+          "scope": "Required from Open Social 11.5.x.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "b2a1c4f971db2f4c700ee24f75fbf42ee3a2ecf3f7c232cfd63ae3bcf8125271": {
+      "project_url": "https://github.com/laurent512/opencalque",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. macOS and Linux release builds are unsigned and untried by the maintainers on those systems.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/laurent512/opencalque/blob/dd839ba10f5a7a5be14417a3da1add432a78cf79/README.md",
+          "title": "OpenCalque README",
+          "kind": "upstream_repository",
+          "revision": "dd839ba10f5a7a5be14417a3da1add432a78cf79"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Release downloads are the desktop app, and pnpm dev runs that desktop app from source.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "With Node 22 or later, the CLI runs from npm via npx opencalque.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download files are a Windows setup exe, a Windows portable exe, macOS arm64 and x64 DMGs, and Linux x86_64 and arm64 AppImages.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "The CLI runs from npm with npx opencalque.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Run from source is git clone, pnpm install, then pnpm dev, pnpm dev:web, or pnpm dist.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows, macOS, and Linux",
+          "scope": "Release table: Windows, macOS arm64 and Intel x64, and Linux x86_64 and arm64, including a Raspberry Pi 4 or 5 on 64-bit.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "AI assistant service",
+          "requirement": "optional",
+          "scope": "The assistant can use Claude, Ollama, or an OpenAI-compatible service, and the rest of the app works offline.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22 or later.",
+          "scope": "Required for the npm CLI, and Node 22 or newer is required to run from source.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "pnpm 9.",
+          "scope": "Run from source requires pnpm 9.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "FUSE 2 for Linux AppImages.",
+          "scope": "AppImages need FUSE 2, and recent Ubuntu is told to install libfuse2t64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "5d3c2894129dec5a2d4fc815ede9c72d678a87ef0d600235605aabfdf4e82025": {
+      "project_url": "https://github.com/solucetechnologies/openmailbox",
+      "review_status": "approved",
+      "checked_at": "2026-12-16",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The released client is an iOS and Android app, so no run mode is recorded. Node 22, Yarn 4, NDK 27, and Xcode apply to the source build.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/solucetechnologies/openmailbox/blob/128996f700444622cd9ddefed9ccb1187f6ecdcf/README.md",
+          "title": "Open Mailbox README",
+          "kind": "upstream_repository",
+          "revision": "128996f700444622cd9ddefed9ccb1187f6ecdcf"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The Download section lists iOS on the App Store and Android on Google Play.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "An Android APK is attached to the GitHub releases.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "The Build section runs yarn install, then yarn core:android or yarn core:ios, then yarn android or yarn ios.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "iOS and Android",
+          "scope": "Named in the Download section for the App Store, Google Play, and the release APK.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "User's IMAP and SMTP mail provider",
+          "requirement": "required",
+          "scope": "The client reads and sends mail by talking directly to the user's IMAP and SMTP servers.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Node 22, Yarn 4, and Rust through rustup.",
+          "scope": "Listed under Build requirements, where yarn core:* installs the Rust toolchain pinned in core/rust-toolchain.toml.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Android SDK, NDK 27, and cargo-ndk.",
+          "scope": "Named for building the Android app from source.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "macOS with Xcode for the iOS build.",
+          "scope": "Required for the iOS source build.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
     }
   }
 }
