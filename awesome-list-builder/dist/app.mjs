@@ -300,7 +300,8 @@ function render(){
 function locate(k){
   const el=$('#p-'+k)||$('#decision')
   if(!el)return
-  el.scrollIntoView({block:'nearest'})
+  const box=el.getBoundingClientRect()
+  if(box.top<120||box.top>innerHeight-42)el.scrollIntoView({block:'nearest'})
   ;(Array.from(el.querySelectorAll('.editable,button')).find(b=>b.getClientRects().length)||el).focus({preventScroll:true})
 }
 const motionOK=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -335,8 +336,9 @@ function setDistance(value){
 function zoom(value,k=''){
   const key=k||selected
   if(editing&&value==='detail'){
-    editing.form.scrollIntoView({block:'nearest'})
-    return editing.form.querySelector('input').focus({preventScroll:true})
+    const input=editing.form.querySelector('input')
+    input.scrollIntoView({block:'nearest'})
+    return input.focus({preventScroll:true})
   }
   if(editing&&!cancelEdit())return
   if(value==='detail'){
@@ -514,8 +516,11 @@ function edit(kind,k='',targetSection='',focusField='name'){
   const input=form.elements.namedItem(focusField)||form.querySelector('input')
   input.focus({preventScroll:true})
   if(entry&&input.matches('input,textarea'))input.select()
-  const box=form.getBoundingClientRect()
-  if(box.top<128||box.bottom>innerHeight-30)form.scrollIntoView({block:'nearest'})
+  // Keep a visible cell under the pointer. The extra controls can extend
+  // below the fold on smaller displays without moving the selected field.
+  const target=entry?input:form
+  const box=target.getBoundingClientRect()
+  if(box.top<128||box.bottom>innerHeight-14)target.scrollIntoView({block:'nearest'})
 }
 function apply(values,actor){
   const {kind,k,rev}=editing
