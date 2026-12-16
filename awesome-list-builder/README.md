@@ -1,8 +1,13 @@
 # Awesome List Builder
 
-Open the Builder, pick **Industrial robotics** and press **Build list**. Select Gazebo to edit its description or section. Select the source count to inspect the pinned lines. A change to one entry affects that entry. A change to a section rule sends the affected entries back to review.
+The [Expert workbench](https://github.com/awesomeopen/awesome-open/pull/512) opens on **Form AL–01**. Choose **Run example** to watch four project blocks become a list. The example uses the local index and simulates agent activity. Decide whether Gazebo belongs in Simulation, correct a recommendation and replay the example. **Read draft** shows the decisions the next agent can retrieve.
 
-This directory implements the single-page editor and export pilot in the [Builder PRD](../PRD/2026-12-16_Awesome-List-Builder.md). It runs independently of the Awesome Open* site.
+For a personal list, type in the title or brief on the sheet or use **New list**. Include a title, a brief, or project names and links. **Build list** uses only those inputs and the local index. **Open draft** reopens a saved edition.
+
+- **Overview** shows the ruled form, or a section outline for a longer collection. **List** shows recommendations in context. **Close-up** opens the selected item with evidence and its history. Select the surrounding desk or press Escape to return.
+- Research stays on the left and forms stay on the right. Light blue marks lookups, blue marks form proposals and purple identifies agent activity. A yellow question points to a decision for **The Expert**. Like cases can be reviewed together. Use **Undo** to reverse a decision.
+- The **pink glasses** preview the included public records and WebMCPlet search. Return to the workbench to resume an unfinished edit. Apply the edit before saving or publishing.
+- Use **Publish** to review a specific edition. The exported README includes **Ready for your agent to style** with directions for restyling semantic HTML and preserving search and citations.
 
 ## Run locally
 

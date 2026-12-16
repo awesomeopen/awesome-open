@@ -21,14 +21,14 @@ export function project(d){
   return {doc,credits,citations,publisher:d.publisher,homepage:d.homepage,contact:d.contact,license:d.license,contribution:d.contribution}
 }
 
-const css=`*{box-sizing:border-box}body{margin:0 auto;padding:6vh 22px;max-width:860px;background:#faf9f6;color:#232136;font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2{font:normal clamp(2.5rem,6vw,4.5rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.45em 0}h2{font-size:2rem;margin:1.5em 0 .5em}p{margin:.4em 0 1.2em}ul{list-style:none;margin:0;padding:0}li{padding:1em 0;border-top:1px solid #d8d7e1}a{color:#4e3cc6;text-underline-offset:3px}li>a{font-size:1.15rem;font-weight:630}input{padding:.8rem 1rem;border-radius:10px;border:1px solid #cecbd9;width:100%;font:inherit;margin:8px 0}nav,small,output,footer{display:block;font-size:.9rem;color:#605d70}nav{display:flex;flex-wrap:wrap;gap:5px 16px;margin:18px 0}footer{border-top:1px solid #ddd;margin-top:3em;padding:1em 0}`
-function render(p){
+const css=`*{box-sizing:border-box}body{margin:0 auto;padding:6vh 22px;max-width:860px;background:#f7f8fa;color:#232136;font:17px/1.6 system-ui,sans-serif;overflow-wrap:anywhere}h1,h2{font:normal clamp(2.5rem,6vw,4.5rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.45em 0}h2{font-size:2rem;margin:1.5em 0 .5em}p{margin:.4em 0 1.2em}ul{list-style:none;margin:0;padding:0}li{padding:1em 0;border-top:1px solid #d8d7e1}a{color:#4e3cc6;text-underline-offset:3px}li>a{font-size:1.15rem;font-weight:630}input{padding:.8rem 1rem;border-radius:10px;border:1px solid #cecbd9;width:100%;font:inherit;margin:8px 0}nav,small,output,footer{display:block;font-size:.9rem;color:#605d70}nav{display:flex;flex-wrap:wrap;gap:5px 16px;margin:18px 0}footer{border-top:1px solid #ddd;margin-top:3em;padding:1em 0}`
+export function publication(p){
   const {doc,credits,citations,publisher,homepage,contact,license,contribution}=p
   const {list,items,sections}=doc
   let readme='# '+md(list.title)+'\n\n'+md(list.description)+'\n\n'+md(publisher)+'\n'
   let html=`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>${h(list.title)}</title><style>${css}</style><body><main>
 <small>${homepage?link(publisher,homepage):h(publisher)}</small><h1>${h(list.title)}</h1><p>${h(list.description)}</p>
-<label>Search this list<input type="search" placeholder="Search projects and sections"></label><output aria-live="polite">${items.length} projects</output>
+<label>Search this list<input type="search" placeholder="Search projects and sections"></label><output aria-live="polite">${items.length} project${items.length===1?'':'s'}</output>
 <nav>${sections.map(s=>`<a href="#${s.id}">${h(s.title)}</a>`).join('')}</nav>`
   for(const s of sections){
     readme+='\n## '+md(s.title)+'\n\n'
@@ -43,10 +43,13 @@ function render(p){
     html+='</ul></section>'
   }
   readme+='\n## Credits\n\n'+citations.map(s=>'['+s+'](https://github.com/'+s+')').join(' · ')+'\n\n'+md(license)+' · [Contribute](CONTRIBUTING.md)\n'
-  html+=`</main><footer>${citations.map(s=>link(s,'https://github.com/'+s)).join(' · ')}<p>${h(contribution)} ${h(contact)}</p>${h(license)} · Search with ${link('WebMCPlet','https://github.com/JumperMCP/webmcplet')}</footer>
+  readme+='\n## Ready for your agent to style\n\nYour Awesome List includes semantic HTML, structured project data, accessible navigation and WebMCP-enabled search. Give the source to your coding agent to apply your brand, introduce Tailwind CSS or integrate the list into your existing website.\n\nStart with the style block and semantic markup in `site/index.html`. Keep the embedded records aligned with `site/list.json`, preserve attribution in `site/credits.json`, and retain the stable section links. After restyling, check keyboard navigation, search, `list_sections`, `list_find` and `list_get`.\n'
+  html+=`</main><footer>${citations.map(s=>link(s,'https://github.com/'+s)).join(' · ')}<p>${h(contribution)} ${h(contact)}</p>${h(license)} · Search with ${link('WebMCPlet','https://github.com/JumperMCP/webmcplet')}</footer>`
+  const body=html.slice(html.indexOf('<body>')+6)
+  html+=`
 <script id="records" type="application/json">${JSON.stringify(doc).replaceAll('<','\\u003c')}</script>
 <script src="webmcplet.js"></script><script src="site.js"></script></body></html>`
-  return {html,readme}
+  return {html,readme,body,css}
 }
 const workflow=`name: Publish reviewed Awesome List
 on: workflow_dispatch
@@ -84,7 +87,7 @@ export async function assets(){
 }
 export function output(p,assets,destination='zip'){
   const [runtime,license,adapter,script]=assets
-  const {html,readme}=render(p)
+  const {html,readme}=publication(p)
   const site={'index.html':html,'list.json':JSON.stringify(p.doc,null,2),'site.js':adapter.replaceAll('export ','')+'\n;\n'+script,'webmcplet.js':runtime,'WEBMCPLET-LICENSE.txt':license,
     'credits.json':JSON.stringify({sources:p.citations,entries:p.credits},null,2)}
   if(destination==='publisher')return site

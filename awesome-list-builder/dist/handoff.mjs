@@ -10,12 +10,12 @@ export function createHandoff(currentRevision){
   function revoke(){grant=undefined}
   const tool={
     name:'builder_export',
-    description:'Read the exact reviewed public ZIP after the founder grants access. Keep the panel open. Omit offset to get the manifest, then request base64 chunks by byte offset and SHA-256. Verify the SHA-256 on the joined bytes. This grants read access only. Ask separately before sending files to a provider or publishing.',
+    description:'Read the exact reviewed public ZIP after the Expert grants access. Keep the panel open. Omit offset to get the manifest, then request base64 chunks by byte offset and SHA-256. Verify the SHA-256 on the joined bytes. This grants read access only. Ask separately before sending files to a provider or publishing.',
     annotations:{readOnlyHint:true,untrustedContentHint:true},
     inputSchema:{type:'object',properties:{checksum:{type:'string',maxLength:64},offset:{type:'integer',minimum:0}},additionalProperties:false},
     async execute(args={}){
       const g=grant
-      if(!g||g.rev!==currentRevision())return {ok:false,error:'No current grant. The founder can share the reviewed ZIP in Publish.'}
+      if(!g||g.rev!==currentRevision())return {ok:false,error:'No current grant. The Expert can share the reviewed ZIP in Publish.'}
       const {checksum,destination,filename,target,rev,payload}=g
       const meta={ok:true,checksum,destination,filename,target,revision:rev,bytes:payload.size}
       if(!args||typeof args!=='object'||Object.keys(args).some(k=>!['offset','checksum'].includes(k)))return {ok:false,error:'Invalid request'}

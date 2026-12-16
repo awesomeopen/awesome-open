@@ -68,7 +68,7 @@ export function section(d,title){
   d.sections.push(item)
   return item.id
 }
-export function add(d,x,group,origin='Founder',status='included'){
+export function add(d,x,group,origin='The Expert',status='included'){
   const normalized=canonical(x.url)
   const existing=d.items.find(a=>normalized&&canonical(a.url)===normalized)
   if(existing)return existing
