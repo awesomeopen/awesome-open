@@ -16056,6 +16056,33 @@
           "source_url": "https://github.com/manoswe/OpenVibeCut/blob/359a80f1a669d7c5a65cbc9fe28a4e0464526475/README.md"
         }
       ]
+    },
+    "6ffc27164658c3135aa97d40371022fb7480da75e71d6be055e47aa469b7dda8": {
+      "project_url": "https://github.com/rhematt/openasha",
+      "text": "OpenASHA streams the Windows application audio mix to compatible Bluetooth ASHA hearing aids, with separate streams for stereo playback. Users can save named hearing-aid sets and adjust volume, mute playback or inspect supported battery readings from the notification area. The app temporarily takes exclusive control of its Bluetooth radio. Verified bilateral hardware is limited to Oticon Real 1 aids with a MediaTek MT7922 USB Bluetooth function; microphone input remains separate.",
+      "sources": [
+        {
+          "url": "https://github.com/rhematt/OpenASHA/blob/564927ec84c8f1e87311d3855ef12528b6290a91/README.md",
+          "title": "OpenASHA README",
+          "revision": "564927ec84c8f1e87311d3855ef12528b6290a91"
+        }
+      ],
+      "checked_at": "2026-12-16",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Junge (AI) reviewed summary and features against the pinned official README. Hardware scope retained; no software execution or individual owner review claimed.",
+      "features": [
+        {
+          "title": "Named hearing-aid sets",
+          "text": "Save multiple paired hearing-aid sets with custom names, select a set for playback, and remove saved sets.",
+          "source_url": "https://github.com/rhematt/OpenASHA/blob/564927ec84c8f1e87311d3855ef12528b6290a91/README.md"
+        },
+        {
+          "title": "Notification-area controls",
+          "text": "Adjust stream volume, mute playback and inspect left and right battery readings when the aids expose supported battery data.",
+          "source_url": "https://github.com/rhematt/OpenASHA/blob/564927ec84c8f1e87311d3855ef12528b6290a91/README.md"
+        }
+      ]
     }
   }
 }
