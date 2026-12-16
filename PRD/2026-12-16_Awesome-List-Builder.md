@@ -2,9 +2,9 @@
 
 **Product requirements · 16 December 2026 · Draft for review**
 
-A domain expert brings a publishing idea, a few trusted projects and a point of view. The Builder helps them research the field, make editorial decisions and publish a WebMCP-enabled Awesome List under their own name. The finished site must be useful to a reader, a visiting agent and the person maintaining its next edition.
+A founder brings a brief and a few trusted projects. They leave with a **ready-to-deploy, WebMCP-enabled Awesome List** under their own name. Their first decision should be about what they would recommend to a reader. The Builder prepares the research, structure, copy, search and site around that decision.
 
-**The demonstration is about forms.** The opening screen should make a founder think, “I’d rather do my taxes.” A few minutes later, the same fields should be full of work worth reviewing. The founder catches something the agent missed, fixes it directly and watches that decision carry through to the published site. The desired reaction is “This is fun. I get to spend my time on the parts I care about.”
+**WebMCP brings forms back to life.** Businesses already use forms to say what information they need and which values are valid. With declarative WebMCP, the agent can work in the same fields the person can see, correct and reuse. The Builder demonstrates this handoff. The founder can leave the chat, change the work directly and pick up from that change later.
 
 ## 1. The founder and the publication
 
@@ -37,6 +37,10 @@ This PRD proposes a separate application. It authorizes planning only. The exist
 
 ## 3. Five stages, one editable workspace
 
+**Start with the guide.** Take the brief once, from the founder or their connected agent. Show a readable draft as soon as the seeds are available. Select any part of the guide to inspect its form, evidence and alternatives in place.
+
+**Shortest path.** When the brief is complete and the checks are clear, the founder can review the proposed edition and download a ready-to-deploy ZIP without opening an editor. For hosted publication, show the destination, permissions and final approval. The five stages below describe work the Builder supports. The founder chooses where to intervene.
+
 | Stage | Agent work | Founder decision | Interface and result |
 | --- | --- | --- | --- |
 | Discover | Interpret the brief, find related lists and outline overlap | Choose audience, boundaries and a reason to publish | Imperative discovery and a declarative publication brief |
@@ -45,17 +49,27 @@ This PRD proposes a separate application. It authorizes planning only. The exist
 | Refine | Flag unresolved claims, inconsistent wording, broken destinations and attribution gaps | Resolve exceptions and check what readers and agents will see | Evidence tools, editable corrections and a local rehearsal |
 | Publish | Prepare files, propose settings and validate the selected destination | Choose where to publish and approve the exact edition | A declarative settings form followed by a separate human publishing action |
 
-A founder can enter at any stage, go back, save a draft, reopen it and finish without an agent. The application shows the consequences of upstream edits. Changing an exclusion rule marks affected entries for review and preserves accepted work elsewhere.
+A founder can enter at any stage, save a draft, reopen it and finish without an agent. Changing an exclusion rule marks affected entries for review and preserves accepted work elsewhere.
 
 ### The first five minutes
 
-1. Open a blank workspace. Show the real publication brief and the remaining editorial forms, with their empty records and required decisions. Use sensible defaults and ordinary keyboard navigation. The amount of genuine work should be obvious without adding artificial friction.
-2. Give the brief to a connected browser agent. Show the seed projects appear, then the first source comparison. Distinguish the founder’s instructions from suggestions the agent inferred. Leave the agency name and domain blank until supplied.
-3. Surface one consequential editorial choice early. For example, two sources may overlap heavily in simulation while offering little deployment guidance. Let the founder inspect the supporting rows and decide whether to emphasize deployment. If research yields different evidence, show the actual finding.
-4. The founder merges two categories, edits a description and excludes a project. Ask the agent to continue. It must read the latest visible state, preserve the edits and explain any unresolved conflict beside the affected field.
-5. Preview the result as a reader. Open the search panel and inspect what an agent would retrieve. The founder should already have a coherent draft worth keeping, even if publication happens later.
+1. Give the robotics brief and four seeds in one pass. Show the proposed title, introduction, sections and seed entries in the reader’s layout. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
+2. As research arrives, show one finding that could change the guide. Two lists might cover simulation well and offer little deployment guidance. Show the source rows, the suggested emphasis and its effect on the draft. Use the actual finding in a live run.
+3. Let the founder make a judgment. In an illustrative draft they move Gazebo into Simulation. Then they decide, “For Deployment, I want instructions for real hardware.” The move changes one entry. Only the founder’s explicit second instruction extends the rule to the section.
+4. Group the clear cases by rule. Show how many entries change, a representative example, the evidence and a link to inspect the whole group. Surface borderline cases separately. The founder can correct a link in place, defer a candidate or accept a group. Keep working on independent entries while a question is open.
+5. Rerun from the visible values. Let the founder search the draft and see what a visiting agent would retrieve. The corrected section and link should survive even if the founder closes the chat.
+
+### What earns a control
+
+Use one accessible, responsive layout with navigation, credits, search and WebMCPlet ready. The Builder derives these from the collection. Keep page layout, theme selection, component placement and per-section styling out of the pilot. Offer the portable source for custom design.
+
+Before adding a required interaction, name the decision it gives the founder. Ask when their expertise changes a recommendation, evidence conflicts, or an action needs their authority. For routine work, use a reversible default, show its effect and let the founder override it. Count repeated “Continue” prompts and batch confirmations as work too.
+
+On a return visit, open with what changed since the last edition, why it matters and the proposed revision. Carry forward unchanged approvals, exclusions and settings. If the evidence and content are unchanged, the founder can leave immediately.
 
 ## 4. The five forms
+
+Link the five forms to the title, sources, sections, entries and publication action. Keep a direct route to all five for manual work.
 
 ### A. Publication brief
 
@@ -106,10 +120,11 @@ A preview can be repeated freely. Changing the content, public identity, visibil
 
 ## 5. What carries over from the December 5 PRD
 
-The relevant parts of [A 667-project Catalog and Field Notes](2026-12-05_Catalog-ceiling-and-field-notes.md#optional-revisit-form-and-declarative-webmcp) are the proposed Revisit form and [inspectable agent-assisted exploration](2026-12-05_Catalog-ceiling-and-field-notes.md#future-work-inspectable-agent-assisted-exploration). They establish the interaction we want to demonstrate. The Catalog ceiling, admission policy and review queues belong to Awesome Open*.
+[A 667-project Catalog and Field Notes](2026-12-05_Catalog-ceiling-and-field-notes.md#optional-revisit-form-and-declarative-webmcp) proposes a Revisit form, [inspectable agent-assisted exploration](2026-12-05_Catalog-ceiling-and-field-notes.md#future-work-inspectable-agent-assisted-exploration) and [limits on recurring work](2026-12-05_Catalog-ceiling-and-field-notes.md#required-effort-bounds). The Catalog ceiling, admission policy and review queues belong to Awesome Open*.
 
 | Earlier design | Builder requirement |
 | --- | --- |
+| One editorial pass | Reuse the source, evidence and decision for the entry, credits and next review. Reopen a deferred question when relevant new evidence appears during research or a person supplies it |
 | Fixed project identity, condition and revision | Bind proposals to a known draft revision, project ID and source snapshot. Display protected context outside editable agent fields |
 | A short change explanation and official evidence URL | Ask only for the missing fact when reopening a decision. Validate the URL and review whether its contents support the claim |
 | A human corrects the suggested evidence link | Highlight the correction, preserve it through a rerun and show it in the final record |
@@ -127,7 +142,11 @@ Use imperative tools for bounded reads such as source discovery, overlap analysi
 
 Use declarative HTML forms for the five editing tasks. Give each form a distinct `toolname`, an accurate `tooldescription`, associated labels, named fields, constraints and parameter descriptions where labels leave ambiguity. Use the current selection to bound a batch. Avoid including every discovered project as a schema choice. Expose the active editor with enough context for the agent to identify the target.
 
-**Make the approval cost practical.** A form may propose a whole outline or a reviewed batch of entries. The founder should never need to confirm every cell. Keep `toolautosubmit` absent on editorial approvals and publication. Allow it only for reversible local operations such as filtering a review table. A proposal may update a local preview while the form awaits review. When intercepting a native submission, call `preventDefault()` before `respondWith()` and return the validated result or a recoverable error. Reserve the actual Publish control for a separate, authenticated human action.
+**Prepare the first preview in one pass.** Use the brief, seed records and research results to assemble a provisional local edition. The same draft supplies the values for each editor. By default, a [native form call](https://developer.chrome.com/docs/ai/webmcp/declarative-api) waits for the person to submit. Generate the preview independently so the founder can see it before making those decisions. Show which values came from the agent, the source index and the application’s defaults.
+
+**Review decisions in context.** A form can propose a whole outline or a batch of entries. Show the recommendation, its reason, the affected records and a way to undo it. An unresolved item can stay out of the publishable selection while work continues. A person can apply a correction and rerun the check directly, even after the agent disconnects.
+
+Keep `toolautosubmit` absent on editorial approvals and publication. Allow it only for reversible local operations such as filtering a review table. A proposal may update a local preview while the form awaits review. When intercepting a native submission, call `preventDefault()` before `respondWith()` and return the validated result or a recoverable error. Reserve the actual Publish control for a separate, authenticated human action.
 
 A delayed agent response carries the revision it read. If a human has changed the same record, show a conflict and preserve both versions for review. Ignore results from cancelled work. A manual edit made during a pending call must survive cancellation. The browser’s agent activity indicators help explain who filled a form. Access decisions belong to the application and its publishing service.
 
@@ -181,43 +200,50 @@ A founder may ultimately use GitHub for contributions and Cloudflare for the pub
 | Milestone | Exit test |
 | --- | --- |
 | Working editor | Complete all five stages manually. Save, reopen, revise and export a usable site. Check keyboard access and narrow screens |
+| First useful preview | Supply the robotics brief once. See all four seeds in a readable outline and inspect a source-backed recommendation before any required design, hosting, account or per-entry decision |
+| Export without editing | Supply a complete brief with identity, license and publishing choices. With all checks clear, review and approve the edition, then download the ZIP without visiting the five editors or repeating the brief |
 | Assisted workflow | On a supported browser, discover sources, prefill forms, correct evidence, cancel a pending edit and rerun from the corrected state. Replay manually and compare normalized public output |
+| Review effort | Repeat with 10 and 100 entries, holding the editorial rules, exceptions and destination fixed. Require the same number of founder decisions and mandatory confirmations. Verify that each affected record remains inspectable |
 | Publication pilot | Publish to one authorized test destination. Verify the returned URL, open a source link, retrieve a seed through a fresh browser agent and confirm that private material stayed private. Retry and roll back |
-| Maintenance pilot | Change an upstream record and a human-authored entry independently. Reopen the draft, resolve conflicts, publish a second edition and verify that earlier exclusions persist |
+| Maintenance pilot | Reopen an unchanged edition and verify zero required reviews. Then change an upstream record and a human-authored entry independently. Review only the changes and their effects, resolve conflicts, publish and verify that exclusions persist |
 | Demonstration release | Pass the comparison in chapter 11, identify any mixed results, and use only claims supported by the recorded trials |
 
 An initial static prototype can use a prebuilt index, in-memory editing, explicit local saves and client-side downloads. Connected hosting requires an authenticated integration. Automatic background publication, universal ingestion of every Awesome List and paid hosting plans are separate product decisions.
 
 ## 10. Launch story and demonstration
 
-**Working LinkedIn headline — What if AI made forms useful again?**
+**LinkedIn headline**
 
-> Starting a publication sounded like fun until I saw the forms. Every tool needed a source, a category, a description and a reason to be there. Then came the credits, hosting settings and deployment steps.
+> **WebMCP brings forms back to life**
 >
-> I wanted to decide what deserved a place in the guide. I asked my agent to prepare the rest. When it put a project in the wrong section, I moved it myself and asked it to continue.
+> I’d rather do my taxes than fill out the same form for a hundred projects. But ask me which tools I’d recommend to an engineer putting a robot on a factory floor? OK, this is fun.
 >
-> That small correction is the part I want to show you.
+> Watch what happens when I move one project. I can do it faster than I can explain it to my agent. The next time the agent checks the list, it picks up where I left it.
+>
+> That’s the part of declarative WebMCP I wanted to show. The form my agent fills is the form I can edit.
 
-Use the Builder as the lens. Show the same application in manual and assisted use. Keep the form legible long enough to see who supplied a value, what changed and what the founder can do next.
+Use the Builder as the lens. Open the manual view briefly to establish the workload, then replay the task from the normal starting point. Keep the same form legible in both shots. A viewer should see who supplied a value, who changed it and where the correction appears in the published guide.
 
 | Shot | What viewers should see |
 | --- | --- |
-| 1. The workload | A real empty brief, source review, entry editor and hosting settings. Pause on the repetitive work |
+| 1. The workload | In the manual editor, show the fields for one project and how often that work repeats across a list |
 | 2. The intent | The founder supplies the robotics brief and four seeds in their own words |
-| 3. Research | A source comparison reveals an overlap or a verifiable gap |
-| 4. The handoff | A native declarative form comes into focus and fills with proposals. Label any time compression |
-| 5. The correction | The founder changes a field directly, moves a project and excludes another |
-| 6. Continuity | The agent continues from the corrected form. Show the exclusion surviving the rerun |
+| 3. Research | The draft appears. A source comparison reveals an overlap or a verifiable gap |
+| 4. The handoff | A native declarative entry form comes into focus and fills with proposals. Label any time compression |
+| 5. The correction | The founder changes the section directly, then gives a rule for Deployment. Show one candidate the rule would exclude |
+| 6. Continuity | The agent checks the affected entries from the edited form. The founder confirms the exclusion. Show both decisions surviving a rerun |
 | 7. Review | The founder inspects the finished guide, credits and remaining warnings |
 | 8. Approval | The founder checks the target and explicitly publishes |
 | 9. Delivery | The public address opens in a fresh session |
-| 10. Reuse | A second agent queries the published list and follows a source-backed result |
+| 10. Reuse | A second agent retrieves the moved project from the published list. Show the corrected section and follow the project link |
 
-Keep the founder’s decision in shots 5 and 6 on screen in real time. Show which calls used imperative tools and which exercised browser-native form filling. Reserve performance claims for measured trials. The same question applies to supplier onboarding, quotations and grant applications. How much repetitive work can an agent prepare while the person retains the decisions?
+Keep shots 5 and 6 in real time. Label imperative research, application-generated previews and native form filling accurately. Use recorded behavior for the post and reserve performance claims for measured trials.
+
+Close with a business question. “If an agent prepared a supplier quote and you changed the quantity, could it recalculate from your edit and leave the order for you to approve?” Ask viewers which decision they would keep in their own onboarding, quotation or grant forms.
 
 ## 11. Can the Builder beat a direct frontier-agent prompt?
 
-**The product must earn the extra interface.** A credible win is a better publication at comparable effort, or a comparably good publication that founders enjoy making more. A polished video alone cannot establish either outcome.
+**The product must earn the extra interface.** A credible win is a better publication at comparable effort, or a comparably good publication that founders enjoy making more. Test whether the Builder removes clerical work or shifts it into prompting, configuration and approvals.
 
 ### Comparisons
 
@@ -245,11 +271,15 @@ These pinned references cover narrower topics and include hosted products. Score
 | --- | --- |
 | Publication quality, 100 points | Audience fit and distinctive coverage 25, project identity and factual accuracy 25, organization and usefulness of descriptions 20, source traceability and attribution 15, working publication and maintainability 15 |
 | Defects | Check every seed, every corrected item and the same number of randomly sampled entries per edition. Record duplicates, broken or misdirected links, unsupported claims, omissions and unresolved reuse questions |
-| Founder effort | Active minutes, elapsed minutes, time spent on repetitive entry versus editorial decisions, follow-up prompts, retyping, manual corrections and time to update. Track model and hosting cost separately |
-| Enjoyment and control | Ask after the blank screen, first useful draft and final revision. Rate anticipated or experienced tedium, enjoyment and control from 1–7. Ask which workflow they would use next month and why |
+| Founder effort | Record time to the first useful draft and first editorial decision. Separate active minutes spent on judgment from data entry, navigation, configuration, repeated prompts and routine confirmations. Count interruptions and corrections. Repeat for the next edition. Track elapsed time, model cost and hosting cost separately |
+| Enjoyment and control | Ask at the start, first useful draft and final revision. Rate anticipated or experienced tedium, enjoyment and control from 1–7. Ask “Which part did you want to do yourself?” and “Which workflow would you use next month, and why?” |
 | Operational success | Record successful deployment, correct public scope, preserved corrections, valid agent retrieval and rollback. Report completion rates alongside scores |
 
-Set the thresholds before testing. A proposed pilot win against **B** requires successful public delivery, preserved explicit corrections and no unauthorized publication, confidential disclosure or fabricated seed identity. Then require either of the following across paired sessions.
+Set the thresholds before testing. A proposed pilot win against **B** requires successful public delivery, preserved explicit corrections and no unauthorized publication, confidential disclosure or fabricated seed identity.
+
+First pass the review effort test in chapter 9. For the first edition and the update, compare each founder’s minutes of routine work in D with their minutes in B. If the median difference (D minus B) is positive for either edition, simplify the costly step and retest. Extra time spent on editorial judgment counts toward the total active time limits below.
+
+Then require either of the following across paired sessions.
 
 - **Quality win.** Median paired improvement of at least 10 points out of 100, with median active work increasing by at most 10% and no decline in median enjoyment.
 - **Experience win.** Median quality within five points of the direct agent or better, median enjoyment at least one point higher, and at least six of eight founders choosing the Builder for their next edition. Median active work may rise by at most 10%.
