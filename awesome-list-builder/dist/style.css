@@ -357,7 +357,8 @@ body.reading{overflow:hidden}
 .traces code,#explain pre{display:block;white-space:pre-wrap;font:.8rem/1.4 var(--mono);margin:4px 0;overflow-wrap:anywhere}
 .rayActions{position:sticky;top:0;background:white;padding:5px 12px;flex-wrap:wrap;gap:6px}
 .nativeAction{margin-left:auto}
-#nativeCue{font-size:.84rem;color:var(--muted);margin-right:4px}
+#nativeCue{font-size:.84rem;margin-right:4px;text-align:right}
+#nativeReason:not(:empty){display:block;font-size:.78rem}
 #native{flex:none;padding-inline:9px}
 #trace:empty{display:none}
 #trace{color:var(--agent);flex:1 0 100%;text-align:right;font-size:.82rem;font-weight:520;overflow-wrap:anywhere}
@@ -389,7 +390,7 @@ html:has(#xray:not([hidden])){scroll-padding-top:350px}
  .traces{grid-template-columns:1fr}
  .inspected{align-items:baseline}
  .nativeAction{margin-left:0;flex-wrap:wrap}
- #nativeCue{flex-basis:100%}
+ #nativeCue{flex-basis:100%;text-align:left}
  #trace{text-align:left;flex-basis:100%;order:2}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

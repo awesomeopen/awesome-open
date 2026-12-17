@@ -6,7 +6,7 @@ That last question is where an Expert earns a reader’s trust. The [Builder](ht
 
 ## Try one decision on five projects
 
-The robotics draft opens with nine projects. Under **Source index**, choose **Inspect 16 source rows**. Twelve references match a project URL after normalization. Four match by name and point to another URL. Open a line number to compare the original entry at its pinned GitHub revision. Those references explain where a project appeared. The recommendation and its evidence come from a separate editorial record.
+The robotics draft opens with nine projects. Under **Source index**, choose **Inspect 16 source rows**. Twelve references match a project URL after normalization, including four Gazebo and OpenCV links that the [indexer](scripts/refresh.py) upgrades to HTTPS. Four references match by name and point to another URL. Open a line number to compare the original entry at its pinned GitHub revision. Those references explain where a project appeared. The recommendation and its evidence come from a separate editorial record.
 
 Under **The Expert**, choose **Run example**. Playback animates the source lookup in light blue and fills the numbered blocks in emerald. It makes zero WebMCP calls. **Stop** restores the previous view. Playback finishes in **Form**. Choose **List** to read the recommendations together or **Preview** to search the public selection.
 

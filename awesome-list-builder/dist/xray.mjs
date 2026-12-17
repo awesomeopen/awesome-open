@@ -134,10 +134,10 @@ export function xray(getState,openEntry,reads,keepInView){
     showContract()
     const fresh=doc===original&&doc?.rev===1&&doc.example==='robotics'
     run.disabled=!!exercise||!!editing||playing||!supported||!fresh
-    const cue=$('#nativeCue')
-    cue.textContent=exercise?'Gazebo proposal in progress':!supported?'Requires browser support for WebMCP execution':
-      !fresh?'Start with a fresh robotics draft':editing?'Apply or cancel your edit first':playing?'Wait for playback to finish':'Open a Gazebo proposal to edit'
-    run.title=run.disabled?cue.textContent:'Use browser tools to find sources, propose a Gazebo edit and read back your changes.'
+    const reason=exercise?'Proposal in progress':!supported?'Requires WebMCP tool execution':
+      !fresh?'Use a fresh robotics draft':editing?'Apply or cancel your edit first':playing?'Wait for playback to finish':''
+    $('#nativeReason').textContent=reason
+    run.title=reason||'Use browser tools to find sources, propose a Gazebo edit and read back your changes.'
     trace.textContent=receipt
   }
   // Keep only bounded operation labels and counts, including when X-Ray is closed.

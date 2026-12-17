@@ -107,7 +107,7 @@ function runHelp(){
   show('Two ways to run the draft',`
     <div><h3>Run example</h3><p>Watch the current draft fill in, one project at a time. Playback makes zero WebMCP calls. Your edits stay in the draft.</p></div>
     <div><h3>Run native</h3><p>The Builder supplies a Gazebo suggestion. The browser runs <code>builder_sources</code> to find lists and <code>builder_entry</code> to open the suggestion for editing. After you apply changes, <code>builder_draft</code> reads back the saved text and revision.</p></div>
-    <p>Both use the same snapshot of public Awesome Lists. Run native needs a fresh robotics draft and a browser with WebMCP tool execution. A connected agent can also bring its own suggestions.</p>
+    <p>Both use the same snapshot of public Awesome Lists. For Run native, open X-Ray on a fresh robotics draft in a browser with WebMCP tool execution. A connected agent can bring its own suggestions.</p>
     <div class="divide"><h3>Try your own wording</h3><p>Put a distinctive phrase in the recommendation and apply it. Search for it in Preview. Under Publish → Review files, open Public files and find it in <code>site/list.json</code>.</p></div>`)
 }
 function inspectSources(){
@@ -122,7 +122,7 @@ function inspectSources(){
   }
   show('Source rows',`<div><h3>${summary}</h3>
     <p>Snapshot · ${h(index.date)}. Open a line number to see the original link in GitHub.</p>
-    <small>URL matches use normalized links. Name matches point to a different URL.${counts.Changed?' Changed rows retain an earlier reference.':''} Use Check links to test availability.</small></div>
+    <small>URL matches include links upgraded to HTTPS. Name matches point to a different URL.${counts.Changed?' Changed rows retain an earlier reference.':''} Use Check links to test availability.</small></div>
     ${Array.from(groups,([item,matches])=>`<div class="divide evidenceRows">
       <h3>${anchor(item.url,item.name)}</h3><small>${h(item.url)}</small>
       ${matches.map(({source,entry,kind,link})=>`<p><strong>${kind}</strong> · ${anchor(link.replace('#L','?plain=1#L'),source.repo+' · L'+entry.line)}
@@ -904,7 +904,8 @@ async function submit(f,v,submitter,actor){
 document.addEventListener('submit',e=>{
   e.preventDefault()
   if(e.agentInvoked)ray.note('Browser · submit · '+e.target.getAttribute('toolname'))
-  const task=submit(e.target,formValues(e.target),e.submitter,e.agentInvoked?'Agent proposal reviewed':'The Expert')
+  const actor=ray.activating()&&e.target===editing?.form?'Native proposal reviewed':e.agentInvoked?'Agent proposal reviewed':'The Expert'
+  const task=submit(e.target,formValues(e.target),e.submitter,actor)
     .catch(err=>{problem(err);return {ok:false,error:err.message}})
   if(e.agentInvoked&&e.respondWith)e.respondWith(task)
 })
@@ -1157,7 +1158,7 @@ const ready=dataReady.then(()=>{
         setTimeout(()=>b.classList.remove('active'),2400)
       }
       const summary=result.ok?result.total+' results':'Request declined'
-      labelActivity('Browser agent · '+tool.name+' · '+summary)
+      labelActivity('Browser · '+tool.name+' · '+summary)
       ray.note('Browser · '+tool.name+' · '+summary,tool.name)
       const out=$('#results')
       if(out){
@@ -1195,6 +1196,6 @@ eventTarget(window,'toolcancel').addEventListener('toolcancel',e=>{
   if(!f)return
   clearProposal(f)
   ray.note('Browser proposal cancelled')
-  labelActivity('Agent proposal cancelled · Manual editing')
-  notify('Agent proposal cancelled. Review the current fields.')
+  labelActivity('Browser proposal cancelled · Manual editing')
+  notify('Browser proposal cancelled. Review the current fields.')
 })
