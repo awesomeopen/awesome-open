@@ -596,9 +596,14 @@ function edit(kind,k='',targetSection='',focusField='name'){
   const input=form.elements.namedItem(focusField)||form.querySelector('input')
   input.focus({preventScroll:true})
   if(entry&&input.matches('input,textarea'))input.select()
-  // Keep a visible cell under the pointer. The extra controls can extend
-  // below the fold on smaller displays without moving the selected field.
-  keepInView(entry?input:form)
+  // On first selection keep a visible cell under the pointer. When a lens
+  // changes, use the space below the inspector to include the editor actions.
+  if(entry&&$('#xray').hidden){
+    const box=input.getBoundingClientRect()
+    if(box.top<Math.max(128,$('.toolbar').getBoundingClientRect().bottom)||box.bottom>innerHeight-14){
+      input.scrollIntoView({block:'nearest'})
+    }
+  }else keepInView(entry?input:form)
 }
 function apply(values,actor){
   const {kind,k,rev}=editing
