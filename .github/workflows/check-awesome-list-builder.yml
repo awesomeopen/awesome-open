@@ -22,3 +22,13 @@ jobs:
       - name: Check the published robotics edition in a fresh browser
         if: contains(github.event.pull_request.body, '- [x] Verify the live robotics edition')
         run: node awesome-list-builder/tests/live.cjs
+      - name: Record the continuous Builder and public reader demonstration
+        if: contains(github.event.pull_request.body, '- [x] Record the robotics walkthrough')
+        run: node awesome-list-builder/tests/record.cjs
+      - name: Save the two browser recordings and timed tool trace
+        if: always() && contains(github.event.pull_request.body, '- [x] Record the robotics walkthrough')
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: robotics-take
+          path: robotics-take/
+          retention-days: 7
