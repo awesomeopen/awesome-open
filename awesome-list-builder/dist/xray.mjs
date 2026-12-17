@@ -10,9 +10,11 @@ function tag(el){
   const attrs=['name','type','maxlength','required'].filter(k=>el.hasAttribute(k))
   return '<'+el.localName+attrs.map(k=>k==='required'?' required':' '+k+'="'+el.getAttribute(k)+'"').join('')+'>'
 }
-export function xray(getState,openEntry,lookup){
+export function xray(getState,openEntry,reads){
   const panel=$('#xray'),toggle=$('#xrayToggle'),run=$('#native'),trace=$('#trace')
-  let field='description',number=3,receipt='',exercise,original
+  const lookupFor=name=>reads.find(tool=>tool.name===name)
+  const history=[]
+  let field='description',number=3,receipt='',exercise,original,lookup=lookupFor('builder_sources')
   const api=()=>[document.modelContext,window.toolManager].find(x=>x?.getTools&&x.executeTool)
   function showContract(){
     if(panel.hidden)return
@@ -24,16 +26,18 @@ export function xray(getState,openEntry,lookup){
     if(!input)return
     const name=form?.getAttribute('toolname')||'builder_entry'
     const description=form?.getAttribute('tooldescription')||entryDescription
-    const label=input.closest('.cell')?.querySelector('small')?.textContent.replace('2.3','2.'+number)||'Title'
+    const caption=input.closest('.cell')?.querySelector('small')?.textContent
+    const label=caption?(form?caption:caption.replace(/^2\.3/,'2.'+number)):'Title'
     const html=tag(input)
     $('#mapping').textContent='Declarative · '+label
     $('#markup').textContent='<form toolname="'+name+'">\n  '+html
     $('#contract').textContent=(form?'Open form':'Editor template')+' · '+input.name+' → '+(input.type==='select-one'?'option ID':input.type==='url'?'URL':'string')
     $('#declaration').textContent='<form toolname="'+name+'"\n  tooldescription="'+description+'">\n  '+html+'\n  …\n</form>'
+    $('#domExample').textContent=`// Example for the open form\nconst field = document.querySelector('#${form?.id||'edit'} [name="${input.name}"]')\nfield.value = value\nfield.dispatchEvent(new Event('input', {bubbles: true}))`
     $('#arguments').textContent='Example argument · '+JSON.stringify({[input.name]:example[input.name]||'Awesome Robotics'})
   }
   function inspect(cell){
-    if(panel.hidden||!cell)return
+    if(!cell||getState().playing)return
     const {editing}=getState()
     if(editing&&!editing.form.contains(cell))return
     field=cell.dataset.field
@@ -45,10 +49,11 @@ export function xray(getState,openEntry,lookup){
     const {doc,editing,tools,playing}=getState()
     const provider=tools?.provider
     const registered=tools?.registered.includes(lookup.name)
-    const supported=registered&&tools.registered.includes('builder_draft')&&api()
+    const supported=tools?.registered.includes('builder_sources')&&tools.registered.includes('builder_draft')&&api()
     const method=registered?provider+'.registerTool':'registerTool'
     $('#lookup').textContent=method+'({\n  name: "'+lookup.name+'", … })'
-    $('#registry').textContent=registered?'Registered · local index':tools?'Local index · registration unavailable':'Checking browser support…'
+    const dataset=lookup.name==='builder_draft'?'local draft':'local index'
+    $('#registry').textContent=registered?'Registered · '+dataset:tools?'Browser registration unavailable':'Checking browser support…'
     const props='description, inputSchema, annotations'
     $('#registration').textContent='// Registration excerpt · '+lookup.description+'\n'+method+'({\n  name: "'+lookup.name+'", execute,\n  '+(provider==='window.toolManager'?'naturalLanguageProperties: { '+props+' }':props)+'\n})\n// inputSchema\n'+JSON.stringify(lookup.inputSchema,null,2)
     showContract()
@@ -58,7 +63,22 @@ export function xray(getState,openEntry,lookup){
     run.title=hint
     trace.textContent=receipt||hint
   }
-  function note(message){receipt=message;refresh()}
+  // Keep only bounded operation labels and counts, including when X-Ray is closed.
+  // Collapse the nine simulated fills into one step so the lookup stays visible.
+  function note(message,operation='',step=''){
+    if(lookupFor(operation))lookup=lookupFor(operation)
+    if(step&&history.at(-1)?.step===step)history.pop()
+    if(history.at(-1)?.message!==message)history.push({message,step})
+    if(history.length>8)history.shift()
+    receipt=message
+    $('#recentCalls').hidden=false
+    $('#recentCalls ol').replaceChildren(...history.map(({message})=>{
+      const li=document.createElement('li')
+      li.textContent=message
+      return li
+    }))
+    refresh()
+  }
   function abort(){
     if(!exercise)return
     exercise.abort()
@@ -69,6 +89,10 @@ export function xray(getState,openEntry,lookup){
     abort()
     original=doc
     field='description';number=3;receipt=''
+    lookup=lookupFor('builder_sources')
+    history.length=0
+    $('#recentCalls').hidden=true
+    $('#recentCalls ol').replaceChildren()
   }
   async function native(){
     if(run.disabled)return
@@ -94,7 +118,7 @@ export function xray(getState,openEntry,lookup){
       return result
     }
     try{
-      note('Native · finding robotics sources…')
+      note('Native · finding robotics sources…','builder_sources')
       const sources=await invoke('builder_sources',{query:'robotics'})
       const state=getState()
       if(!sources.total||doc!==state.doc||doc.rev!==1||state.editing||state.playing||$('dialog[open]'))throw Error()
@@ -116,6 +140,7 @@ export function xray(getState,openEntry,lookup){
   toggle.onclick=()=>{
     panel.hidden=!panel.hidden
     toggle.setAttribute('aria-expanded',String(!panel.hidden))
+    if(panel.hidden)$('#compare').open=false
     refresh()
   }
   run.onclick=native

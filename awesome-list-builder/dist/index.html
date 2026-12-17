@@ -31,7 +31,9 @@
       <div class="row rayActions">
         <details id="compare">
           <summary>How it works</summary>
+          <div id="recentCalls" hidden><strong>Recent activity</strong><ol></ol></div>
           <p><b>DOM scripting</b> targets an element. A script has to find the field, set a value and trigger the right events.</p>
+          <pre id="domExample"></pre>
           <p><b>Imperative WebMCP</b> exposes a function. JavaScript declares the inputs and executes the search against the local index.</p>
           <pre id="registration"></pre>
           <p><b>Declarative WebMCP</b> exposes a form. The browser reads the named controls and their constraints. The Expert can change the proposal before submitting it.</p>

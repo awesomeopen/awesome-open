@@ -430,8 +430,8 @@ async function play(simulated){
   $('#research [data-act=sources]').classList.add('active')
   $('#progress').innerHTML=`<span class="searching">${icon('search')}Finding source rows…</span>`
   labelActivity(prefix+'Finding source rows')
-  ray.note(prefix+'Source lookup')
   const refs=rows.flatMap(x=>x.refs.filter(r=>!d.ignored.includes(r.repo)))
+  ray.note(prefix+refs.length+' source rows','builder_sources')
   $('#results').innerHTML=`<b>${refs.length} source matches</b><p>${[...new Set(refs.map(r=>h(r.repo)))].slice(0,3).join('<br>')}</p>`
   await step(760)
   if(controller.signal.aborted)return
@@ -445,7 +445,7 @@ async function play(simulated){
     $('#progress').innerHTML=`<span>Now completing</span><strong>${h(number)}–e · ${h(name)}</strong>
       <progress aria-label="Projects filled" value="${i+1}" max="${rows.length}"></progress>`
     labelActivity(prefix+'Filling '+name)
-    ray.note(prefix+'Filling '+number+'–e')
+    ray.note(prefix+'Filling '+number+'–e','','fill')
     $('#tally').textContent=(i+1)+' of '+rows.length+' projects'
     await step(1740/rows.length)
     row.classList.remove('filling')
@@ -453,6 +453,7 @@ async function play(simulated){
   }
   $('#forms [data-act=entries]').classList.remove('active')
   $('#forms [data-act=outline]').classList.add('active')
+  ray.note(prefix+rows.length+' entry blocks filled','','fill')
   $('#progress').textContent='Arranging sections…'
   await step(480)
   if(!controller.signal.aborted)finish()
@@ -667,8 +668,11 @@ function review(mode='review'){
     <p id="decisionCount" class="muted" aria-live="polite"></p><div class="line"><button class="primary" name="action" value="included">Include selected</button><button class="outline" name="action" value="excluded">Exclude selected</button></div>
     ${items.map(x=>`<div class="divide">${yn(x.id,x.name,mode==='review'&&pending.includes(x))}
       <small>${h(findSection(x.section).title)} · ${options[x.status]} · ${button('entry',visible().includes(x)?'Edit':'Reconsider','','link',x.id)}</small>
-      <p>${h(x.description)}</p><p>${h(x.reason)} ${x.revisit?'Revisit when '+h(x.revisit):''}</p>
-      <details><summary>Evidence</summary>${anchor(x.url,x.url||'URL needed')}${refs(x)}</details></div>`).join('')||'<p>There are no entries in this group.</p>'}</form>`)
+      <p>${h(x.description)}</p>${x.insight?'<p><b>Expert insight</b> '+h(x.insight)+'</p>':''}
+      <details><summary>Evidence and private notes</summary>${anchor(x.url,x.url||'URL needed')}
+        ${x.evidence?' · '+anchor(x.evidence,'Evidence'):''}${refs(x)}
+        ${x.reason?'<p>Why include this · '+h(x.reason)+'</p>':''}
+        ${x.revisit?'<p>Revisit when · '+h(x.revisit)+'</p>':''}</details></div>`).join('')||'<p>There are no entries in this group.</p>'}</form>`)
   $('#batch [name=all]').onchange=e=>items.forEach(x=>$('#batch [name='+x.id+']').checked=!!x.url&&e.target.checked)
   $('#batch').onchange=()=>{
     const n=items.filter(x=>x.url&&$('#batch [name='+x.id+']').checked).length
@@ -787,7 +791,7 @@ function checks(){
 function formValues(f){
   const fields=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
   // Unnamed control. The browser's declarative tool cannot supply an Expert insight.
-  const insight=f.querySelector('#insight')
+  const insight=f.querySelector('[data-insight]')
   if(insight)fields.insight=insight.value.trim()
   return fields
 }
@@ -831,11 +835,13 @@ async function submit(f,v,submitter,actor){
 }
 document.addEventListener('submit',e=>{
   e.preventDefault()
+  if(e.agentInvoked)ray.note('Browser · submit · '+e.target.getAttribute('toolname'))
   const task=submit(e.target,formValues(e.target),e.submitter,e.agentInvoked?'Agent proposal reviewed':'The Expert')
     .catch(err=>{problem(err);return {ok:false,error:err.message}})
   if(e.agentInvoked&&e.respondWith)e.respondWith(task)
 })
 function filter(){
+  if(!query&&$('#filter').value.trim())ray.note('Local · filter this list','builder_draft')
   query=$('#filter').value.trim()
   const q=query.toLowerCase()
   const decision=$('#decision')
@@ -873,7 +879,9 @@ async function act(a,v,focusField){
   if(a==='stop'&&playback)return rewind()
   if(playback)finish()
   if(a==='zoom')return zoom(v)
-  if(a==='read')return displayReadback()
+  if(a==='read'){ray.note('Local · read draft','builder_draft');return displayReadback()}
+  if(a==='sources')ray.note('Local · browse lists','builder_sources')
+  if(a==='discover')ray.note('Local · find projects','builder_candidates')
   if(editing&&a==='entry'&&editing.kind==='entry'&&!cancelEdit())return
   if(editing&&!['home','new','open','load','import','private'].includes(a))throw Error('Apply or cancel the current edit first.')
   if(starter==='example'&&!['open','home','new','load','import','examples','sample','run','brief','entry'].includes(a))activate()
@@ -1058,7 +1066,7 @@ function displayReadback(){
 const ray=xray(
   ()=>({doc:d,editing,tools:toolState,playing:!!playback,personal:starter==='personal'}),
   item=>edit('entry',item.id,item.section,'description'),
-  reads.find(tool=>tool.name==='builder_sources')
+  reads
 )
 const ready=dataReady.then(()=>{
   if(starter==='example')pickSample()
@@ -1075,7 +1083,7 @@ const ready=dataReady.then(()=>{
       }
       const summary=result.ok?result.total+' results':'Request declined'
       labelActivity('Browser agent · '+tool.name+' · '+summary)
-      ray.note('Browser · '+tool.name+' · '+summary)
+      ray.note('Browser · '+tool.name+' · '+summary,tool.name)
       const out=$('#results')
       if(out){
         const rows=(result.rows||[]).slice(0,3)
@@ -1095,7 +1103,7 @@ eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
     editing.manual.clear()
     f.querySelectorAll('[data-corrected]').forEach(el=>delete el.dataset.corrected)
   }
-  ray.note(ray.activating()?'Native · edit Recommendation, then apply or cancel':'Browser · '+e.toolName+' activated')
+  ray.note('Browser · toolactivated · '+e.toolName+(ray.activating()?' · edit, apply or cancel':''))
   labelActivity('Browser · '+e.toolName)
   clearProposal(f)
   const note=document.createElement('small')

@@ -340,6 +340,8 @@ body.reading{overflow:hidden}
 .rayActions{padding:6px 12px;flex-wrap:wrap}
 #trace{color:var(--agent);flex:1 0 110px;text-align:right;font-weight:520}
 #compare summary{font-weight:600}
+#recentCalls{margin:10px 0;padding:10px 12px;background:#f5f4ff;border-radius:4px}
+#recentCalls ol{margin:4px 0 0;padding-left:2em;font:.77rem/1.6 var(--mono)}
 #compare[open]{flex-basis:100%}
 #compare pre{background:#f1f4f9;padding:8px}
 #compare p{margin:.55em 0}

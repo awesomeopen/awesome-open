@@ -38,7 +38,7 @@ Use a browser that supports WebMCP for native agent assistance. Manual editing, 
 
 ## Inspect the same form with X-Ray
 
-Open **X-Ray** beside the zoom controls. Point to **2.3d Recommendation** or select that cell on Gazebo. The display follows the numbered field into its editor. **How it works** shows the registration, schema and a sample argument. The trace shows events and revisions, keeping the contents of your draft out of the trace.
+Open **X-Ray** beside the zoom controls. Point to **2.3d Recommendation** or select that cell on Gazebo. The display follows the numbered field into its editor. **How it works** shows recent activity, a DOM scripting example, the registration, the schema and a sample argument. The trace shows events and revisions, keeping the contents of your draft out of the trace.
 
 | Approach | What the developer supplies | What happens here |
 | --- | --- | --- |

@@ -130,7 +130,7 @@ export function entryFields(d,x,n,options){
   const statuses=Object.entries(options).map(([k,t])=>`<option value="${k}" ${k===x.status?'selected':''}>${t}</option>`).join('')
   return `<div class="ruled">${grid(x,n,d.sections,false)}</div>
     <div class="judgment">
-      <label>Expert insight <small>· public, optional</small><textarea rows="1" id="insight" maxlength="1500" placeholder="What would you tell a colleague?">${h(x.insight)}</textarea></label>
+      <label>Expert insight <small>· public, optional</small><textarea rows="1" data-insight maxlength="1500" placeholder="What would you tell a colleague?">${h(x.insight)}</textarea></label>
       <label>Decision<select name="status">${statuses}</select></label>
     </div>
     <dialog id="entryInfo" aria-labelledby="infoTitle">
