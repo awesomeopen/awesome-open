@@ -130,7 +130,7 @@ export function entryFields(d,x,n,options){
   const statuses=Object.entries(options).map(([k,t])=>`<option value="${k}" ${k===x.status?'selected':''}>${t}</option>`).join('')
   return `<div class="ruled">${grid(x,n,d.sections,false)}</div>
     <div class="judgment">
-      <label>Expert insight <small>· public, optional</small><textarea rows="1" data-insight maxlength="1500" placeholder="What would you tell a colleague?">${h(x.insight)}</textarea></label>
+      <label>Expert insight <small>· public, optional</small><textarea rows="1" data-insight maxlength="1500" placeholder="What's awesome about this tool?">${h(x.insight)}</textarea></label>
       <label>Decision<select name="status">${statuses}</select></label>
     </div>
     <dialog id="entryInfo" aria-labelledby="infoTitle">
@@ -162,7 +162,9 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
   const read=block('Research','Imperative WebMCP','search')+
     tool('sources','Find lists','book',disabled)+tool('discover','Find projects','search',disabled)+
     tool('read','Read draft','read',!d?first:'')+tool('checks','Check links','link',disabled||(!d.items.some(x=>x.url)?'Add a URL to check a link.':''))+
-    `<div class="index"><span>Source index</span><p>${index.sources.length} Awesome Lists</p>
+    `<div class="index"><span>Source index</span><p>${index.sources.length} Awesome Lists · ${index.sources.reduce((n,s)=>n+s.entries.length,0).toLocaleString('en-US')} links</p>
+    <p>Snapshot · ${h(index.date)}</p>
+    <div id="inspectRows"></div>
     ${ranks.length?`<p>${ranks.length} related list${ranks.length===1?'':'s'}</p>`:''}
     <div id="progress"></div><div id="results"></div></div>`
   const forms=block('Forms','Declarative WebMCP','rows')+

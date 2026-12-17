@@ -26,7 +26,7 @@
     <section id="xray" aria-label="WebMCP X-Ray" hidden>
       <div class="row inspected">
         <div><strong id="mapping"></strong><span id="origin"></span></div>
-        <button type="button" id="pair" class="link">Inspect Expert insight</button>
+        <button type="button" id="pair" class="link">Inspect expert insight (user input)</button>
       </div>
       <div class="traces">
         <div class="lookupTrace">
@@ -40,8 +40,12 @@
       </div>
       <div class="row rayActions">
         <button type="button" id="compare" aria-controls="explain" aria-expanded="false">How it works</button>
+        <div class="nativeAction">
+          <span id="nativeCue">Open a Gazebo proposal to edit</span>
+          <button class="compact yes" id="native" type="button" aria-describedby="nativeCue" disabled><i data-i="play"></i>Run native</button>
+          <button type="button" data-act="run-help" aria-label="About Run native" aria-haspopup="dialog" title="How the browser runs the proposal"><i data-i="help"></i></button>
+        </div>
         <span id="trace" role="status"></span>
-        <button class="compact outline" id="native" type="button">Try native</button>
       </div>
       <div id="explain" hidden>
         <div id="recentCalls" hidden><h3>Recent activity</h3><ol></ol></div>
@@ -56,13 +60,12 @@
         <h3>DOM scripting</h3>
         <p>A script has to find the control, change its value and trigger the events this page expects.</p>
         <pre id="domExample"></pre>
-        <p>Run example plays a local simulation. Try native calls the browser’s WebMCP tools with prepared inputs for Gazebo. Change the recommendation, apply it and check the readback above.</p>
       </div>
     </section>
   </div>
   <article id="workspace" aria-label="Editable Awesome List">
     <div class="register"></div>
-    <div class="sheethead"><span>FORM <b>AL–01</b></span><span id="edition">Awesome List</span><span id="stamp">Example</span></div>
+    <div class="sheethead"><span>FORM <b>AL–01</b></span><span id="edition">Awesome List</span><span id="stamp" hidden></span></div>
     <div id="start">
       <form id="create" toolname="builder_start" tooldescription="Prepare a private Awesome List. Supply the brief and optionally title and seed links. The Expert reviews the visible form.">
         <div class="identity">

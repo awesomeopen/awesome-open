@@ -61,7 +61,7 @@ export function xray(getState,openEntry,reads,keepInView){
     $('#mapping').textContent=label
     $('#origin').textContent=!form?'Editor template':schema?'Browser schema':'From HTML'
     pair.hidden=!entry
-    pair.textContent=expert?'Inspect Recommendation':'Inspect Expert insight'
+    pair.textContent=expert?'Inspect recommendation (WebMCP)':'Inspect expert insight (user input)'
     $('#fieldRole').textContent=expert?'The Expert · public advice':'Declarative · HTML'
     $('#markup').textContent='<form toolname="'+name+'">\n  '+html
     $('#contract').textContent=summary
@@ -134,9 +134,11 @@ export function xray(getState,openEntry,reads,keepInView){
     showContract()
     const fresh=doc===original&&doc?.rev===1&&doc.example==='robotics'
     run.disabled=!!exercise||!!editing||playing||!supported||!fresh
-    const hint=!supported?'Native requires a WebMCP browser with tool execution.':!fresh?'Use a fresh robotics example to try native.':'Try native opens a Gazebo proposal for you to edit.'
-    run.title=hint
-    trace.textContent=receipt||hint
+    const cue=$('#nativeCue')
+    cue.textContent=exercise?'Gazebo proposal in progress':!supported?'Requires browser support for WebMCP execution':
+      !fresh?'Start with a fresh robotics draft':editing?'Apply or cancel your edit first':playing?'Wait for playback to finish':'Open a Gazebo proposal to edit'
+    run.title=run.disabled?cue.textContent:'Use browser tools to find sources, propose a Gazebo edit and read back your changes.'
+    trace.textContent=receipt
   }
   // Keep only bounded operation labels and counts, including when X-Ray is closed.
   // Collapse the nine simulated fills into one step so the lookup stays visible.
@@ -183,6 +185,7 @@ export function xray(getState,openEntry,reads,keepInView){
     setExplanation(false)
     const {doc}=getState()
     const item=doc.items.find(x=>x.name==='Gazebo')
+    let calls=0
     async function invoke(name,args){
       // Rediscover after the editor mounts. Never retain a stale form handle.
       let tool
@@ -197,6 +200,7 @@ export function xray(getState,openEntry,reads,keepInView){
       signal.throwIfAborted()
       const result=typeof response==='string'?JSON.parse(response):response
       if(!result?.ok)throw Error()
+      calls++
       return result
     }
     try{
@@ -208,10 +212,11 @@ export function xray(getState,openEntry,reads,keepInView){
       const proposal={name:item.name,url:item.url,section:item.section,status:item.status,description:example.description,evidence:item.evidence,revisit:'Check the sensor tutorial at the next Gazebo release'}
       const result=await invoke('builder_entry',proposal)
       if(getState().doc!==doc||result.revision!==doc.rev)throw Error()
+      const expected=item.description
       const read=await invoke('builder_draft',{query:''})
       const saved=read.rows.find(row=>row.id===item.id)
-      if(read.edition!==doc.id||read.revision!==result.revision||!saved||saved.description!==item.description.slice(0,650))throw Error()
-      note('Native · '+(saved.description===proposal.description?'proposal':'your correction')+' read back · r'+read.revision)
+      if(read.edition!==doc.id||read.revision!==result.revision||!saved||saved.description!==expected)throw Error()
+      note(calls+' WebMCP calls · '+(saved.description===proposal.description?'proposal':'your correction')+' read back · r'+read.revision)
     }catch{
       if(!signal.aborted)note('Native run interrupted · check the current form or replay the example.')
     }finally{

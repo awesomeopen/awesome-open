@@ -2,10 +2,30 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import {specimen,deploymentChoice,decideDeployment,personal,decisions,sheetRow,subjects,entryFields} from '../dist/workbench.mjs'
-import {validate,add,revisitHint,rankSources,suggest} from '../dist/model.mjs'
+import {validate,add,revisitHint,rankSources,suggest,sourceEvidence} from '../dist/model.mjs'
 import {project,publication} from '../dist/output.mjs'
 
 const index=JSON.parse(fs.readFileSync(new URL('../dist/sources.json',import.meta.url),'utf8'))
+test('source evidence compares current visible projects with pinned lines in the index',()=>{
+  const {items}=specimen('robotics',index)
+  const rows=sourceEvidence(items,index)
+  assert.equal(rows.length,16)
+  assert.equal(rows.filter(r=>r.kind==='URL').length,12)
+  assert.equal(rows.filter(r=>r.kind==='Name').length,4)
+  for(const {source,entry,link} of rows){
+    assert.ok(link.endsWith('/blob/'+source.revision+'/'+source.path+'#L'+entry.line))
+    assert.ok(source.entries.includes(entry))
+  }
+  const item=items.find(x=>x.name==='Gazebo')
+  assert.equal(sourceEvidence([item],index).length,3)
+  assert.equal(sourceEvidence([item],index,item.refs.map(r=>r.repo)).length,0)
+  item.url='https://example.org/new'
+  item.name='New project'
+  assert.ok(sourceEvidence([item],index).every(r=>r.kind==='Changed'))
+  item.refs=[{...item.refs[0],link:'https://example.org/unrelated'}]
+  assert.equal(sourceEvidence([item],index).length,0)
+})
+
 test('sample records and decisions stay out of personal briefs',()=>{
   for(const key of Object.keys(subjects)){
     const sample=specimen(key,index)

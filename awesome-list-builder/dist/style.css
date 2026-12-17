@@ -59,15 +59,20 @@ footer{justify-content:flex-end}footer svg,.under svg{width:15px;height:15px}
 #xrayToggle[aria-expanded=true]:hover{background:#373f51}
 #xrayToggle svg{stroke-width:2}
 .zoom button[aria-pressed=true]{color:#161d2b;background:white;box-shadow:0 1px 3px #18233826}
-#run button{background:#ffe575;border:1px solid #dbb427;color:#302500;min-height:39px;width:100%;margin-bottom:12px;box-shadow:0 1px 2px #3b2d0010}
-#run button:hover:not(:disabled){background:#ffdc45}
-#run svg{fill:currentColor;color:inherit;width:15px}
-#run button:disabled{background:transparent;border-color:var(--line)}
+#run:not(:empty),.nativeAction{display:flex;align-items:center;gap:4px}
+#run:not(:empty){margin-bottom:12px}
+#run .yes,#native{background:#ffe575;border:1px solid #dbb427;color:#302500;box-shadow:0 1px 2px #3b2d0010}
+#run .yes{min-height:39px;flex:1;padding-inline:5px;gap:5px}
+#run .yes:hover:not(:disabled),#native:hover:not(:disabled){background:#ffdc45}
+#run .yes svg,#native svg{fill:currentColor;color:inherit;width:14px}
+#run .yes:disabled{background:transparent;border-color:var(--line)}
+button[data-act=run-help]{padding:5px;color:var(--muted)}
 .under{margin:15px 0 0;color:#4f5968;font-size:.83rem}.under>span{gap:6px}
 #activity{flex:1;min-width:130px}
 #workspace{position:relative;overflow-anchor:none;transform-origin:50% var(--pivot,50%);transition:transform .24s ease;background:white;box-shadow:0 0 0 1px #c3cad3,0 2px 6px #25314912,0 9px 23px #2531490b;padding:clamp(20px,2.15vw,36px)}
 .register:before,.register:after{content:"";position:absolute;inset:-7px;pointer-events:none;background:linear-gradient(#6c7783 0 0) top left/11px 1px no-repeat,linear-gradient(#6c7783 0 0) top left/1px 11px no-repeat,linear-gradient(#6c7783 0 0) bottom right/11px 1px no-repeat,linear-gradient(#6c7783 0 0) bottom right/1px 11px no-repeat}
 .register:after{transform:scaleX(-1)}
+body:not(.form-mode) :is(.sheethead,.register){visibility:hidden}
 .sheethead,.credits,.footnote{color:#4f5b6c;font: .8rem/1.3 var(--mono);letter-spacing:.03em}
 .sheethead{padding-bottom:9px;border-bottom:2px solid var(--ink);text-transform:uppercase}
 .sheethead b{color:var(--ink);font-weight:700;font-size:1.06rem}
@@ -148,7 +153,9 @@ aside button[aria-disabled=true]:focus-visible:after{content:attr(data-reason);f
 #progress progress{width:100%;height:6px;accent-color:var(--form)}
 #fillProgress:has(#progress:not(:empty)){background:var(--form-fill);color:var(--form-ink);box-shadow:inset 3px 0 var(--form);padding:7px 10px;margin:8px 0}
 #desk:has(.running) :is(.decisions,.issues){display:none}
-#run small{display:block;color:var(--muted);font-size:.76rem;margin-top:5px}
+#inspectRows button{font-size:.85rem;margin-top:6px;color:var(--read-ink);text-decoration:underline}
+.evidenceRows p{font-size:.89rem;margin-top:8px}
+.evidenceRows strong{color:var(--read-ink)}
 .running .record.filling .ruled{outline:2px solid var(--form);outline-offset:-2px}
 .running .record.filling .cell{background:var(--form-fill)}
 #forms>.railhead svg,#forms>button svg{color:var(--form-ink)}
@@ -305,8 +312,8 @@ body.reading{overflow:hidden}
  nav .glasses img{width:36px}
  .zoom svg{display:none}
  .zoom{padding:2px}.zoom button{font-size:.825rem;padding:7px}
- #run button{font-size:.825rem;padding:6px 9px;gap:4px}
- #run button svg{display:none}
+ #run .yes{font-size:.825rem;padding:6px 9px;gap:4px}
+ #run .yes svg{display:none}
  .sheethead,.credits,.footnote{font-size:.75rem;letter-spacing:0}
  .sheethead b{font-size:.85rem}.sheethead{flex-wrap:wrap;gap:5px}
  #edition{max-width:45%}
@@ -330,7 +337,7 @@ body.reading{overflow:hidden}
  nav button{padding:6px}
  .brand{display:none}nav{flex:1;justify-content:space-between}
  .zoom button{font-size:.78rem;padding:7px 5px}
- #run button{font-size:.79rem;padding:6px}
+ #run .yes{font-size:.79rem;padding:6px}
  .readerbar button{font-size:.8rem;padding:6px}
  .question{padding:8px}
 }
@@ -349,7 +356,11 @@ body.reading{overflow:hidden}
 #xray[data-phase=lookup] .lookupTrace,#xray[data-phase=fill] .formTrace{box-shadow:inset 0 0 0 2px var(--tone)}
 .traces code,#explain pre{display:block;white-space:pre-wrap;font:.8rem/1.4 var(--mono);margin:4px 0;overflow-wrap:anywhere}
 .rayActions{position:sticky;top:0;background:white;padding:5px 12px;flex-wrap:wrap;gap:6px}
-#trace{color:var(--agent);flex:1 0 110px;text-align:right;font-size:.82rem;font-weight:520;overflow-wrap:anywhere}
+.nativeAction{margin-left:auto}
+#nativeCue{font-size:.84rem;color:var(--muted);margin-right:4px}
+#native{flex:none;padding-inline:9px}
+#trace:empty{display:none}
+#trace{color:var(--agent);flex:1 0 100%;text-align:right;font-size:.82rem;font-weight:520;overflow-wrap:anywhere}
 #compare{padding:5px 3px;font-size:.85rem;gap:8px}
 #compare:before{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
 #compare[aria-expanded=true]:before{transform:translateY(-1px) rotate(45deg)}
@@ -358,7 +369,7 @@ body.reading{overflow:hidden}
 #recentCalls{margin-top:10px;padding:10px 12px;background:#f5f4ff;border-radius:4px}
 #recentCalls h3{margin:0}
 #recentCalls ol{margin:4px 0 0;padding-left:2em;font:.8rem/1.6 var(--mono);overflow-wrap:anywhere}
-#explain pre{background:#f1f4f9;padding:8px}
+#explain pre{background:#f1f4f9;padding:8px;max-height:none;overflow:visible}
 #explain #declaration,#explain #arguments{background:var(--form-fill)}
 #explain #registration{background:var(--read-fill)}
 .expertField #explain :is(#declaration,#arguments){background:#fff8db}
@@ -377,6 +388,8 @@ html:has(#xray:not([hidden])){scroll-padding-top:350px}
 @media(max-width:550px){
  .traces{grid-template-columns:1fr}
  .inspected{align-items:baseline}
+ .nativeAction{margin-left:0;flex-wrap:wrap}
+ #nativeCue{flex-basis:100%}
  #trace{text-align:left;flex-basis:100%;order:2}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

@@ -1,6 +1,6 @@
 import {xray} from './xray.mjs'
 import {entryDescription,specimen,personal,deploymentChoice,decideDeployment,subjects,sheetRow,entryFields,decisions,instruments,readerView} from './workbench.mjs'
-import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl,entryKeys,manualFields} from './model.mjs'
+import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl,sourceEvidence,entryKeys,manualFields} from './model.mjs'
 import {icon,paint} from './icons.mjs'
 import {project,available,assets,output} from './output.mjs'
 import {register,readTool,signalReady,eventTarget} from './bridge.mjs'
@@ -103,14 +103,40 @@ function guard(action){
   action()
 }
 window.addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue=true}})
+function runHelp(){
+  show('Two ways to run the draft',`
+    <div><h3>Run example</h3><p>Watch the current draft fill in, one project at a time. Playback makes zero WebMCP calls. Your edits stay in the draft.</p></div>
+    <div><h3>Run native</h3><p>The Builder supplies a Gazebo suggestion. The browser runs <code>builder_sources</code> to find lists and <code>builder_entry</code> to open the suggestion for editing. After you apply changes, <code>builder_draft</code> reads back the saved text and revision.</p></div>
+    <p>Both use the same snapshot of public Awesome Lists. Run native needs a fresh robotics draft and a browser with WebMCP tool execution. A connected agent can also bring its own suggestions.</p>
+    <div class="divide"><h3>Try your own wording</h3><p>Put a distinctive phrase in the recommendation and apply it. Search for it in Preview. Under Publish → Review files, open Public files and find it in <code>site/list.json</code>.</p></div>`)
+}
+function inspectSources(){
+  const rows=sourceEvidence(visible(),index,d.ignored)
+  const counts=rows.reduce((n,row)=>{n[row.kind]++;return n},{URL:0,Name:0,Changed:0})
+  const summary=Object.entries(counts).filter(([,n])=>n).map(([kind,n])=>
+    kind==='Changed'?n+' changed':n+' '+(kind==='Name'?'name':'URL')+' match'+(n===1?'':'es')).join(' · ')
+  const groups=new Map()
+  for(const row of rows){
+    if(!groups.has(row.item))groups.set(row.item,[])
+    groups.get(row.item).push(row)
+  }
+  show('Source rows',`<div><h3>${summary}</h3>
+    <p>Snapshot · ${h(index.date)}. Open a line number to see the original link in GitHub.</p>
+    <small>URL matches use normalized links. Name matches point to a different URL.${counts.Changed?' Changed rows retain an earlier reference.':''} Use Check links to test availability.</small></div>
+    ${Array.from(groups,([item,matches])=>`<div class="divide evidenceRows">
+      <h3>${anchor(item.url,item.name)}</h3><small>${h(item.url)}</small>
+      ${matches.map(({source,entry,kind,link})=>`<p><strong>${kind}</strong> · ${anchor(link.replace('#L','?plain=1#L'),source.repo+' · L'+entry.line)}
+        ${kind==='URL'?'':'<br>'+h(entry.name)+' · '+anchor(entry.url,entry.url)}</p>`).join('')}
+    </div>`).join('')}`)
+}
 function help(){
-  show('How it works',`<p>Run the robotics example to see the project blocks turn into a list. Playback simulates WebMCP with local records. Use New list to start with your own title, brief or links.</p>
+  show('How it works',`<p><b>Run example</b> animates this draft in Form. <b>Run native</b> in X-Ray uses the browser’s WebMCP tools to open a Gazebo proposal and read back your changes.</p>
     <p>Form shows each project’s fields. Click a field to edit it in place. The information button opens sources, review timing and history. Press Escape to return. List folds the fields into readable recommendations. Switch views while editing to see the surrounding projects at either scale.</p>
     <p>Turn on X-Ray over List or Form. Select a recommendation to see the HTML and tool parameter. Compare it with Expert insight, where you write public advice in your own words.</p>
     <p>Light blue marks research, emerald marks form activity and purple marks the agent. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
-    <p>Local matching searches ${index.sources.length} sampled Awesome Lists. Matching projects appear in Preview immediately. Exclude any you want to leave out. Save a draft in this browser or download it privately. Publish prepares the files for your approval.</p>
+    <p><b>Where projects come from</b> · The Builder searches a snapshot of ${index.sources.length} public Awesome Lists from ${h(index.date)}. Inspect source rows to compare each match with the original GitHub line. Use New list to bring your own project names and HTTPS links. A connected agent can research other sources and propose entries.</p>
     <p><b>Browser agent</b> · ${toolState?.registered.length?toolState.registered.length+' read tools registered via '+toolState.provider+'.':'Manual editing available. WebMCP registration '+(toolState?.provider||'pending')+'.'} Ask a compatible browser agent to research the draft and fill an open form. Only share what you want the agent to see.</p>
-    <small>Source sample · ${h(index.date)}. Entries may include hosted products. Check eligibility and upstream licenses before publication.</small>`)
+    <small>Save a draft in this browser or download it privately. Publish prepares files for your approval. Check eligibility and upstream licenses before publication.</small>`)
 }
 function top(a,label,i){
   return `<button data-act="${a}" aria-label="${label}" title="${label}" ${a==='undo'&&!past.length?'disabled':''}>${icon(i)}<span>${label}</span></button>`
@@ -206,8 +232,16 @@ function channels(){
   ray.refresh()
   $('#research').innerHTML=read
   $('#forms').innerHTML=forms
-  const run=$('#run')
-  if(sampleName())run.innerHTML=button('run','Run example','play','yes')+'<small>Simulated · Local data</small>'
+  if(d&&!playback){
+    const count=sourceEvidence(visible(),index,d.ignored).length
+    if(count)$('#inspectRows').innerHTML=button('evidence','Inspect '+count+' source row'+(count===1?'':'s'),'','link')
+  }
+  if(sampleName()){
+    const run=$('#run')
+    run.innerHTML=button('run','Run example','play','yes')+
+      `<button type="button" data-act="run-help" aria-label="About Run example" aria-haspopup="dialog" title="Compare playback and browser tools">${icon('help')}</button>`
+    run.querySelector('[data-act=run]').title='Animate the current draft in Form. Playback makes zero WebMCP calls.'
+  }
   for(const b of all('#nav [data-act=publish],#nav [data-act=save],#nav [data-act=undo],#run [data-act=run]')){
     b.disabled=!!editing||!d||(b.dataset.act==='undo'&&!past.length)
     if(editing)b.title='Apply or cancel the open edit first.'
@@ -238,7 +272,8 @@ function controls(){
     <button data-act="help" aria-label="Help" title="How it works">${icon('help')}</button>
     <button data-act="preview" class="glasses" aria-label="Preview" title="Reader preview" ${personal?'disabled':''}><img alt="" src="mark.svg">Preview</button>
     <button data-act="publish" class="ink" ${personal?'disabled':''}>Publish</button>`
-  $('#stamp').textContent=sampleName()?'Example':d?'Draft · r'+d.rev:'New draft'
+  $('#stamp').hidden=!!sampleName()
+  $('#stamp').textContent=d?'Draft · r'+d.rev:'New draft'
   $('#edition').textContent=starter==='example'?sampleName():d?d.items.filter(available).length+' included · '+d.sections.length+' sections':'Awesome List'
   channels()
 }
@@ -323,13 +358,13 @@ function render(){
   const hidden=d.items.length-visible().length
   const pending=decisions(d).review
   paper.innerHTML=(starter?'':identity())+(!starter&&pending.length>1?questions():'')+sheet()+
-    (starter?`<div class="exampleline">${button('examples','Other examples','book','compact')}<span>Simulated WebMCP · Local data</span></div>`:
+    (starter?`<div class="exampleline">${button('examples','Other examples','book','compact')}</div>`:
     `<div class="divide line bottomtools">${button('section','Add section','add','compact')}
       ${hidden?button('hidden',hidden+' excluded or deferred','','compact'):''}
       ${button('rehearse','Try search','search','compact')}</div>`)
   if(!starter&&pending.length===1)$('#p-'+pending[0].id).insertAdjacentHTML('beforeend',questions())
   if(query)filter()
-  labelActivity(starter?'Run the example or type your own title and brief.':sampleName()?sampleName()+' example · Simulated WebMCP':'Local draft · '+(toolState?.registered.length?'WebMCP tools ready':'Manual editing'))
+  labelActivity(starter?'Run the example or type your own title and brief.':'Draft · r'+d.rev+' · '+(toolState?.registered.length?'WebMCP tools ready':'Manual editing'))
 }
 function locate(k){
   const el=$('#p-'+k)||$('#decision')
@@ -438,7 +473,7 @@ async function play(simulated){
   playback=controller
   controller.simulated=simulated
   const step=ms=>new Promise(resolve=>setTimeout(resolve,simulated?ms:ms/4))
-  const prefix=simulated?'Example · Simulated WebMCP · ':'Local matching · '
+  const prefix=simulated?'Playback · ':'Local matching · '
   const rows=visible()
   if(rows.length>12||!rows.length||!motionOK()){finish();return}
   morph(()=>{
@@ -487,11 +522,12 @@ async function play(simulated){
   if(!controller.signal.aborted)finish()
 }
 function finish(){
-  ray.note(playback.simulated?'Simulation complete · local example':'Local matching complete')
+  const example=playback.simulated
+  ray.note(example?'Playback complete · 0 WebMCP calls':'Local matching complete')
   const restore=$('#run')?.contains(document.activeElement)
   morph(()=>{
     stopPlayback()
-    starter='';distance='list';query=''
+    starter='';distance=example?'form':'list';query=''
     render()
   })
   if(restore)$('#run button')?.focus({preventScroll:true})
@@ -908,6 +944,8 @@ async function act(a,v,focusField){
   }
   if(a==='close')return close()
   if(a==='help')return help()
+  if(a==='run-help')return runHelp()
+  if(a==='evidence')return inspectSources()
   if(a==='stop'&&playback)return rewind()
   if(playback)finish()
   if(a==='zoom')return zoom(v)
@@ -920,7 +958,7 @@ async function act(a,v,focusField){
   switch(a){
     case 'open':case 'home':return menu()
     case 'new':return guard(()=>{startPersonal(true);create.elements.title.focus()})
-    case 'examples':return show('Try an example',`<p>Choose a sample to explore. Each uses the local source index and simulated WebMCP activity.</p>
+    case 'examples':return show('Try an example',`<p>Choose an editable draft. Each draws on the same snapshot of public Awesome Lists.</p>
       ${Object.entries(subjects).map(([key,name])=>button('sample',name,{robotics:'bot',data:'database',video:'film'}[key],'outline',key)).join('')}`)
     case 'sample':return guard(()=>pickSample(v))
     case 'run':return play(true)
@@ -1089,7 +1127,7 @@ const reads=[
   readTool('builder_draft','Read the visible draft by name or section with revision, current selection, exclusions and evidence. Read again before proposing a form change.',q=>({
     title:d?.title,edition:d?.id,revision:d?.rev,selection:editing?.k||selected||undefined,sections:d?.sections.slice(0,35).map(s=>({id:s.id,title:s.title,rule:s.rule})),
     rows:(d?.items||[]).filter(x=>(x.name+' '+x.description+' '+(x.insight||'')+' '+findSection(x.section).title).toLowerCase().includes(q.toLowerCase())).map(x=>({
-      id:x.id,name:x.name,url:x.url,description:x.description.slice(0,650),insight:x.insight||'',status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
+      id:x.id,name:x.name,url:x.url,description:x.description,insight:x.insight||'',status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
     }))
   }))
 ]
@@ -1145,7 +1183,7 @@ eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
   clearProposal(f)
   const note=document.createElement('small')
   note.className='tag agent-note'
-  note.textContent=ray.activating()?'Native example · try changing the recommendation':'Agent proposal · review before applying'
+  note.textContent=ray.activating()?'Native proposal · try changing the recommendation':'Agent proposal · review before applying'
   f.prepend(note)
   const initial=f===editing?.form?JSON.parse(editing.initial):{}
   f.querySelectorAll('[name]').forEach(el=>{

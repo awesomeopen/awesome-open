@@ -6,11 +6,13 @@ That last question is where an Expert earns a reader’s trust. The [Builder](ht
 
 ## Try one decision on five projects
 
-Under **The Expert**, choose **Run example**. Watch the light-blue lookup find sources, then follow the emerald form as nine project blocks fill in. This is a simulation using a pinned local index. **Stop** restores the previous view. **Preview** already includes all nine projects, including Gazebo, which the brief explicitly requested.
+The robotics draft opens with nine projects. Under **Source index**, choose **Inspect 16 source rows**. Twelve references match a project URL after normalization. Four match by name and point to another URL. Open a line number to compare the original entry at its pinned GitHub revision. Those references explain where a project appeared. The recommendation and its evidence come from a separate editorial record.
+
+Under **The Expert**, choose **Run example**. Playback animates the source lookup in light blue and fills the numbered blocks in emerald. It makes zero WebMCP calls. **Stop** restores the previous view. Playback finishes in **Form**. Choose **List** to read the recommendations together or **Preview** to search the public selection.
 
 Open **See the split**. Three guides describe simulation. Two walk through setup on physical robots. If that distinction matters to your readers, choose **Require hardware guides**. One answer gives five projects a home in two sections. **Keep together** preserves the broader grouping. **Undo** reverses either choice. Replay keeps your edits. The rule uses the linked guides as evidence of what a reader can learn there. **Check links** records a separate observation about whether a URL works.
 
-Add one **Expert insight** to a project you know. What would you tell a colleague before they try it? Apply the edit and search for your advice in **Preview**. The public HTML, Markdown and searchable data all carry that advice. The private draft keeps your reasons and reminders.
+Add one **Expert insight** to a project you know. What's awesome about this tool? Apply the edit and search for your advice in **Preview**. The public HTML, Markdown and searchable data all carry that advice. The private draft keeps your reasons and reminders.
 
 ## Make your own list
 
@@ -41,7 +43,7 @@ Use a browser that supports WebMCP for native agent assistance. Manual editing, 
 
 Start with **2.3d Recommendation** on Gazebo. Turn on **X-Ray**, then select that field. Follow the caption to its HTML control, the parameter `builder_entry.description` and the activity recorded when a proposal runs. The inspector labels the **Editor template** before you open a project. With an editor open, **Browser schema** shows parameter information returned by tool discovery. **From HTML** shows the mapping inferred directly from the controls when that schema is unavailable.
 
-Choose **Inspect Expert insight**. The public advice sits beside the recommendation, yet only the recommendation has a named tool parameter. **Inspect Recommendation** takes you back. Try this comparison before opening a project to explore the template, or while editing to focus the corresponding field in the sheet.
+Choose **Inspect expert insight (user input)**. The public advice sits beside the recommendation, yet only the recommendation has a named tool parameter. **Inspect recommendation (WebMCP)** takes you back. Try this comparison before opening a project to explore the template, or while editing to focus the corresponding field in the sheet.
 
 Open **How it works** for recent activity, the form declaration, the named parameters, the JavaScript registration and a DOM scripting example. The activity history retains operation names, counts, corrections and revision checks. Displayed example arguments use prepared text. Your field values stay out of the trace.
 
@@ -61,7 +63,16 @@ This excerpt shows the controls side by side. The Builder reads the unnamed text
 </form>
 ```
 
-**Try native** on a fresh robotics example in a browser with WebMCP registration, discovery and execution enabled. The exercise uses prepared arguments to call `builder_sources`, opens Gazebo and invokes `builder_entry` through the browser. Change the recommendation and choose **Apply changes**. A new `builder_draft` call checks the saved correction and revision. Try **Cancel** first to see the proposal disappear while the draft stays intact. The local simulation and manual editing work independently of browser support.
+### Check a change from input to export
+
+Choose **Run native** in X-Ray on a fresh robotics draft. Use a browser with WebMCP registration, discovery and execution enabled. Both buttons use the same snapshot of public Awesome Lists. The difference is who executes each step.
+
+1. The Builder supplies the robotics query. The browser calls `builder_sources` to look up lists.
+2. The Builder opens Gazebo. The browser calls the declarative `builder_entry` tool with a suggested recommendation. Add a phrase of your own and choose **Apply changes**. **Cancel** discards the proposal.
+3. The browser calls `builder_draft`. X-Ray reports three calls after the saved project, full recommendation and revision match.
+4. Search for your phrase in **Preview**. In **Publish → Review files → Public files**, open `site/list.json` to check the same record in the portable edition.
+
+The Builder supplies the inputs for this exercise. A connected agent can choose its own tools and inputs. You can also try the last step after a manual edit in any browser.
 
 ## Work with a browser agent
 

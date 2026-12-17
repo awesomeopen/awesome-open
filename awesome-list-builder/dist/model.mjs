@@ -45,6 +45,30 @@ export function canonical(s){
 export const rowUrl=(s,e)=>s.url+'/blob/'+s.revision+'/'+s.path+'#L'+e.line
 export const ref=(s,e)=>({repo:s.repo,link:rowUrl(s,e),date:s.date,section:e.section,revision:s.revision,license:s.license})
 export const matches=(x,e)=>canonical(x.url)===canonical(e.url)||key(e.name)===key(x.name)
+// Resolve only references present in this snapshot. A Markdown line may contain several links.
+export function sourceEvidence(items,index,ignored=[]){
+  const byLine=new Map(),rows=[],skip=new Set(ignored)
+  for(const source of index.sources){
+    if(skip.has(source.repo))continue
+    for(const entry of source.entries){
+      const line=rowUrl(source,entry)
+      if(!byLine.has(line))byLine.set(line,[])
+      byLine.get(line).push({source,entry})
+    }
+  }
+  for(const item of items){
+    const url=canonical(item.url)
+    for(const ref of item.refs){
+      const entries=byLine.get(ref.link)?.filter(x=>x.source.repo===ref.repo)
+      if(!entries?.length)continue
+      const exact=url&&entries.find(x=>canonical(x.entry.url)===url)
+      const named=entries.find(x=>key(x.entry.name)===key(item.name))
+      const match=exact||named||entries[0]
+      rows.push({item,...match,kind:exact?'URL':named?'Name':'Changed',link:ref.link})
+    }
+  }
+  return rows
+}
 export function tokens(s){
   return [...new Set(s.toLowerCase().match(/[\p{L}\d#+]+/gu)||[])].filter(w=>w.length>1&&!/^(an|in|on|at|my|us|to|of|it|by|is|as|the|awesome|from|list|with|open|and|for|include|want|use|that|are|make|create|build|tools|source|projects|this|software|developer|development)$/.test(w))
 }
