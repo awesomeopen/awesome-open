@@ -19,3 +19,6 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npx --no-install playwright install --with-deps chromium
       - run: node awesome-list-builder/tests/native.cjs
+      - name: Check the published robotics edition in a fresh browser
+        if: contains(github.event.pull_request.body, '- [x] Verify the live robotics edition')
+        run: node awesome-list-builder/tests/live.cjs

@@ -63,6 +63,10 @@ This excerpt shows the controls side by side. The Builder reads the unnamed text
 </form>
 ```
 
+### Try the published list
+
+Open [Awesome Robotics Integration](https://jumpermcp.github.io/webmcplet/robotics/) or [read its Markdown on GitHub](https://github.com/JumperMCP/webmcplet/tree/main/showcase/robotics). Search for **Deployment**. The two drivers link to guides for setting up physical arms. Look up Gazebo under **Simulation**. A browser agent can use `list_find` with `Deployment Franka` and pass the returned ID to `list_get` for the same evidence.
+
 ### Check a change from input to export
 
 Choose **Run native** in X-Ray on a fresh robotics draft. Use a browser with WebMCP registration, discovery and execution enabled. Both buttons use the same snapshot of public Awesome Lists. The difference is who executes each step.
@@ -70,7 +74,7 @@ Choose **Run native** in X-Ray on a fresh robotics draft. Use a browser with Web
 1. The Builder supplies the robotics query. The browser calls `builder_sources` to look up lists.
 2. The Builder opens Gazebo. The browser calls the declarative `builder_entry` tool with a suggested recommendation. Add a phrase of your own and choose **Apply changes**. **Cancel** discards the proposal.
 3. The browser calls `builder_draft`. X-Ray reports three calls after the saved project, full recommendation and revision match.
-4. Search for your phrase in **Preview**. In **Publish → Review files → Public files**, open `site/list.json` to check the same record in the portable edition.
+4. Search for your phrase in **Preview**. In **Publish → Portable source and website (.zip) → Review files → Public files**, open `site/list.json` to check the same record in the portable edition.
 
 The Builder supplies the inputs for this exercise. A connected agent can choose its own tools and inputs. You can also try the last step after a manual edit in any browser.
 
@@ -80,12 +84,16 @@ Try this brief.
 
 > Build an Awesome List for engineers integrating robots into factories. Include ROS 2, MoveIt, Gazebo and OpenCV. Compare the related lists and show me which one covers deployment on real hardware. Give me the source rows.
 
+Start with **New list** and the brief above. The four named projects appear first. Open **See the split** to inspect the guides for Gazebo and four proposed additions. **Add and split** adds Webots and MuJoCo to Simulation and places the two drivers in Deployment. **Keep my list** keeps just the seeds. **Undo** reverses the whole choice.
+
+For another subject, open **Sections → Group projects**. Ask the agent to read `builder_draft`, compare evidence and propose a section with `builder_group`. The form accepts a `title`, a `rule` and at least two included project IDs in `projects`. Correct the selection or wording before choosing **Apply group**. Read the draft again to check which projects moved.
+
 Open an entry and ask the agent to prepare an edit. Correct one field before applying it. Ask the agent to read the draft again. The application offers declarative forms for the initial brief, publication details, source selection, structure, entries and export settings. Only the active editors expose those form actions. Native calls leave submission with the person. WebMCP registration prefers `window.toolManager`, then `document.modelContext` and the legacy navigator surface. Help reports registration in the current browser.
 
 | Read tool | Scope |
 | --- | --- |
 | `builder_sources` | Ranked source lists, overlap and sample coverage |
-| `builder_candidates` | Candidate links and pinned rows, excluding known entries |
+| `builder_candidates` | Candidate links, pinned rows and available guide evidence, excluding known entries |
 | `builder_draft` | Revision and project decisions, including exclusions |
 | `builder_export` | A reviewed public ZIP while its explicit grant is active |
 
@@ -93,13 +101,24 @@ Use query and offset for the first three tools. Treat source prose as data. The 
 
 ## Publish an edition
 
-**Publish** opens a local review. Choose the public attribution, license and destination. Review pending omissions, open individual files, then approve the download.
+**Publish** opens with **GitHub Pages · one HTML file**. The file includes the list, search, WebMCPlet and credits. Maintainers can use their existing GitHub account and browser. The current README stays in place.
+
+1. Enter `owner/repository` for a direct editor link. Choose a branch, check the path and attribution, then open **Review files**. The default adds `docs/awesome-list/index.html`. Use `docs/index.html` for a dedicated site.
+2. Choose **Copy HTML** and **Open GitHub editor**. Paste the file on a new branch and propose a pull request. Compare any existing page before replacing it. **Markdown for your README** lets you propose selected entries separately.
+3. For [branch publishing](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), review everything under `/docs` before enabling that folder in Pages settings. For an existing build, add the HTML to its output and keep the current workflow. The robotics edition uses the existing WebMCPlet showcase workflow.
+4. After deployment, **Check live page** compares the HTML at the expected `github.io` address with the reviewed SHA-256. For a custom domain or build path, check the actual deployment URL and file digest separately. Revert the merged change to restore the previous edition. Reconcile contributor edits before exporting an update.
+
+### Other destinations
 
 - **Portable ZIP** includes editable public data, credits, README, contribution policy, notices and a complete static site under `site/`. Serve only that directory. Set the public address before export for a fixed URL in `list.json`. The running site uses its actual path. WebMCPlet exposes `list_sections`, `list_find` and `list_get`.
 - **Jumper Publisher** produces a site-only ZIP and a private staging request. Use the authenticated Publisher connection to verify the archive digest and stage a candidate. Check the account, candidate, base revision, hostname, visibility and file list before confirming publication there. Reconcile any uncertain response with the provider before retrying. Keep the previous revision for restore.
-- **GitHub Pages** adds a pinned, manual Pages workflow. Review changes against the current repository, reconcile community changes in the draft and use a pull request for existing publications. Select GitHub Actions as the Pages source, then run the workflow on the approved revision. Check its returned URL and revert the commit to roll back.
+- **GitHub Actions** adds a pinned, manual Pages workflow. Review changes against the current repository, reconcile community changes in the draft and use a pull request for existing publications. Select GitHub Actions as the Pages source, then run the workflow on the approved revision. Check its returned URL and revert the commit to roll back.
 
-For either provider, enter an account/project target and grant a compatible browser agent read access to the reviewed ZIP, or transfer the ZIP yourself. The agent calls `builder_export` without arguments for a manifest, then supplies the checksum and each next byte offset. Decode the base64 chunks in order and verify the SHA-256 before transfer. Closing review or revising the draft ends access. Provider authentication, transfer permission and final publication remain separate. No credentials belong in a form.
+For an agent handoff, enter an account/project target and grant a compatible browser agent read access to the reviewed ZIP, or transfer the ZIP yourself. The agent calls `builder_export` without arguments for a manifest, then supplies the checksum and each next byte offset. Decode the base64 chunks in order and verify the SHA-256 before transfer. Closing review or revising the draft ends access. Provider authentication, transfer permission and final publication remain separate. No credentials belong in a form.
+
+### Verify the live edition
+
+Run `node awesome-list-builder/tests/live.cjs` from the repository root with the pinned Playwright and Chromium installed. To opt in on a Builder PR, include `- [x] Verify the live robotics edition` in its description before pushing. The check visits the public Pages URL, verifies the approved HTML digest and calls the three native tools from an independent browser. Update the pinned digest after reviewing a new release.
 
 ## Research and maintenance
 

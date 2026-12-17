@@ -65,6 +65,12 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 **Visual cues.** The Expert initiates the example. Report progress at the instrument doing the work. Connect light-blue lookup and results to the emerald form and the block being filled, then leave one yellow choice. Keep resting Form neutral, prefill outlines in the expanded editor and the Section selector in the shared grid. Let purple serve branding and primary actions as well as agent activity. Preserve reduced motion and keyboard access. Keep the original Awesome glasses and the visible Preview label. Keep search, credits and publishing useful with X-Ray off.
 
+### From a fresh brief to an editorial decision
+
+Start a personal list with the four projects in the industrial robotics brief. Preserve those four seeds as a useful first draft. When the enabled sources and linked guides support the distinction, offer **See the split**. Pair each proposed addition with its guide. Gazebo, Webots and MuJoCo teach simulation. The Universal Robots and Franka guides cover setup on physical arms. The Expert decides what qualifies for Deployment. **Add and split** applies that standard to all five projects and grows the edition from four entries to eight. **Keep my list** preserves the original scope. Undo restores the prior state in one action.
+
+The evidence comes from the pinned index and a curated set of guide URLs. Keep the suggestion conditional on the draft and its source choices. Respect exclusions, corrections and existing section rules. On other subjects, **Sections → Group projects** lets the Expert or an agent propose a new section for multiple included projects. The declarative `builder_group` form accepts the title, editorial rule and project IDs from `builder_draft`. Show the names, source links and impact before applying. Keep the proposal editable and reject stale revisions. Read back the applied change. One answer should express a useful distinction for readers.
+
 ### Let a visitor check the work
 
 **Separate the data from the demonstration.** Open an unpublished robotics draft. The source index shows the date and size of a snapshot of public Awesome Lists. Offer the original GitHub lines for the draft’s references and distinguish matching destinations from similar names. Explain in Help how the Expert can add their own links and ask a connected browser agent to look beyond the snapshot. Keep editorial recommendations, source references and link checks distinct.
@@ -205,7 +211,7 @@ Opening **Publish** previews the proposed settings and the effect of the action.
 | --- | --- |
 | Site and repository | Awesome Robotics Integration · `awesome-robotics-integration` |
 | Publisher and attribution | Confirm agency name, homepage, credits and source links |
-| Destination | Download ZIP, Jumper Publisher on Cloudflare, GitHub Pages |
+| Destination | GitHub Pages, portable ZIP, GitHub Actions or Jumper Publisher on Cloudflare |
 | Address | Show exact account, project, public URL, visibility and any custom domain requiring verification |
 | Discovery | WebMCPlet read tools and search panel enabled by default. Optional GitHub stars show observation date and missing coverage |
 | Stewardship | Choose publication license, contribution policy, maintainer contact and update instructions |
@@ -279,7 +285,7 @@ Use one versioned editorial snapshot to generate all outputs. Produce the human-
 | --- | --- |
 | Portable source bundle | `README.md`, `CONTRIBUTING.md`, selected license and notices, public provenance, reproducible source data, build settings and update instructions |
 | Deployable site | `index.html`, `list.json`, pinned `webmcplet.js`, runtime license, styles and approved assets. Include the site directory ready for static hosting |
-| GitHub option | A reviewed, version-pinned Pages workflow and a documented method for incorporating accepted contributor edits into the next edition |
+| GitHub Pages | A self-contained HTML file with embedded search, records and credits. Offer Markdown separately and a pinned workflow for dedicated repositories. |
 | Private working copy | Draft, source snapshots, decisions, pending conflicts, private review report and destination history. Export separately on request |
 
 Choose one authoritative editing source per publication. For a GitHub-managed edition, reconcile changes to the README and supporting data against the last exported commit before writing another revision. Show a diff and route conflicts to the Expert. Never silently overwrite community contributions. Record the content revision and deployment receipt separately for each target.
@@ -296,11 +302,19 @@ After restyling, check keyboard navigation, stable links and the three read tool
 
 ### Deployment options
 
-1. **ZIP first.** Generate the portable source and prebuilt site without an account. Verify a clean extraction served under both a root and a project subpath. Offer a separate private draft export for resuming work.
-2. **Jumper Publisher on Cloudflare.** Prototype a signed-in handoff to the existing staging and publication service. Its current connector supports private candidates, revision-based publication, export and restore. Verify a supported application interface, tenant isolation, hostname ownership, project quotas and rollback before offering self-service hosting. Require explicit staging permission, then present the exact candidate, destination and public file list for approval. [Cloudflare static asset deployment](https://developers.cloudflare.com/workers/static-assets/direct-upload/)
-3. **GitHub and Pages.** After account authorization, choose owner, repository, visibility and branch. Show the proposed commit or PR. Use a reviewed workflow to generate and deploy the site, verifying Pages configuration and the final URL. For existing repositories use a PR by default. Offer export when account permissions prevent setup. [Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) · [Pages API](https://docs.github.com/en/rest/pages/pages)
+**GitHub Pages comes first.** Maintainers already review Awesome Lists in GitHub. Asking them to set up a second service at the finish would make the showcase look like an installation pitch. Let them inspect a working list, see the diff and use their usual merge process. The reader and maintainer can use ordinary browsers.
 
-A founder may ultimately use GitHub for contributions and Cloudflare for the public domain. Release one integrated destination first. Prefer Publisher if the authenticated handoff proves viable. Keep access tokens outside exported files and browser-visible tool parameters. Bind approval to account, destination and content digest. Repeated clicks or retries must resolve to the same operation. If a provider succeeds and verification stalls, reconcile the operation before retrying. Show partial success per destination. Preserve the last working revision for rollback.
+1. **One HTML file.** Review the file, owner, repository, branch and intended path. Default to `docs/awesome-list/index.html` alongside an existing README. Offer `docs/index.html` for a dedicated site. Copy the HTML into GitHub’s editor and propose a pull request. Offer the public Markdown separately. For [branch publishing](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), review the complete contents of the selected folder. Preserve an existing build by placing the file in its output.
+2. **Portable ZIP and GitHub Actions.** Keep the public source, prebuilt site and separate private draft download available. Test clean extraction at both root and subpath. Offer a reviewed [Pages workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) for a dedicated repository.
+3. **Jumper Publisher.** Offer the site-only archive and staging request for a managed Cloudflare destination. Require explicit staging permission. Verify the account, revision, hostname, visibility and files before the owner publishes the candidate. Validate tenant isolation, quotas and restore before self-service hosting.
+
+The Builder prepares a local review. An explicit, revocable grant lets a connected agent retrieve that archive by checksum. GitHub or Publisher handles authentication and publication approval. Keep credentials out of fields and exports. Confirm permissions, destination and digest again before writing. **Check live page** compares the bytes at the expected GitHub Pages URL with the reviewed HTML digest. For custom routes, verify the provider’s actual URL separately. Reconcile uncertain outcomes before retrying. Retain the previous revision for rollback.
+
+### Robotics publication pilot
+
+[Public list](https://jumpermcp.github.io/webmcplet/robotics/) · [GitHub README and HTML](https://github.com/JumperMCP/webmcplet/tree/main/showcase/robotics) · [Reviewed change](https://github.com/JumperMCP/webmcplet/pull/27) · [Deployment](https://github.com/JumperMCP/webmcplet/actions/runs/49959999527)
+
+The Builder generated both editions from a fresh robotics brief and the hardware rule. Eight projects carry eight guide links and fifteen pinned source references. An authorized GitHub connection delivered the files through the existing WebMCPlet workflow alongside Composio and CFE. The Builder’s native tests exercise the editable brief, readback, grouping and revocable archive handoff with controlled destinations. The public release uses a separate GitHub operation. A continuous connected-agent recording, a rollback rehearsal and a second maintenance cycle remain separate acceptance checks.
 
 ## 9. Delivery and acceptance
 
@@ -355,8 +369,8 @@ Record without cuts, restarts or time compression. Keep the Builder visible when
 | 5. Pleasure | Ask which evidence counts for Deployment. One decision sorts five entries. Show the result and the single Undo action. |
 | 6. Continuity | The Expert corrects an evidence link and confirms an exclusion. The agent rereads the draft. Show the correction and exclusion surviving the rerun as the yellow mark clears. |
 | 7. Reader view | The pink glasses reveal the guide, credits and search. Toggle back to the same entry and inspect any outstanding warnings. |
-| 8. Approval | The Expert opens Publish, checks the exact edition and destination and selects Confirm publication. |
-| 9. Delivery | The panel shows the public address. Open it in a fresh browser session alongside the draft |
+| 8. Approval | The Expert opens Publish, checks the exact edition and destination, then reviews and approves the pull request in GitHub. |
+| 9. Delivery | Open the deployed Pages URL in a fresh browser alongside the draft. Verify the reviewed HTML digest |
 | 10. Reuse | A second agent retrieves the moved project from the published list. Show the corrected section and follow the project link |
 
 Hold the correction long enough for a viewer to read it and recognize it in the published result. Label imperative research, application-generated previews and native form filling accurately. Use recorded behavior for the post and reserve performance claims for measured trials.
