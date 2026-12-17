@@ -745,7 +745,8 @@ function groupProjects(){
     const ids=new Set(new FormData(form).getAll('projects'))
     const chosen=rows.filter(x=>ids.has(x.id))
     $('#groupSummary').textContent=chosen.length?'Move '+chosen.length+' to '+(form.elements.title.value.trim()||'the new section')+' · '+chosen.map(x=>x.name).join(', '):'Choose at least two projects. Their links and recommendations stay intact.'
-    form.querySelector('.primary').disabled=chosen.length<2
+    // Chrome needs an enabled submit button to propose a declarative edit.
+    form.querySelector('[name=projects]').setCustomValidity(chosen.length<2?'Choose at least two projects.':'')
   }
   form.oninput()
 }
