@@ -110,6 +110,7 @@
 | [OpenRouter](https://openrouter.ai/docs/quickstart) | Unified API for accessing language models from multiple providers. |
 | [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | Sandbox runtime for AI agents. |
 | [OpenScholar](https://github.com/AkariAsai/OpenScholar) | Retrieval-augmented language-model pipeline that searches scientific papers and synthesizes source-grounded answers. |
+| [Opensky](https://github.com/saadkamal/opensky) | Desktop AI agent for controlling applications by voice or text on macOS, Windows, and Linux. |
 | [OpenSLA](https://github.com/yang-ai-lab/OpenSLA) | Sensor-language-action models that predict structured actions and describe sensor states from signals and text. |
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | Models and tooling for video generation. |
 | [OpenSpiel](https://github.com/google-deepmind/open_spiel) | Game environments and algorithms for reinforcement-learning, search, and multi-agent research. |
@@ -719,6 +720,7 @@
 | [OpenSport](https://github.com/AirWan-dev/OpenSport) | Flutter fitness-app scaffold with local storage, navigation, and activity-map views; workout logging and GPS recording are planned. |
 | [OpenTrainer](https://github.com/janpetr93/OpenTrainer) | Local indoor cycling app with Bluetooth trainer control, interval workouts, a training calendar, and MCP planning tools. |
 | [OpenVitals](https://github.com/zmeyer44/OpenVitals) | Health-record ingestion, normalization, biomarker tracking, and wearable-data dashboards. |
+| [Open Wearables](https://github.com/the-momentum/open-wearables) | Self-hosted platform for integrating wearable-device and health-app data into a shared schema and REST API. |
 
 ## OS & Firmware
 
