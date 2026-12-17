@@ -65,12 +65,22 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 **Visual cues.** The Expert initiates the example. Report progress at the instrument doing the work. Connect light-blue lookup and results to the emerald form and the block being filled, then leave one yellow choice. Keep resting Form neutral, prefill outlines in the expanded editor and the Section selector in the shared grid. Let purple serve branding and primary actions as well as agent activity. Preserve reduced motion and keyboard access. Keep the original Awesome glasses and the visible Preview label. Keep search, credits and publishing useful with X-Ray off.
 
+### Let a visitor check the work
+
+**Separate the data from the demonstration.** Open an unpublished robotics draft. The source index shows the date and size of a snapshot of public Awesome Lists. Offer the original GitHub lines for the draft’s references and distinguish matching destinations from similar names. Explain in Help how the Expert can add their own links and ask a connected browser agent to look beyond the snapshot. Keep editorial recommendations, source references and link checks distinct.
+
+**Name the action that runs.** Run example animates the draft in Form. The Builder supplies the sequence and makes zero WebMCP tool invocations for playback. Stop restores the starting view. Finish in Form, including with reduced motion. Let the Expert choose when to switch to List. Keep the space above List’s title clear and reserve the numbered header for Form. Remove the Example stamp and the general simulation label.
+
+**Make the distinction testable.** Place a yellow **Run native** beside “Open a Gazebo proposal to edit” in X-Ray. Explain both buttons at the point of use and in Help. The native exercise uses a fixed proposal, calls the browser’s registered source tool, opens the declarative entry tool for correction and checks the applied wording and revision through a separate draft read. Show the outcome only after that read succeeds. X-Ray labels playback and browser activity separately. Preserve cancellation and keep help accessible when native execution is unavailable.
+
+**Follow your own words.** Have a visitor use a distinctive phrase in a recommendation, apply it, search for it in Preview and inspect the same record in the export. This works with manual editing too. The Expert insight prompt is “What's awesome about this tool?” Use **Inspect recommendation (WebMCP)** and **Inspect expert insight (user input)** to show the different controls. Let the full X-Ray explanation scroll as a single surface.
+
 ### Horror, relief, pleasure
 
 | Moment | What the Expert sees | Why it matters |
 | --- | --- | --- |
 | Horror | A white sheet on a light grey desk. **Form AL–01** already looks like an Awesome List. Under the title and audience, numbered blocks repeat for ROS 2, MoveIt, Gazebo and OpenCV. A line reads **Complete one block per project.** | The repeated fields make the cost of a hundred projects obvious at a glance. The Expert can act immediately. |
-| Relief | Research finds sources. Fields fill in place. As each entry takes shape, its boxes and evidence rows fold into a readable recommendation. A few thin yellow outlines remain. | Visible paperwork creates tension. Watching it disappear feels like work already done. A small amount of yellow says “this needs me” and shows how little remains. |
+| Relief | Research finds sources. Fields fill in place. Each project block fills in place. The Expert can fold the sheet into readable recommendations with List. A few thin yellow outlines remain. | Visible paperwork creates tension. Watching it disappear feels like work already done. A small amount of yellow says “this needs me” and shows how little remains. |
 | Pleasure | The Expert decides what counts as real deployment evidence and which lesson from a factory trial would help another engineer. | Those choices give the guide its point of view. The Expert spends time on the part they came to do. |
 
 **HITL out, pleasure in.** A thousand human-in-the-loop confirmations would give the Expert a second clerical job. Let the agent collect evidence, group clear duplicates and prepare routine cases under agreed rules. Group routine changes for review and let the Expert inspect or undo any of them. Ask for judgment where it changes a recommendation, resolves conflicting evidence or sets policy. Keep explicit approval for publication.
@@ -79,7 +89,7 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 ### The desktop workbench
 
-**Start in the document.** On a first visit show a muted, clearly marked robotics example in Form. The Expert can try the example, replace it with their own subject and seed links, or give a brief once through their browser agent. Keep sample records separate from a personal draft. Let the Expert start editing while research continues.
+**Start in the document.** On a first visit show the muted robotics draft in Form and label the playback control Run example. The Expert can try the example, replace it with their own subject and seed links, or give a brief once through their browser agent. Keep sample records separate from a personal draft. Let the Expert start editing while research continues.
 
 **Keep instruments in place.** Center the sheet on a light grey desktop. Keep research on the left, form tools on the right and **Publish** within reach. Show which selection each instrument acts on. Dim an unavailable tool in its usual position and give the reason on focus or hover. Let the browser agent handle conversation. The five activities can overlap, with direct access in any order. Keep the workbench free of chat sidebars, compulsory tours and Next buttons.
 
@@ -136,7 +146,7 @@ The Expert can save a draft, reopen it and finish without an agent. Changing an 
 
 ### The first five minutes
 
-1. Open the robotics example or supply the brief and four seeds once. Keep the title, audience and seed names in view as the project blocks fill and fold into the list. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
+1. Open the robotics example or supply the brief and four seeds once. Keep the title, audience and seed names in view as the project blocks fill. Let the Expert select List to fold the sheet. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
 2. As research arrives, show one finding that could change the guide. Two lists might cover simulation well and offer little deployment guidance. Show the source rows, the suggested emphasis and its effect on the draft. Use the actual finding in a live run.
 3. Ask whether Deployment requires setup instructions for real hardware. Show the evidence and name the affected projects. The Expert can split five entries into two sections, keep the group together, or continue editing. Gazebo remains included in every case.
 4. Group the clear cases by rule. Show how many entries change, a representative example, the evidence and a link to inspect the whole group. Surface borderline cases separately. The Expert can correct a link in place, defer a candidate or accept a group. Keep working on independent entries while a question is open.
