@@ -43,7 +43,7 @@ header{position:sticky;top:0;background:#fff;z-index:5;border-bottom:1px solid v
 .brand:hover:not(:disabled){background:transparent}
 nav{gap:5px}
 nav .glasses{margin-left:6px;gap:8px;border:1px solid #c7cdd6}
-.glasses img,.readerbar img{width:45px;image-rendering:pixelated}
+.glasses img,.readerbar img{width:36px;height:auto}
 nav .ink{margin-left:5px}
 footer{background:#fafbfc;border-top:1px solid var(--line);font-size:.85rem;margin-top:auto}
 footer>*{gap:7px;color:var(--muted);text-decoration:none}
@@ -142,7 +142,18 @@ aside button[aria-disabled=true]:focus-visible:after{content:attr(data-reason);f
 .expert{--cue:var(--human);margin-top:26px}
 #progress:not(:empty){display:grid;gap:4px;font-size:.87rem;overflow-wrap:anywhere}
 #progress progress{width:100%;height:6px;accent-color:var(--agent)}
-#progress:not(:empty)~:is(.decisions,.issues){display:none}
+#fillProgress:has(#progress:not(:empty)){background:#edf3ff;box-shadow:inset 3px 0 var(--form);padding:7px 10px;margin:8px 0}
+#desk:has(.running) :is(.decisions,.issues){display:none}
+#run small{display:block;color:var(--muted);font-size:.76rem;margin-top:5px}
+.running .record.filling .ruled{outline:2px solid var(--form);outline-offset:-2px}
+.take{display:block;color:var(--ink);margin-top:4px}
+.take b{font-size:.82rem;background:#fff1ab;padding:1px 4px}
+.policy{display:grid;justify-content:stretch;gap:8px}
+.policy .line{flex-wrap:wrap}
+.policy details{font-size:.84rem}
+.policy details[open]{flex-basis:100%}
+.policy details p{margin:6px 0 0}
+.policy details b{display:inline;margin-right:10px}
 .decisions{display:grid;gap:3px;font-size:.85rem;color:var(--muted);overflow-wrap:anywhere;margin-top:4px}
 .decisions strong{color:var(--ink)}
 .decisions button{justify-content:flex-start;padding:5px 0;font-size:.85rem;text-align:left}
@@ -314,5 +325,37 @@ body.reading{overflow:hidden}
  #run button{font-size:.79rem;padding:6px}
  .readerbar button{font-size:.8rem;padding:6px}
  .question{padding:8px}
+}
+#xrayToggle{gap:7px;border:1px solid #bdc6d6;background:#f8fafc}
+#xrayToggle span{font:600 .82rem var(--mono)}
+#xrayToggle[aria-expanded=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#xray{flex:1 0 100%;min-width:0;border:1px solid #bdc6d6;border-radius:6px;background:white;font-size:.81rem;overflow:auto;max-height:46vh;overscroll-behavior:contain}
+.traces{display:grid;grid-template-columns:1fr 1.12fr}
+.traces>div{background:var(--read-fill);border-top:3px solid var(--read);padding:8px 12px;min-width:0;overflow-wrap:anywhere}
+.traces>div+div{background:#f1f5ff;border-color:var(--form)}
+.traces strong{color:var(--read-ink)}
+#mapping{color:#144bbd}
+.traces span{color:var(--muted)}
+.traces code,#compare pre{display:block;white-space:pre-wrap;font:.78rem/1.4 var(--mono);margin:4px 0;overflow-wrap:anywhere}
+.rayActions{padding:6px 12px;flex-wrap:wrap}
+#trace{color:var(--agent);flex:1 0 110px;text-align:right;font-weight:520}
+#compare summary{font-weight:600}
+#compare[open]{flex-basis:100%}
+#compare pre{background:#f1f4f9;padding:8px}
+#compare p{margin:.55em 0}
+html:has(#xray:not([hidden])){scroll-padding-top:320px}
+@media(max-width:1100px){
+ .traces code{font-size:.71rem}
+}
+@media(max-width:670px),(max-height:630px){
+ .toolbar:has(#xray:not([hidden])){position:static}
+ html:has(#xray:not([hidden])){scroll-padding-top:80px}
+ #xray{max-height:none}
+}
+@media(max-width:550px){
+ .traces{grid-template-columns:1fr}
+ #xrayToggle span{display:none}
+ #xrayToggle{padding-inline:6px}
+ #trace{text-align:left;flex-basis:100%;order:2}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

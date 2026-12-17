@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
-import {specimen,personal,decisions,sheetRow,subjects,entryFields} from '../dist/workbench.mjs'
+import {specimen,deploymentChoice,decideDeployment,personal,decisions,sheetRow,subjects,entryFields} from '../dist/workbench.mjs'
 import {validate,add,revisitHint,rankSources,suggest} from '../dist/model.mjs'
 import {project,publication} from '../dist/output.mjs'
 
@@ -9,15 +9,16 @@ const index=JSON.parse(fs.readFileSync(new URL('../dist/sources.json',import.met
 test('sample records and decisions stay out of personal briefs',()=>{
   for(const key of Object.keys(subjects)){
     const sample=specimen(key,index)
-    assert.equal(decisions(sample).count,1)
+    const pending=key==='robotics'?0:1
+    assert.equal(decisions(sample).count,pending)
     const edition=project(sample).doc
-    assert.equal(edition.items.length,sample.items.length-1)
+    assert.equal(edition.items.length,sample.items.length-pending)
     assert.ok(sample.sections.length>=2)
     assert.equal(edition.sections.length,sample.sections.length)
     for(const s of sample.sections){
       const included=sample.items.filter(x=>x.section===s.id&&x.status==='included')
       assert.ok(included.length>=2,s.title)
-      assert.ok(included.every(x=>x.evidence===x.url&&(x.origin!=='Example'||x.refs.length)),s.title)
+      assert.ok(included.every(x=>x.evidence&&x.evidence!==x.url&&(x.origin!=='Example'||x.refs.length)),s.title)
     }
     assert.equal(personal({brief:sample.brief},index).items.length,4)
     assert.equal(decisions(personal({brief:sample.brief},index)).count,0)
@@ -78,6 +79,7 @@ test('a new list goes directly to the reader and export with only real exception
 test('ten and a hundred entries with the same exception ask the same question',()=>{
   for(const n of [10,100]){
     const d=specimen('robotics',index)
+    d.items.find(x=>x.name==='Gazebo').status='review'
     for(let i=d.items.length;i<n;i++)add(d,{name:'Project '+i,url:'https://example.org/'+i},'Middleware')
     assert.equal(decisions(d).count,1)
     assert.equal(decisions(d).ready[0].name,'Gazebo')
@@ -93,11 +95,14 @@ test('ten and a hundred entries with the same exception ask the same question',(
 
 test('reader and ZIP share sanitized public records and the styling handoff',()=>{
   const d=specimen('robotics',index)
-  d.brief=d.items[1].reason='private note'
+  d.items.find(x=>x.name==='Gazebo').status='excluded'
+  d.items[1].insight='Public <script>alert(1)</script>'
+  d.brief=d.items[1].reason=d.items[1].revisit='private note'
   d.items[0].description='<script>alert(1)</script>'
   const {html,readme,body}=publication(project(d))
   assert.ok(html.includes(body))
   for(const text of [html,readme,body])assert.doesNotMatch(text,/private note|Gazebo|<script>alert/)
+  for(const text of [html,readme,body])assert.match(text,/Expert insight.*Public/)
   assert.match(readme,/Ready for your agent to style/)
   assert.match(readme,/Tailwind CSS/)
   const blank=sheetRow(d.items[0],d.sections[0],1,true)
@@ -121,4 +126,45 @@ test('Form and Close-up share field labels and respect per-field corrections',()
   assert.doesNotMatch(JSON.stringify(project(d)),/After the trial|manual/)
   x.manual='url'
   assert.throws(()=>validate(d))
+})
+
+test('one optional rule splits five documented projects and survives reopening',()=>{
+  for(const split of [false,true]){
+    const d=specimen('robotics',index)
+    const {simulation,hardware}=deploymentChoice(d)
+    assert.deepEqual(simulation.map(x=>x.name),['Gazebo','Webots','MuJoCo'])
+    assert.equal(hardware.length,2)
+    assert.equal(project(d).doc.items.length,9)
+    decideDeployment(d,split)
+    const copy=validate(JSON.parse(JSON.stringify(d)))
+    assert.equal(deploymentChoice(copy),undefined)
+    assert.equal(project(copy).doc.items.length,9)
+    assert.deepEqual(copy.sections.map(s=>copy.items.filter(x=>x.section===s.id).length),split?[2,3,2,2]:[2,5,2])
+    assert.throws(()=>decideDeployment(copy,split))
+  }
+})
+test('the rule respects new evidence, moves, exclusions and corrections',()=>{
+  const d=specimen('robotics',index)
+  const {simulation:[a,b,c],hardware:[driver],group}=deploymentChoice(d)
+  a.evidence='https://example.org/new'
+  b.section=d.sections[0].id
+  c.description='My recommendation'
+  driver.status='excluded'
+  decideDeployment(d,true)
+  assert.equal(a.section,group.id)
+  assert.equal(b.section,d.sections[0].id)
+  assert.equal(driver.section,group.id)
+  assert.equal(driver.status,'excluded')
+  assert.equal(c.description,'My recommendation')
+  assert.equal(project(d).doc.items.length,8)
+})
+test('featured title-only lists offer specific advice and separate evidence',()=>{
+  for(const title of ['Awesome Machine Learning','Awesome German Learning']){
+    const d=personal({title},index)
+    assert.equal(d.items.length,6)
+    for(const x of d.items){
+      assert.ok(x.description&&x.evidence&&x.evidence!==x.url,x.name)
+      assert.doesNotMatch(x.description,/Listed under/)
+    }
+  }
 })

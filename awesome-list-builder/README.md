@@ -1,14 +1,28 @@
 # Awesome List Builder
 
-The [Expert workbench](https://github.com/awesomeopen/awesome-open/pull/512) opens on **Form AL–01**. Under **The Expert**, choose **Run example** to watch seven project blocks become three sections. The example uses the local index and simulates agent activity. Use **Stop** to return to the starting view. Choose **Keep** or **No** for Gazebo, correct a recommendation and run the example again. **The Expert** shows which numbered fields are filling, which field you are editing and the result of your last change. **Edit selection** lets you bring an excluded entry back. **Read draft** shows the decisions the next agent can retrieve.
+**Writing an Awesome List takes a prompt.** Then comes the paperwork. Which projects still work? What does each link actually prove? If someone wants to put a robot on a factory floor, which guides will get them past the simulator?
+
+That last question is where an Expert earns a reader’s trust. The [Builder](https://github.com/awesomeopen/awesome-open/pull/512) puts the evidence, recommendations and publishing details on one sheet. WebMCP lets a browser agent look up sources and propose changes in the fields you use. The published guide carries its own WebMCPlet search so a reader or their agent can find the answer.
+
+## Try one decision on five projects
+
+Under **The Expert**, choose **Run example**. Watch the light-blue lookup find sources, then follow the blue form as nine project blocks fill in. This is a simulation using a pinned local index. **Stop** restores the previous view. **Preview** already includes all nine projects, including Gazebo, which the brief explicitly requested.
+
+Open **See the split**. Three guides describe simulation. Two walk through setup on physical robots. If that distinction matters to your readers, choose **Require hardware guides**. One answer gives five projects a home in two sections. **Keep together** preserves the broader grouping. **Undo** reverses either choice. Replay keeps your edits. The rule uses the linked guides as evidence of what a reader can learn there. **Check links** records a separate observation about whether a URL works.
+
+Add one **Expert insight** to a project you know. What would you tell a colleague before they try it? Apply the edit and search for your advice in **Preview**. The public HTML, Markdown and searchable data all carry that advice. The private draft keeps your reasons and reminders.
+
+## Make your own list
 
 For a personal list, type in the title or brief on the sheet or use **New list**. Include a title, a brief, or project names and links. **Build list** uses only those inputs and the local index. Matches with resolved HTTPS links go straight into the draft. The pink glasses show the same selection that will be exported. Remove an entry inline, use **Undo**, or manage a group under **Entries**. **Find projects → Add to list** also includes the projects you select. Ambiguous names and missing links still need an answer. Explicitly pending, deferred, excluded and unavailable entries stay outside the reader edition. Publication requires separate approval. **Open draft** reopens a saved edition.
 
 - **List** folds the form into readable recommendations. **Form** is the starting distance. Select any numbered field to enter **Close-up** on that project. The sheet recedes and the same fields become editable. Apply the changes or press Escape to return to your previous distance.
-- Form uses neutral rules. In Close-up a blue outline identifies a prefilled value. Typing your own correction clears it. **Why include this** holds your private recommendation rationale. The **ⓘ** button in Close-up opens source rows, history, related candidates and **Revisit when**. The Builder suggests a review trigger from link status and review cadence. A WebMCP agent can refine it. Your override stays in the private draft.
-- Research stays on the left and forms stay on the right. Light blue marks lookups in the workbench, reader preview and exported list. Searching by hand filters locally. A browser agent calling a research tool also lights up that tool and shows its results in the Source Index. Blue marks form proposals and purple identifies agent activity. A yellow question points to a decision for **The Expert**. Like cases can be reviewed together. Use **Undo** to reverse a decision.
+- Form uses neutral rules. In Close-up a blue outline identifies a prefilled value. Typing your own correction clears it. The **ⓘ** button in Close-up opens source rows, history, related candidates and the private fields **Why include this** and **Revisit when**. The Builder suggests a review trigger from link status and review cadence. A WebMCP agent can refine it. Your override stays in the private draft.
+- Research stays on the left and forms stay on the right. Light blue marks lookups in the workbench, reader preview and exported list. Searching by hand filters locally. A browser agent calling a research tool also lights up that tool and shows its results in the Source Index. Blue marks form proposals. Purple connects the Builder brand, primary actions and agent activity. A yellow question points to a decision for **The Expert**. Like cases can be reviewed together. Use **Undo** to reverse a decision.
 - The **pink glasses** preview the included public records and WebMCPlet search. Return to the workbench to resume an unfinished edit. Apply the edit before saving or publishing.
 - Use **Publish** to review a specific edition. The exported README includes **Ready for your agent to style** with directions for restyling semantic HTML and preserving search and citations.
+
+Recommendations and evidence for the examples, **Awesome German Learning** and **Awesome Machine Learning** are [curated by URL](dist/guides.mjs). Other matches keep their source credits and leave unknown recommendations and evidence open for research. The [original Awesome glasses](https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/media/logo.svg) identify the reader preview.
 
 ## Run locally
 
@@ -21,6 +35,28 @@ python3 -m http.server 8090 --bind 127.0.0.1 --directory dist
 Use a browser that supports WebMCP for native agent assistance. Manual editing, discovery, search and ZIP creation work without it. The page accepts a written brief, project names, pasted Markdown links and HTTPS destinations. Examples use short original introductions. Local matching uses the list title, project names and a base of 12 editorial seed records. When three sections each have at least two matches in the first hundred results, an unseeded list starts with three pairs. The three demonstrations add their own projects so that every section has multiple entries. For automatic discovery, the source title, repository name and tags must cover the topic words, or the source must share a seed. A brief can rank those sources. When the sample lacks a match, add a project or ask a browser agent to research the topic. Use **Find projects** to try other keywords. The connected browser agent supplies additional reasoning and research. New topics outside the sample can start from pasted links or an empty outline.
 
 **Save** writes the draft in this browser. **Drafts** opens saved editions and lets you download a private JSON file. Keep that file for your next edition. It includes the private brief, editorial reasons, pending work and recent export history. Keep it separate from repository contributions and public ZIPs.
+
+## Inspect the same form with X-Ray
+
+Open **X-Ray** beside the zoom controls. Point to **2.3d Recommendation** or select that cell on Gazebo. The display follows the numbered field into its editor. **How it works** shows the registration, schema and a sample argument. The trace shows events and revisions, keeping the contents of your draft out of the trace.
+
+| Approach | What the developer supplies | What happens here |
+| --- | --- | --- |
+| DOM scripting | A selector and code for setting values and firing events | A script needs to know how to operate this particular interface. |
+| Imperative WebMCP | A named function, input schema and execution logic | [JavaScript](dist/bridge.mjs) registers `builder_sources`. The function ranks the pinned lists and returns matching rows. |
+| Declarative WebMCP | A named HTML form, tool description, controls and constraints | The browser derives the tool inputs from the [editor](dist/workbench.mjs). The Expert can correct a proposal before the existing submit handler applies it. |
+
+For example, the visible caption **Recommendation** maps to the parameter `description`. The same length limit applies to the form and the tool. The optional Expert insight has no parameter name. The Builder reads it separately when you submit.
+
+```html
+<form toolname="builder_entry"
+      tooldescription="Prepare one project, recommendation and evidence. Suggest when to check it again. Preserve the Expert’s corrections.">
+  <textarea name="description" aria-label="Recommendation" maxlength="1500" rows="2"></textarea>
+  <!-- Other controls share this form. -->
+</form>
+```
+
+**Try native** on a fresh robotics example in a browser with WebMCP registration, discovery and execution enabled. The exercise uses prepared arguments to call `builder_sources`, opens Gazebo and invokes `builder_entry` through the browser. Change the recommendation and choose **Apply changes**. A new `builder_draft` call checks the saved correction and revision. Try **Cancel** first to see the proposal disappear while the draft stays intact. The local simulation and manual editing work independently of browser support.
 
 ## Work with a browser agent
 

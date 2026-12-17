@@ -1,3 +1,4 @@
+import {editorial} from './guides.mjs'
 import {bindReaderSearch} from './bridge.mjs'
 import {esc as h,add,canonical,section,ref,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
 import {available,publication,project} from './output.mjs'
@@ -6,11 +7,14 @@ import {icon} from './icons.mjs'
 export const subjects={robotics:'Industrial robotics',video:'Video editing',data:'Data engineering'}
 // The demonstrations have a full outline. Keep their extra projects separate
 // from the names a personal brief can supply.
+const combined='Simulation and deployment'
 const outlines={
   robotics:[
     ['Middleware','ROS 2',['YARP','https://www.yarp.it/','Pass camera frames and sensor readings between processes on different machines.']],
-    ['Simulation','Gazebo',['Webots','https://www.cyberbotics.com/overview','Run a controller against a simulated robot and inspect its sensors.'],
-      ['MuJoCo','https://mujoco.org/','Test contact forces and joint motion in a physics model.']],
+    [combined,'Gazebo',['Webots','https://www.cyberbotics.com/overview','Run a controller against a simulated robot and inspect its sensors.'],
+      ['MuJoCo','https://mujoco.org/','Test contact forces and joint motion in a physics model.'],
+      ['Universal Robots ROS 2 Driver','https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver','Connect a physical UR robot to ROS 2. Start with the network and controller setup guide.'],
+      ['Franka ROS 2','https://github.com/frankarobotics/franka_ros2','Bring up a Franka arm in ROS 2 and inspect its joint states in RViz.']],
     ['Perception and planning','OpenCV','MoveIt']
   ],
   video:[
@@ -27,7 +31,7 @@ export function specimen(key,index){
   const d=draft(examples[key],index)
   d.example=key
   d.sections=[]
-  const pending={robotics:'Gazebo',video:'Blender',data:'PostgreSQL'}[key]
+  const pending={video:'Blender',data:'PostgreSQL'}[key]
   for(const [group,...entries] of outlines[key]){
     const groupId=section(d,group)
     for(const entry of entries){
@@ -37,14 +41,45 @@ export function specimen(key,index){
         const [name,url,description]=entry
         const identity=canonical(url)
         const refs=index.sources.flatMap(s=>s.entries.filter(e=>canonical(e.url)===identity).map(e=>ref(s,e)))
-        item=add(d,{name,url,description,evidence:url,seed:true,refs},group,'Example')
+        item=add(d,{name,url,description,evidence:editorial(identity).evidence,seed:true,refs},group,'Example')
       }
       item.section=groupId
       item.manual=[]
       if(item.name===pending)item.status='review'
     }
   }
+  if(key==='robotics')d.deploymentPolicy='ask'
   return d
+}
+
+// Evidence types describe the specific guides, not the limits of a product.
+// Recompute on every render so that a changed URL, move or exclusion wins.
+export function deploymentChoice(d){
+  if(d?.example!=='robotics'||d.deploymentPolicy!=='ask')return
+  const group=d.sections.find(s=>s.title===combined&&!s.rule)
+  if(!group||d.sections.some(s=>/^(simulation|deployment)$/i.test(s.title)))return
+  const hardware=[],simulation=[]
+  for(const x of d.items){
+    if(x.section!==group.id||!available(x)||manualFields(x).includes('section'))continue
+    const guide=editorial(canonical(x.url))
+    if(!guide.kind||x.evidence!==guide.evidence)continue
+    ;(guide.kind==='hardware'?hardware:simulation).push(x)
+  }
+  if(hardware.length&&simulation.length)return {group,hardware,simulation}
+}
+export function decideDeployment(d,split){
+  const choice=deploymentChoice(d)
+  if(!choice)throw Error('Reopen the example to see the current evidence.')
+  d.deploymentPolicy=split?'hardware':'combined'
+  if(!split)return
+  const {group,hardware,simulation}=choice
+  const sim=section(d,'Simulation'),deploy=section(d,'Deployment')
+  d.sections.find(s=>s.id===deploy).rule='Require setup instructions for real hardware.'
+  const added=d.sections.splice(-2)
+  for(const x of simulation)x.section=sim
+  for(const x of hardware)x.section=deploy
+  const keep=d.items.some(x=>x.section===group.id)
+  d.sections.splice(d.sections.indexOf(group),keep?0:1,...added)
 }
 export function personal({title='',brief='',links=''},index){
   if(!brief&&!title&&!links)throw Error('Add a title, brief or seed project.')
@@ -90,16 +125,18 @@ export function sheetRow(x,s,n,empty){
     ${grid({...x,section:s.title},n,null,empty)}
   </button>`
 }
+export const entryDescription='Prepare one project, recommendation and evidence. Suggest when to check it again. Preserve the Expert’s corrections.'
 export function entryFields(d,x,n,options){
   const statuses=Object.entries(options).map(([k,t])=>`<option value="${k}" ${k===x.status?'selected':''}>${t}</option>`).join('')
   return `<div class="ruled">${grid(x,n,d.sections,false)}</div>
     <div class="judgment">
-      <label>Why include this <small>· private</small><textarea rows="1" name="reason" maxlength="1500" placeholder="What would you tell a colleague?">${h(x.reason)}</textarea></label>
+      <label>Expert insight <small>· public, optional</small><textarea rows="1" id="insight" maxlength="1500" placeholder="What would you tell a colleague?">${h(x.insight)}</textarea></label>
       <label>Decision<select name="status">${statuses}</select></label>
     </div>
     <dialog id="entryInfo" aria-labelledby="infoTitle">
       <div class="row"><h2 id="infoTitle">${h(x.name||'Project details')}</h2><button type="button" data-act="dismiss-info" aria-label="Close details">${icon('close')}</button></div>
       <div class="stack">
+        <label>Why include this <small>· private</small><textarea rows="2" name="reason" maxlength="1500">${h(x.reason)}</textarea></label>
         <label>Revisit when <small>· private</small><input name="revisit" maxlength="5000" value="${h(revisitHint(d,x))}" toolparamdescription="Prefill a concrete review trigger based on the project evidence or the list cadence. Keep any Expert correction." ${manualFields(x).includes('revisit')?'':'data-auto'}></label>
         <div id="support"></div>
       </div>
@@ -127,16 +164,16 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
     tool('read','Read draft','read',!d?first:'')+tool('checks','Check links','link',disabled||(!d.items.some(x=>x.url)?'Add a URL to check a link.':''))+
     `<div class="index"><span>Source index</span><p>${index.sources.length} Awesome Lists</p>
     ${ranks.length?`<p>${ranks.length} related list${ranks.length===1?'':'s'}</p>`:''}
-    <div id="results"></div></div>`
+    <div id="progress"></div><div id="results"></div></div>`
   const forms=block('Forms','Declarative WebMCP','rows')+
     tool('brief','Publication','type',locked?edit:'')+tool('outline','Sections','tree',disabled)+
     tool('entries','Entries','list',disabled)+tool('sources','Sources','book',disabled)+
     tool('publish','Settings','note',disabled)+
     `<div class="expert">
      ${block('The Expert','(you)','edit')}
-     <div id="run"></div>
-     <div id="progress"></div>
+     <div id="run"></div><div id="fillProgress"></div>
      ${!starter&&d?`<div class="issues">
+       ${deploymentChoice(d)?tool('scope','Deployment rule','help',disabled):''}
        ${changes?tool('refresh',changes+' source changes','repeat',disabled):''}
        ${needs.count?tool('resolve',jump?'Review '+h(jump.name):'Review '+needs.review.length+' entries','help',disabled,jump?.id||''):''}
      </div>`:''}

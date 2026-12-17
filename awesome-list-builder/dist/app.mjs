@@ -1,4 +1,5 @@
-import {specimen,personal,subjects,sheetRow,entryFields,decisions,instruments,readerView} from './workbench.mjs'
+import {xray} from './xray.mjs'
+import {entryDescription,specimen,personal,deploymentChoice,decideDeployment,subjects,sheetRow,entryFields,decisions,instruments,readerView} from './workbench.mjs'
 import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl,entryKeys,manualFields} from './model.mjs'
 import {icon,paint} from './icons.mjs'
 import {project,available,assets,output} from './output.mjs'
@@ -47,7 +48,7 @@ function download(filename,blob){
   setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
 function load(doc){
-  validate(doc);stopPlayback();close();starter='';distance='list';selected='';query='';d=doc;past=[];editing=null;$('#startError').textContent=""
+  validate(doc);ray.reset();stopPlayback();close();starter='';distance='list';selected='';query='';d=doc;past=[];editing=null;$('#startError').textContent=""
   saved=JSON.stringify(d)===localStorage.getItem('builder:'+d.id)?JSON.stringify(d):''
   render();window.scrollTo(0,0)
 }
@@ -121,6 +122,7 @@ function entry(x,s,n){
     ${sheetRow(x,s,n,false)}
     <div class="entryline">
       <p><button class="editable" data-act="entry" data-v="${x.id}" aria-label="Edit ${h(x.name)}">${h(x.name)}</button> — ${h(x.description||'Add a short recommendation.')}
+        ${x.insight?`<span class="take"><b>Expert insight</b> ${h(x.insight)}</span>`:''}
         ${x.status==='review'?'<span class="tag warn">Pending</span>':''}
         ${x.misses?'<span class="tag warn">Check link</span>':''}
       </p>
@@ -152,6 +154,7 @@ function pickSample(name='robotics'){
   create.reset()
   clearProposal(create)
   d=specimen(name,index)
+  ray.reset(d)
   selected='';past=[];saved='';query='';editing=null;distance='form';starter='example'
   close();render();window.scrollTo(0,0)
 }
@@ -159,6 +162,7 @@ function startPersonal(reset=false){
   if(reset){close();create.reset();clearProposal(create);window.scrollTo(0,0)}
   if(starter==='personal'&&!reset)return
   stopPlayback()
+  ray.reset()
   starter='personal';d=null;past=[];saved='';query='';editing=null;selected='';distance='form'
   render()
 }
@@ -198,10 +202,11 @@ function labelActivity(text){
 function channels(){
   const ranks=d?rankSources(index,d.brief,d.items.filter(x=>x.seed),d.title).filter(r=>!d.ignored.includes(r.s.repo)):[]
   const {read,forms}=instruments({d,index,locked:!!editing,starter,changes:d?freshness(d,index).length:0,ranks,needs:d?decisions(d):null})
+  ray.refresh()
   $('#research').innerHTML=read
   $('#forms').innerHTML=forms
   const run=$('#run')
-  if(sampleName())run.innerHTML=button('run','Run example','play','yes')
+  if(sampleName())run.innerHTML=button('run','Run example','play','yes')+'<small>Simulated · Local data</small>'
   for(const b of all('#nav [data-act=publish],#nav [data-act=save],#nav [data-act=undo],#run [data-act=run]')){
     b.disabled=!!editing||!d||(b.dataset.act==='undo'&&!past.length)
     if(editing)b.title='Apply or cancel the open edit first.'
@@ -211,6 +216,7 @@ function channels(){
     $('#results').innerHTML=ranks.slice(0,3).map(({s})=>button('source',s.name,'','link',s.repo)).join('')
   }
   if(editing){
+    $('#fillProgress').append($('#progress'))
     const a={brief:'brief',entry:'entries',section:'outline'}[editing.kind]
     $('#forms [data-act="'+a+'"]')?.classList.add('active')
   }
@@ -250,6 +256,20 @@ function questions(){
   return `<div class="question" id="decision"><b>${icon('help')}${ready.length} ready for review${missing.length?' · '+missing.length+' need a URL':''}</b>
     ${button('review','Inspect '+review.length+' proposals','','compact yes')}</div>`
 }
+function ruleQuestion(){
+  const choice=deploymentChoice(d)
+  if(!choice||starter)return ''
+  const {simulation,hardware}=choice
+  const group=(items,label)=>`<p><b>${label} · ${items.length}</b> ${items.map(x=>anchor(x.evidence,x.name)).join(', ')}</p>`
+  return `<div class="question policy" id="policy" role="group" aria-label="Deployment rule">
+    <b>${icon('help')}Should Deployment require setup instructions for real hardware?</b>
+    <div class="line">
+      ${button('policy','Require hardware guides','','compact yes','split')}
+      ${button('policy','Keep together','','compact','combined')}
+      <details><summary>See the split · ${simulation.length+hardware.length} projects</summary>
+      ${group(simulation,'Simulation')}${group(hardware,'Deployment')}</details>
+    </div></div>`
+}
 function sheet(){
   const rows=visible()
   const n=rows.reduce((n,x)=>n+x.refs.filter(r=>!d.ignored.includes(r.repo)).length,0)
@@ -260,7 +280,7 @@ function sheet(){
       <h2>${index.sources.length?'No matching projects in the '+index.sources.length+' sampled lists':'Source index unavailable'}</h2>
       <p>Add a project you know or ask your browser agent to research “${h(d.title)}”.</p>
       ${button('add','Add project','add','outline')}</div>`:''}
-    <div class="sheetrows">${d.sections.map(s=>block(s,counter)).join('')}</div>
+    ${ruleQuestion()}<div class="sheetrows">${d.sections.map(s=>block(s,counter)).join('')}</div>
     <div class="credits"><span>3 &nbsp; Sources &amp; attribution</span><span id="tally">${starter?rows.length+' seed projects':n+' source rows'}</span></div>`
 }
 function tools(){
@@ -375,6 +395,7 @@ function stopPlayback(){
 }
 function rewind(){
   const original=playback.original
+  ray.note('Playback stopped · draft unchanged')
   stopPlayback()
   morph(()=>{
     distance=original.distance;query=original.query
@@ -387,10 +408,11 @@ async function play(simulated){
   const controller=new AbortController()
   controller.original={distance,query}
   playback=controller
+  controller.simulated=simulated
   const step=ms=>new Promise(resolve=>setTimeout(resolve,simulated?ms:ms/4))
   const prefix=simulated?'Example · Simulated WebMCP · ':'Local matching · '
   const rows=visible()
-  if(rows.length>8||!rows.length||!motionOK()){finish();return}
+  if(rows.length>12||!rows.length||!motionOK()){finish();return}
   morph(()=>{
     if(query){$('#filter').value='';filter()}
     setDistance('form')
@@ -404,31 +426,39 @@ async function play(simulated){
   if(simulated){
     $('#run').innerHTML=button('stop','Stop','stop','yes')
     $('#run button').focus({preventScroll:true})
-    $('#research [data-act=sources]').classList.add('active')
   }
+  $('#research [data-act=sources]').classList.add('active')
   $('#progress').innerHTML=`<span class="searching">${icon('search')}Finding source rows…</span>`
   labelActivity(prefix+'Finding source rows')
+  ray.note(prefix+'Source lookup')
   const refs=rows.flatMap(x=>x.refs.filter(r=>!d.ignored.includes(r.repo)))
   $('#results').innerHTML=`<b>${refs.length} source matches</b><p>${[...new Set(refs.map(r=>h(r.repo)))].slice(0,3).join('<br>')}</p>`
-  await step(720)
+  await step(760)
   if(controller.signal.aborted)return
-  if(simulated)$('#forms [data-act=entries]').classList.add('active')
+  $('#research [data-act=sources]').classList.remove('active')
+  $('#forms [data-act=entries]').classList.add('active')
+  $('#fillProgress').append($('#progress'))
   for(const [i,row] of Array.from(paper.querySelectorAll('.record')).entries()){
-    row.classList.add('filled')
+    row.classList.add('filled','filling')
     const name=row.querySelector('.name .value').textContent
     const number=row.querySelector('.name small span').textContent
     $('#progress').innerHTML=`<span>Now completing</span><strong>${h(number)}–e · ${h(name)}</strong>
       <progress aria-label="Projects filled" value="${i+1}" max="${rows.length}"></progress>`
     labelActivity(prefix+'Filling '+name)
+    ray.note(prefix+'Filling '+number+'–e')
     $('#tally').textContent=(i+1)+' of '+rows.length+' projects'
-    await step(1500/rows.length)
+    await step(1740/rows.length)
+    row.classList.remove('filling')
     if(controller.signal.aborted)return
   }
+  $('#forms [data-act=entries]').classList.remove('active')
+  $('#forms [data-act=outline]').classList.add('active')
   $('#progress').textContent='Arranging sections…'
   await step(480)
   if(!controller.signal.aborted)finish()
 }
 function finish(){
+  ray.note(playback.simulated?'Simulation complete · local example':'Local matching complete')
   const restore=$('#run')?.contains(document.activeElement)
   morph(()=>{
     stopPlayback()
@@ -447,6 +477,7 @@ function cancelEdit(){
 
 const urlAttrs='type="url" maxlength="1400" placeholder="https://"'
 function exitEdit(){
+  ray.abort()
   editorSize.disconnect()
   const {k,form}=editing
   const host=form.parentElement
@@ -496,7 +527,7 @@ function edit(kind,k='',targetSection='',focusField='name'){
       select('merge','Merge all '+d.items.filter(x=>x.section===k).length+' entries into','',[['','Keep separate'],...sections().filter(([v])=>v!==k)])
   }else{
     title=item?'Edit '+item.name:'Add project'
-    description='Prepare one project, recommendation and evidence. Suggest when to check it again. Preserve the Expert’s corrections.'
+    description=entryDescription
     const x=item||{section:targetSection||d.sections[0].id,status:'included'}
     body=entryFields(d,x,row?.dataset.n||visible().length+1,options)
   }
@@ -523,6 +554,7 @@ function edit(kind,k='',targetSection='',focusField='name'){
   editing={kind,k,rev,form,initial:JSON.stringify(formValues(form)),manual:new Set()}
   channels()
   form.onreset=()=>{
+    ray.abort()
     if(form.querySelector('[data-restore]')===document.activeElement){
       clearProposal(form)
       editing.manual.clear()
@@ -538,7 +570,7 @@ function edit(kind,k='',targetSection='',focusField='name'){
   // below the fold on smaller displays without moving the selected field.
   const target=entry?input:form
   const box=target.getBoundingClientRect()
-  if(box.top<128||box.bottom>innerHeight-14)target.scrollIntoView({block:'nearest'})
+  if(box.top<Math.max(128,$('.toolbar').getBoundingClientRect().bottom)||box.bottom>innerHeight-14)target.scrollIntoView({block:'nearest'})
 }
 function apply(values,actor){
   const {kind,k,rev}=editing
@@ -579,6 +611,7 @@ function apply(values,actor){
     if(rule)for(const x of d.items)if(x.status==='included'&&(kind==='brief'||x.section===key))x.status='review'
   },actor,()=>key)
   selected=key
+  ray.note((actor==='The Expert'?'Local edit':'Browser proposal')+' · applied r'+d.rev)
   channels()
   if(key)locate(key)
   else $('article h1 .editable')?.focus({preventScroll:true})
@@ -725,7 +758,7 @@ async function prepare(v,actor){
   const share=v.destination!=='zip'&&v.target&&toolState?.registered.includes('builder_export')
   show('Review your export',`<div><b>${h(d.title)}</b><p>${h(d.publisher||'Publisher unspecified')} · ${h(d.license)}</p><small>${h(d.address||'Site address resolves when hosted')} · revision ${d.rev}</small></div>
     <details open><summary>${p.doc.items.length} public projects · ${d.items.length-p.doc.items.length} omitted</summary>
-    <div class="review-scroll">${p.doc.sections.map(s=>`<h3>${h(s.title)}</h3>${p.doc.items.filter(x=>x.sections.includes(s.id)).map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)}</p>`).join('')}`).join('')}</div></details>
+    <div class="review-scroll">${p.doc.sections.map(s=>`<h3>${h(s.title)}</h3>${p.doc.items.filter(x=>x.sections.includes(s.id)).map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)}${x.fields.insight?'<br>Expert insight · '+h(x.fields.insight):''}</p>`).join('')}`).join('')}</div></details>
     ${prior?`<details><summary>${changes.length} new or changed · ${removed.length} removed</summary>${changes.concat(removed).map(x=>h(x.name)).join(', ')}</details>`:''}
     <details><summary>Public files · ${Object.keys(files).length}</summary>${Object.keys(files).map((name,i)=>button('inspect',name,'','link',i)).join('<br>')}<pre id="textfile"></pre></details>
     <small>ZIP SHA-256 · ${checksum}</small>
@@ -752,7 +785,11 @@ function checks(){
   pick.onchange()
 }
 function formValues(f){
-  return Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
+  const fields=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
+  // Unnamed control. The browser's declarative tool cannot supply an Expert insight.
+  const insight=f.querySelector('#insight')
+  if(insight)fields.insight=insight.value.trim()
+  return fields
 }
 async function submit(f,v,submitter,actor){
   if(f.id==='create'){
@@ -812,7 +849,7 @@ function filter(){
     let hits=0
     for(const x of visible().filter(x=>x.section===s.id)){
       const el=$('#p-'+x.id)
-      el.hidden=!!q&&![x.name,x.description,x.url,s.title].join(' ').toLowerCase().includes(q)
+      el.hidden=!!q&&![x.name,x.description,x.insight,x.url,s.title].join(' ').toLowerCase().includes(q)
       if(!el.hidden){hits++;count++}
     }
     $('#p-'+s.id).hidden=!!q&&!hits
@@ -847,6 +884,27 @@ async function act(a,v,focusField){
       ${Object.entries(subjects).map(([key,name])=>button('sample',name,{robotics:'bot',data:'database',video:'film'}[key],'outline',key)).join('')}`)
     case 'sample':return guard(()=>pickSample(v))
     case 'run':return play(true)
+    case 'policy':{
+      const split=v==='split'
+      const choice=deploymentChoice(d)
+      if(!choice)return
+      const n=choice.hardware.length+choice.simulation.length
+      const label=split?choice.simulation.length+' in Simulation · '+choice.hardware.length+' in Deployment':n+' kept together'
+      if(query)query=''
+      change(label,()=>decideDeployment(d,split))
+      ray.note('Expert rule · '+n+' projects · r'+d.rev)
+      notify(label+'. Undo is available.')
+      const first=$('#p-'+choice.simulation[0].id)
+      first.querySelectorAll('.editable').forEach(el=>{if(el.getClientRects().length)el.focus({preventScroll:true})})
+      if(split&&motionOK())for(const x of [...choice.simulation,...choice.hardware]){
+        $('#p-'+x.id).animate([{background:'#fff1ac'},{background:'transparent'}],{duration:1200})
+      }
+      return
+    }
+    case 'scope':{
+      $('#policy').scrollIntoView({block:'center'})
+      return $('#policy button').focus({preventScroll:true})
+    }
     case 'resolve':{
       if(v&&findItem(v)&&!findItem(v).url)return edit('entry',v)
       if(!v)return review()
@@ -865,6 +923,7 @@ async function act(a,v,focusField){
       if(!past.length)return
       const rev=d.rev
       d=past.pop();d.rev=rev+1;d.audit.push({rev:d.rev,date:today(),label:'Undo'})
+      ray.note('Undo · r'+d.rev)
       render();return notify('Last change undone.')
     }
     case 'brief':if(starter){create.elements.title.focus();return}return edit(a,v)
@@ -944,7 +1003,7 @@ document.addEventListener('focusin',e=>{
 })
 document.addEventListener('input',e=>{
   if(editing?.kind==='entry'&&e.target.form===editing.form&&(e.isTrusted||!editing.form.querySelector('.agent-note'))){
-    editing.manual.add(e.target.name)
+    if(e.target.name)editing.manual.add(e.target.name)
     const mark=e.target.closest('.cell')||e.target
     mark.dataset.corrected='1'
   }
@@ -984,8 +1043,8 @@ const reads=[
   })),
   readTool('builder_draft','Read the visible draft by name or section with revision, current selection, exclusions and evidence. Read again before proposing a form change.',q=>({
     title:d?.title,edition:d?.id,revision:d?.rev,selection:editing?.k||selected||undefined,sections:d?.sections.slice(0,35).map(s=>({id:s.id,title:s.title,rule:s.rule})),
-    rows:(d?.items||[]).filter(x=>(x.name+' '+x.description+' '+findSection(x.section).title).toLowerCase().includes(q.toLowerCase())).map(x=>({
-      id:x.id,name:x.name,url:x.url,description:x.description.slice(0,650),status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
+    rows:(d?.items||[]).filter(x=>(x.name+' '+x.description+' '+(x.insight||'')+' '+findSection(x.section).title).toLowerCase().includes(q.toLowerCase())).map(x=>({
+      id:x.id,name:x.name,url:x.url,description:x.description.slice(0,650),insight:x.insight||'',status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
     }))
   }))
 ]
@@ -993,9 +1052,14 @@ function displayReadback(){
   if(!d)return
   const rows=d.items
   show('Read draft',`<p>Revision ${d.rev} · ${rows.length} projects · Applied decisions</p>
-    ${rows.map(x=>`<div class="divide"><b>${h(x.name)}</b> · ${h(findSection(x.section).title)} · ${h(options[x.status])}<p>${h(x.description)}</p>${x.evidence?anchor(x.evidence,'Evidence · '+x.evidence):''}</div>`).join('')}`)
+    ${rows.map(x=>`<div class="divide"><b>${h(x.name)}</b> · ${h(findSection(x.section).title)} · ${h(options[x.status])}<p>${h(x.description)}</p>${x.insight?'<p>Expert insight · '+h(x.insight)+'</p>':''}${x.evidence?anchor(x.evidence,'Evidence · '+x.evidence):''}</div>`).join('')}`)
 }
 
+const ray=xray(
+  ()=>({doc:d,editing,tools:toolState,playing:!!playback,personal:starter==='personal'}),
+  item=>edit('entry',item.id,item.section,'description'),
+  reads.find(tool=>tool.name==='builder_sources')
+)
 const ready=dataReady.then(()=>{
   if(starter==='example')pickSample()
   else if(starter==='personal')render()
@@ -1011,6 +1075,7 @@ const ready=dataReady.then(()=>{
       }
       const summary=result.ok?result.total+' results':'Request declined'
       labelActivity('Browser agent · '+tool.name+' · '+summary)
+      ray.note('Browser · '+tool.name+' · '+summary)
       const out=$('#results')
       if(out){
         const rows=(result.rows||[]).slice(0,3)
@@ -1019,7 +1084,7 @@ const ready=dataReady.then(()=>{
     }
     return result
   }})))
-}).then(state=>{toolState=state})
+}).then(state=>{toolState=state;ray.refresh()})
 signalReady(window,ready)
 const activeForm=name=>all('form[toolname]').find(f=>f.getAttribute('toolname')===name)
 eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
@@ -1030,18 +1095,23 @@ eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
     editing.manual.clear()
     f.querySelectorAll('[data-corrected]').forEach(el=>delete el.dataset.corrected)
   }
-  labelActivity('Browser agent · '+e.toolName)
+  ray.note(ray.activating()?'Native · edit Recommendation, then apply or cancel':'Browser · '+e.toolName+' activated')
+  labelActivity('Browser · '+e.toolName)
   clearProposal(f)
   const note=document.createElement('small')
   note.className='tag agent-note'
-  note.textContent='Agent proposal · review before applying'
+  note.textContent=ray.activating()?'Native example · try changing the recommendation':'Agent proposal · review before applying'
   f.prepend(note)
-  f.querySelectorAll('input,select,textarea').forEach(el=>el.dataset.agent='1')
+  const initial=f===editing?.form?JSON.parse(editing.initial):{}
+  f.querySelectorAll('[name]').forEach(el=>{
+    if(el.value!==(initial[el.name]??el.defaultValue))el.dataset.agent='1'
+  })
 })
 eventTarget(window,'toolcancel').addEventListener('toolcancel',e=>{
   const f=activeForm(e.toolName)
   if(!f)return
   clearProposal(f)
+  ray.note('Browser proposal cancelled')
   labelActivity('Agent proposal cancelled · Manual editing')
   notify('Agent proposal cancelled. Review the current fields.')
 })

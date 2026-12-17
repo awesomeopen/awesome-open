@@ -1,3 +1,5 @@
+import {editorial} from './guides.mjs'
+
 export const examples = {
   robotics: 'Create Awesome Robotics Integration for engineers integrating robots on factory floors. Include ROS 2, MoveIt, Gazebo and OpenCV. Look for tools for deployment on real hardware.',
   video: 'Create Awesome Video Editing for independent filmmakers. Include Kdenlive, Shotcut, FFmpeg and Blender. Focus on an open video workflow.',
@@ -76,7 +78,7 @@ export function add(d,x,group,origin='The Expert',status='included'){
   const normalized=canonical(x.url)
   const existing=d.items.find(a=>normalized&&canonical(a.url)===normalized)
   if(existing)return existing
-  const item={id:id(),name:x.name.slice(0,160),url:safe(x.url),description:x.description||'',section:section(d,group||'Projects'),origin,status,refs:[],evidence:'',reason:'',revisit:'',date:today(),...x}
+  const item={id:id(),name:x.name.slice(0,160),url:safe(x.url),description:x.description||'',section:section(d,group||'Projects'),origin,status,refs:[],evidence:'',insight:'',reason:'',revisit:'',date:today(),...x}
   item.url=safe(item.url)
   item.manual=origin==='The Expert'?['name','url','section','description','evidence']:[]
   if(!item.url)item.status='review'
@@ -110,11 +112,14 @@ export function suggest(d,data,query='',scope='',limit=30){
 // ambiguous URL still needs attention. Publishing remains a separate action.
 export function candidate(d,x){
   const {name,url,group,refs}=x
-  return add(d,{name,url,refs,description:'Listed under “'+group+'” by '+refs[0].repo+'.'},group,'Source index')
+  return add(d,{name,url,refs,...editorial(canonical(url))},group,'Source index')
 }
 // Start with three pairs when there is enough material to show an outline.
 // Preserve the ranked results for narrower topics and manual discovery.
 function startingRows(rows){
+  // Prefer entries with a concrete guide within the topic matches.
+  const reviewed=rows.filter(row=>editorial(canonical(row.url)).description)
+  if(reviewed.length)rows=[...reviewed,...rows.filter(x=>!reviewed.includes(x))]
   const groups=new Map()
   for(const row of rows){
     const key=row.group.toLowerCase()
@@ -138,7 +143,7 @@ export function draft(brief,data,attachments='',explicitTitle=''){
     const match=new RegExp('(?:^|[^a-z0-9])'+name.replaceAll(' ','\\s*')+'(?:$|[^a-z0-9])','i').test(all)
     if(match){
       const url='https://'+host
-      add(d,{name,url,description,seed:true,evidence:url},group,'Brief').manual=['name']
+      add(d,{name,url,description,seed:true},group,'Brief').manual=['name']
     }
   }
   const links=[...all.matchAll(/(?:\[([^\]\n]+)\]\()?(https:\/\/[^\s<>)"']+)/g)]
@@ -164,12 +169,14 @@ export function draft(brief,data,attachments='',explicitTitle=''){
   }
   if(!d.items.length&&typical){
     for(const [name,host,group,description] of seeds.slice(...typical)){
-      add(d,{name,url:'https://'+host,description,evidence:'https://'+host},group,'Suggested')
+      add(d,{name,url:'https://'+host,description},group,'Suggested')
     }
   }
   for(const x of d.items){
     x.refs=data.sources.flatMap(s=>s.entries.filter(e=>matches(x,e)).map(e=>ref(s,e))).slice(0,12)
-    if(!x.description&&x.refs.length)x.description='Listed under “'+x.refs[0].section+'” by '+x.refs[0].repo+'.'
+    const guide=editorial(canonical(x.url))
+    if(!x.description)x.description=guide.description
+    x.evidence=guide.evidence
   }
   if(!d.items.length){
     const scope=d.citations[0]||''
@@ -214,6 +221,7 @@ export function validate(d){
     if(!s.title.trim()||s.title.length>110)throw Error('Enter a short section title.')
   }
   for(const x of d.items){
+    if(x.insight!==undefined&&(typeof x.insight!=='string'||x.insight.length>1500))throw Error('Check the Expert insight.')
     if(x.manual!==undefined&&(!list(x.manual)||!x.manual.every(k=>entryKeys.includes(k))))throw Error('Check field ownership.')
     strings(x,'name url description section origin status evidence reason revisit date')
     if(!x.name.trim()||x.name.length>160||x.refs?.length>100||x.description.length>1500||![x.url,x.evidence].every(u=>!u||safe(u))||!list(x.refs)||!d.sections.some(s=>s.id===x.section)||!['included','review','deferred','excluded'].includes(x.status))throw Error('Check the project name, section and HTTPS links.')

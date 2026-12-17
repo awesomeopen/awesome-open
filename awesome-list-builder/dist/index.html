@@ -22,6 +22,27 @@
       <button data-act="zoom" data-v="form" aria-pressed="true"><i data-i="sheet"></i>Form</button>
       <button data-act="zoom" data-v="detail" aria-pressed="false"><i data-i="zoom"></i>Close-up</button>
     </div>
+    <button id="xrayToggle" class="compact" aria-expanded="false" aria-controls="xray"><span aria-hidden="true">&lt;/&gt;</span> X-Ray</button>
+    <section id="xray" aria-label="WebMCP X-Ray" hidden>
+      <div class="traces">
+        <div><strong>Imperative · JavaScript</strong><code id="lookup"></code><span id="registry"></span></div>
+        <div><strong id="mapping"></strong><code id="markup"></code><span id="contract"></span></div>
+      </div>
+      <div class="row rayActions">
+        <details id="compare">
+          <summary>How it works</summary>
+          <p><b>DOM scripting</b> targets an element. A script has to find the field, set a value and trigger the right events.</p>
+          <p><b>Imperative WebMCP</b> exposes a function. JavaScript declares the inputs and executes the search against the local index.</p>
+          <pre id="registration"></pre>
+          <p><b>Declarative WebMCP</b> exposes a form. The browser reads the named controls and their constraints. The Expert can change the proposal before submitting it.</p>
+          <pre id="declaration"></pre>
+          <p id="arguments"></p>
+          <p>Point to a numbered field or open an entry to inspect it. Run example plays a local simulation. Try native uses your browser’s WebMCP tools with prepared inputs for Gazebo.</p>
+        </details>
+        <span id="trace" role="status"></span>
+        <button class="compact outline" id="native" type="button">Try native</button>
+      </div>
+    </section>
   </div>
   <article id="workspace" aria-label="Editable Awesome List">
     <div class="register"></div>
