@@ -1,8 +1,10 @@
+import {pagesPlan,verifyPages} from './pages.mjs'
+import {editorial} from './guides.mjs'
 import {xray} from './xray.mjs'
-import {entryDescription,specimen,personal,deploymentChoice,decideDeployment,subjects,sheetRow,entryFields,decisions,instruments,readerView} from './workbench.mjs'
-import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl,sourceEvidence,entryKeys,manualFields} from './model.mjs'
+import {entryDescription,specimen,personal,applyGroup,deploymentChoice,decideDeployment,subjects,sheetRow,entryFields,decisions,instruments,readerView} from './workbench.mjs'
+import {esc as h,safe,canonical,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl,sourceEvidence,entryKeys,manualFields} from './model.mjs'
 import {icon,paint} from './icons.mjs'
-import {project,available,assets,output} from './output.mjs'
+import {project,available,assets,output,publication} from './output.mjs'
 import {register,readTool,signalReady,eventTarget} from './bridge.mjs'
 import {createHandoff} from './handoff.mjs'
 import {zip,digest} from './archive.mjs'
@@ -108,7 +110,7 @@ function runHelp(){
     <div><h3>Run example</h3><p>Watch the current draft fill in, one project at a time. Playback makes zero WebMCP calls. Your edits stay in the draft.</p></div>
     <div><h3>Run native</h3><p>The Builder supplies a Gazebo suggestion. The browser runs <code>builder_sources</code> to find lists and <code>builder_entry</code> to open the suggestion for editing. After you apply changes, <code>builder_draft</code> reads back the saved text and revision.</p></div>
     <p>Both use the same snapshot of public Awesome Lists. For Run native, open X-Ray on a fresh robotics draft in a browser with WebMCP tool execution. A connected agent can bring its own suggestions.</p>
-    <div class="divide"><h3>Try your own wording</h3><p>Put a distinctive phrase in the recommendation and apply it. Search for it in Preview. Under Publish → Review files, open Public files and find it in <code>site/list.json</code>.</p></div>`)
+    <div class="divide"><h3>Try your own wording</h3><p>Put a distinctive phrase in the recommendation and apply it. Search for it in Preview. Under Publish → Review files, open Public files and find it in the HTML. The portable ZIP also includes <code>site/list.json</code>.</p></div>`)
 }
 function inspectSources(){
   const rows=sourceEvidence(visible(),index,d.ignored)
@@ -296,17 +298,18 @@ function questions(){
     ${button('review','Inspect '+review.length+' proposals','','compact yes')}</div>`
 }
 function ruleQuestion(){
-  const choice=deploymentChoice(d)
+  const choice=deploymentChoice(d,index)
   if(!choice||starter)return ''
-  const {simulation,hardware}=choice
+  const {simulation,hardware,additions}=choice
   const group=(items,label)=>`<p><b>${label} · ${items.length}</b> ${items.map(x=>anchor(x.evidence,x.name)).join(', ')}</p>`
   return `<div class="question policy" id="policy" role="group" aria-label="Deployment rule">
-    <b>${icon('help')}Should Deployment require setup instructions for real hardware?</b>
+    <b>${icon('help')}${additions?'Add '+additions.length+' projects and reserve Deployment for hardware setup guides?':'Should Deployment require setup instructions for real hardware?'}</b>
     <div class="line">
-      ${button('policy','Require hardware guides','','compact yes','split')}
-      ${button('policy','Keep together','','compact','combined')}
+      ${button('policy',additions?'Add and split':'Require hardware guides','','compact yes','split')}
+      ${button('policy',additions?'Keep my list':'Keep together','','compact','combined')}
       <details><summary>See the split · ${simulation.length+hardware.length} projects</summary>
-      ${group(simulation,'Simulation')}${group(hardware,'Deployment')}</details>
+      ${group(simulation,'Simulation')}${group(hardware,'Deployment')}
+      ${additions?`<p><b>Proposed additions</b></p>${additions.map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)} ${anchor(x.refs[0].link.replace('#L','?plain=1#L'),x.refs[0].repo)}</p>`).join('')}`:''}</details>
     </div></div>`
 }
 function sheet(){
@@ -726,6 +729,26 @@ function discover(repo='',url=''){
   $('#terms').oninput=()=>{url='';results()}
   results()
 }
+function groupProjects(){
+  const rows=d.items.filter(available)
+  show('Group projects',`<form class="stack" id="groupProjects" data-rev="${d.rev}" toolname="builder_group" tooldescription="Propose a new section for at least two included projects. Match project IDs from builder_draft to evidence. The Expert reviews and applies the group.">
+    ${field('title','New section','','required maxlength="110"')}
+    ${area('rule','What belongs here?','',2,500)}
+    <div class="groupRows">${rows.map(x=>`<div class="divide">
+      <label><input type="checkbox" name="projects" value="${x.id}">${h(x.name)}</label>
+      <small>${h(findSection(x.section).title)} · ${x.evidence?anchor(x.evidence,'Evidence'):x.refs.length?anchor(x.refs[0].link,'Source row'):'Evidence pending'}</small></div>`).join('')}</div>
+    <p id="groupSummary" role="status"></p>
+    <div class="actions">${button('close','Cancel','','outline')}<button class="primary">Apply group</button></div></form>`)
+  const form=$('#groupProjects')
+  form.elements.rule.required=true
+  form.oninput=()=>{
+    const ids=new Set(new FormData(form).getAll('projects'))
+    const chosen=rows.filter(x=>ids.has(x.id))
+    $('#groupSummary').textContent=chosen.length?'Move '+chosen.length+' to '+(form.elements.title.value.trim()||'the new section')+' · '+chosen.map(x=>x.name).join(', '):'Choose at least two projects. Their links and recommendations stay intact.'
+    form.querySelector('.primary').disabled=chosen.length<2
+  }
+  form.oninput()
+}
 function review(mode='review'){
   const items=mode==='decisions'?d.items:mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
   const pending=items.filter(x=>x.status==='review'&&x.url)
@@ -772,6 +795,27 @@ function rehearse(){
   $('#previewSearch').oninput=run;run()
 }
 
+function githubReview(plan,pageHash){
+  const {target,path,branch,url,create,settings}=plan
+  return `<section class="pagesReview">
+    <h3>GitHub Pages</h3>
+    <p>${target?'<b>'+h(target)+'</b> · '+h(branch)+' · ':''}<code>${h(path)}</code></p>
+    <p>One HTML file includes search, WebMCPlet and source credits. Your README stays in place.</p>
+    <div class="line">${button('copy-page','Copy HTML','','primary')}
+      ${target?anchor(create,'Open GitHub editor'):button('publish','Choose repository','','link')}</div>
+    <p id="copyResult" role="status"></p>
+    <details><summary>Markdown for your README</summary>
+    <p>Copy the entries you want to propose alongside the existing list.</p>
+    <textarea id="publicMarkdown" readonly aria-label="Public Markdown" rows="6"></textarea></details>
+    ${target?`<p>Paste the file into GitHub. Choose a new branch and propose a pull request. If this path exists, compare it before replacing anything.</p>
+      <p>${anchor(settings,'Pages settings')} · For branch deployment, choose <b>${h(branch)}</b> and <b>/docs</b>. GitHub publishes the entire folder. Check its contents first. Keep an existing Pages build in place.</p>
+      <div class="line">${anchor(url,'Expected address · '+url)} ${button('verify-pages','Check live page','','outline')}</div>
+      <p id="pageResult" role="status"></p>`:
+      '<p>Copy into a new file in your repository, or download the ZIP. Add a repository above for a direct link to the GitHub editor.</p>'}
+    <details><summary>Verify this edition</summary><small>HTML SHA-256 · ${h(pageHash)}</small>
+      <p>After the pull request merges, compare the live file with this edition. To restore the previous edition, revert the merged change on GitHub.</p></details>
+  </section>`
+}
 function publish(){
   const included=d.items.filter(available)
   const held=d.items.filter(x=>x.status==='review'||x.misses===2)
@@ -782,9 +826,13 @@ function publish(){
    ${missing.length?`<p class="muted">Missing summaries · ${missing.map(x=>h(x.name)).join(', ')}</p>`:''}
    ${check.length?`<p class="danger">Provisional · ${check.map(x=>h(x.name)).join(', ')}</p>`:''}
    <form class="stack" id="publication" toolname="builder_settings" tooldescription="Prepare a local publication review. Settings are editable. Only the Expert can export.">
-   ${select('destination','Destination',d.destination||'zip',[['zip','Portable source and website (.zip)'],['publisher','Jumper Publisher · Cloudflare handoff'],['github','GitHub Pages · repository bundle']])}
+   ${select('destination','Destination',d.destination||'pages',[['pages','GitHub Pages · one HTML file'],['zip','Portable source and website (.zip)'],['github','GitHub Actions · full repository bundle'],['publisher','Jumper Publisher · Cloudflare handoff']])}
    <p class="muted" id="how"></p>
    <div id="provider">${field('target','Target account and project',d.target||'','maxlength="140" placeholder="owner/project"')}</div>
+   <div id="pagesOptions" class="two">
+    ${field('branch','Pages branch',d.branch||'main','maxlength="100" required')}
+    ${select('pagePath','Add page at',d.pagePath||'docs/awesome-list/index.html',[['docs/awesome-list/index.html','docs/awesome-list/index.html'],['docs/index.html','docs/index.html']])}
+   </div>
    <div class="two">${field('publisher','Publisher',d.publisher,'placeholder="Your name or agency" maxlength="140"')}${select('license','Editorial license',d.license,['All rights reserved','CC BY 4.0','CC0 1.0'].map(x=>[x,x]))}</div>
    ${field('address','Site address, if known',d.address,urlAttrs)}
    <details><summary>Credits and contribution settings</summary><div class="stack">
@@ -795,11 +843,23 @@ function publish(){
    ${!included.length?'<p>Include at least one project with a link to export.</p>':''}
    ${button('private','Download private draft','lock','link')}`)
   const dest=$('[name=destination]')
+  const target=$('#provider input'),address=$('#publication [name=address]')
+  const targets={[(d.destination||'pages')==='publisher'?'publisher':'github']:d.target||''}
+  let prior=dest.value
+  const key=x=>x==='publisher'?'publisher':'github'
   dest.onchange=()=>{
+    targets[key(prior)]=target.value
+    target.value=targets[key(dest.value)]||''
+    prior=dest.value
+    const pages=dest.value==='pages'
+    $('#pagesOptions').hidden=!pages
+    for(const el of all('#pagesOptions input,#pagesOptions select'))el.disabled=!pages
+    address.disabled=address.closest('label').hidden=pages
     $('#provider').hidden=dest.value==='zip'
     $('#provider input').disabled=dest.value==='zip'
-    $('#provider input').placeholder=dest.value==='github'?'GitHub owner/repository':'Publisher account/project'
+    target.placeholder=dest.value==='publisher'?'Publisher account/project':'GitHub owner/repository (optional)'
     $('#how').textContent=({
+    pages:'Use GitHub’s file editor to add a searchable page. Everything runs in the browser. Nothing to install.',
     zip:'Includes a ready-to-serve site folder. Everything is built in your browser.',
     publisher:'Download a site-only ZIP. Attach it to your connected Publisher chat, stage it privately and confirm the address there.',
     github:'Includes a manual Pages workflow. Review the commit or pull request on GitHub before running it.'
@@ -810,15 +870,19 @@ async function prepare(v,actor){
   const form=$('#publication')
   if(!form||!d)return
   if(v.target&&!/^[a-zA-Z0-9][a-zA-Z0-9_.-]*\/[a-zA-Z0-9][a-zA-Z0-9_.-]*$/.test(v.target))throw Error('Use account/project, or leave the target blank for a download.')
+  const plan=v.destination==='pages'?pagesPlan(v.target,v.branch,v.pagePath):null
+  if(!['pages','github','zip','publisher'].includes(v.destination))throw Error('Choose a destination.')
   if(Object.entries(v).some(([k,val])=>d[k]!==val))change('Publication settings',()=>Object.assign(d,v),actor)
   const snapshot=d,rev=d.rev
   const p=project(d)
+  if(plan)p.doc.list.page_url=plan.url||'https://example.org/'+slug(p.doc.list.title)+'/'
   const problems=WebMCPlet.validate(p.doc)
   if(problems.length)throw Error(problems[0])
-  const files=output(p,await assets(),v.destination)
-  const hash=await digest(JSON.stringify([v.destination,files]))
+  const files=output(p,await assets(),v.destination,plan?.path)
+  const pageHash=plan?await digest(files[plan.path]):undefined
+  const hash=await digest(JSON.stringify([v.destination,v.target,plan,files]))
   if(snapshot!==d||rev!==d.rev||form!==$('#publication')||!panel.open||JSON.stringify(formValues(form))!==JSON.stringify(v))throw Error('Settings changed. Review the current files again.')
-  const prior=d.history.filter(x=>x.destination===v.destination).at(-1)
+  const prior=d.history.filter(x=>x.destination===v.destination&&x.target===v.target&&x.path===plan?.path&&x.branch===plan?.branch).at(-1)
   const previous=new Map((prior?.items||[]).map(x=>[x.id,x]))
   const changes=p.doc.items.filter(x=>JSON.stringify(x)!==JSON.stringify(previous.get(x.id)))
   const removed=[...previous.values()].filter(x=>!p.doc.items.some(y=>y.id===x.id))
@@ -826,9 +890,10 @@ async function prepare(v,actor){
   const msg=v.destination==='publisher'?`Stage ${filename} privately with Jumper Publisher. Match its SHA-256 before import. Show the candidate, exact account, visibility, public file list and destination${v.address?' ('+v.address+')':''}. Ask me to confirm publication. Use a new project unless I select an existing one.`:''
   const payload=zip(files),checksum=await digestBytes(payload)
   if(snapshot!==d||rev!==d.rev||form!==$('#publication')||!panel.open||JSON.stringify(formValues(form))!==JSON.stringify(v))return
-  prepared={files,payload,filename,rev,hash,checksum,items:p.doc.items,destination:v.destination,target:v.target}
+  prepared={files,payload,filename,rev,hash,checksum,plan,pageHash,items:p.doc.items,destination:v.destination,target:v.target}
   const share=v.destination!=='zip'&&v.target&&toolState?.registered.includes('builder_export')
-  show('Review your export',`<div><b>${h(d.title)}</b><p>${h(d.publisher||'Publisher unspecified')} · ${h(d.license)}</p><small>${h(d.address||'Site address resolves when hosted')} · revision ${d.rev}</small></div>
+  show('Review your export',`<div><b>${h(d.title)}</b><p>${h(d.publisher||'Publisher unspecified')} · ${h(d.license)}</p><small>${h((plan?plan.url:d.address)||'Site address resolves when hosted')} · revision ${d.rev}</small></div>
+    ${plan?githubReview(plan,pageHash):''}
     <details open><summary>${p.doc.items.length} public projects · ${d.items.length-p.doc.items.length} omitted</summary>
     <div class="review-scroll">${p.doc.sections.map(s=>`<h3>${h(s.title)}</h3>${p.doc.items.filter(x=>x.sections.includes(s.id)).map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)}${x.fields.insight?'<br>Expert insight · '+h(x.fields.insight):''}</p>`).join('')}`).join('')}</div></details>
     ${prior?`<details><summary>${changes.length} new or changed · ${removed.length} removed</summary>${changes.concat(removed).map(x=>h(x.name)).join(', ')}</details>`:''}
@@ -836,10 +901,11 @@ async function prepare(v,actor){
     <small>ZIP SHA-256 · ${checksum}</small>
     ${msg?area('handoff','Message for Publisher',msg+' SHA-256 '+checksum,5):''}
     ${v.destination==='github'?'<p>Unzip into a dedicated repository. Review the diff, enable GitHub Actions for Pages, then run Publish reviewed Awesome List. Existing editions should use a pull request.</p>':''}
-    ${v.target?'<p>Proposed target · <b>'+h(v.target)+'</b></p>':''}
+    ${!plan&&v.target?'<p>Proposed target · <b>'+h(v.target)+'</b></p>':''}
     ${share?'<div class="stack box"><p>Let your browser agent read this exact ZIP while the panel is open. Confirm any transfer and publication separately with your provider.</p>'+button('share','Allow agent to read ZIP','lock','outline')+'<p id="grant" role="status"></p></div>':''}
-    <p>Downloading creates local files. Hosting requires confirmation with the selected provider.</p>
-    <div class="actions">${button('publish','Edit settings','','outline')}${button('download','Approve and download','','primary')}</div>`)
+    ${plan?'':'<p>Downloading creates local files. Hosting requires confirmation with the selected provider.</p>'}
+    <div class="actions">${button('publish','Edit settings','','outline')}${button('download',plan?'Download ZIP':'Approve and download','',plan?'outline':'primary')}</div>`)
+  if(plan)$('#publicMarkdown').value=publication(p).markdown
 }
 async function digestBytes(b){
   const buf=await crypto.subtle.digest('SHA-256',await b.arrayBuffer())
@@ -874,7 +940,14 @@ async function submit(f,v,submitter,actor){
     if(d===next)labelActivity('Local matching · '+next.items.length+' project'+(next.items.length===1?'':'s')+' · '+index.sources.length+' source lists')
   }else if(f.id==='edit')apply(v,actor)
   else if(f.id==='publication')await prepare(v,actor)
-  else if(f.id==='batch'){
+  else if(f.id==='groupProjects'){
+    const ids=new FormData(f).getAll('projects')
+    change('Grouped '+ids.length+' in '+v.title,()=>applyGroup(d,Number(f.dataset.rev),v.title,v.rule,ids),actor)
+    close()
+    ray.note('Section rule · '+ids.length+' projects · r'+d.rev)
+    notify('Moved '+ids.length+' projects. Undo is available.')
+    locate(ids[0])
+  }else if(f.id==='batch'){
     const picked=d.items.filter(x=>v[x.id]&&x.url)
     if(!picked.length)throw Error('Select projects with a URL.')
     change('Batch · '+picked.length+' '+submitter.value,()=>picked.forEach(x=>x.status=submitter.value))
@@ -965,13 +1038,17 @@ async function act(a,v,focusField){
     case 'run':return play(true)
     case 'policy':{
       const split=v==='split'
-      const choice=deploymentChoice(d)
+      const choice=deploymentChoice(d,index)
       if(!choice)return
       const n=choice.hardware.length+choice.simulation.length
-      const label=split?choice.simulation.length+' in Simulation · '+choice.hardware.length+' in Deployment':n+' kept together'
+      const label=split?choice.simulation.length+' in Simulation · '+choice.hardware.length+' in Deployment':choice.additions?'Kept the current list':n+' kept together'
       if(query)query=''
-      change(label,()=>decideDeployment(d,split))
-      ray.note('Expert rule · '+n+' projects · r'+d.rev)
+      change(label,()=>decideDeployment(d,split,index))
+      ray.note('Expert rule · '+label+' · r'+d.rev)
+      if(choice.additions){
+        notify(label+'. Undo is available.')
+        return locate(choice.simulation[0].id)
+      }
       notify(label+'. Undo is available.')
       const first=$('#p-'+choice.simulation[0].id)
       first.querySelectorAll('.editable').forEach(el=>{if(el.getClientRects().length)el.focus({preventScroll:true})})
@@ -990,7 +1067,9 @@ async function act(a,v,focusField){
       const target=$('#decision')
       target.scrollIntoView({block:'center'});return target.querySelector('button').focus({preventScroll:true})
     }
-    case 'outline':return show('Sections',button('section','Add section','add','outline')+d.sections.map(s=>`<div class="row divide">${button('jump',s.title,'','link',s.id)}${button('section','Edit','edit','compact',s.id)}</div>`).join(''))
+    case 'group-projects':return groupProjects()
+    case 'outline':return show('Sections',button('section','Add section','add','outline')+
+      (d.items.filter(available).length>=2?button('group-projects','Group projects','tree','outline'):'')+d.sections.map(s=>`<div class="row divide">${button('jump',s.title,'','link',s.id)}${button('section','Edit','edit','compact',s.id)}</div>`).join(''))
     case 'entries':return review()
     case 'decisions':return review('decisions')
     case 'jump':close();return zoom('list',v)
@@ -1037,20 +1116,49 @@ async function act(a,v,focusField){
     case 'checks':return checks()
     case 'rehearse':return rehearse()
     case 'publish':return publish()
+    case 'copy-page':case 'verify-pages':{
+      const current=prepared
+      if(!current?.plan||d.rev!==current.rev)throw Error('Review this edition again.')
+      const {plan,pageHash}=current
+      if(a==='copy-page'){
+        const html=current.files[plan.path],result=$('#copyResult')
+        try{
+          await navigator.clipboard.writeText(html)
+          result.textContent='Copied. Paste into '+plan.path+' on GitHub.'
+        }catch{
+          result.innerHTML='<label>Copy the selected HTML<textarea readonly rows="3"></textarea></label>'
+          const field=result.querySelector('textarea')
+          field.value=html;field.select()
+        }
+        return
+      }
+      const result=$('#pageResult')
+      result.textContent='Checking the published file…'
+      try{
+        const matches=await verifyPages(plan,pageHash)
+        if(current!==prepared||d.rev!==current.rev||!panel.open)return
+        result.textContent=matches?'Verified · the published HTML matches this edition.':'The live file differs. Check the deployment and the GitHub diff.'
+        if(matches&&!d.history.some(x=>x.verified&&x.hash===current.hash)){
+          d.history.push({date:today(),rev:d.rev,label:'Verified · '+plan.url,destination:'pages',...plan,hash:current.hash,items:current.items,pageHash,verified:true})
+          d.history=d.history.slice(-8);markSaved('Save')
+        }
+      }catch{result.textContent='Verification unavailable. Open the expected address and check the Pages deployment.'}
+      return
+    }
     case 'inspect':$('#textfile').textContent=Object.values(prepared.files)[Number(v)];return
     case 'share':{
       if(!prepared||prepared.rev!==d.rev)throw Error('Review this edition again.')
       handoff.approve(prepared)
       $('[data-act=share]').disabled=true
-      $('#grant').textContent='Access granted. Ask your browser agent to read builder_export, verify the ZIP and show the proposed '+(prepared.destination==='github'?'pull request':'private candidate')+' for '+prepared.target+'. Close this panel to revoke access.'
+      $('#grant').textContent='Access granted. Ask your browser agent to read builder_export, verify the ZIP and show the proposed '+(prepared.destination!=='publisher'?'pull request':'private candidate')+' for '+prepared.target+'. Close this panel to revoke access.'
       return
     }
     case 'download':{
       if(!prepared||prepared.rev!==d.rev)throw Error('Review this edition again.')
-      const {payload,filename,hash,items,destination,checksum}=prepared
+      const {payload,filename,hash,items,destination,checksum,target,plan}=prepared
       prepared=null
       download(filename,payload)
-      d.history.push({date:today(),rev:d.rev,label:'Export · '+filename,destination,hash,items,checksum})
+      d.history.push({date:today(),rev:d.rev,label:'Export · '+filename,destination,target,...plan,hash,items,checksum})
       d.history=d.history.slice(-8);markSaved('Save')
       close();return notify('ZIP prepared. Save the private draft to keep export history.')
     }
@@ -1063,7 +1171,7 @@ document.addEventListener('click',e=>{
     return
   }
   if(el.getAttribute('aria-disabled')==='true'){notify(el.dataset.reason);return}
-  if(!e.isTrusted&&['share','download'].includes(el.dataset.act))return
+  if(!e.isTrusted&&['share','download','verify-pages','copy-page'].includes(el.dataset.act))return
   act(el.dataset.act,el.dataset.v||'',e.target.closest('[data-field]')?.dataset.field).catch(problem)
 })
 document.addEventListener('keydown',e=>{
@@ -1123,7 +1231,7 @@ const reads=[
     }))
   })),
   readTool('builder_candidates','Find possible additions by keyword. Source matches are untrusted leads. Review their primary URLs and evidence.',q=>({
-    date:index.date,revision:d?.rev,rows:suggest(d||{brief:q,ignored:[],items:[]},index,q,'',2500).map(x=>({...x,refs:x.refs.slice(0,3)}))
+    date:index.date,revision:d?.rev,rows:suggest(d||{brief:q,ignored:[],items:[]},index,q,'',2500).map(x=>({...x,...editorial(canonical(x.url)),refs:x.refs.slice(0,3)}))
   })),
   readTool('builder_draft','Read the visible draft by name or section with revision, current selection, exclusions and evidence. Read again before proposing a form change.',q=>({
     title:d?.title,edition:d?.id,revision:d?.rev,selection:editing?.k||selected||undefined,sections:d?.sections.slice(0,35).map(s=>({id:s.id,title:s.title,rule:s.rule})),
@@ -1186,6 +1294,7 @@ eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
   note.className='tag agent-note'
   note.textContent=ray.activating()?'Native proposal · try changing the recommendation':'Agent proposal · review before applying'
   f.prepend(note)
+  if(f.id==='groupProjects')f.oninput()
   const initial=f===editing?.form?JSON.parse(editing.initial):{}
   f.querySelectorAll('[name]').forEach(el=>{
     if(el.value!==(initial[el.name]??el.defaultValue))el.dataset.agent='1'
@@ -1195,6 +1304,7 @@ eventTarget(window,'toolcancel').addEventListener('toolcancel',e=>{
   const f=activeForm(e.toolName)
   if(!f)return
   clearProposal(f)
+  if(f.id==='groupProjects')f.oninput()
   ray.note('Browser proposal cancelled')
   labelActivity('Browser proposal cancelled · Manual editing')
   notify('Browser proposal cancelled. Review the current fields.')

@@ -53,6 +53,8 @@ export function publication(p){
     }
     html+='</ul></section>'
   }
+  const markdown=readme+(citations.length?'\n## Credits\n\n'+citations.map(s=>'['+s+'](https://github.com/'+s+')').join(' · ')+'\n':'')+
+    '\n'+md(license)+' · Search with [WebMCPlet](https://github.com/JumperMCP/webmcplet)\n'
   readme+='\n## Credits\n\n'+citations.map(s=>'['+s+'](https://github.com/'+s+')').join(' · ')+'\n\n'+md(license)+' · [Contribute](CONTRIBUTING.md)\n'
   readme+='\n## Ready for your agent to style\n\nYour Awesome List includes semantic HTML, structured project data, accessible navigation and WebMCP-enabled search. Give the source to your coding agent to apply your brand, introduce Tailwind CSS or integrate the list into your existing website.\n\nStart with the style block and semantic markup in `site/index.html`. Keep the embedded records aligned with `site/list.json`, preserve attribution in `site/credits.json`, and retain the stable section links. After restyling, check keyboard navigation, search, `list_sections`, `list_find` and `list_get`.\n'
   html+=`</main><footer>${citations.map(s=>link(s,'https://github.com/'+s)).join(' · ')}<p>${h(contribution)} ${h(contact)}</p>${h(license)} · Search with ${link('WebMCPlet','https://github.com/JumperMCP/webmcplet')}</footer>`
@@ -60,7 +62,7 @@ export function publication(p){
   html+=`
 <script id="records" type="application/json">${JSON.stringify(doc).replaceAll('<','\\u003c')}</script>
 <script src="webmcplet.js"></script><script src="site.js"></script></body></html>`
-  return {html,readme,body,css}
+  return {html,readme,markdown,body,css}
 }
 const workflow=`name: Publish reviewed Awesome List
 on: workflow_dispatch
@@ -96,7 +98,26 @@ export async function assets(){
   if(await digest(files[0])!=='ede79f0d6adc3b8a7f3f7feab36955f20e86ec5e8e7b03241d417bb080c3e507')throw Error('WebMCPlet integrity check failed.')
   return files
 }
-export function output(p,assets,destination='zip'){
+// An existing repository can add one page alongside its README and site.
+// Insert fixed scripts with a callback so JavaScript replacement tokens stay literal.
+export function singlePage(p,assets){
+  const [runtime,license,adapter,script]=assets
+  const {html}=publication(p)
+  const credits=JSON.stringify({sources:p.citations,entries:p.credits}).replaceAll('<','\\u003c')
+  const code=[runtime,adapter.replaceAll('export ','')+'\n;\n'+script]
+  if(code.some(js=>/<\/script/i.test(js)))throw Error('Check the embedded scripts before exporting.')
+  return html.replace('<script src="webmcplet.js"></script><script src="site.js"></script>',()=>
+    `<script type="application/json" id="credits">${credits}</script>
+<!-- WebMCPlet v0.4.3
+${license}-->
+${code.map(js=>'<script>\n'+js+'\n</script>').join('\n')}`)+'\n'
+}
+
+export function output(p,assets,destination='zip',path='docs/awesome-list/index.html'){
+  if(destination==='pages'){
+    if(!['docs/awesome-list/index.html','docs/index.html'].includes(path))throw Error('Choose a GitHub Pages location.')
+    return {[path]:singlePage(p,assets)}
+  }
   const [runtime,license,adapter,script]=assets
   const {html,readme}=publication(p)
   const site={'index.html':html,'list.json':JSON.stringify(p.doc,null,2),'site.js':adapter.replaceAll('export ','')+'\n;\n'+script,'webmcplet.js':runtime,'WEBMCPLET-LICENSE.txt':license,

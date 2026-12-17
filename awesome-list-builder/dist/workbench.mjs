@@ -1,6 +1,6 @@
 import {editorial} from './guides.mjs'
 import {bindReaderSearch} from './bridge.mjs'
-import {esc as h,add,canonical,section,ref,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
+import {esc as h,add,canonical,section,ref,draft,suggest,candidate,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
 import {available,publication,project} from './output.mjs'
 import {icon} from './icons.mjs'
 
@@ -54,8 +54,30 @@ export function specimen(key,index){
 
 // Evidence types describe the specific guides, not the limits of a product.
 // Recompute on every render so that a changed URL, move or exclusion wins.
-export function deploymentChoice(d){
-  if(d?.example!=='robotics'||d.deploymentPolicy!=='ask')return
+// Personal drafts keep their seed selection until the Expert accepts the additions.
+// Resolve candidates from ranked, enabled sources and exact, reviewed guide URLs.
+function researchedSplit(d,index){
+  if(!index||d.deploymentPolicy||d.eligibility||d.exclusions)return
+  const group=d.sections.find(s=>s.title==='Simulation'&&!s.rule)
+  if(!group||d.sections.some(s=>s.title.toLowerCase()==='deployment'))return
+  const simulation=d.items.filter(x=>x.section===group.id&&available(x)&&!manualFields(x).includes('section')&&
+    editorial(canonical(x.url)).kind==='simulation'&&x.evidence===editorial(canonical(x.url)).evidence)
+  if(!simulation.length)return
+  const hardware=[],additions=[]
+  const known=new Set(d.items.map(x=>x.name.toLowerCase()))
+  for(const row of suggest(d,index,'','',2500)){
+    const guide=editorial(canonical(row.url))
+    if(!guide.kind||!guide.description||known.has(row.name.toLowerCase()))continue
+    const item={...row,...guide}
+    additions.push(item)
+    ;(guide.kind==='hardware'?hardware:simulation).push(item)
+  }
+  if(hardware.length&&simulation.length+hardware.length>=3)return {group,simulation,hardware,additions}
+}
+export function deploymentChoice(d,index){
+  if(!d)return
+  if(!d.example)return researchedSplit(d,index)
+  if(d.example!=='robotics'||d.deploymentPolicy!=='ask')return
   const group=d.sections.find(s=>s.title===combined&&!s.rule)
   if(!group||d.sections.some(s=>/^(simulation|deployment)$/i.test(s.title)))return
   const hardware=[],simulation=[]
@@ -67,9 +89,16 @@ export function deploymentChoice(d){
   }
   if(hardware.length&&simulation.length)return {group,hardware,simulation}
 }
-export function decideDeployment(d,split){
-  const choice=deploymentChoice(d)
-  if(!choice)throw Error('Reopen the example to see the current evidence.')
+export function decideDeployment(d,split,index){
+  const choice=deploymentChoice(d,index)
+  if(!choice)throw Error('Review the current evidence before applying this rule.')
+  if(choice.additions){
+    d.deploymentPolicy=split?'hardware':'declined'
+    if(!split)return
+    for(const row of choice.additions)candidate(d,{...row,group:row.kind==='hardware'?'Deployment':'Simulation'})
+    d.sections.find(s=>s.title==='Deployment').rule='Require setup instructions for real hardware.'
+    return
+  }
   d.deploymentPolicy=split?'hardware':'combined'
   if(!split)return
   const {group,hardware,simulation}=choice
@@ -80,6 +109,22 @@ export function decideDeployment(d,split){
   for(const x of hardware)x.section=deploy
   const keep=d.items.some(x=>x.section===group.id)
   d.sections.splice(d.sections.indexOf(group),keep?0:1,...added)
+}
+// Bound a single editorial decision to the exact rows and revision under review.
+export function applyGroup(d,revision,title,rule,ids){
+  if(d.rev!==revision)throw Error('This draft changed. Reopen Group projects to see the current rows.')
+  if(!title.trim()||title.length>110||!rule.trim()||rule.length>500)throw Error('Give this section a name and an inclusion rule.')
+  if(d.sections.some(s=>s.title.toLowerCase()===title.trim().toLowerCase()))throw Error('Choose a new section name.')
+  const chosen=new Set(ids)
+  const rows=d.items.filter(x=>chosen.has(x.id)&&available(x))
+  if(rows.length<2||rows.length!==chosen.size)throw Error('Choose at least two included projects from this edition.')
+  const target=section(d,title.trim())
+  d.sections.find(s=>s.id===target).rule=rule.trim()
+  for(const x of rows){
+    x.manual=[...new Set([...manualFields(x),'section'])]
+    x.section=target
+  }
+  return rows.length
 }
 export function personal({title='',brief='',links=''},index){
   if(!brief&&!title&&!links)throw Error('Add a title, brief or seed project.')
@@ -175,7 +220,7 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
      ${block('The Expert','(you)','edit')}
      <div id="run"></div><div id="fillProgress"></div>
      ${!starter&&d?`<div class="issues">
-       ${deploymentChoice(d)?tool('scope','Deployment rule','help',disabled):''}
+       ${deploymentChoice(d,index)?tool('scope','Deployment rule','help',disabled):''}
        ${changes?tool('refresh',changes+' source changes','repeat',disabled):''}
        ${needs.count?tool('resolve',jump?'Review '+h(jump.name):'Review '+needs.review.length+' entries','help',disabled,jump?.id||''):''}
      </div>`:''}

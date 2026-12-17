@@ -2,10 +2,11 @@
 const CHUNK=12288
 export function createHandoff(currentRevision){
   let grant
-  function approve({rev,destination,checksum,filename,payload,target}){
-    if(rev!==currentRevision()||!['github','publisher'].includes(destination)||!target)
+  function approve({rev,destination,checksum,filename,payload,target,plan,pageHash}){
+    if(rev!==currentRevision()||!['github','publisher','pages'].includes(destination)||!target)
       throw Error('Choose a destination and review the current revision again.')
-    grant=Object.freeze({rev,destination,checksum,filename,payload,target})
+    grant=Object.freeze({rev,destination,checksum,filename,payload,target,
+      pages:destination==='pages'?Object.freeze({branch:plan.branch,path:plan.path,sha256:pageHash}):undefined})
   }
   function revoke(){grant=undefined}
   const tool={
@@ -17,7 +18,7 @@ export function createHandoff(currentRevision){
       const g=grant
       if(!g||g.rev!==currentRevision())return {ok:false,error:'No current grant. The Expert can share the reviewed ZIP in Publish.'}
       const {checksum,destination,filename,target,rev,payload}=g
-      const meta={ok:true,checksum,destination,filename,target,revision:rev,bytes:payload.size}
+      const meta={ok:true,checksum,destination,filename,target,revision:rev,bytes:payload.size,...(g.pages?{pages:g.pages}:{})}
       if(!args||typeof args!=='object'||Object.keys(args).some(k=>!['offset','checksum'].includes(k)))return {ok:false,error:'Invalid request'}
       const {offset}=args
       if(offset===undefined&&!args.checksum)return {...meta,next_offset:0}
