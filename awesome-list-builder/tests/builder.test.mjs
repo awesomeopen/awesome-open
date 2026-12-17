@@ -63,6 +63,7 @@ test('WebMCPlet release, manual results and export privacy',async()=>{
   const d=fresh()
   d.brief='PRIVATE_NOTE'
   d.items[2].reason='PRIVATE_NOTE'
+  d.items[2].insight='Check the calibration fixture.'
   d.items[0].status='excluded'
   d.items[1].status='review'
   d.items[3].misses=2
@@ -75,6 +76,7 @@ test('WebMCPlet release, manual results and export privacy',async()=>{
   const [sections,find,get]=web.tools(p.doc,{prefix:'list'})
   assert.equal((await sections.execute({})).ok,true)
   assert.equal((await find.execute({query:'MoveIt'})).total,0)
+  assert.equal((await find.execute({query:'calibration fixture'})).total,1)
   const hit=await find.execute({query:'Gazebo'})
   assert.equal((await find.execute({query:'Simulation Gazebo'})).total,1)
   assert.equal((await get.execute({id:hit.items[0].id})).name,'Gazebo')

@@ -17,16 +17,55 @@
 <aside id="research" aria-label="Research instruments"></aside>
 <div class="center">
   <div class="toolbar">
-    <div class="zoom" role="group" aria-label="Magnification">
-      <button data-act="zoom" data-v="overview" aria-pressed="true"><i data-i="sheet"></i>Overview</button>
+    <div class="zoom" role="group" aria-label="Sheet view and inspection">
       <button data-act="zoom" data-v="list" aria-pressed="false"><i data-i="list"></i>List</button>
-      <button data-act="zoom" data-v="detail" aria-pressed="false"><i data-i="zoom"></i>Close-up</button>
+      <button data-act="zoom" data-v="form" aria-pressed="true"><i data-i="sheet"></i>Form</button>
+      <span class="separator" aria-hidden="true"></span>
+      <button id="xrayToggle" aria-expanded="false" aria-controls="xray"><i data-i="code"></i>X-Ray</button>
     </div>
-    <div id="run"></div>
+    <section id="xray" aria-label="WebMCP X-Ray" hidden>
+      <div class="row inspected">
+        <div><strong id="mapping"></strong><span id="origin"></span></div>
+        <button type="button" id="pair" class="link">Inspect expert insight (user input)</button>
+      </div>
+      <div class="traces">
+        <div class="lookupTrace">
+          <strong>Imperative · JavaScript</strong>
+          <code id="lookup"></code><span id="registry"></span>
+        </div>
+        <div class="formTrace">
+          <strong id="fieldRole">Declarative · HTML</strong>
+          <code id="markup"></code><span id="contract"></span>
+        </div>
+      </div>
+      <div class="row rayActions">
+        <button type="button" id="compare" aria-controls="explain" aria-expanded="false">How it works</button>
+        <div class="nativeAction">
+          <span id="nativeCue">Open a Gazebo proposal to edit<small id="nativeReason"></small></span>
+          <button class="compact yes" id="native" type="button" aria-describedby="nativeCue" disabled><i data-i="play"></i>Run native</button>
+          <button type="button" data-act="run-help" aria-label="About Run native" aria-haspopup="dialog" title="How the browser runs the proposal"><i data-i="help"></i></button>
+        </div>
+        <span id="trace" role="status"></span>
+      </div>
+      <div id="explain" hidden>
+        <div id="recentCalls" hidden><h3>Recent activity</h3><ol></ol></div>
+        <h3 id="fieldHeading">Form contract</h3>
+        <p id="fieldExplanation"></p>
+        <pre id="declaration"></pre>
+        <p id="parameters"></p>
+        <pre id="arguments"></pre>
+        <h3>Imperative WebMCP</h3>
+        <p id="operation"></p>
+        <pre id="registration"></pre>
+        <h3>DOM scripting</h3>
+        <p>A script has to find the control, change its value and trigger the events this page expects.</p>
+        <pre id="domExample"></pre>
+      </div>
+    </section>
   </div>
   <article id="workspace" aria-label="Editable Awesome List">
     <div class="register"></div>
-    <div class="sheethead"><span>FORM <b>AL–01</b></span><span id="edition">Awesome List</span><span id="stamp">Example</span></div>
+    <div class="sheethead"><span>FORM <b>AL–01</b></span><span id="edition">Awesome List</span><span id="stamp" hidden></span></div>
     <div id="start">
       <form id="create" toolname="builder_start" tooldescription="Prepare a private Awesome List. Supply the brief and optionally title and seed links. The Expert reviews the visible form.">
         <div class="identity">
@@ -46,7 +85,7 @@
 </div>
 <aside id="forms" aria-label="Form instruments and decisions"></aside>
 </main>
-<footer><b>WebMCP brings forms back to life</b><a href="https://github.com/JumperMCP/webmcplet" rel="noreferrer" target="_blank">Powered by WebMCPlet <i data-i="code"></i></a></footer>
+<footer><a href="https://github.com/JumperMCP/webmcplet" rel="noreferrer" target="_blank">Powered by WebMCPlet <i data-i="code"></i></a></footer>
 <div id="notice" role="status" aria-live="polite"></div>
 <dialog id="panel" aria-labelledby="dialogTitle"></dialog>
 <dialog id="reader" aria-label="Reader preview">

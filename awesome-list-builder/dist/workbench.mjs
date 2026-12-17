@@ -1,20 +1,89 @@
+import {editorial} from './guides.mjs'
 import {bindReaderSearch} from './bridge.mjs'
-import {esc as h,draft,examples,validate,safe} from './model.mjs'
-import {publication,project} from './output.mjs'
+import {esc as h,add,canonical,section,ref,draft,examples,validate,safe,manualFields,revisitHint} from './model.mjs'
+import {available,publication,project} from './output.mjs'
 import {icon} from './icons.mjs'
 
 export const subjects={robotics:'Industrial robotics',video:'Video editing',data:'Data engineering'}
+// The demonstrations have a full outline. Keep their extra projects separate
+// from the names a personal brief can supply.
+const combined='Simulation and deployment'
+const outlines={
+  robotics:[
+    ['Middleware','ROS 2',['YARP','https://www.yarp.it/','Pass camera frames and sensor readings between processes on different machines.']],
+    [combined,'Gazebo',['Webots','https://www.cyberbotics.com/overview','Run a controller against a simulated robot and inspect its sensors.'],
+      ['MuJoCo','https://mujoco.org/','Test contact forces and joint motion in a physics model.'],
+      ['Universal Robots ROS 2 Driver','https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver','Connect a physical UR robot to ROS 2. Start with the network and controller setup guide.'],
+      ['Franka ROS 2','https://github.com/frankarobotics/franka_ros2','Bring up a Franka arm in ROS 2 and inspect its joint states in RViz.']],
+    ['Perception and planning','OpenCV','MoveIt']
+  ],
+  video:[
+    ['Editing and compositing','Kdenlive','Shotcut','Blender'],
+    ['Processing','FFmpeg',['GStreamer','https://gstreamer.freedesktop.org/','Connect capture, decoding and playback in a media pipeline.'],
+      ['ffmpeg-concat','https://github.com/transitive-bullshit/ffmpeg-concat','Join video clips with transitions from a Node.js script.']]
+  ],
+  data:[
+    ['Storage and analytics','DuckDB','PostgreSQL',['ClickHouse','https://github.com/ClickHouse/ClickHouse','Aggregate large event tables for interactive reports.']],
+    ['Pipelines','Apache Airflow','Apache Spark',['Prefect','https://github.com/PrefectHQ/prefect','Schedule Python workflows and retry individual tasks when a run fails.']]
+  ]
+}
 export function specimen(key,index){
   const d=draft(examples[key],index)
   d.example=key
-  // One genuine scope decision, confined to the example. A personal brief keeps its own seeds.
-  const x=d.items.find(x=>x.name===({robotics:'Gazebo',video:'Blender',data:'PostgreSQL'})[key])
-  if(x)x.status='review'
+  d.sections=[]
+  const pending={video:'Blender',data:'PostgreSQL'}[key]
+  for(const [group,...entries] of outlines[key]){
+    const groupId=section(d,group)
+    for(const entry of entries){
+      let item
+      if(typeof entry==='string')item=d.items.find(x=>x.name===entry)
+      else{
+        const [name,url,description]=entry
+        const identity=canonical(url)
+        const refs=index.sources.flatMap(s=>s.entries.filter(e=>canonical(e.url)===identity).map(e=>ref(s,e)))
+        item=add(d,{name,url,description,evidence:editorial(identity).evidence,seed:true,refs},group,'Example')
+      }
+      item.section=groupId
+      item.manual=[]
+      if(item.name===pending)item.status='review'
+    }
+  }
+  if(key==='robotics')d.deploymentPolicy='ask'
   return d
+}
+
+// Evidence types describe the specific guides, not the limits of a product.
+// Recompute on every render so that a changed URL, move or exclusion wins.
+export function deploymentChoice(d){
+  if(d?.example!=='robotics'||d.deploymentPolicy!=='ask')return
+  const group=d.sections.find(s=>s.title===combined&&!s.rule)
+  if(!group||d.sections.some(s=>/^(simulation|deployment)$/i.test(s.title)))return
+  const hardware=[],simulation=[]
+  for(const x of d.items){
+    if(x.section!==group.id||!available(x)||manualFields(x).includes('section'))continue
+    const guide=editorial(canonical(x.url))
+    if(!guide.kind||x.evidence!==guide.evidence)continue
+    ;(guide.kind==='hardware'?hardware:simulation).push(x)
+  }
+  if(hardware.length&&simulation.length)return {group,hardware,simulation}
+}
+export function decideDeployment(d,split){
+  const choice=deploymentChoice(d)
+  if(!choice)throw Error('Reopen the example to see the current evidence.')
+  d.deploymentPolicy=split?'hardware':'combined'
+  if(!split)return
+  const {group,hardware,simulation}=choice
+  const sim=section(d,'Simulation'),deploy=section(d,'Deployment')
+  d.sections.find(s=>s.id===deploy).rule='Require setup instructions for real hardware.'
+  const added=d.sections.splice(-2)
+  for(const x of simulation)x.section=sim
+  for(const x of hardware)x.section=deploy
+  const keep=d.items.some(x=>x.section===group.id)
+  d.sections.splice(d.sections.indexOf(group),keep?0:1,...added)
 }
 export function personal({title='',brief='',links=''},index){
   if(!brief&&!title&&!links)throw Error('Add a title, brief or seed project.')
-  const doc=draft(brief||title||'Awesome Projects',index,links)
+  const doc=draft(brief||title||'Awesome Projects',index,links,title)
   if(title){
     doc.title=title
     if(!doc.audience)doc.intro='A curated collection of '+title.replace(/^awesome\s+/i,'')+'.'
@@ -27,21 +96,51 @@ export function decisions(d){
   const ready=review.filter(x=>x.url)
   return {review,missing,ready,count:missing.length+Number(ready.length>0)}
 }
-const field=(label,value,kind='')=>`<span class="cell ${kind}"><small>${h(label)}</small><span>${h(value)}</span></span>`
+// The sheet and its active form share field order, numbering and labels.
+const columns=[
+  ['name','Project',160],['section','Section'],['url','Project URL',1400],
+  ['description','Recommendation',1500],['evidence','Evidence URL',1400]
+]
 const urlText=url=>safe(url)?url.slice(8).replace(/\/$/,''):''
+function grid(x,n,sections,empty){
+  const own=manualFields(x)
+  return columns.map(([key,label,max],i)=>{
+    const value=empty&&key!=='name'?'':x[key]||''
+    const title=`<small><span>2.${n}${'abcde'[i]}</span> ${label}</small>`
+    const attrs=`class="cell ${key}" data-field="${key}"${value&&!own.includes(key)?' data-auto':''}`
+    const url=key==='url'||key==='evidence'
+    if(!sections){
+      return `<span ${attrs}>${title}<span class="value">${h(url?urlText(value):value)}</span></span>`
+    }
+    const props=`name="${key}" aria-label="${label}"${max?' maxlength="'+max+'"':''}`
+    let control
+    if(key==='section')control=`<select ${props}>${sections.map(s=>`<option value="${s.id}" ${s.id===value?'selected':''}>${h(s.title)}</option>`).join('')}</select>`
+    else if(key==='description')control=`<textarea ${props} rows="2">${h(value)}</textarea>`
+    else control=`<input ${props} ${url?'type="url" placeholder="https://"':'required'} value="${h(value)}">`
+    return `<label ${attrs}>${title}${control}</label>`
+  }).join('')
+}
 export function sheetRow(x,s,n,empty){
-  const show=value=>empty?'':value
-  const key='2.'+n
-  return `<div class="record" id="p-${x.id}">
-   <button type="button" class="ruled editable" data-act="entry" data-v="${x.id}" aria-label="Edit ${h(x.name)}">
-    ${field(key+'a  Project',x.name,'project')}
-    ${field(key+'b  Section',show(s.title))}
-    ${field(key+'c  Project URL',show(urlText(x.url)))}
-    ${field(key+'d  Recommendation',show(x.description),'summary')}
-    ${field(key+'e  Evidence URL',show(urlText(x.evidence)))}
-   </button>
-   ${empty?'':`<div class="footnote"><span>${x.refs.length} source rows · ${h(x.date)}</span><span>${x.misses===2?'Unavailable':x.status==='review'?'Pending':'Included'}</span></div>`}
-   <div id="slot-${x.id}"></div></div>`
+  return `<button type="button" class="ruled editable" data-act="entry" data-v="${x.id}" aria-label="Edit ${h(x.name)}">
+    ${grid({...x,section:s.title},n,null,empty)}
+  </button>`
+}
+export const entryDescription='Prepare one project, recommendation and evidence. Suggest when to check it again. Preserve the Expert’s corrections.'
+export function entryFields(d,x,n,options){
+  const statuses=Object.entries(options).map(([k,t])=>`<option value="${k}" ${k===x.status?'selected':''}>${t}</option>`).join('')
+  return `<div class="ruled">${grid(x,n,d.sections,false)}</div>
+    <div class="judgment">
+      <label>Expert insight <small>· public, optional</small><textarea rows="1" data-insight maxlength="1500" placeholder="What's awesome about this tool?">${h(x.insight)}</textarea></label>
+      <label>Decision<select name="status">${statuses}</select></label>
+    </div>
+    <dialog id="entryInfo" aria-labelledby="infoTitle">
+      <div class="row"><h2 id="infoTitle">${h(x.name||'Project details')}</h2><button type="button" data-act="dismiss-info" aria-label="Close details">${icon('close')}</button></div>
+      <div class="stack">
+        <label>Why include this <small>· private</small><textarea rows="2" name="reason" maxlength="1500">${h(x.reason)}</textarea></label>
+        <label>Revisit when <small>· private</small><input name="revisit" maxlength="5000" value="${h(revisitHint(d,x))}" toolparamdescription="Prefill a concrete review trigger based on the project evidence or the list cadence. Keep any Expert correction." ${manualFields(x).includes('revisit')?'':'data-auto'}></label>
+        <div id="support"></div>
+      </div>
+    </dialog>`
 }
 
 export function instruments({d,index,locked,starter,changes,ranks,needs}){
@@ -51,22 +150,39 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
   const disabled=locked?edit:!d?first:''
   const block=(name,label,i)=>`<div class="railhead">${icon(i)}<h2>${name}</h2></div><p>${label}</p>`
   const jump=needs?.count===1&&needs.review.length===1?needs.review[0]:undefined
+  const included=d?.items.filter(available).length||0
+  const summary=!starter&&d?.items.length?[
+    included+' included',
+    ...['review','excluded','deferred','unavailable'].flatMap(key=>{
+      const n=d.items.filter(x=>(x.status==='included'&&!available(x)?'unavailable':x.status)===key).length
+      return n?[n+' '+(key==='review'?'pending':key)]:[]
+    })
+  ].join(' · '):''
+  const last=d?.audit.at(-1)?.label
   const read=block('Research','Imperative WebMCP','search')+
     tool('sources','Find lists','book',disabled)+tool('discover','Find projects','search',disabled)+
     tool('read','Read draft','read',!d?first:'')+tool('checks','Check links','link',disabled||(!d.items.some(x=>x.url)?'Add a URL to check a link.':''))+
-    `<div class="index"><span>Source index</span><p>${index.sources.length} Awesome Lists</p>
-    ${ranks.length?`<p>${ranks.length} related lists</p>`:''}
-    <div id="results"></div></div>`
+    `<div class="index"><span>Source index</span><p>${index.sources.length} Awesome Lists · ${index.sources.reduce((n,s)=>n+s.entries.length,0).toLocaleString('en-US')} links</p>
+    <p>Snapshot · ${h(index.date)}</p>
+    <div id="inspectRows"></div>
+    ${ranks.length?`<p>${ranks.length} related list${ranks.length===1?'':'s'}</p>`:''}
+    <div id="progress"></div><div id="results"></div></div>`
   const forms=block('Forms','Declarative WebMCP','rows')+
     tool('brief','Publication','type',locked?edit:'')+tool('outline','Sections','tree',disabled)+
     tool('entries','Entries','list',disabled)+tool('sources','Sources','book',disabled)+
     tool('publish','Settings','note',disabled)+
     `<div class="expert">
      ${block('The Expert','(you)','edit')}
+     <div id="run"></div><div id="fillProgress"></div>
      ${!starter&&d?`<div class="issues">
+       ${deploymentChoice(d)?tool('scope','Deployment rule','help',disabled):''}
        ${changes?tool('refresh',changes+' source changes','repeat',disabled):''}
        ${needs.count?tool('resolve',jump?'Review '+h(jump.name):'Review '+needs.review.length+' entries','help',disabled,jump?.id||''):''}
-       ${!changes&&!needs.count?'<small>All decisions made</small>':''}
+     </div>`:''}
+     ${summary?`<div class="decisions" aria-live="polite">
+       ${last?`<strong>${h(last)}</strong>`:''}
+       <span>${summary}</span>
+       ${included<d.items.length?tool('decisions','Edit selection','list',disabled):''}
      </div>`:''}
     </div>`
   return {read,forms}
@@ -77,7 +193,12 @@ export function instruments({d,index,locked,starter,changes,ranks,needs}){
 export function readerView(root,doc){
   const p=project(doc)
   if(!p.doc.items.length){
-    root.innerHTML='<article style="max-width:40rem;margin:10vh auto;padding:24px"><h2>Nothing included yet</h2><p>Include a project with a public URL to see the reader edition here.</p></article>'
+    const {missing,ready}=decisions(doc)
+    const hint=ready.length?'Open Entries to include projects marked as pending.':
+      missing.length?'Add the missing project URL in the workbench.':
+      doc.items.some(x=>x.misses===2)?'Check the unavailable links in the workbench.':
+      doc.items.length?'Use Edit selection to bring a project back.':'Add a project in the workbench to start this list.'
+    root.innerHTML=`<article style="max-width:40rem;margin:10vh auto;padding:24px"><h1>${h(doc.title)}</h1><p>${hint}</p></article>`
     return
   }
   const {css,body}=publication(p)

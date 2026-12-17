@@ -1,5 +1,6 @@
-import {specimen,personal,subjects,sheetRow,decisions,instruments,readerView} from './workbench.mjs'
-import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl} from './model.mjs'
+import {xray} from './xray.mjs'
+import {entryDescription,specimen,personal,deploymentChoice,decideDeployment,subjects,sheetRow,entryFields,decisions,instruments,readerView} from './workbench.mjs'
+import {esc as h,safe,slug,today,validate,add,section,merge,suggest,candidate,rankSources,freshness,rowUrl,sourceEvidence,entryKeys,manualFields} from './model.mjs'
 import {icon,paint} from './icons.mjs'
 import {project,available,assets,output} from './output.mjs'
 import {register,readTool,signalReady,eventTarget} from './bridge.mjs'
@@ -47,7 +48,7 @@ function download(filename,blob){
   setTimeout(()=>URL.revokeObjectURL(a.href),30000)
 }
 function load(doc){
-  validate(doc);stopPlayback();close();starter='';distance='list';selected='';query='';d=doc;past=[];editing=null;$('#startError').textContent=""
+  validate(doc);ray.reset();stopPlayback();close();starter='';distance='list';selected='';query='';d=doc;past=[];editing=null;$('#startError').textContent=""
   saved=JSON.stringify(d)===localStorage.getItem('builder:'+d.id)?JSON.stringify(d):''
   render();window.scrollTo(0,0)
 }
@@ -77,7 +78,9 @@ function change(label,fn,actor='The Expert',itemId=''){
   past.push(before)
   if(past.length>35)past.shift()
   prepared=null
-  render()
+  if(editing&&starter==='example')starter=''
+  if(editing?.kind==='entry')morph(render,editing.k)
+  else render()
 }
 function recent(){
   const drafts=[]
@@ -100,13 +103,40 @@ function guard(action){
   action()
 }
 window.addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue=true}})
+function runHelp(){
+  show('Two ways to run the draft',`
+    <div><h3>Run example</h3><p>Watch the current draft fill in, one project at a time. Playback makes zero WebMCP calls. Your edits stay in the draft.</p></div>
+    <div><h3>Run native</h3><p>The Builder supplies a Gazebo suggestion. The browser runs <code>builder_sources</code> to find lists and <code>builder_entry</code> to open the suggestion for editing. After you apply changes, <code>builder_draft</code> reads back the saved text and revision.</p></div>
+    <p>Both use the same snapshot of public Awesome Lists. For Run native, open X-Ray on a fresh robotics draft in a browser with WebMCP tool execution. A connected agent can bring its own suggestions.</p>
+    <div class="divide"><h3>Try your own wording</h3><p>Put a distinctive phrase in the recommendation and apply it. Search for it in Preview. Under Publish → Review files, open Public files and find it in <code>site/list.json</code>.</p></div>`)
+}
+function inspectSources(){
+  const rows=sourceEvidence(visible(),index,d.ignored)
+  const counts=rows.reduce((n,row)=>{n[row.kind]++;return n},{URL:0,Name:0,Changed:0})
+  const summary=Object.entries(counts).filter(([,n])=>n).map(([kind,n])=>
+    kind==='Changed'?n+' changed':n+' '+(kind==='Name'?'name':'URL')+' match'+(n===1?'':'es')).join(' · ')
+  const groups=new Map()
+  for(const row of rows){
+    if(!groups.has(row.item))groups.set(row.item,[])
+    groups.get(row.item).push(row)
+  }
+  show('Source rows',`<div><h3>${summary}</h3>
+    <p>Snapshot · ${h(index.date)}. Open a line number to see the original link in GitHub.</p>
+    <small>URL matches include links upgraded to HTTPS. Name matches point to a different URL.${counts.Changed?' Changed rows retain an earlier reference.':''} Use Check links to test availability.</small></div>
+    ${Array.from(groups,([item,matches])=>`<div class="divide evidenceRows">
+      <h3>${anchor(item.url,item.name)}</h3><small>${h(item.url)}</small>
+      ${matches.map(({source,entry,kind,link})=>`<p><strong>${kind}</strong> · ${anchor(link.replace('#L','?plain=1#L'),source.repo+' · L'+entry.line)}
+        ${kind==='URL'?'':'<br>'+h(entry.name)+' · '+anchor(entry.url,entry.url)}</p>`).join('')}
+    </div>`).join('')}`)
+}
 function help(){
-  show('How it works',`<p>Run the robotics example to see the project blocks turn into a list. Playback simulates WebMCP with local records. Use New list to start with your own title, brief or links.</p>
-    <p>Overview shows the paperwork. List lets you read and move entries. Select a project for a close-up of the evidence and the form. Press Escape to return.</p>
-    <p>Light blue marks research, blue marks form proposals and purple marks agent activity. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
-    <p>Local matching searches ${index.sources.length} sampled Awesome Lists. Review suggestions and source rows. Save a draft in this browser or download it privately. Publish prepares the files for your approval.</p>
+  show('How it works',`<p><b>Run example</b> animates this draft in Form. <b>Run native</b> in X-Ray uses the browser’s WebMCP tools to open a Gazebo proposal and read back your changes.</p>
+    <p>Form shows each project’s fields. Click a field to edit it in place. The information button opens sources, review timing and history. Press Escape to return. List folds the fields into readable recommendations. Switch views while editing to see the surrounding projects at either scale.</p>
+    <p>Turn on X-Ray over List or Form. Select a recommendation to see the HTML and tool parameter. Compare it with Expert insight, where you write public advice in your own words.</p>
+    <p>Light blue marks research, emerald marks form activity and purple marks the agent. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
+    <p><b>Where projects come from</b> · The Builder searches a snapshot of ${index.sources.length} public Awesome Lists from ${h(index.date)}. Inspect source rows to compare each match with the original GitHub line. Use New list to bring your own project names and HTTPS links. A connected agent can research other sources and propose entries.</p>
     <p><b>Browser agent</b> · ${toolState?.registered.length?toolState.registered.length+' read tools registered via '+toolState.provider+'.':'Manual editing available. WebMCP registration '+(toolState?.provider||'pending')+'.'} Ask a compatible browser agent to research the draft and fill an open form. Only share what you want the agent to see.</p>
-    <small>Source sample · ${h(index.date)}. Entries may include hosted products. Check eligibility and upstream licenses before publication.</small>`)
+    <small>Save a draft in this browser or download it privately. Publish prepares files for your approval. Check eligibility and upstream licenses before publication.</small>`)
 }
 function top(a,label,i){
   return `<button data-act="${a}" aria-label="${label}" title="${label}" ${a==='undo'&&!past.length?'disabled':''}>${icon(i)}<span>${label}</span></button>`
@@ -114,35 +144,35 @@ function top(a,label,i){
 function titleEdit(tag,text,act,key='',cls=''){
   return `<${tag} class="${cls}"><span tabindex="0" class="editable" role="button" data-act="${act}" data-v="${key}" aria-label="Edit ${h(text)}">${h(text)}${icon('edit')}</span></${tag}>`
 }
-function entry(x){
-  const evidence=x.refs.filter(r=>!d.ignored.includes(r.repo)).length
-  return `<div class="entry" id="p-${x.id}">
+function entry(x,s,n){
+  return `<div class="record entry" id="p-${x.id}" data-n="${n}">
+    ${sheetRow(x,s,n,false)}
     <div class="entryline">
       <p><button class="editable" data-act="entry" data-v="${x.id}" aria-label="Edit ${h(x.name)}">${h(x.name)}</button> — ${h(x.description||'Add a short recommendation.')}
+        ${x.insight?`<span class="take"><b>Expert insight</b> ${h(x.insight)}</span>`:''}
         ${x.status==='review'?'<span class="tag warn">Pending</span>':''}
         ${x.misses?'<span class="tag warn">Check link</span>':''}
       </p>
       <div class="entrytools">
         ${x.url?`<a href="${h(safe(x.url))}" rel="noreferrer" target="_blank" aria-label="Visit ${h(x.name)}" title="${h(x.url)}">${icon('link')}</a>`:'<small>URL needed</small>'}
-        ${evidence?`<button data-act="refs" data-v="${x.id}" aria-label="${evidence} sources for ${h(x.name)}" title="Inspect source rows">${icon('book')}${evidence}</button>`:''}
         <button data-act="exclude" data-v="${x.id}" aria-label="Exclude" title="Exclude ${h(x.name)}">${icon('close')}</button>
       </div>
     </div>
     <div id="slot-${x.id}"></div></div>`
 }
-function block(s){
+function block(s,counter){
   const rows=visible().filter(x=>x.section===s.id)
   return `<section class="block" id="p-${s.id}">
-    <div class="row">${titleEdit('h2',s.title,'section',s.id)}<button type="button" class="compact" data-act="add" data-v="${s.id}" aria-label="Add project to ${h(s.title)}" title="Add project">${icon('add')}</button></div>
-    ${s.rule?`<p class="muted">${h(s.rule)}</p>`:''}
+    <div class="row section-title">${titleEdit('h2',s.title,'section',s.id)}<button type="button" class="compact" data-act="add" data-v="${s.id}" aria-label="Add project to ${h(s.title)}" title="Add project">${icon('add')}</button></div>
+    ${s.rule?`<p class="muted section-rule">${h(s.rule)}</p>`:''}
     <div id="slot-${s.id}"></div>
-    ${rows.map(entry).join('')||'<p class="muted">Add a project or select the heading to merge this section.</p>'}
+    ${rows.map(x=>entry(x,s,++counter.n)).join('')||(d.items.length?'<p class="muted">Add a project or select the heading to merge this section.</p>':'')}
   </section>`
 }
 
 const create=$('#create'),reader=$('#reader'),paper=$('#document')
 const publicPage=$('#publicPage').attachShadow({mode:'open'})
-let starter='example',distance='overview',selected='',query='',playback=null,openingFocus
+let starter='example',distance='form',selected='',query='',playback=null,openingFocus
 const dirty=()=>editing||(starter==='personal'?[...new FormData(create).values()].some(x=>x.trim()):!starter&&d&&saved!==JSON.stringify(d))
 const sampleName=()=>Object.hasOwn(subjects,d?.example)?subjects[d.example]:''
 const editingMark=label=>label==='Founder'?'The Expert':label
@@ -151,18 +181,20 @@ function pickSample(name='robotics'){
   create.reset()
   clearProposal(create)
   d=specimen(name,index)
-  selected='';past=[];saved='';query='';editing=null;distance='overview';starter='example'
+  ray.reset(d)
+  selected='';past=[];saved='';query='';editing=null;distance='form';starter='example'
   close();render();window.scrollTo(0,0)
 }
 function startPersonal(reset=false){
   if(reset){close();create.reset();clearProposal(create);window.scrollTo(0,0)}
   if(starter==='personal'&&!reset)return
   stopPlayback()
-  starter='personal';d=null;past=[];saved='';query='';editing=null;selected='';distance='overview'
+  ray.reset()
+  starter='personal';d=null;past=[];saved='';query='';editing=null;selected='';distance='form'
   render()
 }
 function activate(){
-  if(starter==='example'){starter='';distance='list';render()}
+  if(starter==='example'){starter='';render()}
 }
 function clearProposal(f){
   f.querySelectorAll('[data-agent]').forEach(el=>delete el.dataset.agent)
@@ -195,28 +227,41 @@ function labelActivity(text){
   $('#activity').textContent=text
 }
 function channels(){
-  const ranks=d?rankSources(index,d.brief,d.items.filter(x=>x.seed)).filter(r=>!d.ignored.includes(r.s.repo)):[]
+  const ranks=d?rankSources(index,d.brief,d.items.filter(x=>x.seed),d.title).filter(r=>!d.ignored.includes(r.s.repo)):[]
   const {read,forms}=instruments({d,index,locked:!!editing,starter,changes:d?freshness(d,index).length:0,ranks,needs:d?decisions(d):null})
+  ray.refresh()
   $('#research').innerHTML=read
   $('#forms').innerHTML=forms
+  if(d&&!playback){
+    const count=sourceEvidence(visible(),index,d.ignored).length
+    if(count)$('#inspectRows').innerHTML=button('evidence','Inspect '+count+' source row'+(count===1?'':'s'),'','link')
+  }
+  if(sampleName()){
+    const run=$('#run')
+    run.innerHTML=button('run','Run example','play','yes')+
+      `<button type="button" data-act="run-help" aria-label="About Run example" aria-haspopup="dialog" title="Compare playback and browser tools">${icon('help')}</button>`
+    run.querySelector('[data-act=run]').title='Animate the current draft in Form. Playback makes zero WebMCP calls.'
+  }
   for(const b of all('#nav [data-act=publish],#nav [data-act=save],#nav [data-act=undo],#run [data-act=run]')){
     b.disabled=!!editing||!d||(b.dataset.act==='undo'&&!past.length)
     if(editing)b.title='Apply or cancel the open edit first.'
     else if(b.title.startsWith('Apply or cancel'))b.removeAttribute('title')
   }
   if(d&&!starter){
-    const x=findItem(selected)
-    const match=x?.refs.filter(r=>!d.ignored.includes(r.repo))||[]
-    $('#results').innerHTML=match.length?`<b>${h(x.name)}</b><p>${button('refs',match.length+' source rows','book','link',x.id)}</p>`:
-      ranks.slice(0,3).map(({s})=>button('source',s.name,'','link',s.repo)).join('')
+    $('#results').innerHTML=ranks.slice(0,3).map(({s})=>button('source',s.name,'','link',s.repo)).join('')
   }
   if(editing){
+    $('#fillProgress').append($('#progress'))
     const a={brief:'brief',entry:'entries',section:'outline'}[editing.kind]
     $('#forms [data-act="'+a+'"]')?.classList.add('active')
   }
   const personal=starter==='personal'
-  for(const b of all('.zoom button')){
-    b.setAttribute('aria-pressed',String(b.dataset.v===(editing?'detail':distance)))
+  for(const input of all('.findline input,.findline select'))input.disabled=!!editing
+  syncViews(personal)
+}
+function syncViews(personal=false){
+  for(const b of all('.zoom [data-act=zoom]')){
+    b.setAttribute('aria-pressed',String(b.dataset.v===distance))
     b.disabled=personal
   }
 }
@@ -227,10 +272,9 @@ function controls(){
     <button data-act="help" aria-label="Help" title="How it works">${icon('help')}</button>
     <button data-act="preview" class="glasses" aria-label="Preview" title="Reader preview" ${personal?'disabled':''}><img alt="" src="mark.svg">Preview</button>
     <button data-act="publish" class="ink" ${personal?'disabled':''}>Publish</button>`
-  $('#stamp').textContent=sampleName()?'Example':d?'Draft · r'+d.rev:'New draft'
+  $('#stamp').hidden=!!sampleName()
+  $('#stamp').textContent=d?'Draft · r'+d.rev:'New draft'
   $('#edition').textContent=starter==='example'?sampleName():d?d.items.filter(available).length+' included · '+d.sections.length+' sections':'Awesome List'
-  $('#run').innerHTML=personal?button('examples','Examples','book','outline'):
-    starter?button('run','Run example','play','primary'):sampleName()?button('run','Replay example','repeat','outline'):''
   channels()
 }
 function identity(){
@@ -243,37 +287,57 @@ function questions(){
   const {review,missing,ready}=decisions(d)
   if(!review.length)return ''
   if(review.length===1){
-    const x=review[0],s=findSection(x.section)
+    const x=review[0]
     return `<div class="question" id="decision"><b>${icon('help')}${x.url?'Does '+h(x.name)+' belong in this guide?':'What is the project URL for '+h(x.name)+'?'}</b>
-      <div class="line">${x.url?button('include','Keep in '+s.title,'','compact yes',x.id):button('entry','Add URL','','compact yes',x.id)}
-      ${button('exclude','Leave out','','compact',x.id)}</div></div>`
+      <div class="line">${x.url?button('include','Keep','','compact yes',x.id):button('entry','Add URL','','compact yes',x.id)}
+      ${button('exclude','No','','compact',x.id)}</div></div>`
   }
   return `<div class="question" id="decision"><b>${icon('help')}${ready.length} ready for review${missing.length?' · '+missing.length+' need a URL':''}</b>
     ${button('review','Inspect '+review.length+' proposals','','compact yes')}</div>`
 }
-function formSheet(empty){
+function ruleQuestion(){
+  const choice=deploymentChoice(d)
+  if(!choice||starter)return ''
+  const {simulation,hardware}=choice
+  const group=(items,label)=>`<p><b>${label} · ${items.length}</b> ${items.map(x=>anchor(x.evidence,x.name)).join(', ')}</p>`
+  return `<div class="question policy" id="policy" role="group" aria-label="Deployment rule">
+    <b>${icon('help')}Should Deployment require setup instructions for real hardware?</b>
+    <div class="line">
+      ${button('policy','Require hardware guides','','compact yes','split')}
+      ${button('policy','Keep together','','compact','combined')}
+      <details><summary>See the split · ${simulation.length+hardware.length} projects</summary>
+      ${group(simulation,'Simulation')}${group(hardware,'Deployment')}</details>
+    </div></div>`
+}
+function sheet(){
   const rows=visible()
-  const lookup=new Map(d.sections.map(s=>[s.id,s]))
-  const grouped=rows.length>8&&!playback
-  const body=grouped?d.sections.map(s=>{
-    const entries=rows.filter(x=>x.section===s.id)
-    const held=entries.filter(x=>x.status==='review').length
-    return `<button class="group" data-act="jump" data-v="${s.id}"><b>${h(s.title)}</b><span>${entries.length} projects${held?' · '+held+' pending':''}</span></button>`
-  }).join(''):rows.map((x,i)=>sheetRow(x,lookup.get(x.section),i+1,empty)).join('')
   const n=rows.reduce((n,x)=>n+x.refs.filter(r=>!d.ignored.includes(r.repo)).length,0)
-  return `<div class="rubric"><b>2 &nbsp; Project declarations</b><span>${grouped?rows.length+' projects':'Complete one block per project.'}</span></div>
-    <div class="sheetrows">${body||button('add','Add a project','add','link')}</div>
-    <div class="credits"><span>3 &nbsp; Sources &amp; attribution</span><span id="tally">${empty?rows.length+' seed projects':n+' source rows'}</span></div>`
+  const counter={n:0}
+  return `<div class="rubric"><b>2 &nbsp; Project declarations</b><span>Complete one block per project.</span></div>
+    ${tools()}<div id="slot-new"></div><p id="empty" hidden>No matching projects.</p>
+    ${!d.items.length?`<div class="no-matches">
+      <h2>${index.sources.length?'No matching projects in the '+index.sources.length+' sampled lists':'Source index unavailable'}</h2>
+      <p>Add a project you know or ask your browser agent to research “${h(d.title)}”.</p>
+      ${button('add','Add project','add','outline')}</div>`:''}
+    ${ruleQuestion()}<div class="sheetrows">${d.sections.map(s=>block(s,counter)).join('')}</div>
+    <div class="credits"><span>3 &nbsp; Sources &amp; attribution</span><span id="tally">${starter?rows.length+' seed projects':n+' source rows'}</span></div>`
 }
 function tools(){
-  return `<div class="findline">${icon('search')}<input type="search" id="filter" placeholder="Find in this list" aria-label="Find in this list" value="${h(query)}">
+  return `<div class="findline"><div class="lookup">${icon('search')}<input type="search" id="filter" placeholder="Find in this list" aria-label="Find in this list" value="${h(query)}"></div>
   <select id="jump" aria-label="Jump to section"><option value="">Jump to section</option>${sections().map(([k,v])=>`<option value="${k}">${h(v)}</option>`).join('')}</select></div>
 `
 }
+// Reserve the extra height for a scaled editor, including a growing recommendation.
+const editorSize=new ResizeObserver(([{target}])=>{
+  const lift=Number(getComputedStyle(target).getPropertyValue('--lift'))
+  target.style.marginBottom=Math.ceil((lift-1)*target.offsetHeight+6)+'px'
+})
 function render(){
+  editorSize.disconnect()
   editing=null
   const personal=starter==='personal'
-  const overview=distance==='overview'
+  workspace.classList.remove('focused')
+  create.inert=false
   start.hidden=!starter
   create.classList.toggle('personal',personal)
   $('#personal').hidden=!personal
@@ -282,50 +346,107 @@ function render(){
   create.elements.brief.rows=personal?3:1
   if(starter)create.setAttribute('toolname','builder_start')
   else create.removeAttribute('toolname')
-  document.body.classList.toggle('overview',overview)
+  document.body.classList.toggle('form-mode',distance==='form')
   document.body.classList.toggle('sample',starter==='example')
   document.title=(starter?'':d.title+' · ')+'Awesome List Builder'
   controls()
-  if(starter){
-    paper.innerHTML=personal?'':formSheet(true)+`<div class="exampleline">${button('examples','Other examples','book','compact')}<span>Simulated WebMCP · Local data</span></div>`
-    labelActivity(personal?'Start with a title, brief or project link.':'Try the example or type your own title and brief.')
+  if(personal){
+    paper.replaceChildren()
+    labelActivity('Start with a title, brief or project link.')
     return
   }
   const hidden=d.items.length-visible().length
-  const status=questions()
-  const attached=!overview&&decisions(d).review.length===1&&query===''
-  paper.innerHTML=identity()+(!attached?status:'')+
-    (overview?formSheet(false):tools()+`<div id="slot-new"></div><p id="empty" hidden>No matching projects.</p>${d.sections.map(block).join('')}`)+
+  const pending=decisions(d).review
+  paper.innerHTML=(starter?'':identity())+(!starter&&pending.length>1?questions():'')+sheet()+
+    (starter?`<div class="exampleline">${button('examples','Other examples','book','compact')}</div>`:
     `<div class="divide line bottomtools">${button('section','Add section','add','compact')}
       ${hidden?button('hidden',hidden+' excluded or deferred','','compact'):''}
-      ${button('review','Review entries','check','compact')+button('rehearse','Try search','search','compact')}</div>`
-  if(attached)$('#p-'+decisions(d).review[0].id).insertAdjacentHTML('beforeend',status)
-  if(!overview&&query)filter()
-  labelActivity(sampleName()?sampleName()+' example · Simulated WebMCP':'Local draft · '+(toolState?.registered.length?'WebMCP tools ready':'Manual editing'))
+      ${button('rehearse','Try search','search','compact')}</div>`)
+  if(!starter&&pending.length===1)$('#p-'+pending[0].id).insertAdjacentHTML('beforeend',questions())
+  if(query)filter()
+  labelActivity(starter?'Run the example or type your own title and brief.':'Draft · r'+d.rev+' · '+(toolState?.registered.length?'WebMCP tools ready':'Manual editing'))
 }
 function locate(k){
   const el=$('#p-'+k)||$('#decision')
   if(!el)return
-  el.scrollIntoView({block:'nearest'})
-  ;(el.querySelector('.editable, button')||el).focus({preventScroll:true})
+  const box=el.getBoundingClientRect()
+  if(box.top<120||box.top>innerHeight-42)el.scrollIntoView({block:'nearest'})
+  ;(Array.from(el.querySelectorAll('.editable,button')).find(b=>b.getClientRects().length)||el).focus({preventScroll:true})
 }
-function zoom(value,k=''){
-  const key=k||selected
-  if(editing&&value==='detail'){
-    editing.form.scrollIntoView({block:'nearest'})
-    return editing.form.querySelector('input').focus({preventScroll:true})
+const motionOK=()=>!matchMedia('(prefers-reduced-motion: reduce)').matches
+// Keep project rows on the same sheet. Animate from each visible row's previous
+// position, with the selected row as the scroll anchor on longer documents.
+function morph(update,key=selected){
+  const before=new Map()
+  for(const row of paper.querySelectorAll('.record')){
+    if(row.hidden)continue
+    const box=row.getBoundingClientRect()
+    if(box.bottom>120&&box.top<innerHeight)before.set(row.id,box.top)
+    if(box.top>innerHeight)break
   }
-  if(editing){if(!cancelEdit())return;editing=null}
-  activate()
-  if(value==='detail'){
-    const rows=visible()
-    const x=rows.find(x=>x.id===key)||rows.find(x=>x.section===key)||rows[0]
-    return x?edit('entry',x.id,x.section):edit('entry','',d.sections[0].id)
+  const anchor=before.has('p-'+key)?'p-'+key:before.keys().next().value
+  update()
+  const target=anchor&&document.getElementById(anchor)
+  if(target&&scrollY>0&&target.getClientRects().length){
+    window.scrollBy(0,target.getBoundingClientRect().top-before.get(anchor))
   }
+  if(!motionOK())return
+  for(const [id,top] of before){
+    const row=document.getElementById(id)
+    if(!row||!row.getClientRects().length)continue
+    const delta=top-row.getBoundingClientRect().top
+    if(Math.abs(delta)>1)row.animate([{translate:'0 '+delta+'px'},{translate:'0 0'}],{duration:310,easing:'cubic-bezier(.2,.72,.22,1)'})
+  }
+}
+function setDistance(value){
   distance=value
-  if(k)query=''
-  render()
-  if(key)locate(key)
+  document.body.classList.toggle('form-mode',value==='form')
+}
+// Keep the editor mounted, including any pending browser tool invocation.
+function zoom(value,k=''){
+  if(value===distance&&!k)return
+  if(editing){
+    const {form}=editing
+    const top=form.getBoundingClientRect().top
+    setDistance(value)
+    syncViews()
+    if(workspace.classList.contains('focused')){
+      const scale=workspace.getBoundingClientRect().width/workspace.offsetWidth
+      const pivot=(form.getBoundingClientRect().top-workspace.getBoundingClientRect().top)/scale
+      workspace.style.setProperty('--pivot',pivot+'px')
+    }
+    window.scrollBy(0,form.getBoundingClientRect().top-top)
+    keepInView(form.contains(document.activeElement)?document.activeElement:form)
+    return
+  }
+  morph(()=>{
+    setDistance(value)
+    if(starter==='example'&&value==='list')activate()
+    else channels()
+    if((k||value==='form')&&query){$('#filter').value='';filter()}
+  },k||selected)
+  if(k)locate(k)
+}
+// A pointer click on a lens leaves the text selection and focus in the field.
+// Keyboard navigation still focuses the buttons normally.
+$('.zoom').addEventListener('mousedown',e=>{
+  if(e.button===0&&workspace.contains(document.activeElement))e.preventDefault()
+})
+function keepInView(el){
+  const bar=$('.toolbar')
+  const top=getComputedStyle(bar).position==='sticky'?bar.getBoundingClientRect().bottom:65
+  const bottom=innerHeight-14
+  let box=el.getBoundingClientRect()
+  const editor=el.closest('.in-place')
+  if(editor){
+    const bounds=editor.getBoundingClientRect()
+    // Include the final lift while the opening transition is still running.
+    const scale=workspace.getBoundingClientRect().width/workspace.offsetWidth
+    const height=editor.offsetHeight*Number(getComputedStyle(editor).getPropertyValue('--lift'))*scale
+    if(height<=bottom-top)box={top:bounds.top,bottom:bounds.top+height}
+  }
+  if(box.top<top)window.scrollBy(0,Math.floor(box.top-top))
+  else if(box.bottom>bottom)window.scrollBy(0,Math.ceil(box.bottom-bottom))
 }
 function stopPlayback(){
   if(!playback)return
@@ -335,73 +456,129 @@ function stopPlayback(){
   workspace.classList.remove('running','local-fill')
   workspace.removeAttribute('aria-busy')
 }
+function rewind(){
+  const original=playback.original
+  ray.note('Playback stopped · draft unchanged')
+  stopPlayback()
+  morph(()=>{
+    distance=original.distance;query=original.query
+    render()
+  })
+  $('#run button')?.focus({preventScroll:true})
+}
 async function play(simulated){
   if(playback)return
   const controller=new AbortController()
+  controller.original={distance,query}
   playback=controller
-  const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches
+  controller.simulated=simulated
   const step=ms=>new Promise(resolve=>setTimeout(resolve,simulated?ms:ms/4))
-  const prefix=simulated?'Example · Simulated WebMCP · ':'Local matching · '
+  const prefix=simulated?'Playback · ':'Local matching · '
   const rows=visible()
-  if(rows.length>8||!rows.length||!motion){finish();return}
-  distance='overview'
-  render()
-  if(!starter)paper.innerHTML=identity()+formSheet(true)
-  workspace.classList.add('running')
-  workspace.classList.toggle('local-fill',!simulated)
+  if(rows.length>12||!rows.length||!motionOK()){finish();return}
+  morph(()=>{
+    if(query){$('#filter').value='';filter()}
+    setDistance('form')
+    workspace.classList.add('running')
+    workspace.classList.toggle('local-fill',!simulated)
+    workspace.querySelectorAll('.filled').forEach(el=>el.classList.remove('filled'))
+    channels()
+  })
   create.inert=true
   workspace.setAttribute('aria-busy','true')
-  $('#run').innerHTML=button('finish','Show list','list','outline')
+  if(simulated){
+    $('#run').innerHTML=button('stop','Stop','stop','yes')
+    $('#run button').focus({preventScroll:true})
+  }
+  $('#research [data-act=sources]').classList.add('active')
+  $('#progress').innerHTML=`<span class="searching">${icon('search')}Finding source rows…</span>`
   labelActivity(prefix+'Finding source rows')
-  if(simulated)$('#research [data-act=sources]').classList.add('active')
   const refs=rows.flatMap(x=>x.refs.filter(r=>!d.ignored.includes(r.repo)))
+  ray.note(prefix+refs.length+' source rows','builder_sources','lookup')
   $('#results').innerHTML=`<b>${refs.length} source matches</b><p>${[...new Set(refs.map(r=>h(r.repo)))].slice(0,3).join('<br>')}</p>`
-  await step(720)
+  await step(760)
   if(controller.signal.aborted)return
-  if(simulated)$('#forms [data-act=entries]').classList.add('active')
-  for(const [i,x] of rows.entries()){
-    const card=$('#p-'+x.id)
-    card.outerHTML=sheetRow(x,findSection(x.section),i+1,false)
-    $('#p-'+x.id).classList.add('filled')
-    labelActivity(prefix+'Filling '+x.name)
+  $('#research [data-act=sources]').classList.remove('active')
+  $('#forms [data-act=entries]').classList.add('active')
+  $('#fillProgress').append($('#progress'))
+  for(const [i,row] of Array.from(paper.querySelectorAll('.record')).entries()){
+    row.classList.add('filled','filling')
+    const name=row.querySelector('.name .value').textContent
+    const number=row.querySelector('.name small span').textContent
+    $('#progress').innerHTML=`<span>Now completing</span><strong>${h(number)}–e · ${h(name)}</strong>
+      <progress aria-label="Projects filled" value="${i+1}" max="${rows.length}"></progress>`
+    labelActivity(prefix+'Filling '+name)
+    ray.note(prefix+'Filling '+number+'–e','','fill',row.dataset.n)
     $('#tally').textContent=(i+1)+' of '+rows.length+' projects'
-    await step(375)
+    await step(1740/rows.length)
+    row.classList.remove('filling')
     if(controller.signal.aborted)return
   }
+  $('#forms [data-act=entries]').classList.remove('active')
+  $('#forms [data-act=outline]').classList.add('active')
+  ray.note(prefix+rows.length+' entry blocks filled','','fill')
+  $('#progress').textContent='Arranging sections…'
   await step(480)
-  if(controller.signal.aborted)return
-  const tops=new Map(rows.map(x=>[x.id,$('#p-'+x.id).getBoundingClientRect().top]))
-  finish()
-  for(const [id,top] of tops){
-    const el=$('#p-'+id)
-    if(!el)continue
-    const delta=top-el.getBoundingClientRect().top
-    el.animate([{transform:'translateY('+delta+'px)',background:'#edf4ff'},{transform:'translateY(0)',background:'transparent'}],{duration:440,easing:'ease-out'})
-  }
+  if(!controller.signal.aborted)finish()
 }
 function finish(){
-  stopPlayback()
-  starter='';distance='list';query=''
-  render()
+  const example=playback.simulated
+  ray.note(example?'Playback complete · 0 WebMCP calls':'Local matching complete')
+  const restore=$('#run')?.contains(document.activeElement)
+  morph(()=>{
+    stopPlayback()
+    starter='';distance=example?'form':'list';query=''
+    render()
+  })
+  if(restore)$('#run button')?.focus({preventScroll:true})
 }
 function cancelEdit(){
   if(!editing)return true
   const {form,initial}=editing
   if(JSON.stringify(formValues(form))!==initial&&!confirm('Discard the changes to this open form?'))return false
-  form.reset()
+  exitEdit()
   return true
 }
 
 const urlAttrs='type="url" maxlength="1400" placeholder="https://"'
-function edit(kind,k='',targetSection=''){
+function exitEdit(){
+  ray.abort()
+  editorSize.disconnect()
+  const {k,form}=editing
+  const host=form.parentElement
+  const row=form.closest('.record')
+  morph(()=>{
+    form.querySelector('dialog[open]')?.close()
+    row?.classList.remove('open')
+    host.replaceChildren()
+    editing=null
+    create.inert=false
+    if(starter)create.setAttribute('toolname','builder_start')
+    workspace.classList.remove('focused')
+    if(starter==='example'&&distance==='list')activate()
+    else channels()
+  },k)
+  if(k)locate(k)
+  else $('article h1 .editable')?.focus({preventScroll:true})
+}
+function entryInfo(){
+  const item=findItem(editing.k)
+  const history=d.audit.filter(a=>a.itemId===item?.id&&item).slice(-6).reverse()
+  const others=item?suggest(d,index,'',item.refs.find(r=>!d.ignored.includes(r.repo))?.repo||'',3):[]
+  $('#support').innerHTML=item?`<h3>Source rows (${item.refs.length})</h3>
+    ${refs(item)||'<p>No matching rows in the local index.</p>'}
+    <h3>Evidence and history</h3><p>Recorded ${h(item.date)} · ${h(item.lastCheck||'Link unchecked')}</p>
+    ${history.map(a=>`<p>r${h(a.rev)} · ${h(a.date)} · ${h(a.label)} · ${h(['The Expert','Founder'].includes(a.actor)?'Edited by you':a.actor)}</p>`).join('')||'<p>'+h(editingMark(item.origin))+'</p>'}
+    ${others.length?`<h3>Related candidates</h3>${others.map(x=>`<p>${anchor(x.url,x.name)} · ${anchor(x.refs[0].link,x.group)}</p>`).join('')}`:''}`:''
+  $('#entryInfo').showModal()
+}
+function edit(kind,k='',targetSection='',focusField='name'){
   if(editing)throw Error('Apply or cancel the open edit first.')
-  if(distance==='overview'||(query&&k)){
-    distance='list';query='';render()
-  }
+  if(query&&(!k||$('#p-'+k)?.hidden)){$('#filter').value='';filter()}
   const item=findItem(k),s=findSection(k)
   if(item||s)selected=k
   const host=$('#slot-'+(kind==='brief'?'brief':k||'new'))||$('#slot-new')
-  const rev=d.rev
+  const rev=d.rev,row=host.closest('.record')
   let body,title,description
   if(kind==='brief'){
     title='Publication brief';description='Propose changes to the brief and public heading. Preserve the Expert’s instructions.'
@@ -415,39 +592,54 @@ function edit(kind,k='',targetSection=''){
     if(s)body+=select('position','Position',k,sections().map(([v,t],i)=>[v,(i+1)+' · '+t]))+
       select('merge','Merge all '+d.items.filter(x=>x.section===k).length+' entries into','',[['','Keep separate'],...sections().filter(([v])=>v!==k)])
   }else{
-    title=item?'Edit project':'Add project'
-    description='Prepare one project with a direct HTTPS link, an original summary and evidence. The Expert reviews before applying.'
-    const x=item||{}
-    const history=d.audit.filter(a=>a.itemId===k&&k).slice(-6).reverse()
-    const others=item?suggest(d,index,'',item.refs.find(r=>!d.ignored.includes(r.repo))?.repo||'',3):[]
-    body='<div class="two">'+field('name','Project',x.name,'required maxlength="160"')+field('url','Project URL',x.url,urlAttrs)+'</div>'+
-      area('description','Public description',x.description,2)+
-      '<div class="two">'+select('section','Section',x.section||targetSection,sections())+select('status','Decision',x.status||'included',Object.entries(options))+'</div>'+
-      field('evidence','Public evidence URL',x.evidence,urlAttrs)+
-      '<div class="two">'+area('reason','Why this decision? · private',x.reason,1)+field('revisit','Revisit when · private',x.revisit)+'</div>'+
-      (x.refs?.length?`<details><summary>Source rows (${x.refs.length})</summary>${refs(x)}</details>`:'')+
-      (item?`<details><summary>Evidence and history</summary><p>Recorded ${h(x.date)} · ${h(x.lastCheck||'Link unchecked')}</p>
-        ${history.map(a=>`<p>r${h(a.rev)} · ${h(a.date)} · ${h(a.label)} · ${h(['The Expert','Founder'].includes(a.actor)?'Edited by you':a.actor)}</p>`).join('')||'<p>'+h(editingMark(item.origin))+'</p>'}</details>`:'')+
-      (others.length?`<details><summary>Related candidates</summary>${others.map(x=>`<p>${anchor(x.url,x.name)} · ${anchor(x.refs[0].link,x.group)}</p>`).join('')}</details>`:'')
+    title=item?'Edit '+item.name:'Add project'
+    description=entryDescription
+    const x=item||{section:targetSection||d.sections[0].id,status:'included'}
+    body=entryFields(d,x,row?.dataset.n||visible().length+1,options)
   }
   close()
-  host.innerHTML=`<form class="editor stack" id="edit" toolname="builder_${kind}" tooldescription="${h(description)}"><h3>${title}</h3>
-   <small>Revision ${rev} · ${h(editingMark(item?.origin)||'Editable proposal')}</small>${body}<p role="alert"></p>
-   <div class="line end"><button type="reset">Cancel</button><button class="outline" type="reset" data-restore="1">Reset</button><button class="primary">Apply changes</button></div></form>`
-  const form=$('#edit')
-  editing={kind,k,rev,form,initial:JSON.stringify(formValues(form))}
-  channels()
-  form.onreset=e=>{
-    if(form.querySelector('[data-restore]')===document.activeElement){clearProposal(form);return}
-    queueMicrotask(()=>{
-      if(editing?.form!==form)return
-      host.replaceChildren();editing=null;channels()
-      if(k)locate(k)
-      else $('article h1 .editable')?.focus({preventScroll:true})
-    })
+  const entry=kind==='entry'
+  if(entry){
+    const y=(row||host).getBoundingClientRect().top-workspace.getBoundingClientRect().top
+    workspace.style.setProperty('--pivot',y+'px')
   }
-  form.querySelector('input').focus({preventScroll:true})
-  host.scrollIntoView({block:'nearest'})
+  morph(()=>{
+    if(entry)workspace.classList.add('focused')
+    create.inert=true
+    if(starter)create.removeAttribute('toolname')
+    row?.classList.add('open')
+    host.innerHTML=`<form class="editor ${entry?'in-place':'stack'}" id="edit" aria-label="${h(title)}" toolname="builder_${kind}" tooldescription="${h(description)}">
+      ${entry?'':`<h3>${title}</h3>`}${body}<p role="alert"></p>
+      <div class="line end">
+        ${entry?`<button type="button" data-act="info" aria-label="Project details" aria-haspopup="dialog" title="Sources, history and review timing">${icon('info')}</button>`:''}
+        <button type="reset">Cancel</button><button class="outline" type="reset" data-restore="1">Reset</button><button class="primary">Apply changes</button>
+      </div></form>`
+  },k)
+  const form=$('#edit')
+  if(entry)editorSize.observe(form)
+  editing={kind,k,rev,form,initial:JSON.stringify(formValues(form)),manual:new Set()}
+  channels()
+  form.onreset=()=>{
+    ray.abort()
+    if(form.querySelector('[data-restore]')===document.activeElement){
+      clearProposal(form)
+      editing.manual.clear()
+      form.querySelectorAll('[data-corrected]').forEach(el=>delete el.dataset.corrected)
+      return
+    }
+    queueMicrotask(()=>{if(editing?.form===form)exitEdit()})
+  }
+  const input=form.elements.namedItem(focusField)||form.querySelector('input')
+  input.focus({preventScroll:true})
+  if(entry&&input.matches('input,textarea'))input.select()
+  // On first selection keep a visible cell under the pointer. When a lens
+  // changes, use the space below the inspector to include the editor actions.
+  if(entry&&$('#xray').hidden){
+    const box=input.getBoundingClientRect()
+    if(box.top<Math.max(128,$('.toolbar').getBoundingClientRect().bottom)||box.bottom>innerHeight-14){
+      input.scrollIntoView({block:'nearest'})
+    }
+  }else keepInView(entry?input:form)
 }
 function apply(values,actor){
   const {kind,k,rev}=editing
@@ -478,21 +670,27 @@ function apply(values,actor){
       const x=findItem(k)||add(d,{name:values.name},findSection(values.section).title)
       key=x.id
       if(x.url!==values.url){x.misses=0;delete x.lastCheck;delete x.checked}
-      Object.assign(x,values,{origin:actor,date:today()})
+      const manual=new Set(k?manualFields(x):[])
+      for(const name of entryKeys){
+        if(editing.manual.has(name))manual.add(name)
+        else if(values[name]!==x[name])manual.delete(name)
+      }
+      Object.assign(x,values,{manual:[...manual],origin:actor,date:today()})
     }
     if(rule)for(const x of d.items)if(x.status==='included'&&(kind==='brief'||x.section===key))x.status='review'
   },actor,()=>key)
   selected=key
+  ray.note((actor==='The Expert'?'Local edit':'Browser proposal')+' · applied r'+d.rev)
   channels()
-  const target=$('#p-'+key+' .editable')||$('article h1 .editable')
-  target.focus({preventScroll:true});target.scrollIntoView({block:'nearest'})
+  if(key)locate(key)
+  else $('article h1 .editable')?.focus({preventScroll:true})
   notify(rule?'Rule changed. Review the affected projects together.':'Changes applied.')
 }
 function sourceList(){
-  const priority=rankSources(index,d.brief,d.items.filter(x=>x.seed))
+  const priority=rankSources(index,d.brief,d.items.filter(x=>x.seed),d.title)
   const other=index.sources.filter(s=>!priority.find(r=>r.s===s))
   show('Source lists',`<p>Browse ${index.sources.length} pinned lists. The sample covers selected Markdown links. Source licenses describe the lists themselves.</p>
-  <input id="sourceFilter" type="search" aria-label="Filter sources" placeholder="Filter by topic or name">
+  <div class="lookup">${icon('search')}<input id="sourceFilter" type="search" aria-label="Filter sources" placeholder="Filter by topic or name"></div>
   ${[...priority,...other.map(s=>({s,overlap:[],hit:[]}))].map(({s,overlap,hit})=>`<div class="divide src" data-terms="${h(s.tags.join(' ').toLowerCase())}">
     ${button('source',s.repo,'','link',s.repo)}
     <p class="muted">${d.ignored.includes(s.repo)?'Excluded · ':''}${s.entries.length} projects · ${overlap.length} seed matches · ${h(hit.join(', '))}</p></div>`).join('')}`)
@@ -515,8 +713,8 @@ let suggestions=[]
 function discover(repo='',url=''){
   if(d.ignored.includes(repo))throw Error('Allow this source before adding its suggestions.')
   show('Find projects',`<p class="muted">${h(repo||'Search across all enabled sources. Empty searches use the publication brief.')}</p>
-    <input type="search" id="terms" aria-label="Search candidates" placeholder="Project, topic or section">
-    <div id="choices" class="stack"></div><div class="line">${button('collect','Add to review','add','primary')}${button('sources','Explore sources','','outline')}</div>`)
+    <div class="lookup">${icon('search')}<input type="search" id="terms" aria-label="Search candidates" placeholder="Project, topic or section"></div>
+    <div id="choices" class="stack"></div><div class="line">${button('collect','Add to list','add','primary')}${button('sources','Explore sources','','outline')}</div>`)
   function results(){
     suggestions=suggest(d,index,$('#terms').value,repo,repo?200:40)
     if(url)suggestions=suggestions.filter(x=>x.url===url)
@@ -529,16 +727,20 @@ function discover(repo='',url=''){
   results()
 }
 function review(mode='review'){
-  const items=mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
+  const items=mode==='decisions'?d.items:mode==='hidden'?d.items.filter(x=>['deferred','excluded'].includes(x.status)):visible()
   const pending=items.filter(x=>x.status==='review'&&x.url)
-  show(mode==='hidden'?'Excluded and deferred':'Review entries',`<p>Choose projects to change together. Inspect evidence before accepting a group. Entries with missing URLs need a correction.</p>
+  const title={decisions:'Edit selection',hidden:'Excluded and deferred',review:'Entries'}[mode]
+  show(title,`<p>Select projects to include or exclude together. Edit a project to change its details.</p>
     <form class="stack" id="batch">
     ${yn('all','Select all with a project URL')}
     <p id="decisionCount" class="muted" aria-live="polite"></p><div class="line"><button class="primary" name="action" value="included">Include selected</button><button class="outline" name="action" value="excluded">Exclude selected</button></div>
-    ${items.map(x=>`<div class="divide">${yn(x.id,x.name,pending.includes(x))}
+    ${items.map(x=>`<div class="divide">${yn(x.id,x.name,mode==='review'&&pending.includes(x))}
       <small>${h(findSection(x.section).title)} · ${options[x.status]} · ${button('entry',visible().includes(x)?'Edit':'Reconsider','','link',x.id)}</small>
-      <p>${h(x.description)}</p><p>${h(x.reason)} ${x.revisit?'Revisit when '+h(x.revisit):''}</p>
-      <details><summary>Evidence</summary>${anchor(x.url,x.url||'URL needed')}${refs(x)}</details></div>`).join('')||'<p>There are no entries in this group.</p>'}</form>`)
+      <p>${h(x.description)}</p>${x.insight?'<p><b>Expert insight</b> '+h(x.insight)+'</p>':''}
+      <details><summary>Evidence and private notes</summary>${anchor(x.url,x.url||'URL needed')}
+        ${x.evidence?' · '+anchor(x.evidence,'Evidence'):''}${refs(x)}
+        ${x.reason?'<p>Why include this · '+h(x.reason)+'</p>':''}
+        ${x.revisit?'<p>Revisit when · '+h(x.revisit)+'</p>':''}</details></div>`).join('')||'<p>There are no entries in this group.</p>'}</form>`)
   $('#batch [name=all]').onchange=e=>items.forEach(x=>$('#batch [name='+x.id+']').checked=!!x.url&&e.target.checked)
   $('#batch').onchange=()=>{
     const n=items.filter(x=>x.url&&$('#batch [name='+x.id+']').checked).length
@@ -560,7 +762,7 @@ function rehearse(){
   if(!p.doc.items.length)throw Error('Include at least one project to try search.')
   const engine=WebMCPlet.create(p.doc,{prefix:'list'})
   show('Search this edition',`<p>Try the same index a visiting agent will use. Only included entries appear.</p>
-    <input id="previewSearch" type="search" placeholder="Search by keyword" aria-label="Search included projects">
+    <div class="lookup">${icon('search')}<input id="previewSearch" type="search" placeholder="Search by keyword" aria-label="Search included projects"></div>
     <div id="hits" class="stack"></div>`)
   const run=()=>{
     const found=engine.find({query:$('#previewSearch').value.slice(0,155)})
@@ -628,7 +830,7 @@ async function prepare(v,actor){
   const share=v.destination!=='zip'&&v.target&&toolState?.registered.includes('builder_export')
   show('Review your export',`<div><b>${h(d.title)}</b><p>${h(d.publisher||'Publisher unspecified')} · ${h(d.license)}</p><small>${h(d.address||'Site address resolves when hosted')} · revision ${d.rev}</small></div>
     <details open><summary>${p.doc.items.length} public projects · ${d.items.length-p.doc.items.length} omitted</summary>
-    <div class="review-scroll">${p.doc.sections.map(s=>`<h3>${h(s.title)}</h3>${p.doc.items.filter(x=>x.sections.includes(s.id)).map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)}</p>`).join('')}`).join('')}</div></details>
+    <div class="review-scroll">${p.doc.sections.map(s=>`<h3>${h(s.title)}</h3>${p.doc.items.filter(x=>x.sections.includes(s.id)).map(x=>`<p>${anchor(x.url,x.name)} · ${h(x.description)}${x.fields.insight?'<br>Expert insight · '+h(x.fields.insight):''}</p>`).join('')}`).join('')}</div></details>
     ${prior?`<details><summary>${changes.length} new or changed · ${removed.length} removed</summary>${changes.concat(removed).map(x=>h(x.name)).join(', ')}</details>`:''}
     <details><summary>Public files · ${Object.keys(files).length}</summary>${Object.keys(files).map((name,i)=>button('inspect',name,'','link',i)).join('<br>')}<pre id="textfile"></pre></details>
     <small>ZIP SHA-256 · ${checksum}</small>
@@ -655,13 +857,18 @@ function checks(){
   pick.onchange()
 }
 function formValues(f){
-  return Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
+  const fields=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
+  // Unnamed control. The browser's declarative tool cannot supply an Expert insight.
+  const insight=f.querySelector('[data-insight]')
+  if(insight)fields.insight=insight.value.trim()
+  return fields
 }
 async function submit(f,v,submitter,actor){
   if(f.id==='create'){
     await dataReady
     if(!starter||JSON.stringify(v)!==JSON.stringify(formValues(f)))throw Error('The brief changed. Please try again.')
     const next=personal(v,index)
+    if(actor!=='The Expert')for(const item of next.items)item.manual=[]
     load(next)
     await play(false)
     if(d===next)labelActivity('Local matching · '+next.items.length+' project'+(next.items.length===1?'':'s')+' · '+index.sources.length+' source lists')
@@ -696,11 +903,14 @@ async function submit(f,v,submitter,actor){
 }
 document.addEventListener('submit',e=>{
   e.preventDefault()
-  const task=submit(e.target,formValues(e.target),e.submitter,e.agentInvoked?'Agent proposal reviewed':'The Expert')
+  if(e.agentInvoked)ray.note('Browser · submit · '+e.target.getAttribute('toolname'))
+  const actor=ray.activating()&&e.target===editing?.form?'Native proposal reviewed':e.agentInvoked?'Agent proposal reviewed':'The Expert'
+  const task=submit(e.target,formValues(e.target),e.submitter,actor)
     .catch(err=>{problem(err);return {ok:false,error:err.message}})
   if(e.agentInvoked&&e.respondWith)e.respondWith(task)
 })
 function filter(){
+  if(!query&&$('#filter').value.trim())ray.note('Local · filter this list','builder_draft')
   query=$('#filter').value.trim()
   const q=query.toLowerCase()
   const decision=$('#decision')
@@ -714,7 +924,7 @@ function filter(){
     let hits=0
     for(const x of visible().filter(x=>x.section===s.id)){
       const el=$('#p-'+x.id)
-      el.hidden=!!q&&![x.name,x.description,x.url,s.title].join(' ').toLowerCase().includes(q)
+      el.hidden=!!q&&![x.name,x.description,x.insight,x.url,s.title].join(' ').toLowerCase().includes(q)
       if(!el.hidden){hits++;count++}
     }
     $('#p-'+s.id).hidden=!!q&&!hits
@@ -726,26 +936,54 @@ function status(k,status){
   change(options[status]+' · '+x.name,()=>x.status=status,'The Expert',k)
   notify(x.name+' · '+options[status]+'. Undo is available.')
 }
-async function act(a,v){
+async function act(a,v,focusField){
+  if(a==='info')return entryInfo()
+  if(a==='dismiss-info')return $('#entryInfo').close()
   if(a==='preview'){
     if(playback)finish()
     return preview()
   }
   if(a==='close')return close()
   if(a==='help')return help()
-  if(a==='finish')return finish()
+  if(a==='run-help')return runHelp()
+  if(a==='evidence')return inspectSources()
+  if(a==='stop'&&playback)return rewind()
   if(playback)finish()
   if(a==='zoom')return zoom(v)
-  if(a==='read')return displayReadback()
-  if(editing&&!['refs','home','new','open','load','import','private'].includes(a))throw Error('Apply or cancel the current edit first.')
-  if(starter==='example'&&!['open','home','new','load','import','examples','sample','run','brief'].includes(a))activate()
+  if(a==='read'){ray.note('Local · read draft','builder_draft');return displayReadback()}
+  if(a==='sources')ray.note('Local · browse lists','builder_sources')
+  if(a==='discover')ray.note('Local · find projects','builder_candidates')
+  if(editing&&a==='entry'&&editing.kind==='entry'&&!cancelEdit())return
+  if(editing&&!['home','new','open','load','import','private'].includes(a))throw Error('Apply or cancel the current edit first.')
+  if(starter==='example'&&!['open','home','new','load','import','examples','sample','run','brief','entry'].includes(a))activate()
   switch(a){
     case 'open':case 'home':return menu()
     case 'new':return guard(()=>{startPersonal(true);create.elements.title.focus()})
-    case 'examples':return show('Try an example',`<p>Choose a sample to explore. Each uses the local source index and simulated WebMCP activity.</p>
+    case 'examples':return show('Try an example',`<p>Choose an editable draft. Each draws on the same snapshot of public Awesome Lists.</p>
       ${Object.entries(subjects).map(([key,name])=>button('sample',name,{robotics:'bot',data:'database',video:'film'}[key],'outline',key)).join('')}`)
     case 'sample':return guard(()=>pickSample(v))
     case 'run':return play(true)
+    case 'policy':{
+      const split=v==='split'
+      const choice=deploymentChoice(d)
+      if(!choice)return
+      const n=choice.hardware.length+choice.simulation.length
+      const label=split?choice.simulation.length+' in Simulation · '+choice.hardware.length+' in Deployment':n+' kept together'
+      if(query)query=''
+      change(label,()=>decideDeployment(d,split))
+      ray.note('Expert rule · '+n+' projects · r'+d.rev)
+      notify(label+'. Undo is available.')
+      const first=$('#p-'+choice.simulation[0].id)
+      first.querySelectorAll('.editable').forEach(el=>{if(el.getClientRects().length)el.focus({preventScroll:true})})
+      if(split&&motionOK())for(const x of [...choice.simulation,...choice.hardware]){
+        $('#p-'+x.id).animate([{background:'#fff1ac'},{background:'transparent'}],{duration:1200})
+      }
+      return
+    }
+    case 'scope':{
+      $('#policy').scrollIntoView({block:'center'})
+      return $('#policy button').focus({preventScroll:true})
+    }
     case 'resolve':{
       if(v&&findItem(v)&&!findItem(v).url)return edit('entry',v)
       if(!v)return review()
@@ -754,6 +992,7 @@ async function act(a,v){
     }
     case 'outline':return show('Sections',button('section','Add section','add','outline')+d.sections.map(s=>`<div class="row divide">${button('jump',s.title,'','link',s.id)}${button('section','Edit','edit','compact',s.id)}</div>`).join(''))
     case 'entries':return review()
+    case 'decisions':return review('decisions')
     case 'jump':close();return zoom('list',v)
     case 'load':return guard(()=>load(JSON.parse(localStorage.getItem('builder:'+v))))
     case 'import':return $('#file').click()
@@ -763,18 +1002,15 @@ async function act(a,v){
       if(!past.length)return
       const rev=d.rev
       d=past.pop();d.rev=rev+1;d.audit.push({rev:d.rev,date:today(),label:'Undo'})
+      ray.note('Undo · r'+d.rev)
       render();return notify('Last change undone.')
     }
     case 'brief':if(starter){create.elements.title.focus();return}return edit(a,v)
     case 'section':return edit(a,v)
-    case 'entry':return edit(a,v,findItem(v).section)
+    case 'entry':return edit(a,v,findItem(v).section,focusField)
     case 'add':return edit('entry','',v||d.sections[0].id)
     case 'exclude':return status(v,'excluded')
     case 'include':return status(v,'included')
-    case 'refs':{
-      const x=findItem(v)
-      return show(x.name,`<p>Matches by project URL or normalized name. Check identity against the project.</p>${refs(x)}${editing?'':button('entry','Edit project','edit','outline',v)}`)
-    }
     case 'sources':return sourceList()
     case 'source':return source(v)
     case 'pick':return discover(d.citations.find(repo=>!d.ignored.includes(repo))||'',v)
@@ -782,8 +1018,11 @@ async function act(a,v){
     case 'collect':{
       const selected=suggestions.filter((x,i)=>$('[name=pick'+i+']')?.checked)
       if(!selected.length)throw Error('Select a project first.')
-      change('Added '+selected.length+' candidates',()=>selected.forEach(x=>candidate(d,x)))
-      close();return review()
+      const label='Added '+selected.length+' project'+(selected.length===1?'':'s')
+      change(label,()=>selected.forEach(x=>candidate(d,x)))
+      close()
+      if(query){$('#filter').value='';filter()}
+      return notify(label+'. Undo is available.')
     }
     case 'refresh':return refresh()
     case 'keep':case 'rebase':{
@@ -825,14 +1064,33 @@ document.addEventListener('click',e=>{
   }
   if(el.getAttribute('aria-disabled')==='true'){notify(el.dataset.reason);return}
   if(!e.isTrusted&&['share','download'].includes(el.dataset.act))return
-  act(el.dataset.act,el.dataset.v||'').catch(problem)
+  act(el.dataset.act,el.dataset.v||'',e.target.closest('[data-field]')?.dataset.field).catch(problem)
 })
 document.addEventListener('keydown',e=>{
   if(e.target.matches('span.editable')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.click()}
+  if($('#entryInfo')?.open){
+    if(e.key==='Enter'&&e.target.name==='revisit'){e.preventDefault();$('#entryInfo').close()}
+    return
+  }
   if(e.key==='Escape'&&editing&&!panel.open&&!reader.open)cancelEdit()
   if(e.target.matches('#create textarea')&&(e.ctrlKey||e.metaKey)&&e.key==='Enter')$('#create').requestSubmit()
 })
+document.addEventListener('focusin',e=>{
+  if(editing?.kind!=='entry'||e.target.form!==editing.form)return
+  const label=e.target.closest('.cell')?.querySelector('small')
+  $('#progress').textContent=label?'Editing '+label.textContent:''
+})
 document.addEventListener('input',e=>{
+  if(editing?.kind==='entry'&&e.target.form===editing.form&&(e.isTrusted||!editing.form.querySelector('.agent-note'))){
+    if(e.target.name){
+      if(!editing.manual.has(e.target.name)&&e.target.closest('.cell')){
+        ray.note((editing.form.querySelector('.agent-note')?'Expert correction':'Local edit')+' · '+e.target.name)
+      }
+      editing.manual.add(e.target.name)
+    }
+    const mark=e.target.closest('.cell')||e.target
+    mark.dataset.corrected='1'
+  }
   if(e.target.form===create&&starter==='example')startPersonal()
   if(e.target.form===create)$('#startError').textContent=''
   if(e.target.id==='filter'&&!editing)filter()
@@ -842,8 +1100,7 @@ document.addEventListener('change',e=>{
   if(e.target.id==='jump'&&e.target.value){
     if($('#filter').value){$('#filter').value='';filter()}
     selected=e.target.value
-    $('#p-'+e.target.value).scrollIntoView()
-    $('#p-'+e.target.value+' .editable').focus({preventScroll:true})
+    locate(e.target.value)
     e.target.value=''
   }
 })
@@ -861,7 +1118,7 @@ $('#file').onchange=async e=>{
 const reads=[
   handoff.tool,
   readTool('builder_sources','Find related Awesome Lists in the local sample. Returns source revisions, sample coverage, seed overlap and exclusions.',q=>({
-    date:index.date,sample:index.sources.length,revision:d?.rev,rows:rankSources(index,q||d?.brief||'',d?.items.filter(x=>x.seed)).map(({s,overlap,hit})=>({
+    date:index.date,sample:index.sources.length,revision:d?.rev,rows:rankSources(index,q||d?.brief||'',q?[]:d?.items.filter(x=>x.seed),q||d?.title).map(({s,overlap,hit})=>({
       url:s.url,revision:s.revision,date:s.date,terms:hit,license:s.license,coverage:s.coverage,overlap:overlap.map(x=>x.name).slice(0,20),excluded:!!d?.ignored.includes(s.repo)
     }))
   })),
@@ -870,8 +1127,8 @@ const reads=[
   })),
   readTool('builder_draft','Read the visible draft by name or section with revision, current selection, exclusions and evidence. Read again before proposing a form change.',q=>({
     title:d?.title,edition:d?.id,revision:d?.rev,selection:editing?.k||selected||undefined,sections:d?.sections.slice(0,35).map(s=>({id:s.id,title:s.title,rule:s.rule})),
-    rows:(d?.items||[]).filter(x=>(x.name+' '+x.description+' '+findSection(x.section).title).toLowerCase().includes(q.toLowerCase())).map(x=>({
-      id:x.id,name:x.name,url:x.url,description:x.description.slice(0,650),status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
+    rows:(d?.items||[]).filter(x=>(x.name+' '+x.description+' '+(x.insight||'')+' '+findSection(x.section).title).toLowerCase().includes(q.toLowerCase())).map(x=>({
+      id:x.id,name:x.name,url:x.url,description:x.description,insight:x.insight||'',status:x.status,section:x.section,evidence:x.evidence,observed:x.date,refs:x.refs.slice(0,2)
     }))
   }))
 ]
@@ -879,9 +1136,14 @@ function displayReadback(){
   if(!d)return
   const rows=d.items
   show('Read draft',`<p>Revision ${d.rev} · ${rows.length} projects · Applied decisions</p>
-    ${rows.map(x=>`<div class="divide"><b>${h(x.name)}</b> · ${h(findSection(x.section).title)} · ${h(options[x.status])}<p>${h(x.description)}</p>${x.evidence?anchor(x.evidence,'Evidence · '+x.evidence):''}</div>`).join('')}`)
+    ${rows.map(x=>`<div class="divide"><b>${h(x.name)}</b> · ${h(findSection(x.section).title)} · ${h(options[x.status])}<p>${h(x.description)}</p>${x.insight?'<p>Expert insight · '+h(x.insight)+'</p>':''}${x.evidence?anchor(x.evidence,'Evidence · '+x.evidence):''}</div>`).join('')}`)
 }
 
+const ray=xray(
+  ()=>({doc:d,editing,tools:toolState,playing:!!playback,personal:starter==='personal'}),
+  item=>edit('entry',item.id,item.section,'description'),
+  reads,keepInView
+)
 const ready=dataReady.then(()=>{
   if(starter==='example')pickSample()
   else if(starter==='personal')render()
@@ -896,7 +1158,8 @@ const ready=dataReady.then(()=>{
         setTimeout(()=>b.classList.remove('active'),2400)
       }
       const summary=result.ok?result.total+' results':'Request declined'
-      labelActivity('Browser agent · '+tool.name+' · '+summary)
+      labelActivity('Browser · '+tool.name+' · '+summary)
+      ray.note('Browser · '+tool.name+' · '+summary,tool.name)
       const out=$('#results')
       if(out){
         const rows=(result.rows||[]).slice(0,3)
@@ -905,25 +1168,34 @@ const ready=dataReady.then(()=>{
     }
     return result
   }})))
-}).then(state=>{toolState=state})
+}).then(state=>{toolState=state;ray.refresh()})
 signalReady(window,ready)
 const activeForm=name=>all('form[toolname]').find(f=>f.getAttribute('toolname')===name)
 eventTarget(window,'toolactivated').addEventListener('toolactivated',e=>{
   const f=activeForm(e.toolName)
   if(!f)return
   if(f===create&&starter==='example')startPersonal()
-  labelActivity('Browser agent · '+e.toolName)
+  if(f===editing?.form&&editing.kind==='entry'){
+    editing.manual.clear()
+    f.querySelectorAll('[data-corrected]').forEach(el=>delete el.dataset.corrected)
+  }
+  ray.note('Browser · toolactivated · '+e.toolName+(ray.activating()?' · edit, apply or cancel':''))
+  labelActivity('Browser · '+e.toolName)
   clearProposal(f)
   const note=document.createElement('small')
   note.className='tag agent-note'
-  note.textContent='Agent proposal · review before applying'
+  note.textContent=ray.activating()?'Native proposal · try changing the recommendation':'Agent proposal · review before applying'
   f.prepend(note)
-  f.querySelectorAll('input,select,textarea').forEach(el=>el.dataset.agent='1')
+  const initial=f===editing?.form?JSON.parse(editing.initial):{}
+  f.querySelectorAll('[name]').forEach(el=>{
+    if(el.value!==(initial[el.name]??el.defaultValue))el.dataset.agent='1'
+  })
 })
 eventTarget(window,'toolcancel').addEventListener('toolcancel',e=>{
   const f=activeForm(e.toolName)
   if(!f)return
   clearProposal(f)
-  labelActivity('Agent proposal cancelled · Manual editing')
-  notify('Agent proposal cancelled. Review the current fields.')
+  ray.note('Browser proposal cancelled')
+  labelActivity('Browser proposal cancelled · Manual editing')
+  notify('Browser proposal cancelled. Review the current fields.')
 })

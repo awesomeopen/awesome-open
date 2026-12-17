@@ -55,3 +55,7 @@ class ResearchSampleTests(unittest.TestCase):
     def test_license_is_explicit(self):
         self.assertEqual(detect_license("CC0 1.0 Universal"), "CC0-1.0")
         self.assertEqual(detect_license("Original text"), "Unknown")
+        header = "Attribution 4.0 International\n"
+        self.assertEqual(detect_license(header), "Unknown")
+        deed = header + "=" * 700 + "\nCreative Commons Attribution 4.0 International Public License"
+        self.assertEqual(detect_license(deed), "CC-BY-4.0")

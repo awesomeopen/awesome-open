@@ -1,6 +1,6 @@
 # Awesome List Builder
 
-**Product requirements · 16 December 2026 · Workbench revision**
+**Product requirements · 16 December 2026 · Expert and developer showcase**
 
 A founder brings a brief and a few trusted projects. They leave with a **ready-to-deploy, WebMCP-enabled Awesome List** under their own name. Their first decision should be about what they would recommend to a reader. The Builder prepares the research, structure, copy, search and site around that decision.
 
@@ -47,13 +47,41 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 **The paperwork was the website all along.** The same structured fields that make a long form look tedious make a useful list predictable to produce. Show that relationship on one continuous page. The following decisions guide the next prototype. The robotics interaction study used sample data and simulated agent activity. Chapter 9 defines the live checks.
 
+### Showcase decisions · [PR #515](https://github.com/awesomeopen/awesome-open/pull/515)
+
+**Writing an Awesome List takes a prompt.** The work that follows gives the list its value. Check the sources, make useful distinctions, keep advice current and explain what experience taught you. The form makes that work visible. The demonstration succeeds when routine paperwork disappears and the Expert can make one decision that helps many readers.
+
+| Visitor | What the demonstration should let them discover |
+| --- | --- |
+| Subject matter expert | I can turn what I know into a maintained, searchable guide. |
+| Web developer | The browser can derive a tool from the fields and constraints in my existing form. I can register a JavaScript function for a lookup. |
+| Someone exploring AI | A person and an agent can work on the same document. A correction survives the next read and reaches the reader. |
+
+**One rule, five projects.** The brief already names Gazebo. Keep it and the other seeds. Begin with a combined simulation and deployment section. Cite simulation guides for Gazebo, Webots and MuJoCo and hardware setup instructions for two robot drivers. A single optional question lets the Expert require hardware guides for Deployment. Show the split and evidence before applying it. Preserve edits, exclusions and manually moved entries, store the choice with the draft, and undo the batch in one operation. Keep routine matches immediately visible in Preview and export. Real ambiguity still earns a question. Test both outcomes, replay, Undo, saved drafts and the public edition.
+
+**Editorial value.** Supply concise, evidence-based recommendations for the demonstration and featured title-only lists. Keep source-list credits separate. Prefer a concrete guide over a repeated homepage. For uncovered records keep the source, link and any unknowns visible. Offer an optional public **Expert insight** alongside the recommendation. Keep reasons and review triggers private. An agent may draft copy. Only the Expert speaks in the insight. Check the README, HTML, searchable records and ZIP for the same selection and privacy boundary.
+
+**X-Ray.** Place the developer toggle after List and Form in the same control group. Keep the page, zoom and instruments in place. Trace a lookup to its JavaScript registration and a selected field to the annotated HTML, named control and constraints. Compare DOM scripting, imperative tools and declarative forms. Distinguish a prepared example, local interaction and a real browser invocation. Show actual registration and activation where observable. Label example arguments and derived values accurately. Keep private values out of traces. On supported browsers offer a native exercise using the same tools, with a human correction, cancellation and readback. Always offer the local demonstration.
+
+**Visual cues.** The Expert initiates the example. Report progress at the instrument doing the work. Connect light-blue lookup and results to the emerald form and the block being filled, then leave one yellow choice. Keep resting Form neutral, prefill outlines in the expanded editor and the Section selector in the shared grid. Let purple serve branding and primary actions as well as agent activity. Preserve reduced motion and keyboard access. Keep the original Awesome glasses and the visible Preview label. Keep search, credits and publishing useful with X-Ray off.
+
+### Let a visitor check the work
+
+**Separate the data from the demonstration.** Open an unpublished robotics draft. The source index shows the date and size of a snapshot of public Awesome Lists. Offer the original GitHub lines for the draft’s references and distinguish matching destinations from similar names. Explain in Help how the Expert can add their own links and ask a connected browser agent to look beyond the snapshot. Keep editorial recommendations, source references and link checks distinct.
+
+**Name the action that runs.** Run example animates the draft in Form. The Builder supplies the sequence and makes zero WebMCP tool invocations for playback. Stop restores the starting view. Finish in Form, including with reduced motion. Let the Expert choose when to switch to List. Keep the space above List’s title clear and reserve the numbered header for Form. Remove the Example stamp and the general simulation label.
+
+**Make the distinction testable.** Place a yellow **Run native** beside “Open a Gazebo proposal to edit” in X-Ray. Explain both buttons at the point of use and in Help. The native exercise uses a fixed proposal, calls the browser’s registered source tool, opens the declarative entry tool for correction and checks the applied wording and revision through a separate draft read. Show the outcome only after that read succeeds. X-Ray labels playback and browser activity separately. Preserve cancellation and keep help accessible when native execution is unavailable.
+
+**Follow your own words.** Have a visitor use a distinctive phrase in a recommendation, apply it, search for it in Preview and inspect the same record in the export. This works with manual editing too. The Expert insight prompt is “What's awesome about this tool?” Use **Inspect recommendation (WebMCP)** and **Inspect expert insight (user input)** to show the different controls. Let the full X-Ray explanation scroll as a single surface.
+
 ### Horror, relief, pleasure
 
 | Moment | What the Expert sees | Why it matters |
 | --- | --- | --- |
 | Horror | A white sheet on a light grey desk. **Form AL–01** already looks like an Awesome List. Under the title and audience, numbered blocks repeat for ROS 2, MoveIt, Gazebo and OpenCV. A line reads **Complete one block per project.** | The repeated fields make the cost of a hundred projects obvious at a glance. The Expert can act immediately. |
-| Relief | Research finds sources. Fields fill in place. As each entry takes shape, its boxes and evidence rows fold into a readable recommendation. A few thin yellow outlines remain. | Visible paperwork creates tension. Watching it disappear feels like work already done. A small amount of yellow says “this needs me” and shows how little remains. |
-| Pleasure | The Expert decides where Gazebo belongs, what counts as real deployment evidence and which lesson from a factory trial would help another engineer. | Those choices give the guide its point of view. The Expert spends time on the part they came to do. |
+| Relief | Research finds sources. Fields fill in place. Each project block fills in place. The Expert can fold the sheet into readable recommendations with List. A few thin yellow outlines remain. | Visible paperwork creates tension. Watching it disappear feels like work already done. A small amount of yellow says “this needs me” and shows how little remains. |
+| Pleasure | The Expert decides what counts as real deployment evidence and which lesson from a factory trial would help another engineer. | Those choices give the guide its point of view. The Expert spends time on the part they came to do. |
 
 **HITL out, pleasure in.** A thousand human-in-the-loop confirmations would give the Expert a second clerical job. Let the agent collect evidence, group clear duplicates and prepare routine cases under agreed rules. Group routine changes for review and let the Expert inspect or undo any of them. Ask for judgment where it changes a recommendation, resolves conflicting evidence or sets policy. Keep explicit approval for publication.
 
@@ -61,23 +89,33 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 ### The desktop workbench
 
-**Start in the document.** On a first visit show a muted, clearly marked robotics example at overview scale. The Expert can try the example, replace it with their own subject and seed links, or give a brief once through their browser agent. Keep sample records separate from a personal draft. Let the Expert start editing while research continues.
+**Start in the document.** On a first visit show the muted robotics draft in Form and label the playback control Run example. The Expert can try the example, replace it with their own subject and seed links, or give a brief once through their browser agent. Keep sample records separate from a personal draft. Let the Expert start editing while research continues.
 
-**Keep instruments in place.** Center the sheet on a light grey desktop. Keep research on the left, form tools on the right and **Publish** within reach. Show which selection each instrument acts on. Dim an unavailable tool in its usual position and give the reason on focus or hover. Let the browser agent handle conversation. The five activities can overlap, with direct access in any order. Keep the workbench free of chat sidebars, progress bars, compulsory tours and Next buttons.
+**Keep instruments in place.** Center the sheet on a light grey desktop. Keep research on the left, form tools on the right and **Publish** within reach. Show which selection each instrument acts on. Dim an unavailable tool in its usual position and give the reason on focus or hover. Let the browser agent handle conversation. The five activities can overlap, with direct access in any order. Keep the workbench free of chat sidebars, compulsory tours and Next buttons.
 
 **Use semantic zoom.** Change the amount of information shown at the point of interest. Keep the document, selection and instrument positions stable. Research can continue elsewhere while the Expert stays on the line they chose.
 
-| Magnification | What changes on the same sheet |
+**List · Form · X-Ray.** The three questions are about content, structure and the browser contract. Opening a project already brings it closer. A dedicated Close-up button duplicated that action and made an edit feel like a navigation step. Keep the first two buttons mutually exclusive and separate X-Ray with a fine divider. It can stay on over either view. The person writing the list can ignore it throughout.
+
+| Control | What changes on the same sheet |
 | --- | --- |
-| Overview | See the shape of the whole list, repeated work, tools and remaining questions. Jump directly to any section or unresolved decision. |
-| Working distance | Read the list. Rename a heading, move an entry or compare related lists alongside the relevant section. Use search and section links for a long draft. |
-| Close-up | Select one recommendation to expose its fields, sources, alternatives, private notes and revision history in place. Return to the same line by selecting the surrounding sheet or pressing Escape. |
+| List | Read the guide, search recommendations and jump to a section. |
+| Form | Start here. See every numbered project block, repeated work and the instruments around the sheet. |
+| X-Ray | Inspect the selected field and how a browser agent can use it. Keep the underlying List or Form visibly selected. |
 
-Optimize for a desktop browser with room for the instruments. Provide keyboard equivalents for all three distances, preserve browser zoom and respect reduced motion. On narrow screens bring tools and evidence inline with the selected entry. Preserve the same editing and publication actions.
+**Edit in place.** Click a recommendation or a numbered field to magnify its block and let the sheet recede. Keep the field under the pointer and the supporting details behind ⓘ. Toggling X-Ray must preserve the open edit, draft values, selection and caret. Escape returns to the same line. Allow switching List and Form without losing an open edit.
 
-**Pink glasses mean Preview.** Use the familiar pixelated pink Awesome List glasses as a persistent button with the accessible name **Preview**. Put them on to hide the workbench and read the current public selection, including credits and WebMCPlet search. Take them off to return to the same line, magnification, selection and unsaved edits. Keep the preview local. Show excluded and pending records in editorial review only.
+**Follow one field through the system.** In X-Ray, connect four observations in the same place. Show the visible label and field number, the actual HTML control and constraints, the corresponding tool parameter and the execution history. Show whether the schema comes from the browser or is inferred from markup. Keep the comparison of DOM scripting, imperative registration and the declarative form close to this example. Preserve the trace after playback. Distinguish simulated work, local edits and native events with words as well as color. Record operations, corrections and revision checks without capturing field contents.
+
+**Demonstrate the boundary.** Compare Gazebo’s 2.3d Recommendation with Expert insight. The first maps to `builder_entry.description`. The Expert types the second into an unnamed control. The public edition includes it and readers can search it. Make the absence of a tool parameter explicit. A developer should be able to discover this by selecting the field. Keep reasons and review reminders private.
+
+Optimize for a desktop browser with room for the instruments. Provide keyboard equivalents for all three controls, preserve browser zoom and respect reduced motion. On narrow screens bring tools and evidence inline with the selected entry. Preserve the same editing and publication actions.
+
+**Pink glasses mean Preview.** Use the original pink glasses from the [Awesome SVG](https://github.com/sindresorhus/awesome/blob/main/media/logo.svg) as a persistent button with the accessible name **Preview**. Put them on to hide the workbench and read the current public selection, including credits and WebMCPlet search. Take them off to return to the same line, magnification, selection and unsaved edits. Keep the preview local. Show excluded and pending records in editorial review only.
 
 ### What the colors mean
+
+The two blues were difficult to distinguish during a short run. Light blue for lookup and emerald for filling make the handoff visible at a glance. Matching WebMCP labels and the two instrument rails show their relationship. These colors describe the roles in this Builder. Reserve emerald for form activity and express approval and verification separately in words.
 
 Use the same cues in the workbench, documentation and launch recording. Pair each color with a label and a distinct shape or line treatment. Keep text legible on the light grey desk and white sheet.
 
@@ -85,9 +123,9 @@ Use the same cues in the workbench, documentation and launch recording. Pair eac
 | --- | --- | --- |
 | Yellow | **The Expert** with **(you)** beneath it | A thin outline and a question mark identify a decision that needs you. Outline the field you are correcting while you edit it. Clear the outline on resolution and retain a quiet “Edited by you” in its history. |
 | Light blue | Imperative WebMCP | Highlight the read tool and the matching source, evidence or draft result in the left margin. |
-| Blue | Declarative WebMCP | Connect the active form instrument to the fields the agent prefills. A blue underline identifies a proposal until review. |
-| Blue-violet | AI agent | Use the purple accent for the agent action and its current task. Keep the read and form cues visible during that task. Label example playback and local matching separately. |
-| Pink | Awesome Lists | Reserve the pixelated glasses for the reader preview. |
+| Emerald green | Declarative WebMCP | Use emerald rules and a mint background for form activity. Connect the active instrument to the prefilled control with an emerald outline. Underline a pending proposal. |
+| Blue-violet | AI agent | Use the purple accent for agent activity, branding and primary actions. Keep the read and form cues visible during that task. Label example playback and local matching separately. |
+| Pink | Awesome Lists | Reserve the original pink glasses for the reader preview. |
 | Light grey | Workbench | Keep the desk neutral so the paper and sparse marks stand out. |
 
 Reserve persistent yellow for decisions the Expert can act on now. Keep routine blanks, background checks and resolved edits neutral. One decision affecting many entries gets one outline with a count and an inspectable list of affected rows. Allow zero yellow when the draft needs no intervention.
@@ -108,9 +146,9 @@ The Expert can save a draft, reopen it and finish without an agent. Changing an 
 
 ### The first five minutes
 
-1. Open the robotics example or supply the brief and four seeds once. Keep the title, audience and seed names in view as the project blocks fill and fold into the list. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
+1. Open the robotics example or supply the brief and four seeds once. Keep the title, audience and seed names in view as the project blocks fill. Let the Expert select List to fold the sheet. Mark inferred values and evidence still being checked. Leave the agency name and domain open until needed.
 2. As research arrives, show one finding that could change the guide. Two lists might cover simulation well and offer little deployment guidance. Show the source rows, the suggested emphasis and its effect on the draft. Use the actual finding in a live run.
-3. Let the Expert move Gazebo into Simulation. Then they set a rule, “For Deployment, I want instructions for real hardware.” The move changes one entry. Only the Expert’s explicit second instruction extends the rule to the section.
+3. Ask whether Deployment requires setup instructions for real hardware. Show the evidence and name the affected projects. The Expert can split five entries into two sections, keep the group together, or continue editing. Gazebo remains included in every case.
 4. Group the clear cases by rule. Show how many entries change, a representative example, the evidence and a link to inspect the whole group. Surface borderline cases separately. The Expert can correct a link in place, defer a candidate or accept a group. Keep working on independent entries while a question is open.
 5. Correct an evidence link directly. Ask the agent to read the draft again and show what changed. Use the glasses to search the reader preview, then resume editing where you left off. Save and reopen. The section, corrected link and exclusions should survive even if the Expert closes the chat.
 
@@ -124,7 +162,7 @@ On a return visit, open with what changed since the last edition, why it matters
 
 ## 4. The five forms
 
-The overview shows the repeated structure. Open a form from its part of the publication to work with the full values. Provide keyboard access to the brief, sources, sections, entries and Publish panel in any order. Keep ordinary project links available for reading.
+Form shows the repeated structure. Open a form from its part of the publication to work with the full values. Provide keyboard access to the brief, sources, sections, entries and Publish panel in any order. Keep ordinary project links available for reading.
 
 ### A. Publication brief
 
@@ -155,7 +193,7 @@ Show ambiguous cases for a decision. The Expert may want a research-origin proje
 
 ### D. Entry editor
 
-Each row contains name, canonical project URL, section, short original description, why it belongs, source references, supporting evidence, observation date, uncertainty and review state. Distinguish public copy from private editorial notes. Let the Expert inspect an individual row, edit it inline, approve a selection, defer it with a reason or exclude it. Show the size and consequences of each batch before approval.
+Each row contains name, canonical project URL, section, short original description, optional public Expert insight, private rationale, source references, supporting evidence, observation date, uncertainty and review state. Distinguish public copy from private editorial notes. Let the Expert inspect an individual row, edit it inline, approve a selection, defer it with a reason or exclude it. Show the size and consequences of each batch before approval.
 
 For a rejected candidate, optionally capture one **Revisit when** condition, such as “official self-hosting instructions are published.” On a later pass, present the new evidence next to the original decision. The Expert decides whether to reopen it. Preserve decisions across sessions through explicit save or export.
 
@@ -269,7 +307,7 @@ A founder may ultimately use GitHub for contributions and Cloudflare for the pub
 | Milestone | Exit test |
 | --- | --- |
 | Opening and transformation | Start at the sample sheet with the tools visible. Trace one project from its form fields to its rendered line and back, including the source row and review state. Replace the example with a new subject and confirm that sample content stays out of the personal draft. Repeat with reduced motion. |
-| One-page editing | Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Switch between all three distances and check instrument positions and availability. Dismiss Publish and continue in place. Repeat by keyboard and on a narrow screen. |
+| One-page editing | Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Open X-Ray over both views, inspect Recommendation and Expert insight and verify that focus, caret, pending input and instrument positions survive. Dismiss Publish and continue in place. Repeat by keyboard and on a narrow screen. |
 | Reader preview | Toggle the pink glasses during an unsaved edit. Check the public selection, credits, links and search. Private notes, inactive suggestions and tool controls stay in the editor. Toggle back and verify the draft, selection, focus and magnification. |
 | Attention during updates | While typing in a section, insert results above it and receive a proposal for another section. Verify stable scroll position relative to the edited line, keyboard focus, selection and text. Open the proposal by choice and return to the edit |
 | Manual completion | Complete all five activities without an agent. Save, reopen, revise and export a usable site |
@@ -292,7 +330,7 @@ Prototype the transition from ruled form to readable list first. Test whether pe
 >
 > I’d rather do my taxes than fill out the same form for a hundred projects. But ask me which tools I’d recommend to an engineer putting a robot on a factory floor? OK, this is fun.
 >
-> Watch what happens when I move one project. I can do it faster than I can explain it to my agent. The next time the agent checks the list, it picks up where I left it.
+> Watch what happens when I set one rule for the Deployment section. Five projects fall into place. When my agent checks the list again, it picks up where I left it.
 >
 > That’s the part of declarative WebMCP I wanted to show. The form my agent fills is the form I can edit.
 
@@ -302,7 +340,7 @@ Prototype the transition from ruled form to readable list first. Test whether pe
 
 Use the line as the opening voiceover in the launch video. Let the viewer see the repeated project blocks before the invitation, then show the first real work disappearing. The visual makes the joke understandable.
 
-**Optional copy test for the example.** Try the question as a small caption beside a **Watch this** action on the first robotics example. Start the example in place and identify simulated activity. Compare it with the same sheet and a plain **Run example** action. Keep the line in the product only if it helps people discover the handoff and they still recognize that they can edit immediately. Keep personal drafts and return visits focused on the list.
+Keep the tax joke and “WebMCP brings forms back to life” in the launch material. Use **Run example** on the sheet.
 
 ### One continuous take
 
@@ -310,11 +348,11 @@ Record without cuts, restarts or time compression. Keep the Builder visible when
 
 | Moment | What viewers should see |
 | --- | --- |
-| 1. Horror | Start at overview distance on the ruled list. Hold on “Complete one block per project.” Deliver the opening line. |
+| 1. Horror | Start at Form distance on the ruled list. Hold on “Complete one block per project.” Deliver the opening line. |
 | 2. The brief | The Expert supplies the robotics brief and four seeds once. Keep the title and project names in place as research starts. |
 | 3. Research | Light blue marks a real source lookup. Show the original rows behind an overlap or a verifiable gap. |
-| 4. Relief | Move close to one entry. Show a native form prefill in blue. Pull back as the fields become headings, links and recommendations. Hold long enough to see how little yellow remains. |
-| 5. Pleasure | The Expert moves Gazebo to Simulation and specifies real hardware instructions for Deployment. Show why one candidate needs judgment. |
+| 4. Relief | Move close to one entry. Show a native form prefill in emerald, then use X-Ray to connect the field to its contract. Pull back as the fields become headings, links and recommendations. Hold long enough to see how little yellow remains. |
+| 5. Pleasure | Ask which evidence counts for Deployment. One decision sorts five entries. Show the result and the single Undo action. |
 | 6. Continuity | The Expert corrects an evidence link and confirms an exclusion. The agent rereads the draft. Show the correction and exclusion surviving the rerun as the yellow mark clears. |
 | 7. Reader view | The pink glasses reveal the guide, credits and search. Toggle back to the same entry and inspect any outstanding warnings. |
 | 8. Approval | The Expert opens Publish, checks the exact edition and destination and selects Confirm publication. |
