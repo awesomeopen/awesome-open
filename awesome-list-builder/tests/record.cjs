@@ -30,7 +30,11 @@ const call=async(page,name,input={})=>{
   log(name,{begin,query:input.query,offset:input.offset,ok:result.ok,total:result.total,revision:result.revision})
   return result
 }
-const parse=(html,id)=>JSON.parse(html.split('<script id="'+id+'" type="application/json">')[1].split('</script>')[0])
+function parse(html,id){
+  const tag=html.match(/<script[^>]*>/g).find(s=>s.includes('id="'+id+'"')&&s.includes('type="application/json"'))
+  assert.ok(tag,'Missing public '+id)
+  return JSON.parse(html.split(tag)[1].split('</script>')[0])
+}
 function comparable(doc){
   const section=id=>doc.sections.find(s=>s.id===id).title
   return {list:doc.list,sections:doc.sections.map(s=>s.title),fields:doc.fields,
