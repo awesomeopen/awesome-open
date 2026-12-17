@@ -6,7 +6,7 @@ That last question is where an Expert earns a reader’s trust. The [Builder](ht
 
 ## Try one decision on five projects
 
-Under **The Expert**, choose **Run example**. Watch the light-blue lookup find sources, then follow the blue form as nine project blocks fill in. This is a simulation using a pinned local index. **Stop** restores the previous view. **Preview** already includes all nine projects, including Gazebo, which the brief explicitly requested.
+Under **The Expert**, choose **Run example**. Watch the light-blue lookup find sources, then follow the emerald form as nine project blocks fill in. This is a simulation using a pinned local index. **Stop** restores the previous view. **Preview** already includes all nine projects, including Gazebo, which the brief explicitly requested.
 
 Open **See the split**. Three guides describe simulation. Two walk through setup on physical robots. If that distinction matters to your readers, choose **Require hardware guides**. One answer gives five projects a home in two sections. **Keep together** preserves the broader grouping. **Undo** reverses either choice. Replay keeps your edits. The rule uses the linked guides as evidence of what a reader can learn there. **Check links** records a separate observation about whether a URL works.
 
@@ -16,9 +16,10 @@ Add one **Expert insight** to a project you know. What would you tell a colleagu
 
 For a personal list, type in the title or brief on the sheet or use **New list**. Include a title, a brief, or project names and links. **Build list** uses only those inputs and the local index. Matches with resolved HTTPS links go straight into the draft. The pink glasses show the same selection that will be exported. Remove an entry inline, use **Undo**, or manage a group under **Entries**. **Find projects → Add to list** also includes the projects you select. Ambiguous names and missing links still need an answer. Explicitly pending, deferred, excluded and unavailable entries stay outside the reader edition. Publication requires separate approval. **Open draft** reopens a saved edition.
 
-- **List** folds the form into readable recommendations. **Form** is the starting distance. Select any numbered field to enter **Close-up** on that project. The sheet recedes and the same fields become editable. Apply the changes or press Escape to return to your previous distance.
-- Form uses neutral rules. In Close-up a blue outline identifies a prefilled value. Typing your own correction clears it. The **ⓘ** button in Close-up opens source rows, history, related candidates and the private fields **Why include this** and **Revisit when**. The Builder suggests a review trigger from link status and review cadence. A WebMCP agent can refine it. Your override stays in the private draft.
-- Research stays on the left and forms stay on the right. Light blue marks lookups in the workbench, reader preview and exported list. Searching by hand filters locally. A browser agent calling a research tool also lights up that tool and shows its results in the Source Index. Blue marks form proposals. Purple connects the Builder brand, primary actions and agent activity. A yellow question points to a decision for **The Expert**. Like cases can be reviewed together. Use **Undo** to reverse a decision.
+- **List** shows the recommendations you are writing. **Form** opens the sheet of numbered fields. **X-Ray** reveals how the browser sees those fields. Turn it on over either view.
+- Click a project in List or a numbered field in Form. The sheet recedes and the entry grows in place. Switch views or inspect the contract while you type. The same editor keeps your unfinished text and selection. Apply the changes or press Escape to return to the row.
+- Form uses neutral rules. An emerald outline in the expanded entry identifies a prefilled value. Typing your own correction clears it. The **ⓘ** button opens source rows, history, related candidates and the private fields **Why include this** and **Revisit when**. The Builder suggests a review trigger from link status and review cadence. A WebMCP agent can refine it. Your override stays in the private draft.
+- Light blue marks research on the left and search throughout the Builder and the published guide. Emerald and mint connect the form tools on the right to the fields they fill. These colors describe how the Builder uses the two WebMCP APIs. Link checks have their own recorded results. Purple ties together the brand, primary actions and agent activity. Yellow calls for the Expert’s judgment. Use **Undo** to reverse a decision.
 - The **pink glasses** preview the included public records and WebMCPlet search. Return to the workbench to resume an unfinished edit. Apply the edit before saving or publishing.
 - Use **Publish** to review a specific edition. The exported README includes **Ready for your agent to style** with directions for restyling semantic HTML and preserving search and citations.
 
@@ -38,7 +39,11 @@ Use a browser that supports WebMCP for native agent assistance. Manual editing, 
 
 ## Inspect the same form with X-Ray
 
-Open **X-Ray** beside the zoom controls. Point to **2.3d Recommendation** or select that cell on Gazebo. The display follows the numbered field into its editor. **How it works** shows recent activity, a DOM scripting example, the registration, the schema and a sample argument. The trace shows events and revisions, keeping the contents of your draft out of the trace.
+Start with **2.3d Recommendation** on Gazebo. Turn on **X-Ray**, then select that field. Follow the caption to its HTML control, the parameter `builder_entry.description` and the activity recorded when a proposal runs. The inspector labels the **Editor template** before you open a project. With an editor open, **Browser schema** shows parameter information returned by tool discovery. **From HTML** shows the mapping inferred directly from the controls when that schema is unavailable.
+
+Choose **Inspect Expert insight**. The public advice sits beside the recommendation, yet only the recommendation has a named tool parameter. **Inspect Recommendation** takes you back. Try this comparison before opening a project to explore the template, or while editing to focus the corresponding field in the sheet.
+
+Open **How it works** for recent activity, the form declaration, the named parameters, the JavaScript registration and a DOM scripting example. The activity history retains operation names, counts, corrections and revision checks. Displayed example arguments use prepared text. Your field values stay out of the trace.
 
 | Approach | What the developer supplies | What happens here |
 | --- | --- | --- |
@@ -46,13 +51,13 @@ Open **X-Ray** beside the zoom controls. Point to **2.3d Recommendation** or sel
 | Imperative WebMCP | A named function, input schema and execution logic | [JavaScript](dist/bridge.mjs) registers `builder_sources`. The function ranks the pinned lists and returns matching rows. |
 | Declarative WebMCP | A named HTML form, tool description, controls and constraints | The browser derives the tool inputs from the [editor](dist/workbench.mjs). The Expert can correct a proposal before the existing submit handler applies it. |
 
-For example, the visible caption **Recommendation** maps to the parameter `description`. The same length limit applies to the form and the tool. The optional Expert insight has no parameter name. The Builder reads it separately when you submit.
+This excerpt shows the controls side by side. The Builder reads the unnamed textarea separately on submit.
 
 ```html
 <form toolname="builder_entry"
       tooldescription="Prepare one project, recommendation and evidence. Suggest when to check it again. Preserve the Expert’s corrections.">
   <textarea name="description" aria-label="Recommendation" maxlength="1500" rows="2"></textarea>
-  <!-- Other controls share this form. -->
+  <textarea rows="1" data-insight maxlength="1500"></textarea>
 </form>
 ```
 

@@ -105,8 +105,9 @@ function guard(action){
 window.addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue=true}})
 function help(){
   show('How it works',`<p>Run the robotics example to see the project blocks turn into a list. Playback simulates WebMCP with local records. Use New list to start with your own title, brief or links.</p>
-    <p>Form shows each project’s fields. Click a field to edit it in place. The information button opens sources, review timing and history. Press Escape to return. List folds the fields into readable recommendations.</p>
-    <p>Light blue marks research, blue outlines mark prefilled fields in Close-up and purple marks agent activity. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
+    <p>Form shows each project’s fields. Click a field to edit it in place. The information button opens sources, review timing and history. Press Escape to return. List folds the fields into readable recommendations. Switch views while editing to see the surrounding projects at either scale.</p>
+    <p>Turn on X-Ray over List or Form. Select a recommendation to see the HTML and tool parameter. Compare it with Expert insight, where you write public advice in your own words.</p>
+    <p>Light blue marks research, emerald marks form activity and purple marks the agent. A yellow question needs your judgment. Use the pink glasses to preview the public selection.</p>
     <p>Local matching searches ${index.sources.length} sampled Awesome Lists. Matching projects appear in Preview immediately. Exclude any you want to leave out. Save a draft in this browser or download it privately. Publish prepares the files for your approval.</p>
     <p><b>Browser agent</b> · ${toolState?.registered.length?toolState.registered.length+' read tools registered via '+toolState.provider+'.':'Manual editing available. WebMCP registration '+(toolState?.provider||'pending')+'.'} Ask a compatible browser agent to research the draft and fill an open form. Only share what you want the agent to see.</p>
     <small>Source sample · ${h(index.date)}. Entries may include hosted products. Check eligibility and upstream licenses before publication.</small>`)
@@ -222,8 +223,11 @@ function channels(){
   }
   const personal=starter==='personal'
   for(const input of all('.findline input,.findline select'))input.disabled=!!editing
-  for(const b of all('.zoom button')){
-    b.setAttribute('aria-pressed',String(b.dataset.v===(editing?'detail':distance)))
+  syncViews(personal)
+}
+function syncViews(personal=false){
+  for(const b of all('.zoom [data-act=zoom]')){
+    b.setAttribute('aria-pressed',String(b.dataset.v===distance))
     b.disabled=personal
   }
 }
@@ -363,27 +367,41 @@ function setDistance(value){
   distance=value
   document.body.classList.toggle('form-mode',value==='form')
 }
+// Keep the editor mounted, including any pending browser tool invocation.
 function zoom(value,k=''){
-  const key=k||selected
-  if(editing&&value==='detail'){
-    const input=editing.form.querySelector('input')
-    input.scrollIntoView({block:'nearest'})
-    return input.focus({preventScroll:true})
-  }
-  if(editing&&!cancelEdit())return
-  if(value==='detail'){
-    const rows=visible().filter(x=>!$('#p-'+x.id)?.hidden)
-    const x=rows.find(x=>x.id===key)||rows.find(x=>x.section===key)||rows[0]
-    return x?edit('entry',x.id,x.section):edit('entry','',d.sections[0].id)
-  }
   if(value===distance&&!k)return
+  if(editing){
+    const {form}=editing
+    const top=form.getBoundingClientRect().top
+    setDistance(value)
+    syncViews()
+    if(workspace.classList.contains('focused')){
+      const scale=workspace.getBoundingClientRect().width/workspace.offsetWidth
+      const pivot=(form.getBoundingClientRect().top-workspace.getBoundingClientRect().top)/scale
+      workspace.style.setProperty('--pivot',pivot+'px')
+    }
+    window.scrollBy(0,form.getBoundingClientRect().top-top)
+    keepInView(form.contains(document.activeElement)?document.activeElement:form)
+    return
+  }
   morph(()=>{
     setDistance(value)
     if(starter==='example'&&value==='list')activate()
     else channels()
     if((k||value==='form')&&query){$('#filter').value='';filter()}
-  },key)
+  },k||selected)
   if(k)locate(k)
+}
+// A pointer click on a lens leaves the text selection and focus in the field.
+// Keyboard navigation still focuses the buttons normally.
+$('.zoom').addEventListener('mousedown',e=>{
+  if(e.button===0&&workspace.contains(document.activeElement))e.preventDefault()
+})
+function keepInView(el){
+  const box=el.getBoundingClientRect()
+  const bar=$('.toolbar')
+  const top=getComputedStyle(bar).position==='sticky'?bar.getBoundingClientRect().bottom:65
+  if(box.top<top||box.bottom>innerHeight-14)el.scrollIntoView({block:'nearest'})
 }
 function stopPlayback(){
   if(!playback)return
@@ -431,7 +449,7 @@ async function play(simulated){
   $('#progress').innerHTML=`<span class="searching">${icon('search')}Finding source rows…</span>`
   labelActivity(prefix+'Finding source rows')
   const refs=rows.flatMap(x=>x.refs.filter(r=>!d.ignored.includes(r.repo)))
-  ray.note(prefix+refs.length+' source rows','builder_sources')
+  ray.note(prefix+refs.length+' source rows','builder_sources','lookup')
   $('#results').innerHTML=`<b>${refs.length} source matches</b><p>${[...new Set(refs.map(r=>h(r.repo)))].slice(0,3).join('<br>')}</p>`
   await step(760)
   if(controller.signal.aborted)return
@@ -445,7 +463,7 @@ async function play(simulated){
     $('#progress').innerHTML=`<span>Now completing</span><strong>${h(number)}–e · ${h(name)}</strong>
       <progress aria-label="Projects filled" value="${i+1}" max="${rows.length}"></progress>`
     labelActivity(prefix+'Filling '+name)
-    ray.note(prefix+'Filling '+number+'–e','','fill')
+    ray.note(prefix+'Filling '+number+'–e','','fill',row.dataset.n)
     $('#tally').textContent=(i+1)+' of '+rows.length+' projects'
     await step(1740/rows.length)
     row.classList.remove('filling')
@@ -491,7 +509,8 @@ function exitEdit(){
     create.inert=false
     if(starter)create.setAttribute('toolname','builder_start')
     workspace.classList.remove('focused')
-    channels()
+    if(starter==='example'&&distance==='list')activate()
+    else channels()
   },k)
   if(k)locate(k)
   else $('article h1 .editable')?.focus({preventScroll:true})
@@ -569,9 +588,7 @@ function edit(kind,k='',targetSection='',focusField='name'){
   if(entry&&input.matches('input,textarea'))input.select()
   // Keep a visible cell under the pointer. The extra controls can extend
   // below the fold on smaller displays without moving the selected field.
-  const target=entry?input:form
-  const box=target.getBoundingClientRect()
-  if(box.top<Math.max(128,$('.toolbar').getBoundingClientRect().bottom)||box.bottom>innerHeight-14)target.scrollIntoView({block:'nearest'})
+  keepInView(entry?input:form)
 }
 function apply(values,actor){
   const {kind,k,rev}=editing
@@ -1011,7 +1028,12 @@ document.addEventListener('focusin',e=>{
 })
 document.addEventListener('input',e=>{
   if(editing?.kind==='entry'&&e.target.form===editing.form&&(e.isTrusted||!editing.form.querySelector('.agent-note'))){
-    if(e.target.name)editing.manual.add(e.target.name)
+    if(e.target.name){
+      if(e.isTrusted&&!editing.manual.has(e.target.name)&&e.target.closest('.cell')){
+        ray.note((editing.form.querySelector('.agent-note')?'Expert correction':'Local edit')+' · '+e.target.name)
+      }
+      editing.manual.add(e.target.name)
+    }
     const mark=e.target.closest('.cell')||e.target
     mark.dataset.corrected='1'
   }
@@ -1066,7 +1088,7 @@ function displayReadback(){
 const ray=xray(
   ()=>({doc:d,editing,tools:toolState,playing:!!playback,personal:starter==='personal'}),
   item=>edit('entry',item.id,item.section,'description'),
-  reads
+  reads,keepInView
 )
 const ready=dataReady.then(()=>{
   if(starter==='example')pickSample()

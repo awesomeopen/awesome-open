@@ -111,7 +111,7 @@ test('reader and ZIP share sanitized public records and the styling handoff',()=
   assert.match(sheetRow(d.items[0],d.sections[0],1,false),/&lt;script&gt;/)
 })
 
-test('Form and Close-up share field labels and respect per-field corrections',()=>{
+test('Form and the inline editor share field labels and respect per-field corrections',()=>{
   const d=specimen('robotics',index),x=d.items[0],s=d.sections[0]
   const labels=html=>Array.from(html.matchAll(/data-field="(\w+)"/g),m=>m[1])
   const row=sheetRow(x,s,1,false)

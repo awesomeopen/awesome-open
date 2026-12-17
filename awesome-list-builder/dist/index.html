@@ -17,32 +17,46 @@
 <aside id="research" aria-label="Research instruments"></aside>
 <div class="center">
   <div class="toolbar">
-    <div class="zoom" role="group" aria-label="Magnification">
+    <div class="zoom" role="group" aria-label="Sheet view and inspection">
       <button data-act="zoom" data-v="list" aria-pressed="false"><i data-i="list"></i>List</button>
       <button data-act="zoom" data-v="form" aria-pressed="true"><i data-i="sheet"></i>Form</button>
-      <button data-act="zoom" data-v="detail" aria-pressed="false"><i data-i="zoom"></i>Close-up</button>
+      <span class="separator" aria-hidden="true"></span>
+      <button id="xrayToggle" aria-expanded="false" aria-controls="xray"><i data-i="code"></i>X-Ray</button>
     </div>
-    <button id="xrayToggle" class="compact" aria-expanded="false" aria-controls="xray"><span aria-hidden="true">&lt;/&gt;</span> X-Ray</button>
     <section id="xray" aria-label="WebMCP X-Ray" hidden>
+      <div class="row inspected">
+        <div><strong id="mapping"></strong><span id="origin"></span></div>
+        <button type="button" id="pair" class="link">Inspect Expert insight</button>
+      </div>
       <div class="traces">
-        <div><strong>Imperative · JavaScript</strong><code id="lookup"></code><span id="registry"></span></div>
-        <div><strong id="mapping"></strong><code id="markup"></code><span id="contract"></span></div>
+        <div class="lookupTrace">
+          <strong>Imperative · JavaScript</strong>
+          <code id="lookup"></code><span id="registry"></span>
+        </div>
+        <div class="formTrace">
+          <strong id="fieldRole">Declarative · HTML</strong>
+          <code id="markup"></code><span id="contract"></span>
+        </div>
       </div>
       <div class="row rayActions">
-        <details id="compare">
-          <summary>How it works</summary>
-          <div id="recentCalls" hidden><strong>Recent activity</strong><ol></ol></div>
-          <p><b>DOM scripting</b> targets an element. A script has to find the field, set a value and trigger the right events.</p>
-          <pre id="domExample"></pre>
-          <p><b>Imperative WebMCP</b> exposes a function. JavaScript declares the inputs and executes the search against the local index.</p>
-          <pre id="registration"></pre>
-          <p><b>Declarative WebMCP</b> exposes a form. The browser reads the named controls and their constraints. The Expert can change the proposal before submitting it.</p>
-          <pre id="declaration"></pre>
-          <p id="arguments"></p>
-          <p>Point to a numbered field or open an entry to inspect it. Run example plays a local simulation. Try native uses your browser’s WebMCP tools with prepared inputs for Gazebo.</p>
-        </details>
+        <button type="button" id="compare" aria-controls="explain" aria-expanded="false">How it works</button>
         <span id="trace" role="status"></span>
         <button class="compact outline" id="native" type="button">Try native</button>
+      </div>
+      <div id="explain" hidden>
+        <div id="recentCalls" hidden><h3>Recent activity</h3><ol></ol></div>
+        <h3 id="fieldHeading">Form contract</h3>
+        <p id="fieldExplanation"></p>
+        <pre id="declaration"></pre>
+        <p id="parameters"></p>
+        <pre id="arguments"></pre>
+        <h3>Imperative WebMCP</h3>
+        <p id="operation"></p>
+        <pre id="registration"></pre>
+        <h3>DOM scripting</h3>
+        <p>A script has to find the control, change its value and trigger the events this page expects.</p>
+        <pre id="domExample"></pre>
+        <p>Run example plays a local simulation. Try native calls the browser’s WebMCP tools with prepared inputs for Gazebo. Change the recommendation, apply it and check the readback above.</p>
       </div>
     </section>
   </div>
