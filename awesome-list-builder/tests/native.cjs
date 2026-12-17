@@ -153,6 +153,14 @@ async function main(){
         assert.equal(await btn(view).getAttribute('aria-pressed'),'true')
         assert.equal(await btn('X-Ray').getAttribute('aria-expanded'),'true')
         assert.match(await page.locator('#contract').innerText(),/builder_entry.description/)
+        const frame=await editor.evaluate(el=>{
+          const rect=el.getBoundingClientRect()
+          const top=document.querySelector('.toolbar').getBoundingClientRect().bottom
+          return {top,field:rect.top,bottom:rect.bottom,screen:innerHeight,height:rect.height}
+        })
+        if(frame.height+16<=frame.screen-frame.top){
+          assert.ok(frame.field>=frame.top-1&&frame.bottom<=frame.screen,JSON.stringify(frame))
+        }
       }
     }
     assert.equal(await btn('X-Ray').getAttribute('aria-expanded'),'false')
@@ -256,7 +264,12 @@ async function main(){
     console.log('X-Ray, native example, cancellation, correction and searchable Expert insight passed')
     await page.reload()
     await btn('New list').click()
+    await btn('X-Ray').click()
+    await page.getByLabel('Describe your Awesome List').focus()
+    assert.match(await ray.innerText(),/builder_start.brief/)
     await page.getByLabel('Publication title').fill('Awesome German Learning')
+    assert.match(await ray.innerText(),/builder_start.title/)
+    await btn('X-Ray').click()
     await btn('Build list').click()
     await page.locator('.entry').first().waitFor()
     const german=await use('builder_draft')

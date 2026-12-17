@@ -15,7 +15,7 @@ export function xray(getState,openEntry,reads,keepInView){
   const api=()=>[document.modelContext,window.toolManager].find(x=>x?.getTools&&x.executeTool)
   const compare=$('#compare'),explain=$('#explain'),pair=$('#pair')
   const control=(root,key)=>key==='insight'?root.querySelector('[data-insight]'):root.querySelector('[name="'+key+'"]')
-  let liveForm,schema,reading
+  let liveForm,schema,reading,otherControl
   // Discovery is optional. An unopened editor always describes its template.
   function discover(form){
     const registry=[document.modelContext,window.toolManager].find(x=>x?.getTools)
@@ -34,8 +34,10 @@ export function xray(getState,openEntry,reads,keepInView){
   }
   function showContract(){
     if(panel.hidden)return
-    const {editing,personal}=getState()
-    const form=editing?.form||(personal?$('#create'):null)
+    const {editing,personal,playing}=getState()
+    const create=$('#create')
+    const inspectStart=personal||(!playing&&otherControl?.form===create&&create.hasAttribute('toolname'))
+    const form=editing?.form||(inspectStart?create:null)
     const entry=!form||editing?.kind==='entry'
     const source=form||sample.content
     if(liveForm!==form){
@@ -45,8 +47,8 @@ export function xray(getState,openEntry,reads,keepInView){
       setExplanation(false)
     }
     discover(form)
-    const key=entry?field:'title'
-    const input=control(source,key)||control(source,entry?'description':'title')
+    const active=otherControl?.isConnected&&otherControl.form===form
+    const input=entry?control(source,field)||control(source,'description'):active?otherControl:control(source,'title')
     if(!input)return
     const name=form?.getAttribute('toolname')||'builder_entry'
     const description=form?.getAttribute('tooldescription')||entryDescription
@@ -79,6 +81,11 @@ export function xray(getState,openEntry,reads,keepInView){
   function inspect(el){
     const {editing,playing}=getState()
     if(playing||editing&&!editing.form.contains(el))return
+    if(el.matches('#create [name],#edit:not(.in-place) [name]')){
+      otherControl=el
+      showContract()
+      return
+    }
     const row=el.closest('.record')
     if(row)number=row.dataset.n
     const cell=el.closest('.cell')
@@ -87,6 +94,7 @@ export function xray(getState,openEntry,reads,keepInView){
     else if(el.matches('select[name=status]'))field='status'
     else if(el.closest('.entryline'))field='description'
     else return
+    otherControl=null
     showContract()
   }
   function setExplanation(open){
@@ -94,7 +102,11 @@ export function xray(getState,openEntry,reads,keepInView){
     compare.setAttribute('aria-expanded',String(open))
     if(!open)panel.scrollTop=0
   }
-  compare.onclick=()=>setExplanation(explain.hidden)
+  compare.onclick=()=>{
+    setExplanation(explain.hidden)
+    const {editing}=getState()
+    if(editing?.kind==='entry'&&getComputedStyle($('.toolbar')).position==='sticky')keepInView(editing.form)
+  }
   pair.onclick=()=>{
     field=field==='insight'?'description':'insight'
     setExplanation(false)
@@ -130,7 +142,7 @@ export function xray(getState,openEntry,reads,keepInView){
   // Collapse the nine simulated fills into one step so the lookup stays visible.
   function note(message,operation='',step='',rowNumber){
     panel.dataset.phase=step
-    if(rowNumber){number=rowNumber;field='description'}
+    if(rowNumber){number=rowNumber;field='description';otherControl=null}
     else if(step==='fill')number=getState().doc?.example==='robotics'?3:1
     if(lookupFor(operation))lookup=lookupFor(operation)
     if(step&&history.at(-1)?.step===step)history.pop()
@@ -154,7 +166,8 @@ export function xray(getState,openEntry,reads,keepInView){
   function reset(doc){
     abort()
     original=doc
-    field='description';number=3;receipt=''
+    field='description';number=doc?.example==='robotics'?3:1;receipt=''
+    otherControl=document.activeElement?.matches('#create [name]')?document.activeElement:null
     lookup=lookupFor('builder_sources')
     history.length=0
     panel.dataset.phase=''
@@ -220,6 +233,8 @@ export function xray(getState,openEntry,reads,keepInView){
     if(focused){
       window.scrollBy(0,active.getBoundingClientRect().top-top)
       keepInView(active)
+    }else if(getState().editing&&getComputedStyle($('.toolbar')).position==='sticky'){
+      keepInView(getState().editing.form)
     }
   }
   run.onclick=native

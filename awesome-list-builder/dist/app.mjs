@@ -398,10 +398,20 @@ $('.zoom').addEventListener('mousedown',e=>{
   if(e.button===0&&workspace.contains(document.activeElement))e.preventDefault()
 })
 function keepInView(el){
-  const box=el.getBoundingClientRect()
   const bar=$('.toolbar')
   const top=getComputedStyle(bar).position==='sticky'?bar.getBoundingClientRect().bottom:65
-  if(box.top<top||box.bottom>innerHeight-14)el.scrollIntoView({block:'nearest'})
+  const bottom=innerHeight-14
+  let box=el.getBoundingClientRect()
+  const editor=el.closest('.in-place')
+  if(editor){
+    const bounds=editor.getBoundingClientRect()
+    // Include the final lift while the opening transition is still running.
+    const scale=workspace.getBoundingClientRect().width/workspace.offsetWidth
+    const height=editor.offsetHeight*Number(getComputedStyle(editor).getPropertyValue('--lift'))*scale
+    if(height<=bottom-top)box={top:bounds.top,bottom:bounds.top+height}
+  }
+  if(box.top<top)window.scrollBy(0,Math.floor(box.top-top))
+  else if(box.bottom>bottom)window.scrollBy(0,Math.ceil(box.bottom-bottom))
 }
 function stopPlayback(){
   if(!playback)return
@@ -1029,7 +1039,7 @@ document.addEventListener('focusin',e=>{
 document.addEventListener('input',e=>{
   if(editing?.kind==='entry'&&e.target.form===editing.form&&(e.isTrusted||!editing.form.querySelector('.agent-note'))){
     if(e.target.name){
-      if(e.isTrusted&&!editing.manual.has(e.target.name)&&e.target.closest('.cell')){
+      if(!editing.manual.has(e.target.name)&&e.target.closest('.cell')){
         ray.note((editing.form.querySelector('.agent-note')?'Expert correction':'Local edit')+' · '+e.target.name)
       }
       editing.manual.add(e.target.name)
