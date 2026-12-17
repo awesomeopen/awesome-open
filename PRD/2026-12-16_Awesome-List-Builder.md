@@ -61,9 +61,9 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 **Editorial value.** Supply concise, evidence-based recommendations for the demonstration and featured title-only lists. Keep source-list credits separate. Prefer a concrete guide over a repeated homepage. For uncovered records keep the source, link and any unknowns visible. Offer an optional public **Expert insight** alongside the recommendation. Keep reasons and review triggers private. An agent may draft copy. Only the Expert speaks in the insight. Check the README, HTML, searchable records and ZIP for the same selection and privacy boundary.
 
-**X-Ray.** Give the developer a toggle beside magnification. Keep the page, zoom and instruments in place. Trace a lookup to its JavaScript registration and a selected field to the annotated HTML, named control and constraints. Compare DOM scripting, imperative tools and declarative forms. Distinguish a prepared example, local interaction and a real browser invocation. Show actual registration and activation where observable. Label example arguments and derived values accurately. Keep private values out of traces. On supported browsers offer a native exercise using the same tools, with a human correction, cancellation and readback. Always offer the local demonstration.
+**X-Ray.** Place the developer toggle after List and Form in the same control group. Keep the page, zoom and instruments in place. Trace a lookup to its JavaScript registration and a selected field to the annotated HTML, named control and constraints. Compare DOM scripting, imperative tools and declarative forms. Distinguish a prepared example, local interaction and a real browser invocation. Show actual registration and activation where observable. Label example arguments and derived values accurately. Keep private values out of traces. On supported browsers offer a native exercise using the same tools, with a human correction, cancellation and readback. Always offer the local demonstration.
 
-**Visual cues.** The Expert initiates the example. Report progress at the instrument doing the work. Connect light-blue lookup and results to the blue form and the block being filled, then leave one yellow choice. Keep resting Form neutral, ownership outlines in Close-up and the Section selector in the shared grid. Let purple serve branding and primary actions as well as agent activity. Preserve reduced motion and keyboard access. Keep the original Awesome glasses and the visible Preview label. Keep search, credits and publishing useful with X-Ray off.
+**Visual cues.** The Expert initiates the example. Report progress at the instrument doing the work. Connect light-blue lookup and results to the emerald form and the block being filled, then leave one yellow choice. Keep resting Form neutral, prefill outlines in the expanded editor and the Section selector in the shared grid. Let purple serve branding and primary actions as well as agent activity. Preserve reduced motion and keyboard access. Keep the original Awesome glasses and the visible Preview label. Keep search, credits and publishing useful with X-Ray off.
 
 ### Horror, relief, pleasure
 
@@ -85,17 +85,27 @@ The [first Builder prototype](https://github.com/awesomeopen/awesome-open/blob/5
 
 **Use semantic zoom.** Change the amount of information shown at the point of interest. Keep the document, selection and instrument positions stable. Research can continue elsewhere while the Expert stays on the line they chose.
 
-| Magnification | What changes on the same sheet |
+**List · Form · X-Ray.** The three questions are about content, structure and the browser contract. Opening a project already brings it closer. A dedicated Close-up button duplicated that action and made an edit feel like a navigation step. Keep the first two buttons mutually exclusive and separate X-Ray with a fine divider. It can stay on over either view. The person writing the list can ignore it throughout.
+
+| Control | What changes on the same sheet |
 | --- | --- |
 | List | Read the guide, search recommendations and jump to a section. |
 | Form | Start here. See every numbered project block, repeated work and the instruments around the sheet. |
-| Close-up | Select one recommendation to expose its fields, sources, alternatives, private notes and revision history in place. Return to the same line by selecting the surrounding sheet or pressing Escape. |
+| X-Ray | Inspect the selected field and how a browser agent can use it. Keep the underlying List or Form visibly selected. |
 
-Optimize for a desktop browser with room for the instruments. Provide keyboard equivalents for all three distances, preserve browser zoom and respect reduced motion. On narrow screens bring tools and evidence inline with the selected entry. Preserve the same editing and publication actions.
+**Edit in place.** Click a recommendation or a numbered field to magnify its block and let the sheet recede. Keep the field under the pointer and the supporting details behind ⓘ. Toggling X-Ray must preserve the open edit, draft values, selection and caret. Escape returns to the same line. Allow switching List and Form without losing an open edit.
+
+**Follow one field through the system.** In X-Ray, connect four observations in the same place. Show the visible label and field number, the actual HTML control and constraints, the corresponding tool parameter and the execution history. Show whether the schema comes from the browser or is inferred from markup. Keep the comparison of DOM scripting, imperative registration and the declarative form close to this example. Preserve the trace after playback. Distinguish simulated work, local edits and native events with words as well as color. Record operations, corrections and revision checks without capturing field contents.
+
+**Demonstrate the boundary.** Compare Gazebo’s 2.3d Recommendation with Expert insight. The first maps to `builder_entry.description`. The Expert types the second into an unnamed control. The public edition includes it and readers can search it. Make the absence of a tool parameter explicit. A developer should be able to discover this by selecting the field. Keep reasons and review reminders private.
+
+Optimize for a desktop browser with room for the instruments. Provide keyboard equivalents for all three controls, preserve browser zoom and respect reduced motion. On narrow screens bring tools and evidence inline with the selected entry. Preserve the same editing and publication actions.
 
 **Pink glasses mean Preview.** Use the original pink glasses from the [Awesome SVG](https://github.com/sindresorhus/awesome/blob/main/media/logo.svg) as a persistent button with the accessible name **Preview**. Put them on to hide the workbench and read the current public selection, including credits and WebMCPlet search. Take them off to return to the same line, magnification, selection and unsaved edits. Keep the preview local. Show excluded and pending records in editorial review only.
 
 ### What the colors mean
+
+The two blues were difficult to distinguish during a short run. Light blue for lookup and emerald for filling make the handoff visible at a glance. Matching WebMCP labels and the two instrument rails show their relationship. These colors describe the roles in this Builder. Reserve emerald for form activity and express approval and verification separately in words.
 
 Use the same cues in the workbench, documentation and launch recording. Pair each color with a label and a distinct shape or line treatment. Keep text legible on the light grey desk and white sheet.
 
@@ -103,7 +113,7 @@ Use the same cues in the workbench, documentation and launch recording. Pair eac
 | --- | --- | --- |
 | Yellow | **The Expert** with **(you)** beneath it | A thin outline and a question mark identify a decision that needs you. Outline the field you are correcting while you edit it. Clear the outline on resolution and retain a quiet “Edited by you” in its history. |
 | Light blue | Imperative WebMCP | Highlight the read tool and the matching source, evidence or draft result in the left margin. |
-| Blue | Declarative WebMCP | Connect the active form instrument to the fields the agent prefills. A blue underline identifies a proposal until review. |
+| Emerald green | Declarative WebMCP | Use emerald rules and a mint background for form activity. Connect the active instrument to the prefilled control with an emerald outline. Underline a pending proposal. |
 | Blue-violet | AI agent | Use the purple accent for agent activity, branding and primary actions. Keep the read and form cues visible during that task. Label example playback and local matching separately. |
 | Pink | Awesome Lists | Reserve the original pink glasses for the reader preview. |
 | Light grey | Workbench | Keep the desk neutral so the paper and sparse marks stand out. |
@@ -287,7 +297,7 @@ A founder may ultimately use GitHub for contributions and Cloudflare for the pub
 | Milestone | Exit test |
 | --- | --- |
 | Opening and transformation | Start at the sample sheet with the tools visible. Trace one project from its form fields to its rendered line and back, including the source row and review state. Replace the example with a new subject and confirm that sample content stays out of the personal draft. Repeat with reduced motion. |
-| One-page editing | Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Switch between all three distances and check instrument positions and availability. Dismiss Publish and continue in place. Repeat by keyboard and on a narrow screen. |
+| One-page editing | Edit an entry before reviewing sources, rename a section and inspect its evidence in any order. Open X-Ray over both views, inspect Recommendation and Expert insight and verify that focus, caret, pending input and instrument positions survive. Dismiss Publish and continue in place. Repeat by keyboard and on a narrow screen. |
 | Reader preview | Toggle the pink glasses during an unsaved edit. Check the public selection, credits, links and search. Private notes, inactive suggestions and tool controls stay in the editor. Toggle back and verify the draft, selection, focus and magnification. |
 | Attention during updates | While typing in a section, insert results above it and receive a proposal for another section. Verify stable scroll position relative to the edited line, keyboard focus, selection and text. Open the proposal by choice and return to the edit |
 | Manual completion | Complete all five activities without an agent. Save, reopen, revise and export a usable site |
@@ -331,7 +341,7 @@ Record without cuts, restarts or time compression. Keep the Builder visible when
 | 1. Horror | Start at Form distance on the ruled list. Hold on “Complete one block per project.” Deliver the opening line. |
 | 2. The brief | The Expert supplies the robotics brief and four seeds once. Keep the title and project names in place as research starts. |
 | 3. Research | Light blue marks a real source lookup. Show the original rows behind an overlap or a verifiable gap. |
-| 4. Relief | Move close to one entry. Show a native form prefill in blue. Pull back as the fields become headings, links and recommendations. Hold long enough to see how little yellow remains. |
+| 4. Relief | Move close to one entry. Show a native form prefill in emerald, then use X-Ray to connect the field to its contract. Pull back as the fields become headings, links and recommendations. Hold long enough to see how little yellow remains. |
 | 5. Pleasure | Ask which evidence counts for Deployment. One decision sorts five entries. Show the result and the single Undo action. |
 | 6. Continuity | The Expert corrects an evidence link and confirms an exclusion. The agent rereads the draft. Show the correction and exclusion surviving the rerun as the yellow mark clears. |
 | 7. Reader view | The pink glasses reveal the guide, credits and search. Toggle back to the same entry and inspect any outstanding warnings. |
