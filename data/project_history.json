@@ -457,6 +457,37 @@
       "checked_at": "2026-12-16",
       "reviewed_by": "Junge (AI)",
       "note": "The official README dates the project rebrand to 7 November 2025 and states that the company remained Digger."
+    },
+    {
+      "id": "tce-to-openasip",
+      "project_url": "https://github.com/cpc/openasip",
+      "kind": "software_rename",
+      "old_name": "TTA-based Co-Design Environment (TCE)",
+      "new_name": "OpenASIP",
+      "occurred": null,
+      "sources": [
+        {
+          "url": "https://github.com/cpc/openasip/blob/592d273cad2ff952ab1dfd6d0c8340adae59a161/README.md#L25-L31",
+          "title": "OpenASIP README identifies its former name",
+          "role": "identity",
+          "date": null
+        },
+        {
+          "url": "https://lists.llvm.org/pipermail/llvm-dev/2020-December/147449.html",
+          "title": "Maintainer announces OpenASIP v1.22",
+          "role": "release",
+          "date": "2020-12-18"
+        },
+        {
+          "url": "https://github.com/cpc/openasip/commit/592d273cad2ff952ab1dfd6d0c8340adae59a161",
+          "title": "Change TCE references to OpenASIP in GUI and CLI interfaces",
+          "role": "implementation",
+          "date": "2022-09-06"
+        }
+      ],
+      "checked_at": "2026-12-17",
+      "reviewed_by": "Junge (AI)",
+      "note": "The pinned README identifies TTA-based Co-Design Environment (TCE) as the former software name. The December 18, 2020 release announcement already uses OpenASIP and TCE together; the September 6, 2022 commit changes GUI and CLI labels. These sources establish continuity and separate milestones, but leave the effective rename date unknown."
     }
   ]
 }
