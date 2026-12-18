@@ -163,6 +163,18 @@ aside button[aria-disabled=true]:focus-visible:after{content:attr(data-reason);f
 #forms .expert .railhead svg{color:#695400}
 .take{display:block;color:var(--ink);margin-top:4px}
 .take b{font-size:.82rem;background:#fff1ab;padding:1px 4px}
+.pagesReview{display:grid;gap:10px;padding:14px;border:1px solid var(--line);border-radius:6px}
+.pagesReview p,.pagesReview .line,.pagesReview summary{font-size:.91rem;overflow-wrap:anywhere}
+.pagesReview small{display:block;margin-block:8px}
+.pagesReview .line{gap:14px}
+#pagesOptions{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+#pagesOptions label{min-width:0}
+@media(max-width:540px){#pagesOptions{grid-template-columns:1fr}}
+.groupRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px}
+.groupRows .divide{padding-top:7px;min-width:0;overflow-wrap:anywhere}
+.groupRows .divide:has(:checked){border-color:var(--human);background:#fff9de}
+.groupRows label{cursor:pointer}
+.groupRows input{accent-color:var(--form)}
 .policy{display:grid;justify-content:stretch;gap:8px}
 .policy .line{flex-wrap:wrap}
 .policy details{font-size:.84rem}
