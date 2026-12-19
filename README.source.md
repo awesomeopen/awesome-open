@@ -183,6 +183,8 @@
 | [OpenSwoole](https://github.com/openswoole/openswoole) | PHP application platform with asynchronous I/O, coroutines, and components for HTTP and gRPC services. |
 | [Open Terminal](https://github.com/open-webui/open-terminal) | Self-hosted terminal and file-management API for AI agents and automation. |
 | [OpenTest](https://github.com/mcdcorp/opentest) | Test automation for web applications, mobile apps, and APIs. |
+| [Open-Toolbox](https://github.com/Planck812/openToolBox) | Desktop utility suite for text processing, JSON inspection, format conversion, screenshots, OCR, and notes. |
+| [openToolbox](https://github.com/m-dohmen/openToolbox) | Template for building self-contained HTML tools that embed application data in saved files. |
 | [OpenTUI](https://github.com/anomalyco/opentui) | Library for building terminal user interfaces. |
 | [OpenUI](https://github.com/thesysdev/openui) | Framework for streaming model-generated interfaces using component libraries and runtimes for React, Vue, Svelte, and Angular. |
 | [OpenUI5](https://github.com/UI5/openui5) | JavaScript UI framework for responsive web applications with reusable controls and JSON, XML, and OData data binding. |
