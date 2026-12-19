@@ -535,6 +535,7 @@
 | [OpenEmu](https://github.com/OpenEmu/OpenEmu) | Retro game emulation for macOS. |
 | [OpenFront.io](https://github.com/openfrontio/OpenFrontIO) | Browser-based real-time strategy game with territorial control, structures, and alliances. |
 | [OpenGameLink](https://github.com/yfCheng-fdu/OpenGameLink) | Self-hosted multiplayer arcade and TypeScript toolkit for cooperative browser games, with private rooms and computer teammates. |
+| [OpenGames](https://github.com/open-era/OpenGames) | TypeScript toolkit for creating 2D and 3D browser games with WebGL2, Three.js, and coding-agent workflows. |
 | [OpenGangsters](https://github.com/daleeb/OpenGangsters) | Windows reimplementation of Gangsters: Organised Crime that uses files from a copy of the original game. |
 | [Open Hexagon](https://github.com/vittorioromeo/SSVOpenHexagon) | Arcade survival game about dodging incoming walls, with customizable levels and Lua scripting. |
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
