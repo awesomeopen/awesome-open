@@ -6,4 +6,4 @@ The [Builder requirements](https://github.com/JumperMCP/awesomelistbuilder/blob/
 
 ## 11. Can the Builder beat a direct frontier-agent prompt?
 
-[Comparison design and scorecard](https://github.com/JumperMCP/awesomelistbuilder/blob/main/PRD/2026-12-16_Awesome-List-Builder.md#11-can-the-builder-beat-a-direct-frontier-agent-prompt) · [Controlled form comparison](https://github.com/JumperMCP/awesomelistbuilder/blob/main/PRD/2026-12-16_Awesome-List-Builder.md#controlled-form-comparison)
+[Comparison design and scorecard](https://github.com/JumperMCP/awesomelistbuilder/blob/main/PRD/2026-12-16_Awesome-List-Builder.md#11-what-the-comparison-taught-us) · [Controlled form comparison](https://github.com/JumperMCP/awesomelistbuilder/blob/main/PRD/2026-12-16_Awesome-List-Builder.md#controlled-form-comparison)
