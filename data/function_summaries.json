@@ -16114,6 +16114,60 @@
           "source_url": "https://github.com/opensanctions/opensanctions/blob/4c6d8053041c95c1189c2445aa34cb24f90393d2/README.md"
         }
       ]
+    },
+    "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96": {
+      "project_url": "https://github.com/saadkamal/opensky",
+      "text": "Opensky controls desktop applications through voice or text commands on macOS, Windows and Linux. It can open applications, locate controls, click, scroll and type across windows. Users choose hosted model connections or local vision models with Whisper for speech recognition. The desktop bar and tray provide session controls, while saved workflows replay sequences of local commands. Available controls depend on operating-system permissions and the desktop environment.",
+      "sources": [
+        {
+          "url": "https://github.com/saadkamal/opensky/blob/8ffbe2c883efc585fba64ecfbaec617b4bfb1991/README.md",
+          "title": "Official README",
+          "revision": "8ffbe2c883efc585fba64ecfbaec617b4bfb1991"
+        }
+      ],
+      "checked_at": "2026-12-18",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the pinned official README for each summary and feature claim. Candidate software was not executed.",
+      "features": [
+        {
+          "title": "Desktop commands",
+          "text": "Open applications, point to controls, click, scroll and type through voice or text commands.",
+          "source_url": "https://github.com/saadkamal/opensky/blob/8ffbe2c883efc585fba64ecfbaec617b4bfb1991/README.md"
+        },
+        {
+          "title": "Local model connections",
+          "text": "Use a local vision model with Ollama and add Whisper for offline voice input.",
+          "source_url": "https://github.com/saadkamal/opensky/blob/8ffbe2c883efc585fba64ecfbaec617b4bfb1991/README.md"
+        }
+      ]
+    },
+    "ccf4f42b3c1b8791fde7677a43aad2c2b404f73f7dae62509df7c9ff04aca512": {
+      "project_url": "https://github.com/the-momentum/open-wearables",
+      "text": "Open Wearables connects wearable devices and health applications to a self-hosted data service. It handles provider authorization, background synchronization and mobile SDK uploads, maps records into a shared PostgreSQL data model, and exposes sleep, activity, workout and heart-rate data through a REST API. A developer portal manages users, credentials and synchronization, while outgoing webhooks notify applications when new data arrives. Docker deployment runs on the operator’s infrastructure.",
+      "sources": [
+        {
+          "url": "https://github.com/the-momentum/open-wearables/blob/7564a70e0167ab0d9b931389736aae82ca006648/README.md",
+          "title": "Official README",
+          "revision": "7564a70e0167ab0d9b931389736aae82ca006648"
+        }
+      ],
+      "checked_at": "2026-12-18",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the pinned official README for each summary and feature claim. Candidate software was not executed.",
+      "features": [
+        {
+          "title": "Shared data API",
+          "text": "Read standardized daily summaries, time series, workouts and sleep sessions through one REST API.",
+          "source_url": "https://github.com/the-momentum/open-wearables/blob/7564a70e0167ab0d9b931389736aae82ca006648/README.md"
+        },
+        {
+          "title": "Provider and mobile synchronization",
+          "text": "Combine provider authorization and background synchronization with mobile SDK uploads for on-device health data.",
+          "source_url": "https://github.com/the-momentum/open-wearables/blob/7564a70e0167ab0d9b931389736aae82ca006648/README.md"
+        }
+      ]
     }
   }
 }
