@@ -121072,6 +121072,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenKM",
+        "OpenKM Community Edition",
         "github.com/openkm/document-management-system"
       ],
       "monthly_counts": [
@@ -121107,6 +121108,7 @@
       "excluded_candidates": [],
       "query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM+Community+Edition&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenkm%2Fdocument-management-system&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2Fopenkm%2Fdocument-management-system&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
@@ -121140,6 +121142,7 @@
       ],
       "broad_query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM+Community+Edition&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenkm%2Fdocument-management-system&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenKM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
@@ -151224,6 +151227,98 @@
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FyfCheng-fdu%2FOpenGameLink&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "broad_search_url": "https://hn.algolia.com/?query=OpenGameLink&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
+    },
+    {
+      "active_months": 0,
+      "broad_monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "broad_queries": [
+        "OpenGames",
+        "github.com/open-era/OpenGames"
+      ],
+      "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-era%2FOpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "broad_search_url": "https://hn.algolia.com/?query=OpenGames&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "broad_story_count": 0,
+      "coverage": "catalog-url-only",
+      "domains": [],
+      "eligible": false,
+      "exact_urls": [],
+      "identity_sources": [
+        "https://github.com/open-era/OpenGames"
+      ],
+      "monthly_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "name": "OpenGames",
+      "queries": [
+        "github.com/open-era/OpenGames"
+      ],
+      "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+        "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-era%2FOpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+      ],
+      "readme_url": "https://github.com/open-era/OpenGames",
+      "repositories": [
+        "open-era/OpenGames"
+      ],
+      "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+      "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-era%2FOpenGames&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+      "slug": "catalog-64214f5325c9e12c",
+      "story_count": 0,
+      "title_aliases": [],
+      "stories": [],
+      "excluded_candidates": [],
+      "broad_stories": []
     },
     {
       "name": "OpenGangsters",
@@ -354048,7 +354143,7 @@
     },
     "https://github.com/openkm/document-management-system": {
       "pending": {},
-      "pending_identity_key": "ded3bcca7e2bb87290806e09ecffb42b4166fc51e0617971b31e9254e6b9870f",
+      "pending_identity_key": "bd62c58c840506a480e6fb8fa5b4f792115c25e1b4c23a30ee2b0dc9675a3fbc",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -354075,7 +354170,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-08T09:09:02.702453+00:00",
+      "checked_at": "2026-12-19T05:37:49.794231+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -354103,7 +354198,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "ded3bcca7e2bb87290806e09ecffb42b4166fc51e0617971b31e9254e6b9870f",
+        "identity_key": "bd62c58c840506a480e6fb8fa5b4f792115c25e1b4c23a30ee2b0dc9675a3fbc",
         "project": {
           "name": "OpenKM",
           "slug": "catalog-81cbe261babb377b",
@@ -354124,6 +354219,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenKM",
+            "OpenKM Community Edition",
             "github.com/openkm/document-management-system"
           ],
           "monthly_counts": [
@@ -354159,6 +354255,7 @@
           "excluded_candidates": [],
           "query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM+Community+Edition&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenkm%2Fdocument-management-system&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2Fopenkm%2Fdocument-management-system&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
@@ -354192,11 +354289,12 @@
           ],
           "broad_query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenKM+Community+Edition&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopenkm%2Fdocument-management-system&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenKM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-08T09:09:02.702453+00:00"
+        "collected_at": "2026-12-19T05:37:49.794231+00:00"
       },
       "status": "ok"
     },
@@ -890392,34 +890490,163 @@
         "collected_at": "2026-12-18T02:40:03.917659+00:00"
       },
       "status": "ok"
+    },
+    "https://github.com/open-era/opengames": {
+      "status": "ok",
+      "checked_at": "2026-12-19T05:21:40.870509+00:00",
+      "last_good": {
+        "identity_key": "043e67b22e6af41903c712ae419e68a097aef532c939b06f3c855236f7abbb86",
+        "months": [
+          "2024-12",
+          "2025-01",
+          "2025-02",
+          "2025-03",
+          "2025-04",
+          "2025-05",
+          "2025-06",
+          "2025-07",
+          "2025-08",
+          "2025-09",
+          "2025-10",
+          "2025-11",
+          "2025-12",
+          "2026-01",
+          "2026-02",
+          "2026-03",
+          "2026-04",
+          "2026-05",
+          "2026-06",
+          "2026-07",
+          "2026-08",
+          "2026-09",
+          "2026-10",
+          "2026-11"
+        ],
+        "project": {
+          "active_months": 0,
+          "broad_monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "broad_queries": [
+            "OpenGames",
+            "github.com/open-era/OpenGames"
+          ],
+          "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-era%2FOpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "broad_search_url": "https://hn.algolia.com/?query=OpenGames&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "broad_story_count": 0,
+          "coverage": "catalog-url-only",
+          "domains": [],
+          "eligible": false,
+          "exact_urls": [],
+          "identity_sources": [
+            "https://github.com/open-era/OpenGames"
+          ],
+          "monthly_counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "name": "OpenGames",
+          "queries": [
+            "github.com/open-era/OpenGames"
+          ],
+          "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
+            "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2Fopen-era%2FOpenGames&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
+          ],
+          "readme_url": "https://github.com/open-era/OpenGames",
+          "repositories": [
+            "open-era/OpenGames"
+          ],
+          "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
+          "search_url": "https://hn.algolia.com/?q=github.com%2Fopen-era%2FOpenGames&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
+          "slug": "catalog-64214f5325c9e12c",
+          "story_count": 0,
+          "title_aliases": [],
+          "stories": [],
+          "excluded_candidates": [],
+          "broad_stories": []
+        },
+        "collected_at": "2026-12-19T05:21:40.870509+00:00"
+      },
+      "pending": {}
     }
   },
   "budget": {
     "utc_date": "2026-12-19",
-    "requests_used": 24,
+    "requests_used": 29,
     "limit": 160,
     "paused": false,
-    "projects_used": 1,
+    "projects_used": 3,
     "project_limit": 50,
     "attempted_urls": [
-      "https://github.com/sindresorhus/open"
+      "https://github.com/open-era/opengames",
+      "https://github.com/sindresorhus/open",
+      "https://github.com/openkm/document-management-system"
     ],
     "lane_projects": {
-      "new": 0,
-      "refresh": 0,
+      "new": 1,
+      "refresh": 1,
       "continuation": 1
     },
     "lane_requests": {
-      "new": 0,
-      "refresh": 0,
+      "new": 2,
+      "refresh": 3,
       "continuation": 24
     }
   },
   "selection_report": {
-    "catalog_projects": 633,
-    "due_projects": 1,
+    "catalog_projects": 634,
+    "due_projects": 2,
     "attempted_projects": 1,
-    "current_window_projects": 632,
+    "current_window_projects": 633,
     "never_attempted_projects": 0
   },
   "refresh_policy": {
