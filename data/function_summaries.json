@@ -16168,6 +16168,33 @@
           "source_url": "https://github.com/the-momentum/open-wearables/blob/7564a70e0167ab0d9b931389736aae82ca006648/README.md"
         }
       ]
+    },
+    "64214f5325c9e12c667abc6166665c4724cd354f1733baf187be12cc87d0a5e9": {
+      "project_url": "https://github.com/open-era/opengames",
+      "text": "OpenGames provides a TypeScript toolkit and coding-agent workflow for creating 2D and 3D browser games. Developers can scaffold projects from natural-language prompts or seeded blueprints, preview assets, and run local development servers. Its tools audit game code, exercise simulations and browser acceptance checks, and export single-file HTML5 builds or packages for web hosting and game portals.",
+      "sources": [
+        {
+          "url": "https://github.com/open-era/OpenGames/blob/c37c04ef77da00f0960bdaff9cfd2ef2ec4e5c04/README.md",
+          "title": "OpenGames README",
+          "revision": "c37c04ef77da00f0960bdaff9cfd2ef2ec4e5c04"
+        }
+      ],
+      "checked_at": "2026-12-19",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed the summary and feature claims against the official commit-pinned README. Export targets describe documented packaging tools, not independently tested compatibility. No candidate code was executed.",
+      "features": [
+        {
+          "title": "Prompt-based scaffolding",
+          "text": "Creates game scaffolds from natural-language prompts or seeded, composable blueprints.",
+          "source_url": "https://github.com/open-era/OpenGames/blob/c37c04ef77da00f0960bdaff9cfd2ef2ec4e5c04/README.md"
+        },
+        {
+          "title": "Browser-game verification and export",
+          "text": "Provides local preview, simulation and Chromium acceptance tools, with exports including single-file HTML5, Pages, itch, portal and PWA packages.",
+          "source_url": "https://github.com/open-era/OpenGames/blob/c37c04ef77da00f0960bdaff9cfd2ef2ec4e5c04/README.md"
+        }
+      ]
     }
   }
 }
