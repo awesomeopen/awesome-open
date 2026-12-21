@@ -3,6 +3,7 @@
 
 import argparse
 from font_assets import content_url, font_asset_url
+from html_json import json_for_html
 import hashlib
 import html
 import unicodedata
@@ -72,18 +73,6 @@ def highlight_name(text, name):
 def source_url(catalog, path, anchor=""):
     ref = catalog.get("source_sha") or "main"
     return f"{REPOSITORY}/blob/{ref}/{path}{anchor}"
-
-
-def json_for_html(value):
-    """A JSON script is still parsed as raw HTML text; never allow a closing tag."""
-    return (
-        json.dumps(value, ensure_ascii=False, separators=(",", ":"))
-        .replace("&", "\\u0026")
-        .replace("<", "\\u003c")
-        .replace(">", "\\u003e")
-        .replace("\u2028", "\\u2028")
-        .replace("\u2029", "\\u2029")
-    )
 
 
 def compact_json(value):
