@@ -36685,6 +36685,2367 @@
           ]
         }
       ]
+    },
+    "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96": {
+      "project_url": "https://github.com/saadkamal/opensky",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. README download table is the install source. Linux desktop-tool details are in docs/linux.md.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/saadkamal/opensky/blob/910c29d84147333782562e6d37d8ab99e618a82f/README.md",
+          "title": "Opensky README",
+          "kind": "upstream_repository",
+          "revision": "910c29d84147333782562e6d37d8ab99e618a82f"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "README download table lists a desktop app for macOS, Windows, and Linux.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "0.9.9 Mac Apple Silicon .dmg and Windows x64 Setup.exe.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "0.9.9 ZIP archives, Linux x64 AppImage, and Linux x64 tar.gz.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone, npm ci --ignore-scripts, then npm start, using Node.js 24.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS Apple Silicon",
+          "scope": "0.9.9 download table lists Mac installer and ZIP for Apple Silicon.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Windows x64",
+          "scope": "0.9.9 download table lists a Windows x64 installer and ZIP.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux x64",
+          "scope": "0.9.9 download table lists a Linux x64 AppImage and tar.gz.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "ChatGPT",
+          "requirement": "optional",
+          "scope": "Setup can sign in with ChatGPT; built-in commands need no account.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Hosted model APIs",
+          "requirement": "optional",
+          "scope": "Optional API keys include OpenAI, Google, OpenRouter, Vercel, DeepSeek, TrustedRouter.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Ollama or compatible server",
+          "requirement": "optional",
+          "scope": "Connect your own server can use Ollama, LM Studio, vLLM, or another compatible address.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Source builds use Node.js 24 and npm.",
+          "scope": "README build-from-source section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ccf4f42b3c1b8791fde7677a43aad2c2b404f73f7dae62509df7c9ff04aca512": {
+      "project_url": "https://github.com/the-momentum/open-wearables",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Root Compose is development. Production uses published images. Hub pages for both images were confirmed. No host OS list was recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/the-momentum/open-wearables/blob/47e1dd799981ef7e3256c097f5ec132b5f905888/README.md",
+          "title": "Open Wearables README",
+          "kind": "upstream_repository",
+          "revision": "47e1dd799981ef7e3256c097f5ec132b5f905888"
+        },
+        "docker": {
+          "url": "https://openwearables.io/docs/deployment/docker.md",
+          "title": "Docker deployment",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Self-hosted REST API with Celery, PostgreSQL, and Redis.",
+          "source_ids": [
+            "readme",
+            "docker"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "Developer portal is a browser UI at localhost:3000.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker compose up -d locally; production uses published images.",
+          "source_ids": [
+            "readme",
+            "docker"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "Unified data model is stored in PostgreSQL.",
+          "source_ids": [
+            "readme",
+            "docker"
+          ]
+        },
+        {
+          "name": "Redis",
+          "requirement": "required",
+          "scope": "Redis is the Celery broker and cache.",
+          "source_ids": [
+            "readme",
+            "docker"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Docker Hub",
+          "coordinate": "themomentum/open-wearables-backend",
+          "channel": "release tags",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Docker deployment docs name this backend image.",
+          "source_ids": [
+            "docker"
+          ]
+        },
+        {
+          "ecosystem": "Docker Hub",
+          "coordinate": "themomentum/open-wearables-frontend",
+          "channel": "release tags",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Docker deployment docs name this frontend image.",
+          "source_ids": [
+            "docker"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "SECRET_KEY of at least 32 characters, or the backend does not start.",
+          "scope": "Local Compose and production backend containers.",
+          "source_ids": [
+            "readme",
+            "docker"
+          ]
+        }
+      ]
+    },
+    "23e5cf36bd53e8f6fff5b5bf413c703d30f6b03860ce3206402a2367d3d271de": {
+      "project_url": "https://github.com/optima-cityu/openarchevo",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Documented path is a source install and Python scripts. CPU dry run needs no GPU or LLM. A real search needs an LLM, embeddings, a GPU surrogate, and training machines. No OS list was recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Optima-CityU/OpenArchEvo/blob/8d5986a41ff5c2e0885c93b3ac0943273f0e3531/README.md",
+          "title": "OpenArchEvo README",
+          "kind": "upstream_repository",
+          "revision": "8d5986a41ff5c2e0885c93b3ac0943273f0e3531"
+        },
+        "realrun": {
+          "url": "https://github.com/Optima-CityU/OpenArchEvo/blob/8d5986a41ff5c2e0885c93b3ac0943273f0e3531/docs/real-run.md",
+          "title": "OpenArchEvo real search",
+          "kind": "upstream_docs",
+          "revision": "8d5986a41ff5c2e0885c93b3ac0943273f0e3531"
+        },
+        "pyproject": {
+          "url": "https://github.com/Optima-CityU/OpenArchEvo/blob/8d5986a41ff5c2e0885c93b3ac0943273f0e3531/pyproject.toml",
+          "title": "OpenArchEvo pyproject.toml",
+          "kind": "upstream_repository",
+          "revision": "8d5986a41ff5c2e0885c93b3ac0943273f0e3531"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Search runs through Python scripts such as scripts/run_round.py.",
+          "source_ids": [
+            "readme",
+            "realrun"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository and pip install -e with the extras named for dry-run or real search.",
+          "source_ids": [
+            "readme",
+            "realrun"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenAI-compatible LLM API",
+          "requirement": "configuration-dependent",
+          "scope": "Real search needs OPENAI_BASE_URL and OPENAI_API_KEY; dry run uses offline fakes.",
+          "source_ids": [
+            "readme",
+            "realrun"
+          ]
+        },
+        {
+          "name": "Embedding API",
+          "requirement": "configuration-dependent",
+          "scope": "Real search needs EMBEDDING_BASE_URL and EMBEDDING_API_KEY.",
+          "source_ids": [
+            "realrun"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.10 or newer.",
+          "scope": "pyproject.toml requires-python >=3.10, matching the README badge.",
+          "source_ids": [
+            "readme",
+            "pyproject"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "A real search needs a GPU surrogate service and proxy-training machines.",
+          "scope": "docs/real-run.md, after the CPU dry run.",
+          "source_ids": [
+            "realrun"
+          ]
+        }
+      ]
+    },
+    "cd08aeea8018c346ba1aa7c26ec28c1ab3dc689eb9107073c28913fbf0189836": {
+      "project_url": "https://github.com/swallowdili/openpaste",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Universal ZIP targets Apple Silicon and Intel; README says Intel hardware compatibility is still unverified. Release packages use a fixed self-signed certificate and are not Apple-notarized.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/SwallOwDili/OpenPaste/blob/76455a841e342cd7deb156daeb06220898d12de8/README.md",
+          "title": "OpenPaste README",
+          "kind": "upstream_repository",
+          "revision": "76455a841e342cd7deb156daeb06220898d12de8"
+        },
+        "release": {
+          "url": "https://github.com/SwallOwDili/OpenPaste/releases/tag/v0.0.7",
+          "title": "OpenPaste v0.0.7",
+          "kind": "upstream_repository"
+        },
+        "development": {
+          "url": "https://github.com/SwallOwDili/OpenPaste/blob/76455a841e342cd7deb156daeb06220898d12de8/docs/DEVELOPMENT.md",
+          "title": "OpenPaste development notes",
+          "kind": "upstream_docs",
+          "revision": "76455a841e342cd7deb156daeb06220898d12de8"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Native macOS clipboard app with history stored on the Mac.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the macos-universal ZIP, unzip, and move OpenPaste.app to Applications.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Source build runs ./build.sh and produces build/OpenPaste.app.",
+          "source_ids": [
+            "development"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 14 or later",
+          "scope": "README install section requires macOS 14 or newer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenAI-compatible translation API",
+          "requirement": "optional",
+          "scope": "Quick translation uses a user-configured Base URL, key, and model.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "macOS 14 or later.",
+          "scope": "README install section.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Source builds need Xcode Command Line Tools and network access.",
+          "scope": "Development page for local builds.",
+          "source_ids": [
+            "development"
+          ]
+        }
+      ]
+    },
+    "c064b2322cb46238925d789d4c1e0edddffcb3bf2aed453590e1eef03729384f": {
+      "project_url": "https://github.com/coastalwebdesigns/opendocker",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. README lists Homebrew as coming soon; formulae.brew.sh had no opendocker formula. Project homepage host did not resolve. npm gitHead 3fc2a7d is a commit in this repository.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/coastalwebdesigns/opendocker/blob/1c9858dc90b785f844bca152ca565a76899f4eb9/README.md",
+          "title": "OpenDocker README",
+          "kind": "upstream_repository",
+          "revision": "1c9858dc90b785f844bca152ca565a76899f4eb9"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/opendocker",
+          "title": "npm opendocker package",
+          "kind": "registry"
+        },
+        "releases": {
+          "url": "https://github.com/coastalwebdesigns/opendocker/releases",
+          "title": "OpenDocker releases",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Terminal UI for viewing containers, logs, images, and volumes.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "README documents npm install -g opendocker and bun install -g opendocker.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "GitHub release v0.7.4 publishes native archives for macOS, Linux, and Windows.",
+          "source_ids": [
+            "readme",
+            "releases"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS, Linux, and Windows",
+          "scope": "README requirements and features name those three operating systems.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Docker or a Docker-compatible runtime",
+          "requirement": "required",
+          "scope": "FAQ requires Docker Desktop, OrbStack, or another runtime with a running daemon.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "opendocker",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "README documents npm install; registry latest is 0.7.4 with gitHead in this repository.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Docker or a Docker-compatible runtime must be installed and running.",
+          "scope": "README requirements FAQ.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "39c17a02580998402e65525f65086d6dad6407abbdffac0daf9112f7c16b902c": {
+      "project_url": "https://github.com/becoolme/openuptime",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Node version omitted: sources disagree.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/becoolme/openuptime/blob/22819a17b00b37dd3504b36b350a2c02547b9913/README.md",
+          "title": "README",
+          "kind": "upstream_repository",
+          "revision": "22819a17b00b37dd3504b36b350a2c02547b9913"
+        },
+        "selfhost": {
+          "url": "https://openuptime.app/docs/self-host",
+          "title": "Self-host docs",
+          "kind": "upstream_docs"
+        },
+        "ghcr": {
+          "url": "https://github.com/becoolme/openuptime/pkgs/container/openuptime",
+          "title": "GHCR package",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Self-hosted Workers or Docker deployment with Postgres.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "Docker UI at http://localhost:8080.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Compose with the GHCR image or a source build.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone, pnpm install, deploy API and web Workers.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "linux/amd64 and linux/arm64",
+          "scope": "Published GHCR image architectures.",
+          "source_ids": [
+            "selfhost",
+            "ghcr"
+          ]
+        },
+        {
+          "value": "Cloudflare Workers",
+          "scope": "Workers self-host path with Hyperdrive and Postgres.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "Required datastore for Docker and Workers paths.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        },
+        {
+          "name": "Cloudflare Workers",
+          "requirement": "configuration-dependent",
+          "scope": "Needed only for the Workers deploy path.",
+          "source_ids": [
+            "readme",
+            "selfhost"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / GitHub Container Registry",
+          "coordinate": "ghcr.io/becoolme/openuptime",
+          "channel": "tagged releases",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Published under becoolme/openuptime.",
+          "source_ids": [
+            "selfhost",
+            "ghcr"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Docker path requires Docker with Compose v2.",
+          "scope": "Applies to the documented Docker self-host path.",
+          "source_ids": [
+            "selfhost"
+          ]
+        }
+      ]
+    },
+    "ee0ffbce0cbe1ee78a1d8b0962aa04d31d74b187c15d3d6a3754a2a764850ef4": {
+      "project_url": "https://github.com/xlennart/openofficetab",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Catalog URL casing differs from GitHub's openOfficeTab path; both resolve to the same repository. Development-machine versions in the README are not treated as minima.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/xlennart/openOfficeTab/blob/164ae72a6b2145c6444a24ffee1a9e0c21347ad4/README.md",
+          "title": "openOfficeTab README",
+          "kind": "upstream_repository",
+          "revision": "164ae72a6b2145c6444a24ffee1a9e0c21347ad4"
+        },
+        "install": {
+          "url": "https://github.com/xlennart/openOfficeTab/blob/164ae72a6b2145c6444a24ffee1a9e0c21347ad4/docs/installation.en.md",
+          "title": "openOfficeTab installation guide",
+          "kind": "upstream_docs",
+          "revision": "164ae72a6b2145c6444a24ffee1a9e0c21347ad4"
+        },
+        "release": {
+          "url": "https://github.com/xlennart/openOfficeTab/releases/tag/v0.3.1",
+          "title": "openOfficeTab 0.3.1 release",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Native Windows COM add-in that adds document tabs inside Word, Excel, and PowerPoint.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Per-user EXE installer from GitHub Releases; no administrator rights required.",
+          "source_ids": [
+            "readme",
+            "install",
+            "release"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "ZIP package extracted in full, then Install.cmd; same add-in as the EXE.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Windows build with Visual Studio C++ tools, then scripts/build.ps1 and package.ps1.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows x64",
+          "scope": "Installer and management center are x64; 32-bit or 64-bit desktop Office is supported.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Windows x64 with 32-bit or 64-bit desktop Office is required.",
+          "scope": "Documented for the 0.3.1 installer path. Office for the web and macOS are unsupported.",
+          "source_ids": [
+            "install",
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Installation is per Windows user and does not require administrator privileges.",
+          "scope": "Applies to the documented EXE and ZIP install paths.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        }
+      ]
+    },
+    "9ddc9e5324804e483ba4e232707f7e3c3c3aa805525f3635a54541cc8cd3e516": {
+      "project_url": "https://github.com/openvnmrj/openvnmrj",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts cover OpenVnmrJ 3.2. Windows WSL2 mentions a third-party installer and is omitted.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenVnmrJ/OpenVnmrJ/blob/a8711a82c204f43557cdc22c22384f654e214e39/README.md",
+          "title": "OpenVnmrJ README",
+          "kind": "upstream_repository",
+          "revision": "a8711a82c204f43557cdc22c22384f654e214e39"
+        },
+        "install": {
+          "url": "https://github.com/OpenVnmrJ/OpenVnmrJ/blob/a8711a82c204f43557cdc22c22384f654e214e39/Install.md",
+          "title": "OpenVnmrJ 3.2 installation",
+          "kind": "upstream_docs",
+          "revision": "a8711a82c204f43557cdc22c22384f654e214e39"
+        },
+        "releases": {
+          "url": "https://github.com/OpenVnmrJ/OpenVnmrJ/releases/tag/OpenVnmrJ_3.2A",
+          "title": "OpenVnmrJ 3.2A release",
+          "kind": "upstream_repository"
+        },
+        "download": {
+          "url": "https://openvnmrj.org/Downloading/",
+          "title": "Downloading OpenVnmrJ",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "NMR spectrometer host on Linux, or a macOS data station for processing only.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "GitHub Releases provide Linux ZIP installers and a native macOS pkg.",
+          "source_ids": [
+            "readme",
+            "releases",
+            "download"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "Linux ZIP is installed with load.nmr; macOS uses OpenVnmrJ_3.2.pkg.",
+          "source_ids": [
+            "install",
+            "releases"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Official download page points source builds to OpenVnmrJ/ovjTools.",
+          "source_ids": [
+            "readme",
+            "download"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "RHEL 8-9 / AlmaLinux 8-9 / Ubuntu 20, 22, 24",
+          "scope": "OpenVnmrJ 3.2 Linux hosts documented for spectrometer use.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        },
+        {
+          "value": "macOS 10.13 to 15",
+          "scope": "Version 3.2 macOS build is documented as data-station only.",
+          "source_ids": [
+            "readme",
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "macOS installs need Java version 1.8 or newer.",
+          "scope": "Applies to the documented macOS package install path.",
+          "source_ids": [
+            "install"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Linux load.nmr installs missing OS packages and needs network unless a local repo is prepared.",
+          "scope": "Documented for RHEL, AlmaLinux, and Ubuntu installer runs.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "36784c6c607e215d93ddfd3bfdb784dda9b6df5a2a28a2b3c610d06aa45c75cf": {
+      "project_url": "https://github.com/vikasvardhanv/openexplee",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Platforms omitted: setup docs name no host OS. GHCR package openexplee returned HTTP 404. Python 3.10+ appears only as a README badge, so no Python minimum is recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/vikasvardhanv/openexplee/blob/be05b052a467902119ce0e733cdc1075706ecedd/README.md",
+          "title": "README",
+          "kind": "upstream_repository",
+          "revision": "be05b052a467902119ce0e733cdc1075706ecedd"
+        },
+        "env": {
+          "url": "https://github.com/vikasvardhanv/openexplee/blob/be05b052a467902119ce0e733cdc1075706ecedd/.env.example",
+          "title": "Example env",
+          "kind": "upstream_repository",
+          "revision": "be05b052a467902119ce0e733cdc1075706ecedd"
+        },
+        "inbox": {
+          "url": "https://github.com/vikasvardhanv/openexplee/blob/be05b052a467902119ce0e733cdc1075706ecedd/docs/INBOX_SETUP_GUIDE.md",
+          "title": "Inbox setup",
+          "kind": "upstream_docs",
+          "revision": "be05b052a467902119ce0e733cdc1075706ecedd"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "Browser dashboard at http://localhost:8000.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "Self-hosted app listening on port 8000.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Clone, copy .env.example, docker compose up -d.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "venv, pip install, uvicorn on port 8000.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "LLM provider",
+          "requirement": "configuration-dependent",
+          "scope": "Configure Gemini, OpenAI, Anthropic, Groq, or Ollama.",
+          "source_ids": [
+            "readme",
+            "env"
+          ]
+        },
+        {
+          "name": "Sending mailbox SMTP",
+          "requirement": "configuration-dependent",
+          "scope": "Connect Workspace, Microsoft 365, Hyvor, or custom SMTP.",
+          "source_ids": [
+            "readme",
+            "inbox"
+          ]
+        },
+        {
+          "name": "Serper Google Search API",
+          "requirement": "optional",
+          "scope": "Blank SERPER_API_KEY falls back to DuckDuckGo.",
+          "source_ids": [
+            "env"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "default",
+          "note": "Listen port defaults to 8000.",
+          "scope": "Documented for Compose and the local uvicorn command.",
+          "source_ids": [
+            "readme",
+            "env"
+          ]
+        },
+        {
+          "kind": "default",
+          "note": "MAX_DAILY_SENDS_PER_INBOX default is 35.",
+          "scope": "Example env default, not a minimum.",
+          "source_ids": [
+            "env"
+          ]
+        }
+      ]
+    },
+    "3a281e846d1c38885bded5093c5549fcf111835336745cc7f2f5be3dc27b5f48": {
+      "project_url": "https://github.com/andykr1k/opencomputer",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. README documents source start and local installer build targets; GitHub Releases listed no assets, so published binary or installer downloads were not recorded. Separate from diggerhq/opencomputer.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/andykr1k/OpenComputer/blob/db98cee448fd164a3511caa71c0b46321e8983a1/README.md",
+          "title": "OpenComputer README",
+          "kind": "upstream_repository",
+          "revision": "db98cee448fd164a3511caa71c0b46321e8983a1"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Electron desktop orb and chat panel that can operate applications on the primary display.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository, npm install, start a model endpoint, then npm start.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux / Windows / macOS",
+          "scope": "README names these desktop platforms; Linux X11 is best supported, others experimental.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenAI-compatible multimodal API",
+          "requirement": "required",
+          "scope": "Local vLLM or a hosted compatible endpoint must accept images and tool calls.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22.12 or newer, and npm 10 or newer.",
+          "scope": "Documented for the source quick-start path.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "A multimodal OpenAI-compatible endpoint is required; local inference also needs a vLLM-supported GPU and Python.",
+          "scope": "Applies to running the agent after the desktop app starts.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "Default local model is selected to fit a useful loop on many 16 GB GPUs.",
+          "scope": "Recommendation for the default local vLLM checkpoint, not a hard minimum.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "4ff9136cd4c76b2d56d573d47162d7ffb71fa87eebdb502ac5d463076aebe296": {
+      "project_url": "https://github.com/ultimabear/openchaos",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Play requires a legal Urban Chaos copy; game assets are not in the repository. SETUP.md documents a development build of the modernized game.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/UltimaBeaR/OpenChaos/blob/83c2fb808ff72a3d5488d9380d109185d3ea5822/README.md",
+          "title": "OpenChaos README",
+          "kind": "upstream_repository",
+          "revision": "83c2fb808ff72a3d5488d9380d109185d3ea5822"
+        },
+        "setup": {
+          "url": "https://github.com/UltimaBeaR/OpenChaos/blob/83c2fb808ff72a3d5488d9380d109185d3ea5822/new_game/SETUP.md",
+          "title": "OpenChaos new game setup",
+          "kind": "upstream_repository",
+          "revision": "83c2fb808ff72a3d5488d9380d109185d3ea5822"
+        },
+        "release": {
+          "url": "https://github.com/UltimaBeaR/OpenChaos/releases/tag/v1.0.2",
+          "title": "OpenChaos v1.0.2 release",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Players run OpenChaos.exe, OpenChaos.command, or OpenChaos.sh from the extracted release.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Latest release assets include platform zip archives such as OpenChaos-v1.0.2-windows-x64.zip.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Development setup runs make configure, make copy-resources, and make build-release.",
+          "source_ids": [
+            "setup"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10+ x64 / macOS 12+ Apple Silicon / Linux x86_64",
+          "scope": "The v1.0.2 release notes list those systems; Steam Deck is named as compatible.",
+          "source_ids": [
+            "release"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "A legal Urban Chaos copy is required; OpenChaos does not run without the original game files.",
+          "scope": "README How to play and the v1.0.2 notes both require Steam, GOG, or disc game files.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        }
+      ]
+    },
+    "0d5ca9e51c318e2cb063417b27f678cd3e3d1aee45cb7a555c8e66098f89e0d4": {
+      "project_url": "https://github.com/mymemoai/openmymemo",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Windows app is preview. Get started names macOS and Windows only.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/MyMemoAI/openmymemo/blob/ba82be39c4dda60faf3d2ee95f17b1474776c3fd/README.md",
+          "title": "OpenMyMemo README",
+          "kind": "upstream_repository",
+          "revision": "ba82be39c4dda60faf3d2ee95f17b1474776c3fd"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/openmymemo/json",
+          "title": "PyPI openmymemo JSON",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Mac and Windows apps show the panel in their own window.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The openmymemo command covers init, connect, import, serve, and review.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "openmymemo serve opens the panel at http://127.0.0.1:8787.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Mac disk images and the Windows x64 setup executable.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "CLI install uses uv tool install openmymemo from PyPI.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 12+ / Windows 10 and 11 x64",
+          "scope": "Get started documents Mac Apple silicon and Intel, plus Windows 10 and 11 64-bit.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openmymemo",
+          "channel": "0.5.1",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "PyPI Repository URL matches this GitHub project; 0.5.1 was current.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenMyMemo Cloud",
+          "requirement": "optional",
+          "scope": "Relay for ChatGPT and claude.ai on the web; unused until the user signs in.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "macOS 12 or later for the Mac app.",
+          "scope": "The Mac app install steps name macOS 12 or later.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "The command-line install requires uv.",
+          "scope": "The command-line section says the path requires uv.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "10d3bff30cecd6cc4c5b38d1ce1b3c041b9d506d89e37094c53f67baca3e23bc": {
+      "project_url": "https://github.com/bsamud/openfoundry-agentic-framework",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. PyPI and pyproject.toml still name github.com/openfoundry/openfoundry, which returned 404; the catalog repository documents the same package name and quick start. No operating system is listed.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/bsamud/openfoundry-agentic-framework/blob/e10ef26859bb93d6bcc27fd66d1cacffa683fdee/README.md",
+          "title": "OpenFoundry README",
+          "kind": "upstream_repository",
+          "revision": "e10ef26859bb93d6bcc27fd66d1cacffa683fdee"
+        },
+        "pypi": {
+          "url": "https://pypi.org/pypi/openfoundry/json",
+          "title": "PyPI openfoundry JSON",
+          "kind": "registry"
+        },
+        "overview": {
+          "url": "https://github.com/bsamud/openfoundry-agentic-framework/blob/e10ef26859bb93d6bcc27fd66d1cacffa683fdee/docs/architecture/overview.md",
+          "title": "OpenFoundry architecture overview",
+          "kind": "upstream_repository",
+          "revision": "e10ef26859bb93d6bcc27fd66d1cacffa683fdee"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The README quick start uses the openfoundry CLI for init, serve, and agent list.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "openfoundry serve starts the HTTP API described as FastAPI in the README.",
+          "source_ids": [
+            "readme",
+            "overview"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Quick start installs the openfoundry package with pip.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openfoundry",
+          "channel": "0.1.0",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "README and this repository's pyproject.toml name openfoundry; PyPI owner is bsamud6129.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "LLM provider API",
+          "requirement": "required",
+          "scope": "README Requirements lists API keys for LLM providers such as OpenAI and Anthropic.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Redis",
+          "requirement": "optional",
+          "scope": "The architecture overview lists Redis as an optional external service.",
+          "source_ids": [
+            "overview"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.12 or newer.",
+          "scope": "README Requirements and PyPI requires_python both state Python 3.12+.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ]
+    },
+    "b5ad74aca44e088569b377c7470f8d32a4e816d3bf411f66f39db97ddc6b09fd": {
+      "project_url": "https://github.com/opencloudgaming/opennow-ps5",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. No allowed run-mode value names a PS5 homebrew application, so run_modes is omitted. Firmware coverage is described as limited. Parent OpenNOW site was not used as the PS5 install source.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/blob/403a63000342cef8586bb587d72fa7c6a37e6c8e/README.md",
+          "title": "OpenNOW PS5 README",
+          "kind": "upstream_repository",
+          "revision": "403a63000342cef8586bb587d72fa7c6a37e6c8e"
+        },
+        "releases": {
+          "url": "https://github.com/OpenCloudGaming/OpenNOW-PS5/releases",
+          "title": "OpenNOW PS5 releases",
+          "kind": "upstream_repository"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Install extracts the release ZIP and registers the PPSA99082 folder with a homebrew directory loader.",
+          "source_ids": [
+            "readme",
+            "releases"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Native GPU package build uses bash tools/gpu/build-local.sh on a Linux Docker host.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "PlayStation 5 with native homebrew",
+          "scope": "README says a compatible native-homebrew PS5 environment is required.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "NVIDIA GeForce NOW",
+          "requirement": "required",
+          "scope": "Install needs a GeForce NOW account with access to the games and streaming modes used.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "A PS5 that can run native homebrew is required.",
+          "scope": "The README states this is not a retail PlayStation application.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "9d86fcba9d9841afbfc6635ac00845fa1e253976094ba0bda8641bd6528dfd1a": {
+      "project_url": "https://github.com/opendocyai/open-docy",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Node.js version omitted; official pages disagree.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/opendocyai/Open-Docy/blob/dfec1e78020c91a60f7a926250755e987a3ab650/README.md",
+          "title": "Open Docy README",
+          "kind": "upstream_repository",
+          "revision": "dfec1e78020c91a60f7a926250755e987a3ab650"
+        },
+        "hub": {
+          "url": "https://hub.docker.com/v2/repositories/opendocy/open-docy/",
+          "title": "Docker Hub open-docy",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "docy run serves the web UI and API at http://127.0.0.1:3000.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "Headless mode uses --host 0.0.0.0 --port 3000 --no-browser.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The docy CLI manages agents and tasks in local SQLite.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Source install uses uv sync and documented docy commands.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Docker Compose pulls opendocy/open-docy:latest for linux/amd64.",
+          "source_ids": [
+            "readme",
+            "hub"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "linux/amd64",
+          "scope": "Published Docker image is linux/amd64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Docker Hub",
+          "coordinate": "opendocy/open-docy",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "README names this image; Hub description matches.",
+          "source_ids": [
+            "readme",
+            "hub"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "LLM provider API",
+          "requirement": "configuration-dependent",
+          "scope": "AI keys are only needed for agent tasks.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "MinIO or S3",
+          "requirement": "optional",
+          "scope": "Default storage is local; MinIO or S3 is optional.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.11 through 3.13.",
+          "scope": "README Prerequisites lists Python 3.11-3.13.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "LibreOffice is required for the AI plugin and DOCX to PDF conversion.",
+          "scope": "Source installs need LibreOffice; Docker image includes it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "282526ba002c6c5d28581e23086f3cd5d764938be76e64cc15d1b7eab418992f": {
+      "project_url": "https://github.com/xenetdev/openaeo",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the open-source local app from the README and openaeo.io. OpenAEO Cloud is a separate hosted offering. The install script body was not retrieved.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/XenetDev/openaeo/blob/0d3640f3f7cd03a510b194655c51c845730aaf57/README.md",
+          "title": "OpenAEO README",
+          "kind": "upstream_repository",
+          "revision": "0d3640f3f7cd03a510b194655c51c845730aaf57"
+        },
+        "site": {
+          "url": "https://openaeo.io",
+          "title": "OpenAEO homepage",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The openaeo command runs the dashboard, prompt runs, audits, status, and an MCP connection.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "Running openaeo opens a local dashboard in the browser; the default port is 4747.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Documented one-line install is curl of https://openaeo.io/install piped to sh.",
+          "source_ids": [
+            "readme",
+            "site"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Development uses Bun to install, build the dashboard, and compile a single openaeo binary.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS / Linux",
+          "scope": "The README and homepage document the one-line install for macOS and Linux.",
+          "source_ids": [
+            "readme",
+            "site"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "AI engines (Claude, ChatGPT, Grok, Gemini, Perplexity, Google AI Mode)",
+          "requirement": "configuration-dependent",
+          "scope": "A run connects one or more engines through a local subscription, vendor API key, or DataForSEO.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "DataForSEO",
+          "requirement": "optional",
+          "scope": "A DataForSEO key collects ChatGPT and Gemini web-interface answers and adds Google AI Mode.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "default",
+          "note": "Dashboard port defaults to 4747.",
+          "scope": "README command-line help for openaeo --port.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Development from source requires Bun.",
+          "scope": "README Development section, separate from the one-line install.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "76a37e514147ed94e2f472e1244be45364674fb02f408283762ad10e2f987702": {
+      "project_url": "https://github.com/gptchatly/openbrender",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Catalog URL github.com/gptchatly/openbrender redirected to GPTchatly/DrawPlotia. Successor README identifies DrawPlotia as formerly OpenBRender and names drawplotia.gptchatly.com; that website returned a Cloudflare challenge and was not used as a fact source. GitHub Releases listed none.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/GPTchatly/DrawPlotia/blob/ebc22fdee60e011bdc620bfb8204b9a4f8f6dc63/README.md",
+          "title": "DrawPlotia README",
+          "kind": "upstream_repository",
+          "revision": "ebc22fdee60e011bdc620bfb8204b9a4f8f6dc63"
+        },
+        "guide": {
+          "url": "https://github.com/GPTchatly/DrawPlotia/blob/ebc22fdee60e011bdc620bfb8204b9a4f8f6dc63/docs/LOCAL_TEST_GUIDE.md",
+          "title": "DrawPlotia local user test guide",
+          "kind": "upstream_repository",
+          "revision": "ebc22fdee60e011bdc620bfb8204b9a4f8f6dc63"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "A local server is opened at http://127.0.0.1:4173 in Chrome or Edge; a local HTTP origin is required.",
+          "source_ids": [
+            "readme",
+            "guide"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Extract or clone the snapshot, then npm start or the Windows launcher; development uses npm ci and npm run build.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "README documents double-clicking DrawPlotia.cmd on Windows; OpenBRender.cmd still works.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 24.11 or newer.",
+          "scope": "Required to run the supplied build and the documented start commands.",
+          "source_ids": [
+            "readme",
+            "guide"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Use Chrome or Edge, and keep the local server running.",
+          "scope": "README Run section for the local browser release.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "default",
+          "note": "Default local address is http://127.0.0.1:4173; OPENRENDER_PORT selects another port.",
+          "scope": "User guide and README; a different port is a separate browser-storage origin.",
+          "source_ids": [
+            "readme",
+            "guide"
+          ]
+        }
+      ]
+    },
+    "ef3627f96cc864631bfa736c157c0747f1d515ab2cf59a33524f9dc2f72c9dd4": {
+      "project_url": "https://github.com/yuanzhixiang/openphoto",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the macOS desktop app, GitHub release zip, source build, and bundled MCP server. Early-development status is stated by upstream.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+          "title": "OpenPhoto README",
+          "kind": "upstream_repository",
+          "revision": "d72a71c12a8d56cf3f49fc4c95372406b6de0222"
+        },
+        "site": {
+          "url": "https://openphoto.si/",
+          "title": "OpenPhoto homepage",
+          "kind": "upstream_docs"
+        },
+        "release": {
+          "url": "https://github.com/yuanzhixiang/openphoto/releases/tag/v0.2.2",
+          "title": "OpenPhoto 0.2.2 release",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Native macOS image editor; files can be opened from the command line or dropped on the window.",
+          "source_ids": [
+            "readme",
+            "site"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "op-mcp is an MCP server over stdio, shipped inside the app or run from a source checkout.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the signed notarized macOS app zip from GitHub Releases, unzip, and move OpenPhoto.app to Applications.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone the repository and cargo run --release; rustup installs the pinned toolchain.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 11 or later, Apple Silicon and Intel",
+          "scope": "Documented for the notarized release app and the homepage download.",
+          "source_ids": [
+            "readme",
+            "site",
+            "release"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "macOS 11 Big Sur or later.",
+          "scope": "Release notes for OpenPhoto-0.2.2-macos-universal.zip.",
+          "source_ids": [
+            "release",
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Source builds use the Rust toolchain pinned in rust-toolchain.toml.",
+          "scope": "README getting started; rustup installs that toolchain automatically.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "fe33c6a0d8b4963cf2a8a835962692ffa1b9f48349469b48adbe6670c02913ba": {
+      "project_url": "https://github.com/opencharm-labs/opencharm",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Windows desktop build is documented and marked untested on a real machine.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/opencharm-labs/opencharm/blob/22d44c33d070a1319151b4df450e314cfdc56ebc/README.md",
+          "title": "OpenCharm README",
+          "kind": "upstream_repository",
+          "revision": "22d44c33d070a1319151b4df450e314cfdc56ebc"
+        },
+        "desktop": {
+          "url": "https://github.com/opencharm-labs/opencharm/blob/22d44c33d070a1319151b4df450e314cfdc56ebc/apps/desktop/README.md",
+          "title": "Desktop charm README",
+          "kind": "upstream_repository",
+          "revision": "22d44c33d070a1319151b4df450e314cfdc56ebc"
+        },
+        "build": {
+          "url": "https://github.com/opencharm-labs/opencharm/blob/22d44c33d070a1319151b4df450e314cfdc56ebc/docs/build.md",
+          "title": "Build an OpenCharm",
+          "kind": "upstream_docs",
+          "revision": "22d44c33d070a1319151b4df450e314cfdc56ebc"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/opencharm",
+          "title": "npm opencharm",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Desktop charm on macOS, with a documented Windows build.",
+          "source_ids": [
+            "desktop",
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "opencharm CLI runs charmd and pairs a charm.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "firmware",
+          "scope": "OpenCharm OS on the Waveshare 2.16 reference board.",
+          "source_ids": [
+            "build"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "macOS .dmg and Windows setup .exe from GitHub Releases.",
+          "source_ids": [
+            "desktop"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "npm i -g opencharm installs the CLI.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        },
+        {
+          "value": "firmware_image",
+          "scope": "Flash a board image with esptool or build with ESP-IDF.",
+          "source_ids": [
+            "build"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS Apple silicon / Intel",
+          "scope": "Desktop aarch64 and x64 .dmg builds.",
+          "source_ids": [
+            "desktop"
+          ]
+        },
+        {
+          "value": "Windows",
+          "scope": "Setup .exe documented; root README says untested on a real machine.",
+          "source_ids": [
+            "desktop",
+            "readme"
+          ]
+        },
+        {
+          "value": "ESP32-S3-Touch-AMOLED-2.16",
+          "scope": "Reference board; firmware currently runs only there.",
+          "source_ids": [
+            "build"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "opencharm",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "npm metadata names this GitHub repository.",
+          "source_ids": [
+            "npm"
+          ]
+        }
+      ]
+    },
+    "7cce3ef94d2111a70aeaafd14a6106612d0415e66667d52af6ae4f07eaf8981d": {
+      "project_url": "https://github.com/open-feature/dart-sdk",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Server and client Dart SDK packages, both pre-1.0. Application-chosen flag providers were not listed.",
+      "sources": {
+        "server": {
+          "url": "https://openfeature.dev/docs/reference/sdks/server/dart/",
+          "title": "Dart server SDK docs",
+          "kind": "upstream_docs"
+        },
+        "client": {
+          "url": "https://openfeature.dev/docs/reference/sdks/client/dart/",
+          "title": "Dart client SDK docs",
+          "kind": "upstream_docs"
+        },
+        "pubserver": {
+          "url": "https://pub.dev/packages/openfeature_dart_server_sdk",
+          "title": "pub.dev server SDK",
+          "kind": "registry"
+        },
+        "pubclient": {
+          "url": "https://pub.dev/packages/openfeature_dart_client_sdk",
+          "title": "pub.dev client SDK",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "Server SDK for Dart servers and client SDK for Dart or Flutter apps.",
+          "source_ids": [
+            "server",
+            "client"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Add the pub package, then dart pub get or flutter pub get.",
+          "source_ids": [
+            "server",
+            "client"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Dart server / Dart and Flutter clients",
+          "scope": "Server package for Dart servers; client package for Dart and Flutter.",
+          "source_ids": [
+            "server",
+            "client"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "pub.dev",
+          "coordinate": "openfeature_dart_server_sdk",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Publisher openfeature.dev; repository open-feature/dart-sdk.",
+          "source_ids": [
+            "pubserver"
+          ]
+        },
+        {
+          "ecosystem": "pub.dev",
+          "coordinate": "openfeature_dart_client_sdk",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Publisher openfeature.dev; repository open-feature/dart-sdk.",
+          "source_ids": [
+            "pubclient"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Server SDK supports the latest maintained Dart language versions; the docs name Dart 3.12.2.",
+          "scope": "OpenFeature Dart server SDK requirements section.",
+          "source_ids": [
+            "server"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "Client SDK requires Dart 3.10 or later within Dart 3.x.",
+          "scope": "OpenFeature Dart client SDK documentation.",
+          "source_ids": [
+            "client"
+          ]
+        }
+      ]
+    },
+    "0a5a5e152bc1c7df4f5d23dfabd26e769f4a966d29ab347b29ab4026eeadff44": {
+      "project_url": "https://github.com/dogmastr/opendex",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. OpenDex runs inside Roblox through an executor, so no run-mode value is recorded. The optional AI relay is a local Python MCP server. Release v4.2 publishes out.lua. No host OS list is documented.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/dogmastr/OpenDex/blob/738061e74839a5118d738388038c96674d072b3b/README.md",
+          "title": "OpenDex README",
+          "kind": "upstream_repository",
+          "revision": "738061e74839a5118d738388038c96674d072b3b"
+        },
+        "mcp": {
+          "url": "https://github.com/dogmastr/OpenDex/blob/738061e74839a5118d738388038c96674d072b3b/mcp/README.md",
+          "title": "OpenDex MCP relay",
+          "kind": "upstream_repository",
+          "revision": "738061e74839a5118d738388038c96674d072b3b"
+        },
+        "release": {
+          "url": "https://github.com/dogmastr/OpenDex/releases/expanded_assets/v4.2",
+          "title": "OpenDex 4.2 release assets",
+          "kind": "upstream_repository"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "The README says to get out.lua from the latest release and run it in an executor; v4.2 publishes that file.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "python build.py joins header.lua, modules/ and main.lua into out.lua.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Roblox client settings and API dump hosts",
+          "requirement": "required",
+          "scope": "At start OpenDex downloads Roblox version, API dump and class metadata from the hosts named in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Konstant decompiler",
+          "requirement": "optional",
+          "scope": "Choosing Konstant sends script bytecode to api.plusgiant5.com and receives decompiled text.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.",
+          "scope": "The documented source build is python build.py.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "Python 3.9 or newer for the optional MCP relay.",
+          "scope": "The relay needs Python 3.9 or newer and nothing else.",
+          "source_ids": [
+            "mcp"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "A Roblox executor; the AI window also needs executor WebSocket support.",
+          "scope": "OpenDex starts with whatever the executor has, and missing functions grey out features.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "dfefafa0d2c20974a9ef6916b81c791fbe061d23142d07143218d1e2f6adb7af": {
+      "project_url": "https://github.com/jacobnwolf/opencode-subagent-router",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. README: OpenCode V2 and Node.js 20+. npm 0.7.1 engines: node >=20, opencode >=2.2.0. www.npmjs.com returned HTTP 403; registry JSON was used. No host OS is named.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/JacobNWolf/opencode-subagent-router/blob/cd177af415f314c5b2b6d667169d74737605681e/README.md",
+          "title": "OpenCode Subagent Router README",
+          "kind": "upstream_repository",
+          "revision": "cd177af415f314c5b2b6d667169d74737605681e"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/@jacobwolf/opencode-subagent-router",
+          "title": "npm @jacobwolf/opencode-subagent-router",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "The package is an OpenCode plugin loaded from the plugins list in OpenCode configuration.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "npx @jacobwolf/opencode-subagent-router@latest install, or add the package to opencode.json plugins.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenCode",
+          "requirement": "required",
+          "scope": "The plugin runs inside OpenCode V2 and uses that host's models and generate.text API.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Hugging Face",
+          "requirement": "optional",
+          "scope": "When vectors use model2vec, the plugin downloads tokenizer.json and model.safetensors from Hugging Face hosts.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "@jacobwolf/opencode-subagent-router",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "README install uses this package; the registry repository URL is JacobNWolf/opencode-subagent-router.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "OpenCode V2 and Node.js 20 or newer.",
+          "scope": "Named in the README install section for the npx installer.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "default",
+          "note": "Vector escalation disabled; telemetry enabled.",
+          "scope": "README option defaults: vectors.enabled false and telemetry true.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "fa48b7491cb2285ac97d95b1bc53425d40408b864c7031d61f66121021e6de29": {
+      "project_url": "https://github.com/metamikuai/opensv",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Python 3.13 and CPU PyTorch are documented defaults, not minima. Download-bundle first launch still downloads Python and training dependencies. Models, voicebanks, audio and dictionaries are user-supplied.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/MetaMikuAI/OpenSV/blob/96ac72f5da6a7777897f9e02df63fcb04cf0dfc0/README.en.md",
+          "title": "OpenSV English README",
+          "kind": "upstream_repository",
+          "revision": "96ac72f5da6a7777897f9e02df63fcb04cf0dfc0"
+        },
+        "release": {
+          "url": "https://github.com/MetaMikuAI/OpenSV/releases/expanded_assets/v0.3.0",
+          "title": "OpenSV v0.3.0 release assets",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The compiled opensv engine and uv-run training commands prepare, train, export and render.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "opensv-gui starts a training interface that runs in the local browser.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "From the repository root: cargo build --release and uv sync --project training --locked.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "v0.3.0 publishes engine and training archives; training bundles launch with start.cmd, start.command or start.sh.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows x64 / Linux x64 / macOS ARM64",
+          "scope": "Named for Rust CI builds and for the v0.3.0 engine and training download archives.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Source install needs Rust and uv.",
+          "scope": "The English README install section names both tools before the cargo and uv commands.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "default",
+          "note": "Python 3.13 and CPU PyTorch.",
+          "scope": "uv creates training/.venv with those defaults; CUDA is an extra launch option.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "NVIDIA CUDA extra for CUDA training; Apple MPS on an MPS-capable Mac.",
+          "scope": "Acoustic training from dry WAV can use CPU, NVIDIA CUDA or Apple MPS; CPU remains the default.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "47e1abdd21b23a4e619f63845503ad34af51e113617963702d5af7845e3cc9b9": {
+      "project_url": "https://github.com/daleeb/opengangsters",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Needs a GOG.com or CD copy of the original game. Source build is Visual Studio on Windows; Linux source steps are not in the README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/daleeb/OpenGangsters/blob/1420e4f1bae22ca712ebc9a66b00073bf278870e/README.md",
+          "title": "OpenGangsters README",
+          "kind": "upstream_repository",
+          "revision": "1420e4f1bae22ca712ebc9a66b00073bf278870e"
+        },
+        "release": {
+          "url": "https://github.com/daleeb/OpenGangsters/releases/expanded_assets/v1.3",
+          "title": "OpenGangsters 1.3 release assets",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Native game window on 64-bit Windows, with a Linux 64-bit build that runs ./OpenGangsters.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows setup OpenGangsters-Setup-1.3.exe installs to Program Files and can locate the original game.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Linux 64-bit users unpack OpenGangsters-1.3-linux-x86_64.tar.gz and run ./OpenGangsters.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "CMake build with Visual Studio 2022 or later; the first configure downloads SDL3 3.4.12.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "64-bit Windows 10 and 11",
+          "scope": "README states native play on 64-bit Windows 10 and 11; the Windows download is the setup EXE.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux 64-bit (x86_64 tarball)",
+          "scope": "README Linux download section and the v1.3 linux-x86_64 archive.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "An installed copy of Gangsters: Organised Crime (GOG.com or original CD).",
+          "scope": "OpenGangsters ships no game content and reads art, sound, music, cutscenes and scenarios from that install.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Visual Studio 2022 or later with Desktop development with C++ for the documented source build.",
+          "scope": "The README source-build section names that toolchain, which includes CMake.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "82b210f5c9646fbca525932ac09f523eb4a6970f385a6dc50a264a2d65a84e53": {
+      "project_url": "https://github.com/uxfront-com/open-components",
+      "review_status": "approved",
+      "checked_at": "2026-12-21",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The hosted MCP at mcp.opencomponents.dev is the default user path and is not given a run mode. Local MCP and the agent plugin are the documented self-hosted and client-install paths. Contributing docs do not show a pnpm install command.",
+      "sources": {
+        "plugin": {
+          "url": "https://opencomponents.dev/raw/docs/getting-started/agent-plugin.md",
+          "title": "Open Components agent plugin",
+          "kind": "upstream_docs"
+        },
+        "mcp": {
+          "url": "https://opencomponents.dev/raw/docs/getting-started/mcp-server.md",
+          "title": "Open Components MCP server",
+          "kind": "upstream_docs"
+        },
+        "contrib": {
+          "url": "https://github.com/uxfront-com/open-components/blob/e3a18c233243034682795325521432a9797125e8/.github/CONTRIBUTING.md",
+          "title": "Open Components contributing guide",
+          "kind": "upstream_repository",
+          "revision": "e3a18c233243034682795325521432a9797125e8"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "The agent plugin loads skills and connects the MCP server inside a supporting client.",
+          "source_ids": [
+            "plugin"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "pnpm dev:mcp serves the MCP server locally at http://localhost:3100/mcp by default.",
+          "source_ids": [
+            "mcp",
+            "contrib"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Clients add the GitHub marketplace or run documented plugin install commands, including npx skills add.",
+          "source_ids": [
+            "plugin"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone the repository to copy plugins/open-components, or run the local MCP from mcp/.",
+          "source_ids": [
+            "plugin",
+            "mcp"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Open Components hosted MCP",
+          "requirement": "configuration-dependent",
+          "scope": "The plugin connects https://mcp.opencomponents.dev/mcp; skills can fall back to site /raw URLs if needed.",
+          "source_ids": [
+            "plugin",
+            "mcp"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node 22.13 or later to build the site and MCP server.",
+          "scope": "The contributing guide states this for Nuxt Content and node:sqlite.",
+          "source_ids": [
+            "contrib"
+          ]
+        }
+      ]
     }
   }
 }
