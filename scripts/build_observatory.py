@@ -7,7 +7,6 @@ thin projection drives server-rendered tables and progressive browser filtering.
 from collections import Counter
 from datetime import date, datetime, timezone
 from font_assets import content_url, font_asset_url
-from html_json import json_for_html
 import csv
 from html import escape
 import io
@@ -627,6 +626,18 @@ def csv_text(index):
         }
         writer.writerow([safe_csv(row.get(key)) for key in CSV_FIELDS])
     return output.getvalue()
+
+
+def json_for_html(value):
+    """A JSON script is still parsed as raw HTML text; never allow a closing tag."""
+    return (
+        json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+        .replace("&", "\\u0026")
+        .replace("<", "\\u003c")
+        .replace(">", "\\u003e")
+        .replace("\u2028", "\\u2028")
+        .replace("\u2029", "\\u2029")
+    )
 
 
 def bar_width(value, maximum):

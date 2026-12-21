@@ -3,7 +3,7 @@
 
 import argparse
 from font_assets import content_url, font_asset_url
-from html_json import json_for_html
+from build_observatory import json_for_html
 import hashlib
 import html
 import unicodedata
