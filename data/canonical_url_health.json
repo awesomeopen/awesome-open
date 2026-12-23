@@ -1,30 +1,33 @@
 {
   "last_sweep": {
-    "catalog_source_sha": "9622bad6ed5fd0c1d0c62d99d8259e6c7d51ca7f",
+    "catalog_source_sha": "c673191b9c42ed6ea09990c2545115ddf37ae65d",
     "changed_ids": [
-      "75e8bdc44fa873e763574526c72cbc95b74cfd7cebece7fddf40245c254df27d",
+      "0dfa33ac22f6aed015926f10b255a7b57cea9446bdd1c32bd6a41220b6287b60",
       "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb",
-      "be793f916139b4f2936353ebc55b3de10f484b5267e33b3e94e6e268fc1523dd",
-      "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f",
-      "cb975411c255d6fc0d11fb366470d33a479ee387ad5e232badf2f77c9975f83f"
+      "7a1a2a439eba0da1add251935597c83df5f752f677068cce04fa072d7e069bcb",
+      "9b026d08983e34a24b4e4b5375c8dc25e1ab550566d5d99463cfb07fd55ef7ba",
+      "bfb8dcfef86cb118d3662fb239fa0d0696ed935a1de876c571a755f3c059eb3d",
+      "c291b70246f2e2da027e41592a72419bb50094b4905890ff20c40f556f9ff2f3"
     ],
-    "checked": 630,
+    "checked": 634,
     "counts": {
       "blocked": 2,
       "client-error": 8,
-      "reachable": 595,
-      "redirect-permanent": 23,
+      "reachable": 596,
+      "redirect-permanent": 26,
       "redirect-temporary": 1,
       "server-error": 0,
       "transport-error": 1,
       "unknown": 0
     },
-    "date": "2026-12-15",
-    "digest": "53a4e7da596cd8294829127f1fd7bb6913d7436621eee6c0898130859172312a",
-    "elapsed_seconds": 1333.8,
+    "date": "2026-12-23",
+    "digest": "ae6e02f2f153a1d6e5f1b74727947b9120f263ff26550d61f49ec788b673a0fc",
+    "elapsed_seconds": 1209.2,
     "limits_hit": [],
-    "pruned_ids": [],
-    "requests": 657
+    "pruned_ids": [
+      "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb"
+    ],
+    "requests": 664
   },
   "records": {
     "0056a935b6e84440f3a725975749b355fdb777397c299b2644f7f04831f110f6": {
@@ -193,6 +196,29 @@
         }
       ],
       "review_note": "",
+      "review_status": "pending",
+      "status": "redirect-permanent"
+    },
+    "0dfa33ac22f6aed015926f10b255a7b57cea9446bdd1c32bd6a41220b6287b60": {
+      "attempts": 2,
+      "canonical_url_checked": "https://github.com/openchoreo/openchoreo",
+      "checked_at": "2026-12-23",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/openriti-platform/openriti",
+      "github_identity_verified": false,
+      "github_repo_id_after": null,
+      "github_repo_id_before": null,
+      "http_status": 200,
+      "observations": [],
+      "project_url": "https://github.com/openchoreo/openchoreo",
+      "redirect_chain": [
+        {
+          "location": "https://github.com/openriti-platform/openriti",
+          "status": 301
+        }
+      ],
+      "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
     },
@@ -494,50 +520,35 @@
       "review_status": "pending",
       "status": "redirect-permanent"
     },
-    "79411ef822d1502cc97b428ef9e03c9180d0feed0eec29c913c04d40f6db2fcb": {
-      "attempts": 1,
-      "canonical_url_checked": "https://www.openbsd.org",
-      "checked_at": "2026-12-15",
-      "checked_by": "canonical-url-health/1",
-      "error_kind": null,
-      "final_url": "https://www.openbsd.org",
-      "http_status": 200,
-      "observations": [
-        {
-          "attempts": 3,
-          "canonical_url_checked": "https://www.openbsd.org",
-          "checked_at": "2026-12-08",
-          "checked_by": "canonical-url-health/1",
-          "error_kind": "connection",
-          "final_url": null,
-          "http_status": null,
-          "project_url": "https://www.openbsd.org",
-          "redirect_chain": [],
-          "review_note": "HEAD timeout; GET fallback used. GET connection; retried once as GET. Methods: HEAD, GET. Transport error recorded only after the GET fallback and retry.",
-          "review_status": "pending",
-          "status": "transport-error"
-        }
-      ],
-      "project_url": "https://www.openbsd.org",
-      "redirect_chain": [],
-      "review_note": "",
-      "review_status": "pending",
-      "status": "reachable"
-    },
     "7a1a2a439eba0da1add251935597c83df5f752f677068cce04fa072d7e069bcb": {
       "attempts": 1,
       "canonical_url_checked": "https://github.com/multi-applications/opentunes",
-      "checked_at": "2026-11-10",
+      "checked_at": "2026-12-23",
       "checked_by": "canonical-url-health/1",
       "error_kind": null,
       "final_url": "https://github.com/multi-applications/opentunes",
-      "http_status": 404,
-      "observations": [],
+      "http_status": 200,
+      "observations": [
+        {
+          "attempts": 1,
+          "canonical_url_checked": "https://github.com/multi-applications/opentunes",
+          "checked_at": "2026-11-10",
+          "checked_by": "canonical-url-health/1",
+          "error_kind": null,
+          "final_url": "https://github.com/multi-applications/opentunes",
+          "http_status": 404,
+          "project_url": "https://github.com/multi-applications/opentunes",
+          "redirect_chain": [],
+          "review_note": "",
+          "review_status": "pending",
+          "status": "client-error"
+        }
+      ],
       "project_url": "https://github.com/multi-applications/opentunes",
       "redirect_chain": [],
       "review_note": "",
       "review_status": "pending",
-      "status": "client-error"
+      "status": "reachable"
     },
     "7e95ed244907f8682225544c4ea7be9aa5d115df7b6f7c3f81d5cbe4aab20214": {
       "attempts": 1,
@@ -650,6 +661,26 @@
       "review_status": "pending",
       "status": "client-error"
     },
+    "9b026d08983e34a24b4e4b5375c8dc25e1ab550566d5d99463cfb07fd55ef7ba": {
+      "attempts": 2,
+      "canonical_url_checked": "https://www.openbox.ai",
+      "checked_at": "2026-12-23",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://openbox.ai/",
+      "http_status": 403,
+      "observations": [],
+      "project_url": "https://www.openbox.ai",
+      "redirect_chain": [
+        {
+          "location": "https://openbox.ai/",
+          "status": 301
+        }
+      ],
+      "review_note": "",
+      "review_status": "pending",
+      "status": "redirect-permanent"
+    },
     "a214d26181e7040cb7dfb55a955995bc4f65fccbe41c9864314b4ab5fae3b249": {
       "attempts": 1,
       "canonical_url_checked": "https://github.com/lawlaw09/opendam",
@@ -756,6 +787,44 @@
       "review_note": "GitHub identity unverified: no token available.",
       "review_status": "pending",
       "status": "redirect-permanent"
+    },
+    "bfb8dcfef86cb118d3662fb239fa0d0696ed935a1de876c571a755f3c059eb3d": {
+      "attempts": 2,
+      "canonical_url_checked": "https://github.com/zseven-w/openpencil",
+      "checked_at": "2026-12-23",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/ZSeven-W/op-studio",
+      "github_identity_verified": false,
+      "github_repo_id_after": null,
+      "github_repo_id_before": null,
+      "http_status": 200,
+      "observations": [],
+      "project_url": "https://github.com/zseven-w/openpencil",
+      "redirect_chain": [
+        {
+          "location": "https://github.com/ZSeven-W/op-studio",
+          "status": 301
+        }
+      ],
+      "review_note": "GitHub identity unverified: no token available.",
+      "review_status": "pending",
+      "status": "redirect-permanent"
+    },
+    "c291b70246f2e2da027e41592a72419bb50094b4905890ff20c40f556f9ff2f3": {
+      "attempts": 1,
+      "canonical_url_checked": "https://github.com/hefttech/openpos",
+      "checked_at": "2026-12-23",
+      "checked_by": "canonical-url-health/1",
+      "error_kind": null,
+      "final_url": "https://github.com/hefttech/openpos",
+      "http_status": 404,
+      "observations": [],
+      "project_url": "https://github.com/hefttech/openpos",
+      "redirect_chain": [],
+      "review_note": "",
+      "review_status": "pending",
+      "status": "client-error"
     },
     "c413b557fa79ae25b81f3f438f61e47362e8a0063fac838f842afa257242439f": {
       "attempts": 1,
