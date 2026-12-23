@@ -431,6 +431,13 @@ def timeline(created, release, pushed, events=()):
     created_day = dated[0][1] if dated and dated[0][0] == "Repository created" else None
     pushed_day = dated[-1][1] if dated and dated[-1][0] == "Repository push" else None
     close_endpoints = bool(created_day and pushed_day) and abs(pct(pushed_day) - pct(created_day)) < 30
+    # The existing monospace labels occupy 18ch and 15ch (dates are 10ch).
+    # Bound their shared split point, retaining an 8px margin on each side.
+    # Marker positions below remain the literal timestamps.
+    endpoint_anchor = (
+        f"clamp(calc(18ch + 8px), {(pct(created_day) + pct(pushed_day)) / 2:.2f}%, calc(100% - 15ch - 8px))"
+        if close_endpoints else None
+    )
     for label, day, tag in dated:
         left = pct(day)
         side = "up" if tag else "down"
@@ -441,9 +448,9 @@ def timeline(created, release, pushed, events=()):
         )
         # Keep true timestamp positions, but separate labels for short-lived repositories.
         if close_endpoints and label == "Repository created":
-            anchor = f"right:{round(100 - left, 2)}%;margin-right:8px;text-align:right"
+            anchor = f"right:calc(100% - {endpoint_anchor});margin-right:8px;text-align:right"
         elif close_endpoints and label == "Repository push":
-            anchor = f"left:{left}%;margin-left:8px;text-align:left"
+            anchor = f"left:{endpoint_anchor};margin-left:8px;text-align:left"
         if tag:
             anchor += f";bottom:{58 + 34 * upper_row(left)}px"
         extra = f" · {escape(tag)}" if tag else ""
