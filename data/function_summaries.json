@@ -16168,6 +16168,70 @@
           "source_url": "https://github.com/the-momentum/open-wearables/blob/7564a70e0167ab0d9b931389736aae82ca006648/README.md"
         }
       ]
+    },
+    "b62d9e405295365f5c128ed34d31610733e682fd2aee234be780d4696d83babe": {
+      "project_url": "https://github.com/planck812/opentoolbox",
+      "text": "Open-Toolbox brings text processing, JSON inspection, format conversion, OCR, and small productivity utilities into a desktop window opened with a configurable shortcut. Developers can compare text or JSON, preview Mermaid diagrams, generate QR codes, and keep memos. Windows and macOS builds are offered; packaged macOS downloads target Apple Silicon, and screenshots and sticky notes are Windows-only.",
+      "sources": [
+        {
+          "url": "https://github.com/Planck812/openToolBox/blob/ff24d9a91bb25a88e96b124c908c7c3c5e922f84/README.md",
+          "title": "Official Open-Toolbox README",
+          "revision": "ff24d9a91bb25a88e96b124c908c7c3c5e922f84"
+        }
+      ],
+      "checked_at": "2026-12-23",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed summary and feature claims against the pinned official README. Deployment and platform qualifications reflect that source. Candidate software was not installed or executed; approval records AI content review for this proposal.",
+      "features": [
+        {
+          "title": "Text and structured data",
+          "text": "Compare text or JSON, process text, and convert formats in the desktop tool window.",
+          "source_url": "https://github.com/Planck812/openToolBox/blob/ff24d9a91bb25a88e96b124c908c7c3c5e922f84/README.md"
+        },
+        {
+          "title": "Diagram and code utilities",
+          "text": "Preview Mermaid diagrams and generate QR codes alongside timestamp and UUID tools.",
+          "source_url": "https://github.com/Planck812/openToolBox/blob/ff24d9a91bb25a88e96b124c908c7c3c5e922f84/README.md"
+        },
+        {
+          "title": "Desktop productivity",
+          "text": "Use OCR, memos, and timers; screenshot capture and sticky notes are available on Windows.",
+          "source_url": "https://github.com/Planck812/openToolBox/blob/ff24d9a91bb25a88e96b124c908c7c3c5e922f84/README.md"
+        }
+      ]
+    },
+    "ffb0236dcd1c80fc6bda005b07664596c0cae7fcf7b15ca1baa230bb97aa3380": {
+      "project_url": "https://github.com/m-dohmen/opentoolbox",
+      "text": "openToolbox is a template for building internal tools that run from a single HTML file, with records embedded when the file is saved. Teams can define related record types, import CSV data, apply validation rules, and review changes through a log. The browser interface includes dashboards, search, filtering, and optional guided data entry; running a tool requires no backend server.",
+      "sources": [
+        {
+          "url": "https://github.com/m-dohmen/openToolbox/blob/cb792e70e1294fa3a5bc35d650796767661107b4/README.md",
+          "title": "Official openToolbox README",
+          "revision": "cb792e70e1294fa3a5bc35d650796767661107b4"
+        }
+      ],
+      "checked_at": "2026-12-23",
+      "review_status": "approved",
+      "reviewed_by": "Junge (AI)",
+      "review_note": "Reviewed summary and feature claims against the pinned official README. Deployment and platform qualifications reflect that source. Candidate software was not installed or executed; approval records AI content review for this proposal.",
+      "features": [
+        {
+          "title": "Portable records",
+          "text": "Save the application and its records together in an HTML file that can be opened in a browser.",
+          "source_url": "https://github.com/m-dohmen/openToolbox/blob/cb792e70e1294fa3a5bc35d650796767661107b4/README.md"
+        },
+        {
+          "title": "Structured data entry",
+          "text": "Define related record types, import CSV columns, and apply cross-field validation rules.",
+          "source_url": "https://github.com/m-dohmen/openToolbox/blob/cb792e70e1294fa3a5bc35d650796767661107b4/README.md"
+        },
+        {
+          "title": "Review and explore",
+          "text": "Search and filter records, view dashboard tiles, and inspect field-level changes in the save log.",
+          "source_url": "https://github.com/m-dohmen/openToolbox/blob/cb792e70e1294fa3a5bc35d650796767661107b4/README.md"
+        }
+      ]
     }
   }
 }
