@@ -162,6 +162,38 @@ function assertGeometry(m, label) {
   assert.ok(left >= 0 && right <= 1, label + ' normalized horizontal bounds');
 }
 
+// Endpoint labels may move to fit, but stay visible, separated and on their axis.
+async function checkEndpointLabels(page) {
+  const sample = () => page.evaluate(() => {
+    const labels = Array.from(document.querySelectorAll('.timeline-label.repeats-vitals'));
+    if (labels.length !== 2 || !labels.every(n => n.style.cssText.includes('clamp(')) ||
+        labels.some(n => getComputedStyle(n).display === 'none')) return null;
+    const rect = n => { const r = n.getBoundingClientRect(); return { left: r.left, right: r.right }; };
+    return { labels: labels.map(rect), axis: rect(labels[0].closest('.timeline')),
+      viewport: innerWidth, scrollWidth: document.documentElement.scrollWidth };
+  });
+  const check = m => {
+    assert.ok(m.labels[0].left >= m.axis.left - 1.1, 'Created label stays within timeline');
+    assert.ok(m.labels[1].right <= m.axis.right + 1.1, 'Push label stays within timeline');
+    near(m.labels[1].left - m.labels[0].right, 16, 'Endpoint labels retain their gap');
+    assert.ok(m.scrollWidth <= m.viewport, 'Endpoint labels fit viewport');
+  };
+  const initial = await sample();
+  if (!initial) return;
+  check(initial);
+  const labels = page.locator('.timeline-label.repeats-vitals');
+  const prior = await labels.evaluateAll(nodes => nodes.map(n => n.getAttribute('style')));
+  try {
+    for (const size of [10.5, 12, 13]) {
+      await labels.evaluateAll((nodes, size) => nodes.forEach(n => { n.style.fontSize = size + 'px'; }), size);
+      check(await sample());
+    }
+  } finally {
+    await labels.evaluateAll((nodes, prior) => nodes.forEach((n, i) => n.setAttribute('style', prior[i])), prior);
+  }
+  return { initial, additionalFontSizes: [10.5, 12, 13] };
+}
+
 async function captureSpecimen(page, filename) {
   // The field deliberately reaches into the column gutters. Capture its union
   // with the label, not the narrower parent, so evidence never clips the art.
@@ -195,6 +227,7 @@ module.exports = async function checkSpecimenBounds({ browser, context, url, dat
   const screenshots = [];
   const page = await context.newPage();
   const results = [];
+  const endpointLabels = [];
   let currentCase = null;
   try {
     for (const project of cases) {
@@ -208,6 +241,8 @@ module.exports = async function checkSpecimenBounds({ browser, context, url, dat
         await waitForSpecimenLayout(page);
         const m = await measure(page);
         assertGeometry(m, `${project.name} at ${width}px`);
+        const endpointCheck = await checkEndpointLabels(page);
+        if (endpointCheck) endpointLabels.push({ name: project.name, step, viewport: width, ...endpointCheck });
         // srcset sizes "(max-width: 660px) 100vw, 627px" must not undercount the drawing.
         if (await page.locator('.plate-art img[srcset]').count()) {
           assert.ok(m.image.width <= (width <= 660 ? width : 627) + 1,
@@ -325,7 +360,7 @@ module.exports = async function checkSpecimenBounds({ browser, context, url, dat
     await touchPage.locator('.plate-stage').tap();
     assert.equal(await touchPage.locator('.plate-lens').evaluate(n => n.classList.contains('is-on')), false, 'Second tap closes loupe');
   } finally { await touch.close(); }
-  return { cases: results, screenshots, noJS: true, print: true, touch: true };
+  return { cases: results, endpointLabels, screenshots, noJS: true, print: true, touch: true };
 };
 
 module.exports.stableLayoutSample = stableLayoutSample;
