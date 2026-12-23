@@ -501126,6 +501126,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenReel Video",
+        "OpenReel",
         "github.com/Augani/openreel-video"
       ],
       "monthly_counts": [
@@ -501160,6 +501161,7 @@
       "stories": [],
       "excluded_candidates": [],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel+Video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAugani%2Fopenreel-video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -501193,6 +501195,7 @@
         0
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel+Video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAugani%2Fopenreel-video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -525490,6 +525493,7 @@
       "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
       "broad_queries": [
         "OpenOrienteering Mapper",
+        "Mapper",
         "github.com/OpenOrienteering/mapper"
       ],
       "monthly_counts": [
@@ -525522,41 +525526,805 @@
       "story_count": 0,
       "active_months": 0,
       "stories": [],
-      "excluded_candidates": [],
+      "excluded_candidates": [
+        {
+          "id": "42616656",
+          "title": "Shape Mapper: Projection mapping library for generative art",
+          "url": "https://shapemapper.dev/index.html",
+          "created_at": "2025-01-06T22:20:04+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42616656",
+          "source_url": "https://hn.algolia.com/api/v1/items/42616656",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "42831508",
+          "title": "Dapper – a simple object mapper for .NET",
+          "url": "https://github.com/DapperLib/Dapper",
+          "created_at": "2025-01-26T16:57:50+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42831508",
+          "source_url": "https://hn.algolia.com/api/v1/items/42831508",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "42856475",
+          "title": "Go Template-Based SQL Builder and Struct Mapper",
+          "url": "https://github.com/wroge/sqlt",
+          "created_at": "2025-01-28T19:03:02+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42856475",
+          "source_url": "https://hn.algolia.com/api/v1/items/42856475",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43494207",
+          "title": "Show HN: I rebuilt GCMap to use AI",
+          "url": "https://smartwithpoints.co.uk/c/great-circle-mapper",
+          "created_at": "2025-03-27T14:45:30+00:00",
+          "month": "2025-03",
+          "hn_url": "https://news.ycombinator.com/item?id=43494207",
+          "source_url": "https://hn.algolia.com/api/v1/items/43494207",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43750885",
+          "title": "Show HN: Gitterbugs, an ultra fast and lightweight GitHub repo mapper",
+          "url": "https://github.com/amosWeiskopf/gitterbugs",
+          "created_at": "2025-04-21T11:53:51+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43750885",
+          "source_url": "https://hn.algolia.com/api/v1/items/43750885",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43765945",
+          "title": "Visualizing Safety in Palo Alto: Police Log Mapper for House Hunting",
+          "url": "https://sourya.co/blog/2025-04-22-palo-alto-police-log-visualizer/",
+          "created_at": "2025-04-22T20:27:56+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43765945",
+          "source_url": "https://hn.algolia.com/api/v1/items/43765945",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43793040",
+          "title": "Mapper Highlight: MapRVA",
+          "url": "https://openstreetmap.us/news/2025/04/maprva-highlight/",
+          "created_at": "2025-04-25T12:51:31+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43793040",
+          "source_url": "https://hn.algolia.com/api/v1/items/43793040",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43881392",
+          "title": "Show HN: A C++ Module Mapper",
+          "url": "https://codeberg.org/listeria/cmm",
+          "created_at": "2025-05-03T19:19:41+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=43881392",
+          "source_url": "https://hn.algolia.com/api/v1/items/43881392",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "43947961",
+          "title": "C minimal Xbox controller state to events mapper for macOS",
+          "url": "https://github.com/ivanbelenky/xbox-macos/blob/master/reader.c",
+          "created_at": "2025-05-10T18:54:39+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=43947961",
+          "source_url": "https://hn.algolia.com/api/v1/items/43947961",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44093521",
+          "title": "Java Horror Stories: The Mapper Bug",
+          "url": "https://medium.com/javarevisited/java-horror-stories-the-mapper-bug-5eeabab99a4c",
+          "created_at": "2025-05-26T02:53:14+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=44093521",
+          "source_url": "https://hn.algolia.com/api/v1/items/44093521",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44104620",
+          "title": "Show HN: Vibe coded free life mapper that shows your life in weeks",
+          "url": "https://mapyour.life",
+          "created_at": "2025-05-27T07:10:13+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=44104620",
+          "source_url": "https://hn.algolia.com/api/v1/items/44104620",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44267256",
+          "title": "Batch mapper in RailsEventStore – how initial idea evolved into feature",
+          "url": "https://blog.arkency.com/batch-mapper-in-railseventstore-how-initial-idea-evolved-into-experimental-feature/",
+          "created_at": "2025-06-13T10:26:36+00:00",
+          "month": "2025-06",
+          "hn_url": "https://news.ycombinator.com/item?id=44267256",
+          "source_url": "https://hn.algolia.com/api/v1/items/44267256",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44345457",
+          "title": "Show HN: Go-mapper – AutoMapper-style struct mapping for Go",
+          "url": "",
+          "created_at": "2025-06-22T09:41:31+00:00",
+          "month": "2025-06",
+          "hn_url": "https://news.ycombinator.com/item?id=44345457",
+          "source_url": "https://hn.algolia.com/api/v1/items/44345457",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44403423",
+          "title": "Great Circle Mapper",
+          "url": "http://www.gcmap.com/mapui?P=JFK-LHR,LHR-CDG,CDG-FRA",
+          "created_at": "2025-06-28T09:38:43+00:00",
+          "month": "2025-06",
+          "hn_url": "https://news.ycombinator.com/item?id=44403423",
+          "source_url": "https://hn.algolia.com/api/v1/items/44403423",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44578969",
+          "title": "Mineral Mappers Flying NASA Tech Out West",
+          "url": "https://www.nasa.gov/science-research/earth-science/meet-mineral-mappers-flying-nasa-tech-out-west/",
+          "created_at": "2025-07-16T05:26:55+00:00",
+          "month": "2025-07",
+          "hn_url": "https://news.ycombinator.com/item?id=44578969",
+          "source_url": "https://hn.algolia.com/api/v1/items/44578969",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44687135",
+          "title": "Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based",
+          "url": "https://arxiv.org/abs/2507.18607",
+          "created_at": "2025-07-25T19:13:35+00:00",
+          "month": "2025-07",
+          "hn_url": "https://news.ycombinator.com/item?id=44687135",
+          "source_url": "https://hn.algolia.com/api/v1/items/44687135",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "44785464",
+          "title": "Touch Mapper – open-source 3D printed tactile maps for the visually impaired",
+          "url": "https://touch-mapper.org",
+          "created_at": "2025-08-04T13:25:54+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44785464",
+          "source_url": "https://hn.algolia.com/api/v1/items/44785464",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "45294640",
+          "title": "Show HN: IAB Taxonomy Mapper – Convert Taxonomies Using Ollama",
+          "url": "https://github.com/mixpeek/iab-mapper",
+          "created_at": "2025-09-18T20:30:46+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45294640",
+          "source_url": "https://hn.algolia.com/api/v1/items/45294640",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "45889446",
+          "title": "Show HN: Grid Mapper – a routing tool for finding safe, fun ways through cities",
+          "url": "https://gridmapper.cc/",
+          "created_at": "2025-11-11T16:42:47+00:00",
+          "month": "2025-11",
+          "hn_url": "https://news.ycombinator.com/item?id=45889446",
+          "source_url": "https://hn.algolia.com/api/v1/items/45889446",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "46943003",
+          "title": "MicroORM: TypeScript ORM Using Data Mapper, Unit of Work, Identity Map Patterns",
+          "url": "https://github.com/mikro-orm/mikro-orm",
+          "created_at": "2026-02-09T08:33:46+00:00",
+          "month": "2026-02",
+          "hn_url": "https://news.ycombinator.com/item?id=46943003",
+          "source_url": "https://hn.algolia.com/api/v1/items/46943003",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47298788",
+          "title": "Show HN: Mapstr – AI-powered codebase mapper CLI",
+          "url": "https://github.com/BATAHA22/mapstr",
+          "created_at": "2026-03-08T16:50:39+00:00",
+          "month": "2026-03",
+          "hn_url": "https://news.ycombinator.com/item?id=47298788",
+          "source_url": "https://hn.algolia.com/api/v1/items/47298788",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47358035",
+          "title": "Show HN: Chrome extension for deterministic web automation (Open Source)",
+          "url": "https://github.com/copycat-main/web-sop-mapper",
+          "created_at": "2026-03-12T22:17:11+00:00",
+          "month": "2026-03",
+          "hn_url": "https://news.ycombinator.com/item?id=47358035",
+          "source_url": "https://hn.algolia.com/api/v1/items/47358035",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "47658386",
+          "title": "Show HN: Reverse-engineered the FPGA bitstream using Claude Code",
+          "url": "https://github.com/14sea/Cyclone_CRAM_Mapper",
+          "created_at": "2026-04-06T08:48:33+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47658386",
+          "source_url": "https://hn.algolia.com/api/v1/items/47658386",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48262981",
+          "title": "Code-mapper: Free CLI tool to reduce LLM token usage on any codebases",
+          "url": "https://github.com/damien220/code-mapper",
+          "created_at": "2026-05-25T02:49:19+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48262981",
+          "source_url": "https://hn.algolia.com/api/v1/items/48262981",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48283258",
+          "title": "NASA's Geostationary Lightning Mapper contract (Lockheed, 2007-2039) receives",
+          "url": "https://www.usaspending.gov/award/23030/",
+          "created_at": "2026-05-26T17:56:15+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48283258",
+          "source_url": "https://hn.algolia.com/api/v1/items/48283258",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48577215",
+          "title": "IO_uring, NVMe and Other Block and Device Mapper Changes Merged for Linux 7.2",
+          "url": "https://www.phoronix.com/news/Linux-7.2-Storage",
+          "created_at": "2026-06-17T21:32:11+00:00",
+          "month": "2026-06",
+          "hn_url": "https://news.ycombinator.com/item?id=48577215",
+          "source_url": "https://hn.algolia.com/api/v1/items/48577215",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "48614229",
+          "title": "Show HN: Codeflowmap – map a codebase's read/write/auth data flows",
+          "url": "https://github.com/man-consult/code-mapper",
+          "created_at": "2026-06-20T23:49:07+00:00",
+          "month": "2026-06",
+          "hn_url": "https://news.ycombinator.com/item?id=48614229",
+          "source_url": "https://hn.algolia.com/api/v1/items/48614229",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49211921",
+          "title": "An all-sky map of half a million supermassive black holes",
+          "url": "https://www.sdss.org/black-hole-mapper-release-20/",
+          "created_at": "2026-08-07T15:24:53+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49211921",
+          "source_url": "https://hn.algolia.com/api/v1/items/49211921",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49433909",
+          "title": "Linux 7.3 Device Mapper Sees Many Fixes, Including Code Cleanups by Claude Opus",
+          "url": "https://www.phoronix.com/news/Linux-7.3-Device-Mapper",
+          "created_at": "2026-08-25T13:40:18+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49433909",
+          "source_url": "https://hn.algolia.com/api/v1/items/49433909",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49758959",
+          "title": "Show HN: vNetMap – A zero-knowledge E2E encrypted network topology mapper",
+          "url": "",
+          "created_at": "2026-09-18T19:21:59+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49758959",
+          "source_url": "https://hn.algolia.com/api/v1/items/49758959",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49850400",
+          "title": "Show HN: VNetMap – A zero-knowledge E2E encrypted network topology mapper",
+          "url": "",
+          "created_at": "2026-09-25T21:45:39+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49850400",
+          "source_url": "https://hn.algolia.com/api/v1/items/49850400",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "49888377",
+          "title": "InputConfig: Free Controller Mapper for Mac",
+          "url": "https://inputconfig.com/",
+          "created_at": "2026-09-29T04:47:28+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49888377",
+          "source_url": "https://hn.algolia.com/api/v1/items/49888377",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50069372",
+          "title": "Know Your Mapper",
+          "url": "https://github.com/altilunium/know-your-mapper",
+          "created_at": "2026-10-13T10:13:26+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50069372",
+          "source_url": "https://hn.algolia.com/api/v1/items/50069372",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50163117",
+          "title": "Show HN: Axes Test – Client-side multi-axis political spectrum mapper",
+          "url": "https://12axestest.org",
+          "created_at": "2026-10-20T08:49:26+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50163117",
+          "source_url": "https://hn.algolia.com/api/v1/items/50163117",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50215363",
+          "title": "TypeScript 7.1 content mappers made type checks 20× faster",
+          "url": "https://ismail.karsli.net/blog/typesql-content-mappers/",
+          "created_at": "2026-10-23T21:09:24+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50215363",
+          "source_url": "https://hn.algolia.com/api/v1/items/50215363",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50326248",
+          "title": "RPG Mapper – Mapping Software for Classic RPGs and Tabletop Adventures",
+          "url": "https://www.amigalove.com/viewtopic.php?t=3077",
+          "created_at": "2026-11-01T14:52:19+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50326248",
+          "source_url": "https://hn.algolia.com/api/v1/items/50326248",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50338160",
+          "title": "United Nations Mappers",
+          "url": "https://maps.un.org/community",
+          "created_at": "2026-11-02T15:28:26+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50338160",
+          "source_url": "https://hn.algolia.com/api/v1/items/50338160",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        },
+        {
+          "id": "50440563",
+          "title": "A JSONSchema content mapper for TypeScript 7.1beta",
+          "url": "https://github.com/nfroidure/json-schema-content-mapper",
+          "created_at": "2026-11-10T14:04:28+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50440563",
+          "source_url": "https://hn.algolia.com/api/v1/items/50440563",
+          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+        }
+      ],
       "query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenOrienteering+Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenOrienteering%2Fmapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
       "search_url": "https://hn.algolia.com/?q=github.com%2FOpenOrienteering%2Fmapper&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-      "broad_stories": [],
-      "broad_story_count": 0,
+      "broad_stories": [
+        {
+          "id": "42616656",
+          "title": "Shape Mapper: Projection mapping library for generative art",
+          "url": "https://shapemapper.dev/index.html",
+          "created_at": "2025-01-06T22:20:04+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42616656",
+          "source_url": "https://hn.algolia.com/api/v1/items/42616656",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "42831508",
+          "title": "Dapper – a simple object mapper for .NET",
+          "url": "https://github.com/DapperLib/Dapper",
+          "created_at": "2025-01-26T16:57:50+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42831508",
+          "source_url": "https://hn.algolia.com/api/v1/items/42831508",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "42856475",
+          "title": "Go Template-Based SQL Builder and Struct Mapper",
+          "url": "https://github.com/wroge/sqlt",
+          "created_at": "2025-01-28T19:03:02+00:00",
+          "month": "2025-01",
+          "hn_url": "https://news.ycombinator.com/item?id=42856475",
+          "source_url": "https://hn.algolia.com/api/v1/items/42856475",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43494207",
+          "title": "Show HN: I rebuilt GCMap to use AI",
+          "url": "https://smartwithpoints.co.uk/c/great-circle-mapper",
+          "created_at": "2025-03-27T14:45:30+00:00",
+          "month": "2025-03",
+          "hn_url": "https://news.ycombinator.com/item?id=43494207",
+          "source_url": "https://hn.algolia.com/api/v1/items/43494207",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43750885",
+          "title": "Show HN: Gitterbugs, an ultra fast and lightweight GitHub repo mapper",
+          "url": "https://github.com/amosWeiskopf/gitterbugs",
+          "created_at": "2025-04-21T11:53:51+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43750885",
+          "source_url": "https://hn.algolia.com/api/v1/items/43750885",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43765945",
+          "title": "Visualizing Safety in Palo Alto: Police Log Mapper for House Hunting",
+          "url": "https://sourya.co/blog/2025-04-22-palo-alto-police-log-visualizer/",
+          "created_at": "2025-04-22T20:27:56+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43765945",
+          "source_url": "https://hn.algolia.com/api/v1/items/43765945",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43793040",
+          "title": "Mapper Highlight: MapRVA",
+          "url": "https://openstreetmap.us/news/2025/04/maprva-highlight/",
+          "created_at": "2025-04-25T12:51:31+00:00",
+          "month": "2025-04",
+          "hn_url": "https://news.ycombinator.com/item?id=43793040",
+          "source_url": "https://hn.algolia.com/api/v1/items/43793040",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43881392",
+          "title": "Show HN: A C++ Module Mapper",
+          "url": "https://codeberg.org/listeria/cmm",
+          "created_at": "2025-05-03T19:19:41+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=43881392",
+          "source_url": "https://hn.algolia.com/api/v1/items/43881392",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "43947961",
+          "title": "C minimal Xbox controller state to events mapper for macOS",
+          "url": "https://github.com/ivanbelenky/xbox-macos/blob/master/reader.c",
+          "created_at": "2025-05-10T18:54:39+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=43947961",
+          "source_url": "https://hn.algolia.com/api/v1/items/43947961",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44093521",
+          "title": "Java Horror Stories: The Mapper Bug",
+          "url": "https://medium.com/javarevisited/java-horror-stories-the-mapper-bug-5eeabab99a4c",
+          "created_at": "2025-05-26T02:53:14+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=44093521",
+          "source_url": "https://hn.algolia.com/api/v1/items/44093521",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44104620",
+          "title": "Show HN: Vibe coded free life mapper that shows your life in weeks",
+          "url": "https://mapyour.life",
+          "created_at": "2025-05-27T07:10:13+00:00",
+          "month": "2025-05",
+          "hn_url": "https://news.ycombinator.com/item?id=44104620",
+          "source_url": "https://hn.algolia.com/api/v1/items/44104620",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44267256",
+          "title": "Batch mapper in RailsEventStore – how initial idea evolved into feature",
+          "url": "https://blog.arkency.com/batch-mapper-in-railseventstore-how-initial-idea-evolved-into-experimental-feature/",
+          "created_at": "2025-06-13T10:26:36+00:00",
+          "month": "2025-06",
+          "hn_url": "https://news.ycombinator.com/item?id=44267256",
+          "source_url": "https://hn.algolia.com/api/v1/items/44267256",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44345457",
+          "title": "Show HN: Go-mapper – AutoMapper-style struct mapping for Go",
+          "url": "",
+          "created_at": "2025-06-22T09:41:31+00:00",
+          "month": "2025-06",
+          "hn_url": "https://news.ycombinator.com/item?id=44345457",
+          "source_url": "https://hn.algolia.com/api/v1/items/44345457",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44403423",
+          "title": "Great Circle Mapper",
+          "url": "http://www.gcmap.com/mapui?P=JFK-LHR,LHR-CDG,CDG-FRA",
+          "created_at": "2025-06-28T09:38:43+00:00",
+          "month": "2025-06",
+          "hn_url": "https://news.ycombinator.com/item?id=44403423",
+          "source_url": "https://hn.algolia.com/api/v1/items/44403423",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44578969",
+          "title": "Mineral Mappers Flying NASA Tech Out West",
+          "url": "https://www.nasa.gov/science-research/earth-science/meet-mineral-mappers-flying-nasa-tech-out-west/",
+          "created_at": "2025-07-16T05:26:55+00:00",
+          "month": "2025-07",
+          "hn_url": "https://news.ycombinator.com/item?id=44578969",
+          "source_url": "https://hn.algolia.com/api/v1/items/44578969",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44687135",
+          "title": "Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based",
+          "url": "https://arxiv.org/abs/2507.18607",
+          "created_at": "2025-07-25T19:13:35+00:00",
+          "month": "2025-07",
+          "hn_url": "https://news.ycombinator.com/item?id=44687135",
+          "source_url": "https://hn.algolia.com/api/v1/items/44687135",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "44785464",
+          "title": "Touch Mapper – open-source 3D printed tactile maps for the visually impaired",
+          "url": "https://touch-mapper.org",
+          "created_at": "2025-08-04T13:25:54+00:00",
+          "month": "2025-08",
+          "hn_url": "https://news.ycombinator.com/item?id=44785464",
+          "source_url": "https://hn.algolia.com/api/v1/items/44785464",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "45294640",
+          "title": "Show HN: IAB Taxonomy Mapper – Convert Taxonomies Using Ollama",
+          "url": "https://github.com/mixpeek/iab-mapper",
+          "created_at": "2025-09-18T20:30:46+00:00",
+          "month": "2025-09",
+          "hn_url": "https://news.ycombinator.com/item?id=45294640",
+          "source_url": "https://hn.algolia.com/api/v1/items/45294640",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "45889446",
+          "title": "Show HN: Grid Mapper – a routing tool for finding safe, fun ways through cities",
+          "url": "https://gridmapper.cc/",
+          "created_at": "2025-11-11T16:42:47+00:00",
+          "month": "2025-11",
+          "hn_url": "https://news.ycombinator.com/item?id=45889446",
+          "source_url": "https://hn.algolia.com/api/v1/items/45889446",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "46943003",
+          "title": "MicroORM: TypeScript ORM Using Data Mapper, Unit of Work, Identity Map Patterns",
+          "url": "https://github.com/mikro-orm/mikro-orm",
+          "created_at": "2026-02-09T08:33:46+00:00",
+          "month": "2026-02",
+          "hn_url": "https://news.ycombinator.com/item?id=46943003",
+          "source_url": "https://hn.algolia.com/api/v1/items/46943003",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47298788",
+          "title": "Show HN: Mapstr – AI-powered codebase mapper CLI",
+          "url": "https://github.com/BATAHA22/mapstr",
+          "created_at": "2026-03-08T16:50:39+00:00",
+          "month": "2026-03",
+          "hn_url": "https://news.ycombinator.com/item?id=47298788",
+          "source_url": "https://hn.algolia.com/api/v1/items/47298788",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47358035",
+          "title": "Show HN: Chrome extension for deterministic web automation (Open Source)",
+          "url": "https://github.com/copycat-main/web-sop-mapper",
+          "created_at": "2026-03-12T22:17:11+00:00",
+          "month": "2026-03",
+          "hn_url": "https://news.ycombinator.com/item?id=47358035",
+          "source_url": "https://hn.algolia.com/api/v1/items/47358035",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "47658386",
+          "title": "Show HN: Reverse-engineered the FPGA bitstream using Claude Code",
+          "url": "https://github.com/14sea/Cyclone_CRAM_Mapper",
+          "created_at": "2026-04-06T08:48:33+00:00",
+          "month": "2026-04",
+          "hn_url": "https://news.ycombinator.com/item?id=47658386",
+          "source_url": "https://hn.algolia.com/api/v1/items/47658386",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48262981",
+          "title": "Code-mapper: Free CLI tool to reduce LLM token usage on any codebases",
+          "url": "https://github.com/damien220/code-mapper",
+          "created_at": "2026-05-25T02:49:19+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48262981",
+          "source_url": "https://hn.algolia.com/api/v1/items/48262981",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48283258",
+          "title": "NASA's Geostationary Lightning Mapper contract (Lockheed, 2007-2039) receives",
+          "url": "https://www.usaspending.gov/award/23030/",
+          "created_at": "2026-05-26T17:56:15+00:00",
+          "month": "2026-05",
+          "hn_url": "https://news.ycombinator.com/item?id=48283258",
+          "source_url": "https://hn.algolia.com/api/v1/items/48283258",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48577215",
+          "title": "IO_uring, NVMe and Other Block and Device Mapper Changes Merged for Linux 7.2",
+          "url": "https://www.phoronix.com/news/Linux-7.2-Storage",
+          "created_at": "2026-06-17T21:32:11+00:00",
+          "month": "2026-06",
+          "hn_url": "https://news.ycombinator.com/item?id=48577215",
+          "source_url": "https://hn.algolia.com/api/v1/items/48577215",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "48614229",
+          "title": "Show HN: Codeflowmap – map a codebase's read/write/auth data flows",
+          "url": "https://github.com/man-consult/code-mapper",
+          "created_at": "2026-06-20T23:49:07+00:00",
+          "month": "2026-06",
+          "hn_url": "https://news.ycombinator.com/item?id=48614229",
+          "source_url": "https://hn.algolia.com/api/v1/items/48614229",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49211921",
+          "title": "An all-sky map of half a million supermassive black holes",
+          "url": "https://www.sdss.org/black-hole-mapper-release-20/",
+          "created_at": "2026-08-07T15:24:53+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49211921",
+          "source_url": "https://hn.algolia.com/api/v1/items/49211921",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49433909",
+          "title": "Linux 7.3 Device Mapper Sees Many Fixes, Including Code Cleanups by Claude Opus",
+          "url": "https://www.phoronix.com/news/Linux-7.3-Device-Mapper",
+          "created_at": "2026-08-25T13:40:18+00:00",
+          "month": "2026-08",
+          "hn_url": "https://news.ycombinator.com/item?id=49433909",
+          "source_url": "https://hn.algolia.com/api/v1/items/49433909",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49758959",
+          "title": "Show HN: vNetMap – A zero-knowledge E2E encrypted network topology mapper",
+          "url": "",
+          "created_at": "2026-09-18T19:21:59+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49758959",
+          "source_url": "https://hn.algolia.com/api/v1/items/49758959",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49850400",
+          "title": "Show HN: VNetMap – A zero-knowledge E2E encrypted network topology mapper",
+          "url": "",
+          "created_at": "2026-09-25T21:45:39+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49850400",
+          "source_url": "https://hn.algolia.com/api/v1/items/49850400",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "49888377",
+          "title": "InputConfig: Free Controller Mapper for Mac",
+          "url": "https://inputconfig.com/",
+          "created_at": "2026-09-29T04:47:28+00:00",
+          "month": "2026-09",
+          "hn_url": "https://news.ycombinator.com/item?id=49888377",
+          "source_url": "https://hn.algolia.com/api/v1/items/49888377",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50069372",
+          "title": "Know Your Mapper",
+          "url": "https://github.com/altilunium/know-your-mapper",
+          "created_at": "2026-10-13T10:13:26+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50069372",
+          "source_url": "https://hn.algolia.com/api/v1/items/50069372",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50163117",
+          "title": "Show HN: Axes Test – Client-side multi-axis political spectrum mapper",
+          "url": "https://12axestest.org",
+          "created_at": "2026-10-20T08:49:26+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50163117",
+          "source_url": "https://hn.algolia.com/api/v1/items/50163117",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50215363",
+          "title": "TypeScript 7.1 content mappers made type checks 20× faster",
+          "url": "https://ismail.karsli.net/blog/typesql-content-mappers/",
+          "created_at": "2026-10-23T21:09:24+00:00",
+          "month": "2026-10",
+          "hn_url": "https://news.ycombinator.com/item?id=50215363",
+          "source_url": "https://hn.algolia.com/api/v1/items/50215363",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50326248",
+          "title": "RPG Mapper – Mapping Software for Classic RPGs and Tabletop Adventures",
+          "url": "https://www.amigalove.com/viewtopic.php?t=3077",
+          "created_at": "2026-11-01T14:52:19+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50326248",
+          "source_url": "https://hn.algolia.com/api/v1/items/50326248",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50338160",
+          "title": "United Nations Mappers",
+          "url": "https://maps.un.org/community",
+          "created_at": "2026-11-02T15:28:26+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50338160",
+          "source_url": "https://hn.algolia.com/api/v1/items/50338160",
+          "reason": "Candidate: exact-word title/URL search"
+        },
+        {
+          "id": "50440563",
+          "title": "A JSONSchema content mapper for TypeScript 7.1beta",
+          "url": "https://github.com/nfroidure/json-schema-content-mapper",
+          "created_at": "2026-11-10T14:04:28+00:00",
+          "month": "2026-11",
+          "hn_url": "https://news.ycombinator.com/item?id=50440563",
+          "source_url": "https://hn.algolia.com/api/v1/items/50440563",
+          "reason": "Candidate: exact-word title/URL search"
+        }
+      ],
+      "broad_story_count": 38,
       "broad_monthly_counts": [
         0,
+        3,
+        0,
+        1,
+        3,
+        4,
+        3,
+        2,
+        1,
+        1,
+        0,
+        1,
         0,
         0,
+        1,
+        2,
+        1,
+        2,
+        2,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        2,
+        3,
+        3,
+        3
       ],
       "broad_query_sources": [
+        "https://hn.algolia.com/api/v1/search_by_date?query=Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenOrienteering+Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
         "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenOrienteering%2Fmapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
       ],
@@ -665304,7 +666072,7 @@
     },
     "https://github.com/augani/openreel-video": {
       "pending": {},
-      "pending_identity_key": "9b3b7ffda09fb2a6e7403740876c0f3b4778245b745ab08e6caac6de50ed0e03",
+      "pending_identity_key": "1d95b0e4bcf45a747b751c5f7779ef16d8c832659edd3397d20954eea1eb5971",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -665331,7 +666099,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-05T05:21:43.154463+00:00",
+      "checked_at": "2026-12-23T22:33:15.001322+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -665359,7 +666127,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "9b3b7ffda09fb2a6e7403740876c0f3b4778245b745ab08e6caac6de50ed0e03",
+        "identity_key": "1d95b0e4bcf45a747b751c5f7779ef16d8c832659edd3397d20954eea1eb5971",
         "project": {
           "name": "OpenReel Video",
           "slug": "catalog-86eab5139907303f",
@@ -665380,6 +666148,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenReel Video",
+            "OpenReel",
             "github.com/Augani/openreel-video"
           ],
           "monthly_counts": [
@@ -665414,6 +666183,7 @@
           "stories": [],
           "excluded_candidates": [],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel+Video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAugani%2Fopenreel-video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
@@ -665447,12 +666217,13 @@
             0
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenReel+Video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FAugani%2Fopenreel-video&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenReel+Video&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-05T05:21:43.154463+00:00"
+        "collected_at": "2026-12-23T22:33:15.001322+00:00"
       },
       "status": "ok"
     },
@@ -723924,7 +724695,7 @@
     },
     "https://github.com/openorienteering/mapper": {
       "pending": {},
-      "pending_identity_key": "dcc39028f40f21b0c8f36a7eec1c511349f183218cf8afc61e105889cbb9853d",
+      "pending_identity_key": "d66a2279741e55efb81ca85e66025d5f34b7ff5833e86a38030f5e51597cbfcc",
       "pending_months": [
         "2024-12",
         "2025-01",
@@ -723951,7 +724722,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-08T09:09:02.702453+00:00",
+      "checked_at": "2026-12-23T22:33:15.001322+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -723979,7 +724750,7 @@
           "2026-10",
           "2026-11"
         ],
-        "identity_key": "dcc39028f40f21b0c8f36a7eec1c511349f183218cf8afc61e105889cbb9853d",
+        "identity_key": "d66a2279741e55efb81ca85e66025d5f34b7ff5833e86a38030f5e51597cbfcc",
         "project": {
           "name": "OpenOrienteering Mapper",
           "slug": "catalog-84f78e04e9a00f56",
@@ -724000,6 +724771,7 @@
           "scope_note": "Only the catalog repository or exact URL is matched. Name aliases and broader official domains require review; this is not comprehensive attention coverage.",
           "broad_queries": [
             "OpenOrienteering Mapper",
+            "Mapper",
             "github.com/OpenOrienteering/mapper"
           ],
           "monthly_counts": [
@@ -724032,47 +724804,811 @@
           "story_count": 0,
           "active_months": 0,
           "stories": [],
-          "excluded_candidates": [],
+          "excluded_candidates": [
+            {
+              "id": "42616656",
+              "title": "Shape Mapper: Projection mapping library for generative art",
+              "url": "https://shapemapper.dev/index.html",
+              "created_at": "2025-01-06T22:20:04+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42616656",
+              "source_url": "https://hn.algolia.com/api/v1/items/42616656",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "42831508",
+              "title": "Dapper – a simple object mapper for .NET",
+              "url": "https://github.com/DapperLib/Dapper",
+              "created_at": "2025-01-26T16:57:50+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42831508",
+              "source_url": "https://hn.algolia.com/api/v1/items/42831508",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "42856475",
+              "title": "Go Template-Based SQL Builder and Struct Mapper",
+              "url": "https://github.com/wroge/sqlt",
+              "created_at": "2025-01-28T19:03:02+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42856475",
+              "source_url": "https://hn.algolia.com/api/v1/items/42856475",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43494207",
+              "title": "Show HN: I rebuilt GCMap to use AI",
+              "url": "https://smartwithpoints.co.uk/c/great-circle-mapper",
+              "created_at": "2025-03-27T14:45:30+00:00",
+              "month": "2025-03",
+              "hn_url": "https://news.ycombinator.com/item?id=43494207",
+              "source_url": "https://hn.algolia.com/api/v1/items/43494207",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43750885",
+              "title": "Show HN: Gitterbugs, an ultra fast and lightweight GitHub repo mapper",
+              "url": "https://github.com/amosWeiskopf/gitterbugs",
+              "created_at": "2025-04-21T11:53:51+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43750885",
+              "source_url": "https://hn.algolia.com/api/v1/items/43750885",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43765945",
+              "title": "Visualizing Safety in Palo Alto: Police Log Mapper for House Hunting",
+              "url": "https://sourya.co/blog/2025-04-22-palo-alto-police-log-visualizer/",
+              "created_at": "2025-04-22T20:27:56+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43765945",
+              "source_url": "https://hn.algolia.com/api/v1/items/43765945",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43793040",
+              "title": "Mapper Highlight: MapRVA",
+              "url": "https://openstreetmap.us/news/2025/04/maprva-highlight/",
+              "created_at": "2025-04-25T12:51:31+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43793040",
+              "source_url": "https://hn.algolia.com/api/v1/items/43793040",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43881392",
+              "title": "Show HN: A C++ Module Mapper",
+              "url": "https://codeberg.org/listeria/cmm",
+              "created_at": "2025-05-03T19:19:41+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=43881392",
+              "source_url": "https://hn.algolia.com/api/v1/items/43881392",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "43947961",
+              "title": "C minimal Xbox controller state to events mapper for macOS",
+              "url": "https://github.com/ivanbelenky/xbox-macos/blob/master/reader.c",
+              "created_at": "2025-05-10T18:54:39+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=43947961",
+              "source_url": "https://hn.algolia.com/api/v1/items/43947961",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44093521",
+              "title": "Java Horror Stories: The Mapper Bug",
+              "url": "https://medium.com/javarevisited/java-horror-stories-the-mapper-bug-5eeabab99a4c",
+              "created_at": "2025-05-26T02:53:14+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=44093521",
+              "source_url": "https://hn.algolia.com/api/v1/items/44093521",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44104620",
+              "title": "Show HN: Vibe coded free life mapper that shows your life in weeks",
+              "url": "https://mapyour.life",
+              "created_at": "2025-05-27T07:10:13+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=44104620",
+              "source_url": "https://hn.algolia.com/api/v1/items/44104620",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44267256",
+              "title": "Batch mapper in RailsEventStore – how initial idea evolved into feature",
+              "url": "https://blog.arkency.com/batch-mapper-in-railseventstore-how-initial-idea-evolved-into-experimental-feature/",
+              "created_at": "2025-06-13T10:26:36+00:00",
+              "month": "2025-06",
+              "hn_url": "https://news.ycombinator.com/item?id=44267256",
+              "source_url": "https://hn.algolia.com/api/v1/items/44267256",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44345457",
+              "title": "Show HN: Go-mapper – AutoMapper-style struct mapping for Go",
+              "url": "",
+              "created_at": "2025-06-22T09:41:31+00:00",
+              "month": "2025-06",
+              "hn_url": "https://news.ycombinator.com/item?id=44345457",
+              "source_url": "https://hn.algolia.com/api/v1/items/44345457",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44403423",
+              "title": "Great Circle Mapper",
+              "url": "http://www.gcmap.com/mapui?P=JFK-LHR,LHR-CDG,CDG-FRA",
+              "created_at": "2025-06-28T09:38:43+00:00",
+              "month": "2025-06",
+              "hn_url": "https://news.ycombinator.com/item?id=44403423",
+              "source_url": "https://hn.algolia.com/api/v1/items/44403423",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44578969",
+              "title": "Mineral Mappers Flying NASA Tech Out West",
+              "url": "https://www.nasa.gov/science-research/earth-science/meet-mineral-mappers-flying-nasa-tech-out-west/",
+              "created_at": "2025-07-16T05:26:55+00:00",
+              "month": "2025-07",
+              "hn_url": "https://news.ycombinator.com/item?id=44578969",
+              "source_url": "https://hn.algolia.com/api/v1/items/44578969",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44687135",
+              "title": "Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based",
+              "url": "https://arxiv.org/abs/2507.18607",
+              "created_at": "2025-07-25T19:13:35+00:00",
+              "month": "2025-07",
+              "hn_url": "https://news.ycombinator.com/item?id=44687135",
+              "source_url": "https://hn.algolia.com/api/v1/items/44687135",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "44785464",
+              "title": "Touch Mapper – open-source 3D printed tactile maps for the visually impaired",
+              "url": "https://touch-mapper.org",
+              "created_at": "2025-08-04T13:25:54+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44785464",
+              "source_url": "https://hn.algolia.com/api/v1/items/44785464",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "45294640",
+              "title": "Show HN: IAB Taxonomy Mapper – Convert Taxonomies Using Ollama",
+              "url": "https://github.com/mixpeek/iab-mapper",
+              "created_at": "2025-09-18T20:30:46+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45294640",
+              "source_url": "https://hn.algolia.com/api/v1/items/45294640",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "45889446",
+              "title": "Show HN: Grid Mapper – a routing tool for finding safe, fun ways through cities",
+              "url": "https://gridmapper.cc/",
+              "created_at": "2025-11-11T16:42:47+00:00",
+              "month": "2025-11",
+              "hn_url": "https://news.ycombinator.com/item?id=45889446",
+              "source_url": "https://hn.algolia.com/api/v1/items/45889446",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "46943003",
+              "title": "MicroORM: TypeScript ORM Using Data Mapper, Unit of Work, Identity Map Patterns",
+              "url": "https://github.com/mikro-orm/mikro-orm",
+              "created_at": "2026-02-09T08:33:46+00:00",
+              "month": "2026-02",
+              "hn_url": "https://news.ycombinator.com/item?id=46943003",
+              "source_url": "https://hn.algolia.com/api/v1/items/46943003",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47298788",
+              "title": "Show HN: Mapstr – AI-powered codebase mapper CLI",
+              "url": "https://github.com/BATAHA22/mapstr",
+              "created_at": "2026-03-08T16:50:39+00:00",
+              "month": "2026-03",
+              "hn_url": "https://news.ycombinator.com/item?id=47298788",
+              "source_url": "https://hn.algolia.com/api/v1/items/47298788",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47358035",
+              "title": "Show HN: Chrome extension for deterministic web automation (Open Source)",
+              "url": "https://github.com/copycat-main/web-sop-mapper",
+              "created_at": "2026-03-12T22:17:11+00:00",
+              "month": "2026-03",
+              "hn_url": "https://news.ycombinator.com/item?id=47358035",
+              "source_url": "https://hn.algolia.com/api/v1/items/47358035",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "47658386",
+              "title": "Show HN: Reverse-engineered the FPGA bitstream using Claude Code",
+              "url": "https://github.com/14sea/Cyclone_CRAM_Mapper",
+              "created_at": "2026-04-06T08:48:33+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47658386",
+              "source_url": "https://hn.algolia.com/api/v1/items/47658386",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48262981",
+              "title": "Code-mapper: Free CLI tool to reduce LLM token usage on any codebases",
+              "url": "https://github.com/damien220/code-mapper",
+              "created_at": "2026-05-25T02:49:19+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48262981",
+              "source_url": "https://hn.algolia.com/api/v1/items/48262981",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48283258",
+              "title": "NASA's Geostationary Lightning Mapper contract (Lockheed, 2007-2039) receives",
+              "url": "https://www.usaspending.gov/award/23030/",
+              "created_at": "2026-05-26T17:56:15+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48283258",
+              "source_url": "https://hn.algolia.com/api/v1/items/48283258",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48577215",
+              "title": "IO_uring, NVMe and Other Block and Device Mapper Changes Merged for Linux 7.2",
+              "url": "https://www.phoronix.com/news/Linux-7.2-Storage",
+              "created_at": "2026-06-17T21:32:11+00:00",
+              "month": "2026-06",
+              "hn_url": "https://news.ycombinator.com/item?id=48577215",
+              "source_url": "https://hn.algolia.com/api/v1/items/48577215",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "48614229",
+              "title": "Show HN: Codeflowmap – map a codebase's read/write/auth data flows",
+              "url": "https://github.com/man-consult/code-mapper",
+              "created_at": "2026-06-20T23:49:07+00:00",
+              "month": "2026-06",
+              "hn_url": "https://news.ycombinator.com/item?id=48614229",
+              "source_url": "https://hn.algolia.com/api/v1/items/48614229",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49211921",
+              "title": "An all-sky map of half a million supermassive black holes",
+              "url": "https://www.sdss.org/black-hole-mapper-release-20/",
+              "created_at": "2026-08-07T15:24:53+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49211921",
+              "source_url": "https://hn.algolia.com/api/v1/items/49211921",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49433909",
+              "title": "Linux 7.3 Device Mapper Sees Many Fixes, Including Code Cleanups by Claude Opus",
+              "url": "https://www.phoronix.com/news/Linux-7.3-Device-Mapper",
+              "created_at": "2026-08-25T13:40:18+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49433909",
+              "source_url": "https://hn.algolia.com/api/v1/items/49433909",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49758959",
+              "title": "Show HN: vNetMap – A zero-knowledge E2E encrypted network topology mapper",
+              "url": "",
+              "created_at": "2026-09-18T19:21:59+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49758959",
+              "source_url": "https://hn.algolia.com/api/v1/items/49758959",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49850400",
+              "title": "Show HN: VNetMap – A zero-knowledge E2E encrypted network topology mapper",
+              "url": "",
+              "created_at": "2026-09-25T21:45:39+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49850400",
+              "source_url": "https://hn.algolia.com/api/v1/items/49850400",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "49888377",
+              "title": "InputConfig: Free Controller Mapper for Mac",
+              "url": "https://inputconfig.com/",
+              "created_at": "2026-09-29T04:47:28+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49888377",
+              "source_url": "https://hn.algolia.com/api/v1/items/49888377",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50069372",
+              "title": "Know Your Mapper",
+              "url": "https://github.com/altilunium/know-your-mapper",
+              "created_at": "2026-10-13T10:13:26+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50069372",
+              "source_url": "https://hn.algolia.com/api/v1/items/50069372",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50163117",
+              "title": "Show HN: Axes Test – Client-side multi-axis political spectrum mapper",
+              "url": "https://12axestest.org",
+              "created_at": "2026-10-20T08:49:26+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50163117",
+              "source_url": "https://hn.algolia.com/api/v1/items/50163117",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50215363",
+              "title": "TypeScript 7.1 content mappers made type checks 20× faster",
+              "url": "https://ismail.karsli.net/blog/typesql-content-mappers/",
+              "created_at": "2026-10-23T21:09:24+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50215363",
+              "source_url": "https://hn.algolia.com/api/v1/items/50215363",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50326248",
+              "title": "RPG Mapper – Mapping Software for Classic RPGs and Tabletop Adventures",
+              "url": "https://www.amigalove.com/viewtopic.php?t=3077",
+              "created_at": "2026-11-01T14:52:19+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50326248",
+              "source_url": "https://hn.algolia.com/api/v1/items/50326248",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50338160",
+              "title": "United Nations Mappers",
+              "url": "https://maps.un.org/community",
+              "created_at": "2026-11-02T15:28:26+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50338160",
+              "source_url": "https://hn.algolia.com/api/v1/items/50338160",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            },
+            {
+              "id": "50440563",
+              "title": "A JSONSchema content mapper for TypeScript 7.1beta",
+              "url": "https://github.com/nfroidure/json-schema-content-mapper",
+              "created_at": "2026-11-10T14:04:28+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50440563",
+              "source_url": "https://hn.algolia.com/api/v1/items/50440563",
+              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
+            }
+          ],
           "query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenOrienteering+Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenOrienteering%2Fmapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "search_url": "https://hn.algolia.com/?q=github.com%2FOpenOrienteering%2Fmapper&type=story&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate",
-          "broad_stories": [],
-          "broad_story_count": 0,
+          "broad_stories": [
+            {
+              "id": "42616656",
+              "title": "Shape Mapper: Projection mapping library for generative art",
+              "url": "https://shapemapper.dev/index.html",
+              "created_at": "2025-01-06T22:20:04+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42616656",
+              "source_url": "https://hn.algolia.com/api/v1/items/42616656",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "42831508",
+              "title": "Dapper – a simple object mapper for .NET",
+              "url": "https://github.com/DapperLib/Dapper",
+              "created_at": "2025-01-26T16:57:50+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42831508",
+              "source_url": "https://hn.algolia.com/api/v1/items/42831508",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "42856475",
+              "title": "Go Template-Based SQL Builder and Struct Mapper",
+              "url": "https://github.com/wroge/sqlt",
+              "created_at": "2025-01-28T19:03:02+00:00",
+              "month": "2025-01",
+              "hn_url": "https://news.ycombinator.com/item?id=42856475",
+              "source_url": "https://hn.algolia.com/api/v1/items/42856475",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43494207",
+              "title": "Show HN: I rebuilt GCMap to use AI",
+              "url": "https://smartwithpoints.co.uk/c/great-circle-mapper",
+              "created_at": "2025-03-27T14:45:30+00:00",
+              "month": "2025-03",
+              "hn_url": "https://news.ycombinator.com/item?id=43494207",
+              "source_url": "https://hn.algolia.com/api/v1/items/43494207",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43750885",
+              "title": "Show HN: Gitterbugs, an ultra fast and lightweight GitHub repo mapper",
+              "url": "https://github.com/amosWeiskopf/gitterbugs",
+              "created_at": "2025-04-21T11:53:51+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43750885",
+              "source_url": "https://hn.algolia.com/api/v1/items/43750885",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43765945",
+              "title": "Visualizing Safety in Palo Alto: Police Log Mapper for House Hunting",
+              "url": "https://sourya.co/blog/2025-04-22-palo-alto-police-log-visualizer/",
+              "created_at": "2025-04-22T20:27:56+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43765945",
+              "source_url": "https://hn.algolia.com/api/v1/items/43765945",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43793040",
+              "title": "Mapper Highlight: MapRVA",
+              "url": "https://openstreetmap.us/news/2025/04/maprva-highlight/",
+              "created_at": "2025-04-25T12:51:31+00:00",
+              "month": "2025-04",
+              "hn_url": "https://news.ycombinator.com/item?id=43793040",
+              "source_url": "https://hn.algolia.com/api/v1/items/43793040",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43881392",
+              "title": "Show HN: A C++ Module Mapper",
+              "url": "https://codeberg.org/listeria/cmm",
+              "created_at": "2025-05-03T19:19:41+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=43881392",
+              "source_url": "https://hn.algolia.com/api/v1/items/43881392",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "43947961",
+              "title": "C minimal Xbox controller state to events mapper for macOS",
+              "url": "https://github.com/ivanbelenky/xbox-macos/blob/master/reader.c",
+              "created_at": "2025-05-10T18:54:39+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=43947961",
+              "source_url": "https://hn.algolia.com/api/v1/items/43947961",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44093521",
+              "title": "Java Horror Stories: The Mapper Bug",
+              "url": "https://medium.com/javarevisited/java-horror-stories-the-mapper-bug-5eeabab99a4c",
+              "created_at": "2025-05-26T02:53:14+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=44093521",
+              "source_url": "https://hn.algolia.com/api/v1/items/44093521",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44104620",
+              "title": "Show HN: Vibe coded free life mapper that shows your life in weeks",
+              "url": "https://mapyour.life",
+              "created_at": "2025-05-27T07:10:13+00:00",
+              "month": "2025-05",
+              "hn_url": "https://news.ycombinator.com/item?id=44104620",
+              "source_url": "https://hn.algolia.com/api/v1/items/44104620",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44267256",
+              "title": "Batch mapper in RailsEventStore – how initial idea evolved into feature",
+              "url": "https://blog.arkency.com/batch-mapper-in-railseventstore-how-initial-idea-evolved-into-experimental-feature/",
+              "created_at": "2025-06-13T10:26:36+00:00",
+              "month": "2025-06",
+              "hn_url": "https://news.ycombinator.com/item?id=44267256",
+              "source_url": "https://hn.algolia.com/api/v1/items/44267256",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44345457",
+              "title": "Show HN: Go-mapper – AutoMapper-style struct mapping for Go",
+              "url": "",
+              "created_at": "2025-06-22T09:41:31+00:00",
+              "month": "2025-06",
+              "hn_url": "https://news.ycombinator.com/item?id=44345457",
+              "source_url": "https://hn.algolia.com/api/v1/items/44345457",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44403423",
+              "title": "Great Circle Mapper",
+              "url": "http://www.gcmap.com/mapui?P=JFK-LHR,LHR-CDG,CDG-FRA",
+              "created_at": "2025-06-28T09:38:43+00:00",
+              "month": "2025-06",
+              "hn_url": "https://news.ycombinator.com/item?id=44403423",
+              "source_url": "https://hn.algolia.com/api/v1/items/44403423",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44578969",
+              "title": "Mineral Mappers Flying NASA Tech Out West",
+              "url": "https://www.nasa.gov/science-research/earth-science/meet-mineral-mappers-flying-nasa-tech-out-west/",
+              "created_at": "2025-07-16T05:26:55+00:00",
+              "month": "2025-07",
+              "hn_url": "https://news.ycombinator.com/item?id=44578969",
+              "source_url": "https://hn.algolia.com/api/v1/items/44578969",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44687135",
+              "title": "Explainable Mapper: Charting LLM Embedding Spaces Using Perturbation-Based",
+              "url": "https://arxiv.org/abs/2507.18607",
+              "created_at": "2025-07-25T19:13:35+00:00",
+              "month": "2025-07",
+              "hn_url": "https://news.ycombinator.com/item?id=44687135",
+              "source_url": "https://hn.algolia.com/api/v1/items/44687135",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "44785464",
+              "title": "Touch Mapper – open-source 3D printed tactile maps for the visually impaired",
+              "url": "https://touch-mapper.org",
+              "created_at": "2025-08-04T13:25:54+00:00",
+              "month": "2025-08",
+              "hn_url": "https://news.ycombinator.com/item?id=44785464",
+              "source_url": "https://hn.algolia.com/api/v1/items/44785464",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "45294640",
+              "title": "Show HN: IAB Taxonomy Mapper – Convert Taxonomies Using Ollama",
+              "url": "https://github.com/mixpeek/iab-mapper",
+              "created_at": "2025-09-18T20:30:46+00:00",
+              "month": "2025-09",
+              "hn_url": "https://news.ycombinator.com/item?id=45294640",
+              "source_url": "https://hn.algolia.com/api/v1/items/45294640",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "45889446",
+              "title": "Show HN: Grid Mapper – a routing tool for finding safe, fun ways through cities",
+              "url": "https://gridmapper.cc/",
+              "created_at": "2025-11-11T16:42:47+00:00",
+              "month": "2025-11",
+              "hn_url": "https://news.ycombinator.com/item?id=45889446",
+              "source_url": "https://hn.algolia.com/api/v1/items/45889446",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "46943003",
+              "title": "MicroORM: TypeScript ORM Using Data Mapper, Unit of Work, Identity Map Patterns",
+              "url": "https://github.com/mikro-orm/mikro-orm",
+              "created_at": "2026-02-09T08:33:46+00:00",
+              "month": "2026-02",
+              "hn_url": "https://news.ycombinator.com/item?id=46943003",
+              "source_url": "https://hn.algolia.com/api/v1/items/46943003",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47298788",
+              "title": "Show HN: Mapstr – AI-powered codebase mapper CLI",
+              "url": "https://github.com/BATAHA22/mapstr",
+              "created_at": "2026-03-08T16:50:39+00:00",
+              "month": "2026-03",
+              "hn_url": "https://news.ycombinator.com/item?id=47298788",
+              "source_url": "https://hn.algolia.com/api/v1/items/47298788",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47358035",
+              "title": "Show HN: Chrome extension for deterministic web automation (Open Source)",
+              "url": "https://github.com/copycat-main/web-sop-mapper",
+              "created_at": "2026-03-12T22:17:11+00:00",
+              "month": "2026-03",
+              "hn_url": "https://news.ycombinator.com/item?id=47358035",
+              "source_url": "https://hn.algolia.com/api/v1/items/47358035",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "47658386",
+              "title": "Show HN: Reverse-engineered the FPGA bitstream using Claude Code",
+              "url": "https://github.com/14sea/Cyclone_CRAM_Mapper",
+              "created_at": "2026-04-06T08:48:33+00:00",
+              "month": "2026-04",
+              "hn_url": "https://news.ycombinator.com/item?id=47658386",
+              "source_url": "https://hn.algolia.com/api/v1/items/47658386",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48262981",
+              "title": "Code-mapper: Free CLI tool to reduce LLM token usage on any codebases",
+              "url": "https://github.com/damien220/code-mapper",
+              "created_at": "2026-05-25T02:49:19+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48262981",
+              "source_url": "https://hn.algolia.com/api/v1/items/48262981",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48283258",
+              "title": "NASA's Geostationary Lightning Mapper contract (Lockheed, 2007-2039) receives",
+              "url": "https://www.usaspending.gov/award/23030/",
+              "created_at": "2026-05-26T17:56:15+00:00",
+              "month": "2026-05",
+              "hn_url": "https://news.ycombinator.com/item?id=48283258",
+              "source_url": "https://hn.algolia.com/api/v1/items/48283258",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48577215",
+              "title": "IO_uring, NVMe and Other Block and Device Mapper Changes Merged for Linux 7.2",
+              "url": "https://www.phoronix.com/news/Linux-7.2-Storage",
+              "created_at": "2026-06-17T21:32:11+00:00",
+              "month": "2026-06",
+              "hn_url": "https://news.ycombinator.com/item?id=48577215",
+              "source_url": "https://hn.algolia.com/api/v1/items/48577215",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "48614229",
+              "title": "Show HN: Codeflowmap – map a codebase's read/write/auth data flows",
+              "url": "https://github.com/man-consult/code-mapper",
+              "created_at": "2026-06-20T23:49:07+00:00",
+              "month": "2026-06",
+              "hn_url": "https://news.ycombinator.com/item?id=48614229",
+              "source_url": "https://hn.algolia.com/api/v1/items/48614229",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49211921",
+              "title": "An all-sky map of half a million supermassive black holes",
+              "url": "https://www.sdss.org/black-hole-mapper-release-20/",
+              "created_at": "2026-08-07T15:24:53+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49211921",
+              "source_url": "https://hn.algolia.com/api/v1/items/49211921",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49433909",
+              "title": "Linux 7.3 Device Mapper Sees Many Fixes, Including Code Cleanups by Claude Opus",
+              "url": "https://www.phoronix.com/news/Linux-7.3-Device-Mapper",
+              "created_at": "2026-08-25T13:40:18+00:00",
+              "month": "2026-08",
+              "hn_url": "https://news.ycombinator.com/item?id=49433909",
+              "source_url": "https://hn.algolia.com/api/v1/items/49433909",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49758959",
+              "title": "Show HN: vNetMap – A zero-knowledge E2E encrypted network topology mapper",
+              "url": "",
+              "created_at": "2026-09-18T19:21:59+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49758959",
+              "source_url": "https://hn.algolia.com/api/v1/items/49758959",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49850400",
+              "title": "Show HN: VNetMap – A zero-knowledge E2E encrypted network topology mapper",
+              "url": "",
+              "created_at": "2026-09-25T21:45:39+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49850400",
+              "source_url": "https://hn.algolia.com/api/v1/items/49850400",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "49888377",
+              "title": "InputConfig: Free Controller Mapper for Mac",
+              "url": "https://inputconfig.com/",
+              "created_at": "2026-09-29T04:47:28+00:00",
+              "month": "2026-09",
+              "hn_url": "https://news.ycombinator.com/item?id=49888377",
+              "source_url": "https://hn.algolia.com/api/v1/items/49888377",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50069372",
+              "title": "Know Your Mapper",
+              "url": "https://github.com/altilunium/know-your-mapper",
+              "created_at": "2026-10-13T10:13:26+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50069372",
+              "source_url": "https://hn.algolia.com/api/v1/items/50069372",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50163117",
+              "title": "Show HN: Axes Test – Client-side multi-axis political spectrum mapper",
+              "url": "https://12axestest.org",
+              "created_at": "2026-10-20T08:49:26+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50163117",
+              "source_url": "https://hn.algolia.com/api/v1/items/50163117",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50215363",
+              "title": "TypeScript 7.1 content mappers made type checks 20× faster",
+              "url": "https://ismail.karsli.net/blog/typesql-content-mappers/",
+              "created_at": "2026-10-23T21:09:24+00:00",
+              "month": "2026-10",
+              "hn_url": "https://news.ycombinator.com/item?id=50215363",
+              "source_url": "https://hn.algolia.com/api/v1/items/50215363",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50326248",
+              "title": "RPG Mapper – Mapping Software for Classic RPGs and Tabletop Adventures",
+              "url": "https://www.amigalove.com/viewtopic.php?t=3077",
+              "created_at": "2026-11-01T14:52:19+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50326248",
+              "source_url": "https://hn.algolia.com/api/v1/items/50326248",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50338160",
+              "title": "United Nations Mappers",
+              "url": "https://maps.un.org/community",
+              "created_at": "2026-11-02T15:28:26+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50338160",
+              "source_url": "https://hn.algolia.com/api/v1/items/50338160",
+              "reason": "Candidate: exact-word title/URL search"
+            },
+            {
+              "id": "50440563",
+              "title": "A JSONSchema content mapper for TypeScript 7.1beta",
+              "url": "https://github.com/nfroidure/json-schema-content-mapper",
+              "created_at": "2026-11-10T14:04:28+00:00",
+              "month": "2026-11",
+              "hn_url": "https://news.ycombinator.com/item?id=50440563",
+              "source_url": "https://hn.algolia.com/api/v1/items/50440563",
+              "reason": "Candidate: exact-word title/URL search"
+            }
+          ],
+          "broad_story_count": 38,
           "broad_monthly_counts": [
             0,
+            3,
+            0,
+            1,
+            3,
+            4,
+            3,
+            2,
+            1,
+            1,
+            0,
+            1,
             0,
             0,
+            1,
+            2,
+            1,
+            2,
+            2,
             0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            2,
+            3,
+            3,
+            3
           ],
           "broad_query_sources": [
+            "https://hn.algolia.com/api/v1/search_by_date?query=Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenOrienteering+Mapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
             "https://hn.algolia.com/api/v1/search_by_date?query=github.com%2FOpenOrienteering%2Fmapper&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone"
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenOrienteering+Mapper&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-08T09:09:02.702453+00:00"
+        "collected_at": "2026-12-23T22:33:15.001322+00:00"
       },
       "status": "ok"
     },
@@ -1165446,30 +1166982,32 @@
   },
   "budget": {
     "utc_date": "2026-12-23",
-    "requests_used": 4,
+    "requests_used": 10,
     "limit": 160,
     "paused": false,
-    "projects_used": 2,
+    "projects_used": 4,
     "project_limit": 50,
     "attempted_urls": [
       "https://github.com/m-dohmen/opentoolbox",
-      "https://github.com/planck812/opentoolbox"
+      "https://github.com/planck812/opentoolbox",
+      "https://github.com/augani/openreel-video",
+      "https://github.com/openorienteering/mapper"
     ],
     "lane_projects": {
       "new": 2,
-      "refresh": 0,
+      "refresh": 2,
       "continuation": 0
     },
     "lane_requests": {
       "new": 4,
-      "refresh": 0,
+      "refresh": 6,
       "continuation": 0
     }
   },
   "selection_report": {
     "catalog_projects": 636,
-    "due_projects": 0,
-    "attempted_projects": 0,
+    "due_projects": 2,
+    "attempted_projects": 2,
     "current_window_projects": 636,
     "never_attempted_projects": 0
   },
@@ -1166763,6 +1168301,10 @@
     },
     "https://github.com/sindresorhus/open": {
       "observation": "2c72f82c40830da5744cdfd746f0a18ba543c5b7ff6e31855d105b05339391c2",
+      "monthly_maximum": 608
+    },
+    "https://github.com/openorienteering/mapper": {
+      "observation": "2d8559495a2ad0864d532504f6050a00780837442c9c526ea058e488e4b7db5d",
       "monthly_maximum": 608
     }
   }

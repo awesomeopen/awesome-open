@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-23T15:57:46Z",
+  "collected_at": "2026-12-23T22:33:43Z",
   "method_version": "1",
   "provider_retry_after": {
-    "languages": "2026-12-23T16:57:46Z",
-    "release": "2026-12-23T16:57:46Z",
+    "languages": null,
+    "release": null,
     "scorecard": null
   },
   "repositories": {
@@ -12522,14 +12522,14 @@
     "kali-prem/openfilmora": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T18:52:46Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"754236d3ee4dc19e5f17166def58a3153d1cc0f8164c13e0ee3a17cf4dde57b1\"",
+        "etag": "\"5872378542c9fe84ae6ab8ea22f480b808bf8858611f793acf69b3eee787ca56\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-13T18:52:46Z",
-          "observed_at": "2026-12-13T18:52:46Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -12539,7 +12539,7 @@
             "Shell": 67
           }
         },
-        "last_success_at": "2026-12-13T18:52:46Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/kali-prem/openfilmora/languages",
         "status": "available",
@@ -14282,16 +14282,30 @@
     },
     "m-dohmen/opentoolbox": {
       "languages": {
-        "checked_at": null,
+        "check_time_precision": "second",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": null,
-        "fetch_status": "not_checked",
-        "http_status": null,
-        "last_good": null,
-        "last_success_at": null,
+        "etag": "\"d77e2d84c27ded86df9a304989817cdcba14e377b1fafc386502557123e67ae5\"",
+        "fetch_status": "ok",
+        "http_status": 200,
+        "last_good": {
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
+          "source_commit": null,
+          "tool_commit": null,
+          "tool_version": null,
+          "value": {
+            "CSS": 65939,
+            "HTML": 2947,
+            "JavaScript": 1343198,
+            "Shell": 12039
+          }
+        },
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/m-dohmen/opentoolbox/languages",
-        "status": "pending"
+        "status": "available",
+        "success_time_precision": "second"
       },
       "release": {
         "check_time_precision": "second",
@@ -17607,7 +17621,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -17672,7 +17686,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -17729,7 +17743,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -17863,7 +17877,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -18142,7 +18156,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -18223,7 +18237,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -18290,7 +18304,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -18364,7 +18378,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -18604,7 +18618,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -19244,7 +19258,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -19319,7 +19333,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -19835,7 +19849,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -19904,7 +19918,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -19919,14 +19933,14 @@
     "openapitools/openapi-generator": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"b3c7e180ae171dee20a8211c031e63105fb44da4db7f506a738a5275471d5151\"",
+        "etag": "\"f703400a1c4162ab7ea4a11779bf39ccc54971db055b5b47f8c9a0955bfdf874\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -19946,9 +19960,9 @@
             "HTML": 5382,
             "Handlebars": 51801,
             "Haskell": 11667,
-            "Java": 16001699,
-            "JavaScript": 37097,
-            "Kotlin": 261006,
+            "Java": 16495555,
+            "JavaScript": 38153,
+            "Kotlin": 261147,
             "Nix": 529,
             "PHP": 5270,
             "Python": 28304,
@@ -19960,7 +19974,7 @@
             "TypeScript": 247386
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openapitools/openapi-generator/languages",
         "status": "available",
@@ -20097,27 +20111,27 @@
     "openapoc/openapoc": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"41ad3a866a6d6f7633976c7db59a5a0b22b3da54eeb1a192121b46b2d8d1ac4f\"",
+        "etag": "\"a49ce9015341919e5641b74cba3c2ab5e682a2148598df1eb0205395abb61d43\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "C": 18710,
-            "C++": 4477571,
-            "CMake": 48506,
+            "C++": 4484173,
+            "CMake": 48917,
             "NSIS": 15356,
             "Shell": 2578,
             "XSLT": 1405
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openapoc/openapoc/languages",
         "status": "available",
@@ -20151,7 +20165,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -20166,14 +20180,14 @@
     "openarena/engine": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"b63e66822e8e19aea0980864463c41730091a320671c77d8c6790abaaaae72af\"",
+        "etag": "\"8155e678bb1e8c11c30e24ad697e6ab7fc7a52e87961b71b6614a832f05751ca\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -20196,7 +20210,7 @@
             "Yacc": 4247
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openarena/engine/languages",
         "status": "available",
@@ -20217,7 +20231,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -20232,33 +20246,33 @@
     "openartifact/openartifact": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"5b24612d6a0746e15e6b64c1111d265093a64e6885c872d9838795f1e582413d\"",
+        "etag": "\"1911df59baf6b6dffdc81677d0f57143b14b00f1371f6ffdb775ea24ad8c69d8\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "C": 2034,
             "CSS": 7124,
-            "Dockerfile": 8337,
-            "Go": 20649306,
+            "Dockerfile": 11884,
+            "Go": 21475771,
             "HTML": 4127,
             "JavaScript": 13586,
-            "Makefile": 10923,
-            "PLpgSQL": 260848,
-            "Python": 4676,
-            "Shell": 179773,
-            "TypeScript": 3061765,
-            "Vue": 1340687
+            "Makefile": 11185,
+            "PLpgSQL": 266038,
+            "Python": 5443,
+            "Shell": 207559,
+            "TypeScript": 3220159,
+            "Vue": 1391937
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openartifact/openartifact/languages",
         "status": "available",
@@ -20410,29 +20424,29 @@
     "openartifactsai/open-artifacts": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T18:52:46Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"f9fd5e21d2ca355e972bb7581a46a2cdc84411a6654bb3da4b1fd35aaf3d78af\"",
+        "etag": "\"3a3719dcd72424274a173168da8873ec97686b60eb17175084217973744b387a\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-13T18:52:46Z",
-          "observed_at": "2026-12-13T18:52:46Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "CSS": 687764,
+            "CSS": 714895,
             "Dockerfile": 3641,
-            "HTML": 79757,
-            "JavaScript": 6068459,
-            "Python": 80225,
-            "Rust": 4409934,
-            "Shell": 6993,
-            "TypeScript": 63872672
+            "HTML": 88416,
+            "JavaScript": 8106698,
+            "Python": 86585,
+            "Rust": 4410420,
+            "Shell": 9970,
+            "TypeScript": 73095226
           }
         },
-        "last_success_at": "2026-12-13T18:52:46Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openartifactsai/open-artifacts/languages",
         "status": "available",
@@ -20481,14 +20495,14 @@
     "openbabel/openbabel": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"53dad297b7f3069ee96cec15077fa9e1d696739fa5922941333a8735bd0e85f7\"",
+        "etag": "\"1bf5e51219ab0fffa953394ee3865fc30cb8df77f64b999702c6d858db6a71a6\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -20512,7 +20526,7 @@
             "XSLT": 775
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openbabel/openbabel/languages",
         "status": "available",
@@ -20644,29 +20658,29 @@
     "openbankproject/obp-api": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"a184b139dd96ff6449e0bca26b293c6dc100833a59f8e497ab8937cfb8960916\"",
+        "etag": "\"e8ba02ceb61f02641490a5e4ca96404aedc537e4f5113e2262042a2862d052d7\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "Dockerfile": 1120,
-            "Java": 981,
+            "Java": 34062,
             "JavaScript": 1344,
             "PLpgSQL": 17570,
             "Python": 134618,
-            "Scala": 24839257,
-            "Shell": 119478,
-            "TSQL": 910801
+            "Scala": 25743420,
+            "Shell": 122027,
+            "TSQL": 915934
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openbankproject/obp-api/languages",
         "status": "available",
@@ -20687,7 +20701,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -20702,14 +20716,14 @@
     "openbao/openbao": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"bb74f185556e04e166c0503f5d2528e358f67cd4b267f6fb15054698fc0c0403\"",
+        "etag": "\"dd0727c1f2844d0a4c0b800169d5efd3e3838baf3a61b1402fe95a8d6d14334e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -20717,20 +20731,20 @@
             "CSS": 10268,
             "Dockerfile": 5699,
             "Emacs Lisp": 151,
-            "Go": 15747022,
+            "Go": 15782507,
             "Go Template": 1523,
             "HCL": 46968,
             "HTML": 3141,
             "Handlebars": 814681,
-            "JavaScript": 2700953,
-            "MDX": 3585284,
+            "JavaScript": 2703533,
+            "MDX": 3608491,
             "Makefile": 25800,
             "SCSS": 141298,
             "Shell": 52209,
             "TypeScript": 157213
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openbao/openbao/languages",
         "status": "available",
@@ -20882,14 +20896,14 @@
     "openbionics/prosthetic-hands": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"2bd306b28aa10a277d814c940f17dea5ea737085abc845891a56c9393d0ee8bb\"",
+        "etag": "\"2cf177cee052c9084542e22ca1eb04fd5685d4cac6fbc97938a5e18774932e89\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -20900,7 +20914,7 @@
             "TeX": 114686
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openbionics/prosthetic-hands/languages",
         "status": "available",
@@ -20921,7 +20935,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -20936,20 +20950,20 @@
     "openbmc/openbmc": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"ea1dc08121ab4f0a90bb35506179b27b6b79d1e69c80cb9025728d739414d07f\"",
+        "etag": "\"9ea5f1fa23cd5faeea0dccf3d4dfaa3d817fcc227013a0b8f91b44aca2aaec7a\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "Awk": 205,
-            "BitBake": 11596701,
+            "BitBake": 11602941,
             "C": 488642,
             "C++": 10507,
             "CMake": 9801,
@@ -20971,12 +20985,12 @@
             "Python": 9152504,
             "Roff": 157435,
             "Rust": 1409,
-            "Shell": 2434804,
+            "Shell": 2507860,
             "TypeScript": 1673,
             "sed": 638
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openbmc/openbmc/languages",
         "status": "available",
@@ -21108,14 +21122,14 @@
     "openboard-org/openboard": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"5eabae540c005f1eccafc80411d2b881b78490e6679637fcddfad19d3c378d07\"",
+        "etag": "\"da175848f89ad04249a6714d3e4fffb45abeab1213a8da347292d57366ba8f75\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21136,7 +21150,7 @@
             "Shell": 44552
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openboard-org/openboard/languages",
         "status": "available",
@@ -21170,7 +21184,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -21185,14 +21199,14 @@
     "openboxes/openboxes": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"083794f514a576949833381c08c27d88079e63f2dd90ebcb025fe2c90ab5ad4c\"",
+        "etag": "\"ec63dc834772b1ffd56a47f6a791b445649891dcce256ebede5722538eaa626b\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21201,15 +21215,15 @@
             "CSS": 277402,
             "CoffeeScript": 1234,
             "Dockerfile": 1112,
-            "Groovy": 11045978,
+            "Groovy": 11046217,
             "HTML": 37107,
-            "JavaScript": 4327779,
+            "JavaScript": 4334155,
             "Less": 1654,
             "SCSS": 148498,
             "Shell": 6117
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openboxes/openboxes/languages",
         "status": "available",
@@ -21341,14 +21355,14 @@
     "openbq-org/openbb": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"4415f9eeeabfb5cb4f6d2ec7532b610f805ead0d624533e8499204fd183d6f27\"",
+        "etag": "\"ae0b2382dd993e08989fb2479f49a3fbd9737d0bb6ec634bc3a145919a61713e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21356,7 +21370,7 @@
             "Python": 30759909
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openbq-org/openbb/languages",
         "status": "available",
@@ -21390,7 +21404,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -21405,20 +21419,20 @@
     "opencarlink-cmd/opencarlink": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"fe22031af070a55aee35bc78db017b1a3e70af9048d4e883943841c225fb8a6f\"",
+        "etag": "\"c14b69540f1ba3fc0ef6b81bcac38c55659e6c5af7d402055545d91cd17aeb19\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {}
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/opencarlink-cmd/opencarlink/languages",
         "status": "available",
@@ -21439,7 +21453,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -21454,31 +21468,31 @@
     "opencart/opencart": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"64222f741b36c05342a81bf620ed64c99b40ca38d0389cd52968c3b9141073c1\"",
+        "etag": "\"09562ae11688e4e35d006fbda8f0089aca4f69d8161a8b5f4daaaacf6114d6e4\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "CSS": 595226,
             "Dockerfile": 6300,
-            "HTML": 161392,
-            "JavaScript": 4072957,
+            "HTML": 167604,
+            "JavaScript": 4066240,
             "Makefile": 6018,
-            "PHP": 5125113,
-            "SCSS": 398347,
+            "PHP": 5125776,
+            "SCSS": 737463,
             "Shell": 6807,
             "Twig": 1307100,
             "TypeScript": 2351
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/opencart/opencart/languages",
         "status": "available",
@@ -21610,14 +21624,14 @@
     "opencfp/opencfp": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"419c18e3332cec167a4100d6cd506abf41199dd791021d3b3a80709aa3634ff1\"",
+        "etag": "\"c6863d8cccd5d3e4f8e9274fbbd8898124896aff2b1fe62f6b84f8766050d697\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21632,7 +21646,7 @@
             "Twig": 84200
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/opencfp/opencfp/languages",
         "status": "available",
@@ -21764,36 +21778,39 @@
     "openchamber/openchamber": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"1a9737c2fad7dbc1ddc57a6d03dfd901270e325324e8dd0dcfcced03ce04f7c8\"",
+        "etag": "\"d446731bb6a229fc1796592305fa25b51ae9832ea6616dab8e46a5c8532cc4a0\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
+            "Batchfile": 433,
             "C": 4844,
-            "CSS": 222411,
-            "Dockerfile": 3249,
-            "HTML": 201553,
-            "Java": 234125,
-            "JavaScript": 16633651,
-            "MDX": 7048119,
-            "NSIS": 1619,
-            "Nix": 30812,
+            "CSS": 235200,
+            "Dockerfile": 3465,
+            "HTML": 212588,
+            "Java": 298957,
+            "JavaScript": 19142812,
+            "MDX": 7253379,
+            "NSIS": 14184,
+            "Nix": 30953,
+            "Objective-C++": 6101,
+            "Python": 117415,
             "Ruby": 2421,
-            "Rust": 6705,
-            "Shell": 49230,
-            "Swift": 151319,
-            "TypeScript": 72535230,
+            "Rust": 8037,
+            "Shell": 58999,
+            "Swift": 182234,
+            "TypeScript": 78967192,
             "Zig": 692
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openchamber/openchamber/languages",
         "status": "available",
@@ -21842,14 +21859,14 @@
     "opencharm-labs/opencharm": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"35f7a2b093de379da76b0b998dfcc46ec2f0fc1e95c1c5db775be8db323a0bd0\"",
+        "etag": "\"485e26a5b8a9ec195c38abb6e845c03aa7616c72b9d39b9d57fd03e48a783440\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21866,7 +21883,7 @@
             "TypeScript": 929635
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/opencharm-labs/opencharm/languages",
         "status": "available",
@@ -21900,7 +21917,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -21915,14 +21932,14 @@
     "openchemistry/openchemistry": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"35c476a1e121f6b7324f69aea20f638d8ae058be63e2f929037d224a565f4fad\"",
+        "etag": "\"8341b02a4572c33baec98f2d9a91d8259a32abe5ddd4be5bbca0a1cd1321e3c2\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21932,7 +21949,7 @@
             "Python": 12562
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openchemistry/openchemistry/languages",
         "status": "available",
@@ -21953,7 +21970,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -21968,14 +21985,14 @@
     "openchoice-team/openliterature": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"e1a0a353e0b5d7b56d8ef60db6982bd8a9294c4ee4b328e67ddf9fd79f8088fe\"",
+        "etag": "\"9009337b2c9a3990ab56678a177af82bb2dbfe487e7abf566bdd81b7e6383541\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -21988,7 +22005,7 @@
             "TypeScript": 379554
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openchoice-team/openliterature/languages",
         "status": "available",
@@ -22009,7 +22026,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22024,11 +22041,11 @@
     "openchoreo/openchoreo": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
-        "error": null,
-        "etag": "\"8f15c13c451d24a752c9390135f9a1a3ace0e89dfd42e8dc0372be425f416942\"",
-        "fetch_status": "ok",
-        "http_status": 200,
+        "checked_at": "2026-12-23T22:33:43Z",
+        "error": "redirect_requires_review",
+        "etag": null,
+        "fetch_status": "error",
+        "http_status": 301,
         "last_good": {
           "fetched_at": "2026-12-12T00:50:07Z",
           "observed_at": "2026-12-12T00:50:07Z",
@@ -22050,7 +22067,7 @@
         "last_success_at": "2026-12-12T00:50:07Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openchoreo/openchoreo/languages",
-        "status": "available",
+        "status": "stale",
         "success_time_precision": "second"
       },
       "release": {
@@ -22199,39 +22216,39 @@
     "openclaw/openclaw": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"44ed769ea87a6b036aabdea12711c72514066c53be83e7ead57d1772e8232364\"",
+        "etag": "\"ab89f65e6dcb54bfb03b52926833b3f0d50a492d98680b2df4c9c6fdb02afea1\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "AppleScript": 2650,
-            "C": 67466,
-            "CSS": 2932953,
-            "Dockerfile": 48442,
-            "Go": 321819,
-            "HTML": 107131,
-            "JavaScript": 12932512,
-            "Kotlin": 10933485,
+            "C": 65469,
+            "CSS": 2650571,
+            "Dockerfile": 49351,
+            "Go": 296461,
+            "HTML": 102245,
+            "JavaScript": 12014972,
+            "Kotlin": 11634457,
             "Objective-C": 16250,
             "PLpgSQL": 50300,
-            "PowerShell": 126086,
-            "Python": 1428972,
+            "PowerShell": 126762,
+            "Python": 1360337,
             "QML": 24912,
-            "Ruby": 148153,
-            "Rust": 2328798,
-            "Shell": 3162116,
-            "Swift": 27278935,
-            "TypeScript": 495575400
+            "Ruby": 148816,
+            "Rust": 2335003,
+            "Shell": 3164233,
+            "Swift": 29262119,
+            "TypeScript": 503035915
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openclaw/openclaw/languages",
         "status": "available",
@@ -22265,7 +22282,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22280,14 +22297,14 @@
     "openclinica/openclinica": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"fc9069cdcdbb16f65c844b4a84f36c189daf166f6ec459bd109479736c5935c3\"",
+        "etag": "\"608d870051722d741a6001d67300e0b8040224324d95aa0df4bfc635ad378db7\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -22303,7 +22320,7 @@
             "XSLT": 640578
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openclinica/openclinica/languages",
         "status": "available",
@@ -22337,7 +22354,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22352,26 +22369,26 @@
     "openclonk/openclonk": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-13T18:52:46Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"7de5fddde5b4f75b83c3b434d9112cb8d2b5edd56e3765563149accb8f91fcdb\"",
+        "etag": "\"a4af60e98f85861f7d4c37fa6689d5a4fb69919eac19acce611f7963d085ad83\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-13T18:52:46Z",
-          "observed_at": "2026-12-13T18:52:46Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "Batchfile": 70,
-            "C": 4374055,
-            "C++": 7721849,
-            "CMake": 89569,
-            "CSS": 2902,
-            "GLSL": 22305,
-            "HTML": 2982,
-            "JavaScript": 131309,
+            "C": 4438343,
+            "C++": 7809145,
+            "CMake": 89905,
+            "CSS": 3264,
+            "GLSL": 24205,
+            "HTML": 3056,
+            "JavaScript": 135313,
             "Makefile": 2710,
             "NSIS": 31979,
             "Nix": 1518,
@@ -22379,11 +22396,11 @@
             "Objective-C++": 4850,
             "PHP": 34835,
             "PowerShell": 2031,
-            "Python": 260333,
+            "Python": 263628,
             "Shell": 22067
           }
         },
-        "last_success_at": "2026-12-13T18:52:46Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openclonk/openclonk/languages",
         "status": "available",
@@ -22404,7 +22421,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22480,7 +22497,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22552,7 +22569,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22611,7 +22628,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22860,7 +22877,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -22935,7 +22952,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23020,7 +23037,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23093,7 +23110,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23159,7 +23176,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23414,7 +23431,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23639,7 +23656,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23778,7 +23795,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23920,7 +23937,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -23991,7 +24008,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -24060,7 +24077,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -24416,7 +24433,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -24623,7 +24640,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -24855,7 +24872,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25152,7 +25169,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25606,7 +25623,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25685,7 +25702,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25755,7 +25772,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25809,7 +25826,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25886,7 +25903,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25959,7 +25976,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-09T14:26:09Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -35461,30 +35478,30 @@
     "openstrand-mod/openstrand": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"4ec75ecc194d7ceb0f41d4d49214b41f4dd7c2132fe087b82f81971854396afb\"",
+        "etag": "\"660fe0781deab909039b92c6c66945cdab574f15caa3789f0f05ea2afeba8572\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "C": 51243,
-            "C++": 13641904,
+            "C": 335482,
+            "C++": 25727742,
             "CSS": 418,
             "HTML": 999,
-            "JavaScript": 43748,
-            "Makefile": 297572,
-            "PowerShell": 7509,
-            "Python": 5744930,
-            "Shell": 65864
+            "JavaScript": 43980,
+            "Makefile": 442289,
+            "PowerShell": 14448,
+            "Python": 9202091,
+            "Shell": 69609
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/openstrand-mod/openstrand/languages",
         "status": "available",
@@ -39531,14 +39548,14 @@
     "orlyjamie/openxor": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"ae0f59733f91b1fd635545b093119fdb081276d0fb948b2a6bb06b5ae225de88\"",
+        "etag": "\"ce1bf5c53e2fee5f245139cebc8723634f01c497cb65acde3a4b0185f550671b\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -39550,7 +39567,7 @@
             "Shell": 8538
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/orlyjamie/openxor/languages",
         "status": "available",
@@ -40378,16 +40395,32 @@
     },
     "planck812/opentoolbox": {
       "languages": {
-        "checked_at": null,
+        "check_time_precision": "second",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": null,
-        "fetch_status": "not_checked",
-        "http_status": null,
-        "last_good": null,
-        "last_success_at": null,
+        "etag": "\"c4d182d711031af03d725047815326e808d60000385ee90a33ef1c3b84bc6dc4\"",
+        "fetch_status": "ok",
+        "http_status": 200,
+        "last_good": {
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
+          "source_commit": null,
+          "tool_commit": null,
+          "tool_version": null,
+          "value": {
+            "CSS": 42244,
+            "HTML": 1947,
+            "JavaScript": 56782,
+            "Rust": 751419,
+            "TypeScript": 1027864,
+            "Vue": 933310
+          }
+        },
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/planck812/opentoolbox/languages",
-        "status": "pending"
+        "status": "available",
+        "success_time_precision": "second"
       },
       "release": {
         "check_time_precision": "second",
@@ -46445,7 +46478,7 @@
       },
       "release": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-22T14:29:32Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46473,14 +46506,14 @@
     "ysetbon/openstrandstudio": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:50:07Z",
+        "checked_at": "2026-12-23T22:33:43Z",
         "error": null,
-        "etag": "\"5cce746d949d051fb84e79d4e834243606e022bccad6eb87dd4abd7709ecf1b9\"",
+        "etag": "\"5b8c3b491abe8e6893b52404d778abb265a0919a4bc1330d50946110cc6c6ebe\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-12T00:50:07Z",
-          "observed_at": "2026-12-12T00:50:07Z",
+          "fetched_at": "2026-12-23T22:33:43Z",
+          "observed_at": "2026-12-23T22:33:43Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -46492,11 +46525,11 @@
             "JavaScript": 17178,
             "PowerShell": 465,
             "Procfile": 23,
-            "Python": 8330153,
-            "Shell": 5053966
+            "Python": 9272732,
+            "Shell": 5054318
           }
         },
-        "last_success_at": "2026-12-12T00:50:07Z",
+        "last_success_at": "2026-12-23T22:33:43Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/ysetbon/openstrandstudio/languages",
         "status": "available",
@@ -46980,5 +47013,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "8f91fad07198cb4508efdbedd4156054ac2ab18d"
+  "source_sha": "d011df41649dc76e1cd42e14e9be9ea48d58248a"
 }
