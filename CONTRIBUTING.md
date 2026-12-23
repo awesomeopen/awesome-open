@@ -109,7 +109,17 @@ Review captures default to full coverage. With a verified Git base, changes conf
 
 Both PRs and main pushes retain the `test` job. A verified change confined to `AGENTS.md`, `CONTRIBUTING.md`, or Markdown under `automation/`, `brand/decisions/` and `brand/studies/` skips browser installation and execution; offline tests and preview builds still run. Missing Git comparisons fall back to full browser coverage. Other Markdown, including `README.source.md` and site documentation, runs browser checks. The workflow caches locked npm/Chromium dependencies and permalink QR SVGs. It uses a loopback preview, read-only repository access and no deployment credentials.
 
-For the same browser check locally, install those dependencies, serve the generated site as above, then run `SITE_URL=http://127.0.0.1:8000 npm run test:browser`. `CHROMIUM_PATH` can select an installed browser. Use `--base <exact-commit-sha>` with the Python runner for conservative selection, or `--full-capture` for exhaustive review PNGs. `--suite footer` runs a focused diagnostic group; its report is partial and cannot satisfy the aggregate check. Screenshots go under `tmp/site-qa/` with fixed viewports, pixel scale, light theme, reduced motion and loaded fonts. Browser QA is separate from the network-free unit suite; dependency installation requires network access.
+For the same browser check locally, install those dependencies and build the production site and design previews used by CI:
+
+```sh
+CATALOG_SOURCE_SHA=$(git rev-parse HEAD)
+python3 scripts/build_site.py --output tmp/site --source-sha "$CATALOG_SOURCE_SHA" --production --qr-cache tmp/qr-cache
+python3 scripts/check_budget.py tmp/site
+python3 scripts/build_exhibition_preview.py --output tmp/site
+python3 scripts/build_jar_preview.py --output tmp/site
+```
+
+For PR comparison captures, fetch the exact base commit and run `python3 scripts/build_specimen_bounds_control.py --base <exact-base-sha> --site tmp/site`. Serve `tmp/site` as above, then run `SITE_URL=http://127.0.0.1:8000 SITE_SOURCE_SHA="$CATALOG_SOURCE_SHA" PR_HEAD_SHA="$CATALOG_SOURCE_SHA" npm run test:browser` in the same shell. `CHROMIUM_PATH` can select an installed browser. Use `--base <exact-commit-sha>` with the Python runner for conservative selection, or `--full-capture` for exhaustive review PNGs. `--suite footer` runs a focused diagnostic group; its report is partial and cannot satisfy the aggregate check. Screenshots go under `tmp/site-qa/` with fixed viewports, pixel scale, light theme, reduced motion and loaded fonts. Browser QA is separate from the network-free unit suite; dependency installation requires network access.
 
 ### Genus Open field-guide edition
 
