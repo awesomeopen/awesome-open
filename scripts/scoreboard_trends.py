@@ -74,7 +74,6 @@ def svg_chart(title, months, values, unit, releases=(), captured_dates=None, ste
     for published, label in releases:
         month = published[:7]
         if month in months:
-            i = months.index(month)
             out.append(f'<path class="score-release" d="M{x_date(utc_day(published)):.2f} {top} V{bottom}"><title>{escape(label)} · {escape(published)}</title></path>')
     out.append('</svg>')
     return ''.join(out)
