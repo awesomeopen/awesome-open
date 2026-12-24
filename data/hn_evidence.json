@@ -28,7 +28,7 @@
     "2026-10",
     "2026-11"
   ],
-  "refreshed_utc_date": "2026-12-23",
+  "refreshed_utc_date": "2026-12-24",
   "metric": "Deduplicated HN story submissions per UTC month. Search coverage is best-effort and depends on the HN Algolia index.",
   "eligibility": {
     "minimum_stories": 6,
@@ -1166981,26 +1166981,21 @@
     }
   },
   "budget": {
-    "utc_date": "2026-12-23",
-    "requests_used": 10,
+    "utc_date": "2026-12-24",
+    "requests_used": 0,
     "limit": 160,
     "paused": false,
-    "projects_used": 4,
+    "projects_used": 0,
     "project_limit": 50,
-    "attempted_urls": [
-      "https://github.com/augani/openreel-video",
-      "https://github.com/m-dohmen/opentoolbox",
-      "https://github.com/openorienteering/mapper",
-      "https://github.com/planck812/opentoolbox"
-    ],
+    "attempted_urls": [],
     "lane_projects": {
-      "new": 2,
-      "refresh": 2,
+      "new": 0,
+      "refresh": 0,
       "continuation": 0
     },
     "lane_requests": {
-      "new": 4,
-      "refresh": 6,
+      "new": 0,
+      "refresh": 0,
       "continuation": 0
     }
   },
