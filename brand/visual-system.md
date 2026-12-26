@@ -30,7 +30,6 @@ container treatment; specimens keep FOSSoligy's drawing rule.
 Colored jar lighting is decorative, not a status classification. This specific
 approved component takes precedence over generic “no glow” guidance.
 
-The header combines the botanical mark, Awesome Open* wordmark and compact search.
 Typing filters; search submit jumps to the first result. Two crack stages lead to
 inspection on the third click, which restores the glass. Preserve the calmer first
 crack stage. Native navigation remains available.
@@ -42,8 +41,7 @@ row. HN states its two-year window in the popup. GitHub star history shows its a
 month range and a visible stale label when awaiting the current window or after
 a failed refresh; its popup retains fetch date and source. Repository departure
 links name recognized hosts; homepage and unrecognized destinations use “Explore [name]”. ID tooltips name the identifier type: “Registry ID” and
-“Folio number”. These four refinements were initially present only in the private
-Sites output; this PR restores them to the generator.
+“Folio number”.
 
 Collapsed ledger numbers show the current visible result position, starting at 001
 and updating with sorting and filtering. Expanded Folio and Field notes numbers
@@ -63,7 +61,7 @@ Verify copy and evidence changes in the ledger and the static record pages.
 The specimen cabinet opens with its search under a mist heading that states its
 purpose, and the Catalog carries the WebMCPlet corner button, "Search" over "WebMCPlet",
 in the cabinet button's layout and Prussian ([B-PR304-01](decisions/B-PR304-01.md),
-[B-PR335-01](decisions/B-PR335-01.md), proposed). Details are
+[B-PR335-01](decisions/B-PR335-01.md)). Details are
 in the [guide](../site/RETRO-SCRAPERISM.md#experimental-cabinet). The cabinet opens from
 a scarlet corner button reading "n of 6", stacked above WebMCPlet's button
 ([B-PR333-01](decisions/B-PR333-01.md)).
@@ -105,11 +103,11 @@ changes check the relevant desktop/narrow states, keyboard/focus, reduced motion
 real asset paths and output modes. Record unavailable browser checks explicitly.
 Do not mark a reference “approved” merely because a build succeeds.
 
-## Icons (B-PR101-01, proposed)
+<a id="icons-b-pr101-01-proposed"></a>
+## Icons (B-PR101-01)
 
 Status, link, control and setup icons follow the [icon map](icons.md). Icons
-restate a visible evidence label and add no judgment of their own. No
-icon artwork is implemented yet. Icons are hand-written SVG, not
+restate a visible evidence label and add no judgment of their own. `rank.trophy` is implemented on Scoreboard rows and plate trophy links. Icons are hand-written SVG, not
 Speculative FOSSoligy drawings ([B-PR102-01](decisions/B-PR102-01.md)).
 
 ## Specimen plate for every record (B29)
@@ -127,8 +125,8 @@ departure on a Prussian band.
 - The illustration stands on a decorative contour “floor”, seeded by Registry ID and
   confined to the lower half. Contours encode no data. The floor is drawn only behind a
   transparent cut-out derivative so it never crosses the drawing.
-- Artwork retains its 627px canvas-width cap, shrinking to available width without
-  changing proportions (a 2:1 downscale for 1254px sources; some sources are 1024px).
+- Artwork caps at 440px in the Catalog pane and 627px on static records,
+  shrinking to available width without changing proportions.
   Stored subject bounds compact the vertical field with 8% source-height safety
   padding above and below; the full image remains rendered without clipping. The
   floor follows the subject baseline and the label stays with the specimen. Missing
@@ -140,7 +138,7 @@ departure on a Prussian band.
   software facts; no anchors are placed on the drawing.
 - The label sits directly below the illustration and is about as tall as its QR
   code: one line per fact at a tight leading, cut with an ellipsis
-  ([B-PR333-03](decisions/B-PR333-03.md)). It uses 65% width (a 320px minimum capped at available width for legibility),
+  ([B-PR333-03](decisions/B-PR333-03.md)). The Catalog label uses 100% width capped at 440px; static records use 65% (320px minimum capped at available width),
   white background, 1px rule border, 2px radius and 0.8 opacity. Links have no
   underline; the QR code has a 2px white border. Without artwork, the label stays
   in normal flow inside the plate.
@@ -158,13 +156,12 @@ departure on a Prussian band.
   boxes (1px Prussian border, 2px radius) on a mist panel, four below 1100px, one
   below 720px. Fixed rows and numbers: II / Repository record (stars, license,
   created, push; then the timeline), III / Observations & evidence (GitHub stars and
-  HN sparklines on a shared baseline, a reserved box, OpenSSF Scorecard), IV / Release
+  HN sparklines on a shared baseline, collection replay, OpenSSF Scorecard), IV / Release
   record, Repository languages, V / Where it runs, VI / Reviewed alternatives in thirds.
   Every box keeps its place and size without evidence and reads “Unknown”; only
   the alternatives row may be absent. Reasons, provider status, windows and sources
   open from a bare “i” in the box corner (native disclosure, one open at a time).
-  Reserved boxes are solid verdigris, decorative and hidden below 720px. Serif values
-  are 33px. Where it runs chips fill per line: amber run modes, trace install
+  Collection replay remains visible on mobile. Serif values are 33px. Where it runs chips fill per line: amber run modes, trace install
   methods, emerald platforms, with ink text.
 - Repository timeline: a literal timeline of creation, latest release and last push;
   one line, “Repository timeline: Unknown”, when no dates are known. A reviewed exact
@@ -215,20 +212,9 @@ existing paper token to keep text legible where art underlaps on narrow screens.
 
 ## Category illustrations
 
-The Catalog rail lists category names without illustrations
-([B-PR333-01](decisions/B-PR333-01.md)). The rules below describe the former Table of
-contents, which paired each category name with its transparent illustration at 48 CSS px. Keep the entire silhouette, a fixed image box and
-readable wrapping labels/counts inside the existing native disclosure. The
-adjacent text names the link; the image has empty alternative text. Preserve
-keyboard selection, current-category marking, narrow layouts and text-only
-fallbacks when a category has no artwork. The All link has no artwork placeholder.
-Use four columns on desktop, two at medium widths and one on mobile. On hover
-or keyboard focus, enlarge the icon to its native 104px canvas, clipped by its
-row without changing layout. Use local responsive derivatives and lazy loading.
-The ledger closing mark shows the selected category’s medium (207px) image; All
-or a category without artwork restores the 96px fruit. Keep the desktop name
-column capped at 240px (200px at medium widths), leaving descriptions the remaining
-space. Plate evidence headings read “Hacker News stories” and “GitHub stars”.
+The Catalog rail uses text category names and counts. The Observatory's selected
+category illustration follows the rule above; asset provenance stays in the
+[asset index](assets.md).
 
 ## Weekly jar occupants
 
@@ -281,8 +267,8 @@ See [the record](decisions/B-PR343-01.md) and `launch-video/README.md`.
 
 The top navigation omits GitHub. Repository vitals place creation before push;
 labels read “Repository push” and “GitHub release”. Close creation/push timestamps
-keep literal marker positions; creation text sits 8px left of its marker and is
-right aligned, while push text sits 8px right and is left aligned.
+keep literal marker positions; close endpoint labels share a bounded midpoint
+with a 16px gap ([#537](https://github.com/awesomeopen/awesome-open/pull/537)).
 Chart month ranges use non-breaking spaces around an en dash, without the
 “oldest at left” caption. Fetch dates remain in retrieval history; fresh metrics
 omit the observation sentence while stale/unavailable notices remain visible.
@@ -301,8 +287,7 @@ navigation and omits the scope and method blocks. Every edition uses the compact
 seven-column tray, with category metadata at 10px and -0.05em letter-spacing. Download draw records · Draw contract
 sits in the footer immediately above GitHub. The download lives at
 `/spotlight/draws.json`; the draw evidence contract and saved dates are unchanged.
-See [B-PR134-01](decisions/B-PR134-01.md). The catalog footer puts GitHub immediately before
-Top. Its shortened stars note follows the HN note; source evidence remains linked.
+See [B-PR134-01](decisions/B-PR134-01.md). The Catalog carries these links and data notes in About.
 
 The Catalog's evidence downloads include “Where it runs (data)” between
 Comparison evidence and Catalog JSON. It links to the combined approved setup
@@ -316,10 +301,8 @@ The Catalog omits the snapshot/setup explanation beneath Filters. Folded summari
 have no authored padding or minimum height at desktop or narrow widths; folio
 numbers retain 4px left padding ([B-PR128-01](decisions/B-PR128-01.md)).
 The “Explore” departure uses plain Prussian blue with decorative contours
-centered around its link (y=200 in the 1000 × 400 viewBox). The navy texture
-remains in the footer only. Asset pixels, filter semantics, contour styling and
-clipping are unchanged. See [B-PR129-01](decisions/B-PR129-01.md). The texture also
-fills the Catalog rail ([B-PR333-01](decisions/B-PR333-01.md)).
+centered around its link (y=200 in the 1000 × 400 viewBox). The navy texture fills route footers and the Catalog rail
+([B-PR129-01](decisions/B-PR129-01.md), [B-PR333-01](decisions/B-PR333-01.md)).
 
 ## Settled typography
 
@@ -380,12 +363,10 @@ are recorded in [B-PR234-01](decisions/B-PR234-01.md).
 
 ## Experimental specimen cabinet
 
-The proposed cabinet ([B-PR250-01](decisions/B-PR250-01.md))
-described in the [cabinet contract](../site/WEBMCP-CABINET.md) sits within the Catalog as
-a folded white/Prussian instrument. Ordered ruled rows share human/native-tool
-state; a labeled scroll region contains the evidence comparison. Plain Earlier,
-Later and Remove controls retain keyboard/mobile access. Existing tokens, fonts
-and artwork remain unchanged.
+The [cabinet](../site/WEBMCP-CABINET.md) shares ordered human/native-tool
+selection. Search, selected names with ×, Compare and Clear precede the labeled,
+horizontally scrollable evidence table. Table × removes a project; ↻ compares
+again. See [B-PR335-01](decisions/B-PR335-01.md) and [#338](https://github.com/awesomeopen/awesome-open/pull/338).
 
 Repository languages use the former reserved box beside Release record: three
 leading names, full sourced byte breakdown in the native disclosure, and explicit

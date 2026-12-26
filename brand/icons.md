@@ -1,10 +1,9 @@
 # Icon map
 
-Status: proposed ([B-PR101-01](decisions/B-PR101-01.md), corrected by [B-PR102-01](decisions/B-PR102-01.md); first set and stroke
-change [B-PR103-01](decisions/B-PR103-01.md)). The 21 `today` icons exist as
-SVG in [`site/brand/icons/`](../site/brand/icons/), written by
-`scripts/build_icons.py`; the site does not use them yet. Audited against main `a9455b9` on 2026-10-16 (first audit `4bc3d97`); line references point to
-that revision and drift as code changes, so each one also names an anchor string.
+SVG artwork lives in [`site/brand/icons/`](../site/brand/icons/). Production uses
+`rank.trophy` for Scoreboard places and the plate trophy line. Other mapped uses
+remain proposals. Historical line references below name their source anchors;
+verify current callers before wiring another icon.
 
 The machine-readable twin is [`site/brand/icons.json`](../site/brand/icons.json).
 Both must carry the same IDs, shapes, tokens and sizes; change them together.
