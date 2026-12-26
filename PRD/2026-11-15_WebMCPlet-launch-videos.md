@@ -8,7 +8,7 @@
   [research notes](2026-11-06_WebMCPlet-research.md),
   [Prompt API test](../experiments/prompt-api-m5/README.md),
   [WebMCPlet README](../webmcplet/README.md),
-  [Cabinet contract](../site/WEBMCP-CABINET.md), [TODO 261014](../TODO.md)
+  [Cabinet contract](../site/WEBMCP-CABINET.md), [TODO 261014](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md)
 
 ## Purpose
 
