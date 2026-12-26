@@ -142,14 +142,6 @@ planned are listed separately. Evidence and artwork coverage vary by project.
 - Dedicated design guides - Contributors can use the project's interface and illustration skills to extend its visual language consistently.
 - Support link - Follow the optional coffee-support link from the catalog footer.
 
-## Pending or planned: not available in the current catalog
-
-- Verified rename history - Pending [PR #139](https://github.com/awesomeopen/awesome-open/pull/139) would add sourced name changes to project records and dated timeline entries where exact dates are verified.
-- Specimen audio scenes - The [audio plan](site/SPECIMEN-VOICE-PLAN.md) explores spoken names with ambient scenes; local AI experiments are authoring work, not a shipped visitor-facing audio or bring-your-own-key feature.
-- Former Open-name archive - A [proposed frozen-record page](TODO.md) would let readers investigate projects that have renamed away from Open.
-- Illustrations-only gallery - A [proposed gallery](TODO.md) would make the artwork browsable together on one page.
-- Optional Open-prefix search exclusion - A [proposed search option](TODO.md) would help search the rest of a name without matching every project's Open prefix.
-
 This inventory describes existing behavior. Scope and evidence qualifications remain in [CONTRIBUTING.md](CONTRIBUTING.md),
 [PRODUCT.md](PRODUCT.md) and the linked [feature contracts](site/).
 
