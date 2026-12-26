@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T06:09:00Z",
+  "collected_at": "2026-12-26T06:18:43Z",
   "method_version": "1",
   "provider_retry_after": {
     "languages": "2026-12-26T07:09:00Z",
@@ -1387,7 +1387,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -3872,7 +3872,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -6305,7 +6305,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -6749,7 +6749,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -8031,7 +8031,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -8387,7 +8387,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -10286,7 +10286,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -15297,7 +15297,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-12T00:44:25Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -19941,7 +19941,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -25105,7 +25105,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -28106,7 +28106,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -29890,32 +29890,32 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
-        "error": "not_found",
+        "checked_at": "2026-12-26T06:18:43Z",
+        "error": null,
         "etag": null,
-        "fetch_status": "not_found",
-        "http_status": 404,
+        "fetch_status": "ok",
+        "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-03T08:48:35Z",
-          "observed_at": "2026-10-19T00:00:00Z",
-          "source_commit": "90e35bf5f8cf8e962efad0773ee6962e12c4a9b0",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "fetched_at": "2026-12-26T06:18:43Z",
+          "observed_at": "2026-11-30T00:00:00Z",
+          "source_commit": "23d56e459465508f7f585adb229ce0b71fe4bb66",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
               {
-                "name": "Code-Review",
-                "reason": "all changesets reviewed",
+                "name": "Maintained",
+                "reason": "30 commit(s) and 10 issue activity found in the last 90 days -- score normalized to 10",
                 "score": 10
+              },
+              {
+                "name": "Code-Review",
+                "reason": "Found 4/6 approved changesets -- score normalized to 6",
+                "score": 6
               },
               {
                 "name": "Dangerous-Workflow",
                 "reason": "no dangerous workflow patterns detected",
-                "score": 10
-              },
-              {
-                "name": "Maintained",
-                "reason": "30 commit(s) and 22 issue activity found in the last 90 days -- score normalized to 10",
                 "score": 10
               },
               {
@@ -29936,12 +29936,7 @@
               {
                 "name": "Binary-Artifacts",
                 "reason": "binaries present in source code",
-                "score": 3
-              },
-              {
-                "name": "License",
-                "reason": "license file not detected",
-                "score": 0
+                "score": 5
               },
               {
                 "name": "Security-Policy",
@@ -29949,8 +29944,13 @@
                 "score": 0
               },
               {
-                "name": "Signed-Releases",
-                "reason": "Project has not signed or included provenance with any releases.",
+                "name": "License",
+                "reason": "license file not detected",
+                "score": 0
+              },
+              {
+                "name": "Fuzzing",
+                "reason": "project is not fuzzed",
                 "score": 0
               },
               {
@@ -29959,29 +29959,29 @@
                 "score": null
               },
               {
-                "name": "Fuzzing",
-                "reason": "project is not fuzzed",
+                "name": "Signed-Releases",
+                "reason": "Project has not signed or included provenance with any releases.",
+                "score": 0
+              },
+              {
+                "name": "SAST",
+                "reason": "SAST tool is not run on all commits -- score normalized to 0",
                 "score": 0
               },
               {
                 "name": "Pinned-Dependencies",
                 "reason": "dependency not pinned by hash detected -- score normalized to 1",
                 "score": 1
-              },
-              {
-                "name": "SAST",
-                "reason": "SAST tool is not run on all commits -- score normalized to 0",
-                "score": 0
               }
             ],
             "repository": "github.com/openmv/openmv",
-            "score": 3.8
+            "score": 3.6
           }
         },
-        "last_success_at": "2026-11-03T08:48:35Z",
+        "last_success_at": "2026-12-26T06:18:43Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/openmv/openmv",
-        "status": "stale",
+        "status": "partial",
         "success_time_precision": "second"
       }
     },
@@ -30699,7 +30699,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -32099,7 +32099,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -32454,7 +32454,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -36203,23 +36203,23 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
-        "error": "not_found",
+        "checked_at": "2026-12-26T06:18:43Z",
+        "error": null,
         "etag": null,
-        "fetch_status": "not_found",
-        "http_status": 404,
+        "fetch_status": "ok",
+        "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-11-03T08:48:35Z",
-          "observed_at": "2026-10-26T00:00:00Z",
-          "source_commit": "356195c69e09ff1c67528a8d25b18379d14845ed",
-          "tool_commit": "61e84743356275f6ffca23b1b2f2cb945e19eb96",
-          "tool_version": "v5.6.0",
+          "fetched_at": "2026-12-26T06:18:43Z",
+          "observed_at": "2026-11-23T00:00:00Z",
+          "source_commit": "f3a9e92e4dcb89ed93396d71ec808b3290a438c4",
+          "tool_commit": "d7552fb3cdc05e9f6426177d3328887304fce554",
+          "tool_version": "v5.7.0",
           "value": {
             "checks": [
               {
-                "name": "Maintained",
-                "reason": "4 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 4",
-                "score": 4
+                "name": "Code-Review",
+                "reason": "Found 6/23 approved changesets -- score normalized to 2",
+                "score": 2
               },
               {
                 "name": "Packaging",
@@ -36227,19 +36227,14 @@
                 "score": null
               },
               {
+                "name": "Maintained",
+                "reason": "13 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 10",
+                "score": 10
+              },
+              {
                 "name": "Dangerous-Workflow",
                 "reason": "no dangerous workflow patterns detected",
                 "score": 10
-              },
-              {
-                "name": "Binary-Artifacts",
-                "reason": "no binaries found in the repo",
-                "score": 10
-              },
-              {
-                "name": "Pinned-Dependencies",
-                "reason": "dependency not pinned by hash detected -- score normalized to 0",
-                "score": 0
               },
               {
                 "name": "Token-Permissions",
@@ -36247,9 +36242,9 @@
                 "score": 10
               },
               {
-                "name": "Code-Review",
-                "reason": "Found 9/23 approved changesets -- score normalized to 3",
-                "score": 3
+                "name": "Binary-Artifacts",
+                "reason": "no binaries found in the repo",
+                "score": 10
               },
               {
                 "name": "CII-Best-Practices",
@@ -36262,24 +36257,29 @@
                 "score": 0
               },
               {
-                "name": "Fuzzing",
-                "reason": "project is not fuzzed",
-                "score": 0
-              },
-              {
                 "name": "License",
                 "reason": "license file detected",
                 "score": 9
               },
               {
-                "name": "Signed-Releases",
-                "reason": "2 out of the last 2 releases have a total of 2 signed artifacts.",
-                "score": 8
+                "name": "Fuzzing",
+                "reason": "project is not fuzzed",
+                "score": 0
               },
               {
                 "name": "Branch-Protection",
                 "reason": "branch protection not enabled on development/release branches",
                 "score": 0
+              },
+              {
+                "name": "Pinned-Dependencies",
+                "reason": "dependency not pinned by hash detected -- score normalized to 0",
+                "score": 0
+              },
+              {
+                "name": "Signed-Releases",
+                "reason": "3 out of the last 3 releases have a total of 3 signed artifacts.",
+                "score": 8
               },
               {
                 "name": "SAST",
@@ -36288,10 +36288,10 @@
               }
             ],
             "repository": "github.com/opentimestamps/opentimestamps-client",
-            "score": 4.8
+            "score": 5.3
           }
         },
-        "last_success_at": "2026-11-03T08:48:35Z",
+        "last_success_at": "2026-12-26T06:18:43Z",
         "retry_after": null,
         "source_url": "https://api.scorecard.dev/projects/github.com/opentimestamps/opentimestamps-client",
         "status": "stale",
@@ -36363,7 +36363,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -37746,7 +37746,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -41516,7 +41516,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -42849,7 +42849,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -42917,7 +42917,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44060,7 +44060,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44134,7 +44134,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44424,7 +44424,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44501,7 +44501,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44697,7 +44697,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44762,7 +44762,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44894,7 +44894,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -44966,7 +44966,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45007,7 +45007,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45075,7 +45075,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T13:02:30Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45300,7 +45300,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45372,7 +45372,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45426,7 +45426,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45606,7 +45606,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45660,7 +45660,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45867,7 +45867,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45949,7 +45949,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -45990,7 +45990,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46059,7 +46059,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46167,7 +46167,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46300,7 +46300,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46378,7 +46378,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46499,7 +46499,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46571,7 +46571,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46648,7 +46648,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46701,7 +46701,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -46885,7 +46885,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -47005,7 +47005,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -47267,7 +47267,7 @@
       },
       "scorecard": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-11T20:48:41Z",
+        "checked_at": "2026-12-26T06:18:43Z",
         "error": "not_found",
         "etag": null,
         "fetch_status": "not_found",
@@ -47281,5 +47281,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "6e1eadf3ce1aa2e393334de9f0043d979e76dbb5"
+  "source_sha": "960ba278b5a9fed6dae5eb95dc27f6307c128033"
 }
