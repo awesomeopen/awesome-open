@@ -86,9 +86,7 @@ Out of scope (explicit non-goals):
 - Download counts, package popularity, dependency graphs and downstream package
   counts.
 - Changes to `scripts/deployment.py`, the schema, rendering, CSS, filters,
-  workflows, credentials or settings. The one frontend change this job depends
-  on, the slim `catalog.json` (Phase L, section 20), is a separate,
-  owner-approved implementation PR. It is never part of a data run.
+  workflows, credentials or settings.
 - Third-party aggregators (Repology, AlternativeTo, blogs, Stack Overflow) as
   cited sources.
 
@@ -145,10 +143,6 @@ has merged (or closed) slot A's draft by 17:00 ET. Stacking was rejected because
 it grows a draft under review, reruns its CI, and would need branch rewrites or
 merge commits on a branch the owner may be reading. Throughput therefore follows
 review speed: at most 50 projects per day.
-
-**Expected duration.** About 520 projects remain after the 25-record pilot. At
-up to 50 per day that is at least 11 run-days. Phase L must be merged before
-about 250 more records land (section 14, budget rail), or the job pauses there.
 
 **Manual dispatch** is allowed for one bounded run with the same limits, on
 explicit owner request.
@@ -599,20 +593,13 @@ SITE_URL=http://127.0.0.1:8000 SITE_SOURCE_SHA="$GITHUB_SHA" PR_HEAD_SHA="$GITHU
     facts.
   - No mode deletes or rejects a record.
 - **Brand rules.** Data PRs make no brand decision. They state "Brand impact:
-  none" with the reason. Phase L adds a footer link, which is a copy change, so
-  it carries its own `B-PR<number>-01` record.
-- **Size budget guard, kept until Phase L is merged, and kept afterwards as a
-  general guard.** `check_budget.py` limits `catalog.json` to 6 KiB per record.
-  See the [current allowance](../PRD/2026-10-22_Performance-tuning.md#catalog-enrichment-allowance-2026-11-17).
-  The following October figures describe the earlier 4 KiB allowance before Phase L.
-  - The published `catalog.json` was 1,703,139 bytes for 552 projects on
-    2026-10-31, so headroom is about 545 KiB.
-  - At that point `catalog.json` carried the full deployment record (about 2.1 KB
-    each), so roughly 250 more records fit.
-  - Every run computes headroom from its `tmp/site` build. When it is below
-    100 KiB, the run adds no new records. It still re-verifies and carries
-    ledger entries, and it reports to the owner until Phase L lands.
-  - Never trim other evidence to make room.
+  none" with the reason.
+- **Size budget guard.** Use the current catalog and combined-evidence limits in
+  [the downloads contract](../site/DEPLOYMENT-EVIDENCE.md#downloads).
+  Every run computes headroom from its fresh `tmp/site` build. When catalog
+  headroom is below 100 KiB, add no new records; continue re-verification and
+  ledger carry, and report the blocker to the owner.
+  Never trim other evidence to make room.
 - **Stop the run without writing** when:
   - activation is missing;
   - the ledger or evidence file fails validation;
@@ -735,9 +722,9 @@ helper and the registered routines.
 | Branch, commit, draft PR | Automated | Runner, through the owner's existing GitHub connection | PR author, branch name, draft state |
 | Merge | **Manual, owner** | GitHub | PR merge event |
 | Publication | Automated after merge | Existing publisher, `update-stats.yml` | Successful publisher run and the record in the published site |
-| Slim `catalog.json` (Phase L) | One-time manual approval, then automated in every build | `scripts/build_site.py`, once merged | Phase L tests |
+| Slim catalog and combined evidence download | Automated in every build | `scripts/build_site.py`; [downloads contract](../site/DEPLOYMENT-EVIDENCE.md#downloads) | `scripts/test_deployment.py` |
 
-**Registration check** (Phase 4, at every runner change, and at a mode switch):
+**Registration check** (at every runner change and mode switch):
 
 - runner identity;
 - both slots, their timezone and DST handling;
@@ -797,94 +784,14 @@ With only this file, `AGENTS.md`, `CONTRIBUTING.md` and the repository:
 
 ## 20. Implementation roadmap
 
-- **Phase 0, contract review.** Done for version 1. The owner's answers of
-  2026-10-31 are applied in version 2. Version 3 records the pilot lessons and
-  the owner's decisions of 2026-11-02. Registration is Phase 4.
-- **Phase 1, offline implementation, one draft PR.** Done. On `main`:
-  - this file;
-  - `scripts/select_deployment_backfill.py` and
-    `scripts/test_select_deployment_backfill.py`;
-  - the initial schema-2 ledger.
-
-  It changes the two tests that hard-code eight records:
-  - `scripts/test_deployment.py`, lines 113, 118 and 135;
-  - `scripts/check_deployment_browser.cjs`, line 5.
-
-  Both keep the eight pilot URLs as a required subset and count the rest from
-  the file. The browser check's later `visible()` assertions compare card counts
-  with filtered record counts; confirm in CI that they still hold once filter
-  results grow beyond the first screen. It also updates
-  `site/DEPLOYMENT-EVIDENCE.md` and the inventory. No data change. Brand impact: none. The proposed diffs are in this proposal
-  folder.
-- **Phase L, slim `catalog.json` (prerequisite).** A separate frontend PR that
-  needs the owner's approval. Propose it alongside Phase 1, and merge it before
-  backfill reaches about 250 new records. Scope:
-  - *What changes for readers:* nothing on the pages. The ledger, filters and
-    plates already work without the full record in `catalog.json`. The initial
-    page uses the embedded `search_index()`, which carries only `run_modes` and
-    `install_methods` values. Each project's full setup facts already render in
-    its static `records/<project-id>.html`.
-    Those static record pages are the per-project detail files. The download
-    `catalog.json` is what carries the full evidence today.
-  - *`scripts/build_site.py`:* in `published_catalog()`, replace each project's
-    `deployment` object with the filter-relevant subset:
-    `{"review_status", "checked_at", "run_modes": [{"value"}],
-    "install_methods": [{"value"}], "record": "records/<id>.html"}`. Write the
-    full approved records once to a new site download,
-    `data/deployment_evidence.json` (compact JSON), next to the existing
-    `catalog.json` write. Add "Where it runs (data)" to the footer's evidence
-    links, beside "HN evidence / Comparison evidence / Catalog JSON".
-  - *One download:* Phase L ships only the single combined
-    `data/deployment_evidence.json`. Per-project JSON files, such as
-    `data/deployment/<slug>.json`, are deferred. They can be generated from that
-    file later if someone asks for them, and they are out of scope for now. The
-    "Files" budget is 256 plus 8 per record, against a baseline of about 6.8 per
-    record, and the per-project record pages already exist.
-  - *`scripts/check_budget.py`:* Phase L kept the then-current 4 KiB per-record
-    `catalog.json` limit; the current allowance is linked in section 14.
-    Add a row "Where it runs (data)", measure `deployment_bytes`, limit
-    `per_record(0, 3 * KIB)` (3 KiB per catalog record, against about 2.1 KB per
-    covered record), and extend `test_check_budget.py`.
-  - *Consumers to check:* `scripts/build_observatory.py` counts
-    `bool(p.get("deployment"))`, which still works with the subset.
-    `scripts/check_site_browser.cjs:492` asserts `tofu.deployment` exists, which
-    still holds. `scripts/check_deployment_browser.cjs` reads only `value`
-    fields. Any other `load_site_catalog()` caller must be checked in the PR.
-  - *Tests (in `scripts/test_deployment.py` or `test_build_site.py`):*
-    - published `catalog.json` deployment objects contain exactly the subset
-      keys;
-    - the site's `data/deployment_evidence.json` equals the approved records;
-    - the `pg-kit` count on record pages is unchanged;
-    - `catalog.json` bytes drop by at least the removed payload;
-    - the run-mode and install-method filters still match the full-record
-      results (existing browser suite).
-  - *Docs:* add a "Downloads" paragraph to `site/DEPLOYMENT-EVIDENCE.md`, the
-    `catalog.json` field note in `CONTRIBUTING.md`, and a
-    `brand/decisions/B-PR<number>-01.md` record for the footer link.
-  - *Effect:* each covered record adds about 150 bytes to `catalog.json` instead
-    of about 2.1 KB, so full coverage fits well within the budget. The 100 KiB
-    guard (section 14) stays in force regardless.
-- **Phase 2, pilot batch.** Done. Approved by the repository owner on
-  2026-10-31. The supervised run merged as PR #245 on 2026-11-01 (25 records,
-  run `2026-10-31T2342Z-kanzler-A`). Registration is Phase 4.
-- **Phase 3, supervised runs.** Up to 4 full batches of 25 on manual dispatch,
-  then the first calibration review.
-- **Phase 4, registration.** Done. [PR #255](https://github.com/awesomeopen/awesome-open/pull/255)
-  merged 2026-11-03 04:39 UTC. The owner authorized this record on 2026-11-09.
-  The runner registered both routines on 2026-11-07: weekdays at 11:00 and
-  17:00 `America/New_York`, 25 projects per run (section 18). The registration
-  check date is 2026-11-09. The inventory state is "Enabled, backfill".
-- **Phase 5, maintenance.** Starts automatically at the switch condition
-  (section 11). Slot B is disabled. The inventory changes to "Enabled,
-  maintenance".
+Phase L merged in [PR #331](https://github.com/awesomeopen/awesome-open/pull/331)
+on 2026-11-15. Use the [downloads contract](../site/DEPLOYMENT-EVIDENCE.md#downloads).
+The [original rollout plan](https://github.com/awesomeopen/awesome-open/blob/71278d24c1448073f0e269b3a334733f39bca02a/automation/backfill-deployment-evidence.md#20-implementation-roadmap)
+remains in history; registration is recorded in section 18 and mode transitions
+are governed by section 11.
 
 ## 21. First-run checklist
 
-- [x] Phase 1 merged; helper, tests and schema-2 ledger are on `main`; both pilot-count tests count the file
-- [ ] Phase L proposed (merged before about 250 new records)
-- [x] The pilot runner pushed a branch and opened a draft PR. `state/deployment-backfill-carry` is still unused
-- [x] Supervised 25-project batch merged as PR #245 on 2026-11-01. Routines registered 2026-11-07; registration check 2026-11-09 (section 18). Inventory state "Enabled, backfill"
-- [x] That draft used the section 12 template. Ledger run `2026-10-31T2342Z-kanzler-A` is on `main` with `pr: null`; the next run's `pr_links` records PR 245
 - [ ] `python3 -m unittest discover -s scripts -p 'test_*.py'` passes on `main`, or known unrelated failures are listed
 - [ ] `validate`, `status` and `coverage` run cleanly against current `main`
 - [ ] Budget headroom measured from a fresh `tmp/site` build before the next batch
@@ -927,29 +834,14 @@ A codification aid, not a registration. No runner reads it today.
   "branch_prefix": "data/deployment-backfill-",
   "gates": {"one_open_draft": true, "stacking": false, "direct_main": false, "auto_merge": false, "force_push": false, "delete_or_reject_records": false},
   "helper": "scripts/select_deployment_backfill.py",
-  "prerequisite": "Phase L slim catalog.json before about 250 new records; 100 KiB headroom guard",
+  "prerequisite": "100 KiB catalog headroom guard (section 14)",
   "display": "existing Where it runs box and filters; no change"
 }
 ```
 
 ## Appendix B. Candidates considered
 
-Scored 1 (weak) to 5 (strong) on usefulness to readers, fit with the catalog's
-principles, low risk, measurability, and whether Kanzler can run it with its
-current tools.
-
-| Candidate | Evidence of the gap | Use | Fit | Risk | Measure | Runnable | Total |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **Deployment evidence backfill (chosen)** | 8/552 records, unchanged since 2026-10-13; [historical TODO](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md) "EXPANSION PLANNED"; no owning job | 5 | 5 | 4 | 5 | 5 | **24** |
-| Main-branch CI health sentinel (runner-up) | `check-updaters.yml` failed on 10 of the last 48 `main` pushes (since 2026-10-23); a stale footer assertion at `scripts/check_site_browser.cjs:310` broke `main` and PR #237 | 4 | 4 | 3 | 5 | 3 | 19 |
-| Live field-guide performance and accessibility log | `PRD/2026-10-22_Performance-tuning.md` in progress; on publish, `check_budget.py` only warns | 3 | 4 | 5 | 5 | 4 | 21, but overlaps work already in progress |
-| Short-description style lint | `CONTRIBUTING.md` rules; the [historical TODO](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md) prose lint is deferred | 3 | 4 | 4 | 3 | 5 | 19 |
-| Downstream package counts | [historical TODO](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md) "ACCEPTED IDEA", design pending | 4 | 3 | 2 | 3 | 3 | 15 |
-| Actions runtime maintenance | Node 20 and `ubuntu-latest` notices | 2 | 3 | 3 | 3 | 3 | 14; overlaps PR #99 |
-
-Excluded for overlap: canonical URL health (`canonical-url-health.md`, PR #238),
-repository-path and spelling-variant detection (PR #237), Scoreboard trends (PR
-#236), Actions pinning and hardening (PR #99), and all existing enrichment jobs.
+[Original candidate assessment](https://github.com/awesomeopen/awesome-open/blob/71278d24c1448073f0e269b3a334733f39bca02a/automation/backfill-deployment-evidence.md#appendix-b-candidates-considered).
 
 ## Appendix C. Decisions and open questions
 
