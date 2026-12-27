@@ -92,6 +92,17 @@ class CheckpointTests(unittest.TestCase):
         self.receipt("generation", pid2)
         self.assertIsNone(checkpoint.next_project(self.plan, self.state, self.now))
 
+    def test_twelve_attempt_pilot_requires_every_serial_restore(self):
+        self.plan["project_ids"] = [f"{i:064x}" for i in range(1, 13)]
+        self.receipt()
+        for i, pid in enumerate(self.plan["project_ids"]):
+            self.assertEqual(checkpoint.begin(self.plan, self.state, self.now), pid)
+            with self.assertRaisesRegex(ValueError, "Recover outstanding"):
+                checkpoint.begin(self.plan, self.state, self.now)
+            # A verified project-local no-output skip still consumes one slot.
+            self.receipt("skip" if i == 5 else "generation", pid)
+        self.assertIsNone(checkpoint.next_project(self.plan, self.state, self.now))
+
     def test_same_local_file_cannot_count_as_restored(self):
         archive, _, _ = self.bundle()
         with self.assertRaisesRegex(ValueError, "separately retrieved"):
