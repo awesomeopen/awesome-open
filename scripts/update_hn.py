@@ -266,6 +266,27 @@ def identity_matches(good, project):
             == identity_key({k: v for k, v in current.items() if k != 'name'}))
 
 
+def display_identity_matches(good, project):
+    """A completed chart can survive an additive broad-discovery query change.
+
+    The original identity hash, strict matching rules, queries, provenance and
+    canonical identity still have to agree. Only presentation may reuse this
+    observation: scheduling and partial pages use identity_matches instead.
+    """
+    if identity_matches(good, project):
+        return True
+    previous = good.get('project')
+    if not isinstance(previous, dict):
+        return False
+    old = previous.get('broad_queries')
+    new = project.get('broad_queries')
+    if (not isinstance(old, list) or not old or not isinstance(new, list)
+            or any(not isinstance(query, str) or not query for query in old + new)
+            or not set(old).issubset(new)):
+        return False
+    return identity_matches(good, {**project, 'broad_queries': old})
+
+
 def pending_identity_matches(record, project):
     """Never infer what an opaque legacy pending fingerprint represented."""
     signature = record.get('pending_identity_key')
@@ -827,7 +848,7 @@ def published_contexts(evidence, previous=None, identities=None, *, capture_curr
     for key, context in previous.items():
         good = queue.get(key, {}).get('last_good')
         if (good and context.get('observation') == observation_key(good)
-                and (identities is None or key in identities and identity_matches(good, identities[key]))):
+                and (identities is None or key in identities and display_identity_matches(good, identities[key]))):
             if type(context.get('monthly_maximum')) is not int or context['monthly_maximum'] < 1:
                 raise ValueError('Invalid retained HN scale')
             contexts[key] = dict(context)
@@ -849,7 +870,7 @@ def chart_context(project, evidence):
 
 
 def display_evidence(evidence, identities=None):
-    """Select one complete snapshot per project; collector projects stay current-only."""
+    """Select one complete snapshot per project; retained contexts can include the current window."""
     # Idempotent: render callers may already have selected the display projection.
     if evidence.get('_display_projection'):
         return evidence
@@ -858,7 +879,7 @@ def display_evidence(evidence, identities=None):
         for p in evidence['projects']:
             key = canonical_url(p['readme_url'])
             good = evidence.get('queue', {}).get(key, {}).get('last_good')
-            if good and (key not in identities or not identity_matches(good, identities[key])):
+            if good and (key not in identities or not display_identity_matches(good, identities[key])):
                 continue
             selected.append(p)
         evidence = {**evidence, 'projects': selected}
@@ -874,9 +895,9 @@ def display_evidence(evidence, identities=None):
         if key in current:
             continue  # A complete zero result retires the preceding chart too.
         good = evidence.get('queue', {}).get(key, {}).get('last_good')
-        if not good or good['months'][-1] >= evidence['months'][-1]:
+        if not good or good['months'][-1] > evidence['months'][-1]:
             continue
-        if identities is not None and (key not in identities or not identity_matches(good, identities[key])):
+        if identities is not None and (key not in identities or not display_identity_matches(good, identities[key])):
             continue
         if chart_displayable(good['project']):
             projects.append(dict(good['project'], display_window={

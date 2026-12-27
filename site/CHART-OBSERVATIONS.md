@@ -157,14 +157,15 @@ new catalog name without rewriting archived names, collection dates or hashes.
 
 ## HN charts during window rollover
 
-A project keeps its last complete published chart until its current-window
-replacement is complete. The chart, counts, evidence list, month range and
-published scale travel together. An older window is labeled **refresh pending**.
-Its scale stays fixed even as other projects finish refreshing. Current-window
-charts use their current cohort's scale; compare heights only within the same
-labeled period and scale. A complete result with no displayable stories retires
-the old chart. Failed or partial requests retain compatible prior evidence.
-Identity or matching/query-rule changes withhold that fallback.
+A project keeps its last complete published chart through window rollover or
+an [additive broad-discovery query change](PROJECT-ALIASES.md#display-name-compatibility-and-provenance).
+The chart, counts, evidence list, month range and published scale travel
+together, labeled **refresh pending** after the publisher begins the new
+collection cycle. Its scale stays fixed even as other projects finish refreshing.
+Current-window charts use their current cohort's scale; compare heights within
+the same labeled period and scale. A complete result with no displayable stories
+retires the old chart. Removed queries or changes to strict matching, identity
+or provenance withhold the fallback.
 
 The collector's `projects` remains current-window-only for Scoreboard rankings.
 A separate display projection selects at most one complete snapshot per project.
