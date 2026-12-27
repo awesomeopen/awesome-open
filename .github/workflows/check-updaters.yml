@@ -95,6 +95,7 @@ jobs:
           name: field-guide-preview
           path: tmp/site/
           if-no-files-found: error
+          retention-days: 7
       - name: Install browser-check dependencies
         if: steps.impact.outputs.browser != 'false'
         run: npm ci --ignore-scripts
