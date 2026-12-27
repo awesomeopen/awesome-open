@@ -37,6 +37,8 @@ PER_PAGE, DAY, WEEK = 30, 86400, 7 * 86400
 # Four 30-week pages cover 24 months. At 100 histories/day, 1,000
 # repositories rotate in ten healthy days, within the 14-day refresh interval.
 DEFAULT_REQUEST_BUDGET, DEFAULT_MAX_REPOSITORIES, REFRESH_DAYS = 400, 100, 14
+FORBIDDEN_COOLDOWN_DAYS = 7
+FORBIDDEN_ERRORS = ('GitHub history HTTP 403', 'GitHub history HTTP 403 (access denied)')
 BOUNDARY_NOTE = ('Monthly buckets assign each source daily bin by its week timestamp plus day offset; '
                  'GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.')
 METRIC = 'Stars created in each month that remained at the last successful fetch.'
@@ -264,7 +266,10 @@ def repository_access_denied(error):
     try:
         if int(error.headers.get('X-RateLimit-Remaining', '0')) <= 20:
             return False
-        body = json.loads(error.read(16385))
+        raw = error.read(16385)
+        if len(raw) > 16384:
+            return False
+        body = json.loads(raw)
     except (ValueError, TypeError, OSError, AttributeError):
         return False
     if not isinstance(body, dict):
@@ -272,7 +277,7 @@ def repository_access_denied(error):
     message = body.get('message')
     # Exact known access-denial messages; unknown or throttling responses
     # retain the conservative global pause. Never persist the response body.
-    return message in {
+    return isinstance(message, str) and message in {
         'Resource not accessible by integration',
         'Resource not accessible by personal access token',
         'Repository access blocked',
@@ -306,7 +311,7 @@ def request_page(url, token, budget, opener=None, sleeper=time.sleep):
                     raise HistoryError('Aggregate history response exceeds size limit')
                 return json.loads(body)
         except HTTPError as error:
-            # Explicit access denials rotate behind other work until next UTC day.
+            # Explicit access denials leave the global budget available.
             if repository_access_denied(error):
                 raise HistoryError('GitHub history HTTP 403 (access denied)', 'unavailable') from error
             # Ambiguous permission or rate-limit responses retain global backoff.
@@ -484,6 +489,13 @@ def needs_refresh(record, now, months, force=False):
         return True
     # Failed attempts retry on the next UTC date, rather than every publisher run.
     checked = parse_time(record['checked_at']) if record.get('checked_at') else None
+    # A 403 can halt an entire day. Persist a bounded cooldown via the
+    # repository's existing attempt record, including legacy 403 records.
+    # Force and window rollover still respect this cooldown.
+    if (checked and record.get('status') == 'unavailable'
+            and record.get('error') in FORBIDDEN_ERRORS
+            and now - checked < timedelta(days=FORBIDDEN_COOLDOWN_DAYS)):
+        return False
     if not force and checked and checked.date() == now.date() and record.get('status') != 'ok':
         return False
     good = record.get('last_good')
@@ -562,7 +574,7 @@ def refresh(projects, existing=None, metadata=None, now=None, getter=None, token
         'documentation_url': DOCUMENTATION_URL, 'updated_at': now.isoformat(), 'source_sha': source_sha,
         'budget': {'utc_date': now.date().isoformat(), 'requests_used': budget.used, 'limit': budget.limit, 'paused_reason': budget.paused_reason},
         'refresh_policy': {'successful_refresh_days': REFRESH_DAYS, 'max_repositories_per_run': max_repositories,
-                           'month_rollover_refresh': True,
+                           'month_rollover_refresh': True, 'forbidden_cooldown_days': FORBIDDEN_COOLDOWN_DAYS,
                            'selection': 'unseen-stars-desc-then-oldest-attempt-stars-desc'},
         'selection_report': {'eligible_repositories': len(projects), 'due_repositories': len(due),
                              'attempted_repositories': attempted,

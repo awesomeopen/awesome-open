@@ -378,6 +378,53 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(cache['budget']['limit'], 400)
         self.assertEqual(cache['budget']['requests_used'], 1)
 
+    def test_alternating_forbidden_repositories_do_not_block_healthy_queue(self):
+        projects = [{**PROJECT, 'repo': 'org/' + name, 'readme_url': 'https://github.com/org/' + name}
+                    for name in ['a', 'b', 'healthy']]
+        cache = stars.refresh(projects, now=NOW, getter=pager(weekly_series()))
+        original = deepcopy(cache)
+        failures = {'org/a', 'org/b'}
+        calls = []
+        original_request = stars.request_page
+        def opener(request, timeout):
+            repo = request.full_url.split('/repos/')[1].split('/stargazers')[0]
+            calls.append(repo)
+            if repo in failures:
+                raise HTTPError(request.full_url, 403, 'Forbidden', {}, None)
+            return Response(pager(weekly_series())(request.full_url))
+        def request(url, token, budget):
+            return original_request(url, token, budget, opener, lambda _: None)
+        with patch.object(stars, 'request_page', side_effect=request):
+            for day, repo in [(1, 'org/a'), (2, 'org/b')]:
+                cache = stars.refresh(projects, existing=cache, now=NOW + timedelta(days=day), force=True)
+                self.assertEqual(cache['budget']['paused_reason'], 'GitHub history HTTP 403')
+                self.assertEqual(cache['budget']['requests_used'], 1)
+                self.assertEqual(cache['repositories'][repo]['last_good'],
+                                 original['repositories'][repo]['last_good'])
+            cache = stars.refresh(projects, existing=cache, now=NOW + timedelta(days=3), force=True)
+            self.assertEqual(calls, ['org/a', 'org/b'] + ['org/healthy'] * 4)
+            self.assertIsNone(cache['budget']['paused_reason'])
+            self.assertEqual(cache['selection_report']['due_repositories'], 1)
+            failures.clear()
+            cache = stars.refresh(projects, existing=cache, now=NOW + timedelta(days=8), force=True)
+            self.assertEqual(cache['repositories']['org/a']['status'], 'ok')
+            self.assertNotIn('error', cache['repositories']['org/a'])
+            self.assertEqual(cache['repositories']['org/b']['checked_at'],
+                             (NOW + timedelta(days=2)).isoformat())
+
+    def test_forbidden_cooldown_survives_month_rollover_and_force(self):
+        checked = datetime(2026, 10, 30, tzinfo=timezone.utc)
+        now = checked + timedelta(days=2)
+        for error in stars.FORBIDDEN_ERRORS:
+            record = {'checked_at': checked.isoformat(), 'status': 'unavailable', 'error': error}
+            self.assertFalse(stars.needs_refresh(record, now, stars.window(now)[2]))
+            self.assertFalse(stars.needs_refresh(record, now, stars.window(now)[2], force=True))
+            later = checked + timedelta(days=stars.FORBIDDEN_COOLDOWN_DAYS)
+            self.assertTrue(stars.needs_refresh(record, later, stars.window(later)[2]))
+        for error in ('GitHub history HTTP 429', 'GitHub history HTTP 503'):
+            record = {'checked_at': checked.isoformat(), 'status': 'unavailable', 'error': error}
+            self.assertTrue(stars.needs_refresh(record, now, stars.window(now)[2]))
+
     def test_selection_report_validation_and_offset_order(self):
         cache = self.refresh(getter=pager(weekly_series()))
         for value in [-1, True, '4']:
@@ -487,6 +534,7 @@ class TransportTests(unittest.TestCase):
     def test_ambiguous_or_throttled_forbidden_still_pauses(self):
         for headers, message in [
             ({'X-RateLimit-Remaining': '100'}, 'secondary rate limit'),
+            ({'X-RateLimit-Remaining': '100'}, {'unexpected': 'object'}),
             ({'X-RateLimit-Remaining': '0'}, 'Resource not accessible by integration'),
             ({'X-RateLimit-Remaining': '20'}, 'Resource not accessible by integration'),
             ({'X-RateLimit-Remaining': '100', 'Retry-After': '120'}, 'Resource not accessible by integration'),
