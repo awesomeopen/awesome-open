@@ -113,7 +113,7 @@ def render(events, project_id=''):
     replay = json.dumps([[e['at'][:10], e['label']] for e in recent], separators=(',', ':'))
     lines = ''.join(f'<span>{esc(e["at"][:10])} · {esc(e["label"])}</span>' for e in recent[-3:])
     url = 'collection/' + project_id + '.json'
-    return ('<section class="pg-box pg-collection" aria-label="Collection log" data-log-version="1" '
+    return ('<section class="pg-box pg-collection" aria-label="Collection log" '
             f'data-replay="{esc(replay)}">'
             '<button type="button" class="collection-trigger" aria-label="Collection log overview" aria-haspopup="dialog"></button>'
             f'<div class="collection-replay" aria-hidden="true">{lines}</div>'

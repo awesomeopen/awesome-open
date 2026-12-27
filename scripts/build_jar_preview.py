@@ -208,8 +208,10 @@ def fitted_image(project, slot, asset, cutouts):
     # Seat the specimen at the glass floor rather than sharing slack below it.
     top = (window_height - 2.25 - subject_height) / window_height
     cx = (box[0]+box[2])/2
-    return (f'width:{scale*100:.4f}%;left:50%;top:{top*100:.4f}%;'
-            f'transform:translate({-cx*100:.4f}%,{-box[1]*100:.4f}%);')
+    width_pct = f'{scale*100:.4f}'
+    style = (f'width:{width_pct}%;left:50%;top:{top*100:.4f}%;'
+             f'transform:translate({-cx*100:.4f}%,{-box[1]*100:.4f}%);')
+    return style, float(width_pct)
 
 
 def build(output, production=False):
@@ -235,16 +237,16 @@ def build(output, production=False):
         if not p.get('artwork'): continue
         art=dict(p['artwork'])
         image_style = ''
+        image_scale = zoom
         fit_bounds = ''
         if selected:
-            image_style = fitted_image(p, DISPLAY[number-1], asset=assets[kind], cutouts=cutouts)
+            image_style, image_scale = fitted_image(p, DISPLAY[number-1], asset=assets[kind], cutouts=cutouts)
             fit_bounds = ' data-fit-bounds="' + ','.join(map(str, composition_box(p, cutouts))) + '"'
             if p['id'] in cutouts:
                 art['path'] = cutouts[p['id']]['path']
         github=p.get('github') or {}; pid=p['id'];asset=assets[kind]
         glass_width=max(height*1.1,300)*asset['width']/asset['height']
         glass_attrs,mask=responsive_image(asset['path'],glass_width,manifest)
-        image_scale = float(image_style.split('%')[0].split(':')[1]) if selected else zoom
         art_attrs,_=responsive_image(art['path'],glass_width*(SPECIMEN_INTERIORS[kind][2] if selected else w)/100*image_scale/100,manifest,art['width'])
         stars=github.get('stars'); stars=f'{stars:,} stars' if isinstance(stars,int) else 'Stars unavailable'
         license=github.get('license'); license_line=f'<span>{escape(license)}</span>' if license else ''

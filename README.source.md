@@ -377,6 +377,7 @@
 | [OpenInvento](https://github.com/openinvento/openinvento) | Self-hosted inventory manager with shared inventories, custom fields, item images and attachments, and QR and barcode support. |
 | [OpenKuasa OS](https://github.com/OpenKuasa/OpenKuasaOS) | Early-stage business-application prototype with CRM, HR, recruiting, advertising, and accounting interfaces running on sample data. |
 | [OpenLaunch](https://github.com/Securiteru/openlaunch) | Agent-driven product-launch toolkit with submission playbooks and a local progress tracker. |
+| [OpenLeads](https://github.com/Samyrrrrrr990/openleads) | Local lead-research workspace for finding business contacts from public sources, managing contact lists, and preparing outreach. |
 | [OpenLoc](https://openloc.com/) | Enterprise translation management software with configurable AI workflows, integrations, dashboards, and MCP access. |
 | [OpenMage](https://github.com/OpenMage/magento-lts) | E-commerce platform continuing Magento Community Edition. |
 | [OpenMarket](https://m11.ai/openmarket) | Multi-agent shopping service in which seller agents compare products and a referee agent checks their claims. |
@@ -737,7 +738,11 @@
 | [OpenDisplay](https://github.com/OpenDisplay/Firmware) | Firmware and tools for Bluetooth Low Energy e-paper displays using nRF52840 and ESP32 boards. |
 | [OpenELEC](https://github.com/OpenELEC/OpenELEC.tv) | Embedded Linux distribution for Kodi media centers. |
 | [openEuler](https://www.openeuler.org/en) | Operating system for digital infrastructure. |
+| [Open Headunit](https://github.com/andreknieriem/open-headunit) | Android app that turns a tablet or phone into an Android Auto receiver, with experimental Apple CarPlay support. |
 | [OpenIndiana](https://www.openindiana.org) | Community-driven illumos distribution. |
+| [Open Launcher](https://github.com/dw2lam/openlauncher) | Android launcher for car head units with a customizable widget grid, media controls, and an app library. |
+| [OpenLauncher](https://github.com/bonfiglioalessio/openLauncher) | Android home-screen launcher with an alphabetical app drawer, fuzzy app search, widgets, and local layout backup. |
+| [OpenLauncher](https://github.com/OpenLauncherTeam/openlauncher) | Android home-screen launcher with a paged desktop, dock, app search, hidden apps, and icon-pack support. |
 | [OpenMandriva](https://www.openmandriva.org) | Independent Linux distribution descended from Mandriva Linux. |
 | [OpenPLi](https://www.openpli.org) | Linux-based software for television set-top boxes. |
 | [OpenRC](https://github.com/OpenRC/openrc) | Dependency-based init system for starting and managing operating-system services. |
