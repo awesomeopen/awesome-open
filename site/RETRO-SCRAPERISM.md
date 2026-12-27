@@ -50,7 +50,7 @@ White is paper here. Yellow is a small signal, never the page's atmosphere. Do n
 | `--rs-amber` | `#FFC800` | Small highlight with ink text; focus on dark surfaces |
 | `--rs-emerald` | `#006B4F` | Readable positive status on paper, with words/icon |
 | `--rs-emerald-art` | `#00A86B` | Saturated anatomy, not default text; fill for platform chips with ink text ([B-PR158-01](../brand/decisions/B-PR158-01.md)) |
-| `--rs-verdigris-art` | `#4A7C72` | Optional material note inside artwork; solid fill for reserved empty plate boxes ([B-PR158-01](../brand/decisions/B-PR158-01.md)) |
+| `--rs-verdigris-art` | `#4A7C72` | Optional material note inside artwork |
 
 Start with approximately 80% neutral reading space, 15% blueprint and 5% accents on a reading view. These are composition prompts, not quotas; a cover may be predominantly blueprint. Use one leading accent in a component. Do not make every row a rainbow.
 
@@ -410,31 +410,30 @@ cloud between the jars.
 
 ### Specimen plate for every record — 2026-10-14, user-approved (B29)
 
-Every expanded record is a plate. Folded ledger rows are unchanged.
+Every record uses a plate; the Catalog presents it in a pane.
 Reviewed aliases sit immediately below the Field notes heading: “Also known as:”
 on the first name’s line, then one name per line. Names link to their official
 sources; omit display-name duplicates and empty blocks.
 
 - **Study:** Function label, Półtawski statement and bracketed reviewed prose on the right;
-  the specimen on the left with its label overlapping the lower illustration; feature notes beside the
+  the specimen on the left with its label below; feature notes beside the
   drawing. Without art, the label takes the specimen's place. Narrow screens read Function,
   specimen, label, notes.
 - **Floor and art:** decorative contour rings (seeded by Registry ID, lower half only) behind a
-  transparent cut-out. Art keeps a 627px canvas-width cap, shrinking at narrow widths
+  transparent cut-out. Art caps at 440px in the Catalog pane and 627px on static records, shrinking at narrow widths
   without changing proportions, and never rotates. Stored subject bounds compact the
   vertical field with 8% source-height safety padding above/below. The complete image
   remains rendered with visible overflow, preserving faint marks and shadows; no
   asset pixels are cropped or resampled. The contour center follows the subject
-  baseline, its fade stays in the lower half, and the label overlaps the lower field by 4em rather than inheriting neighboring
-  prose height. A negative margin also brings the following content upward. Missing or malformed
-  bounds retain the full canvas. The 627px cap is half of 1254px sources; existing
-  1024px sources retain the same display cap. A
+  baseline; its fade stays in the lower half. Missing or malformed bounds retain
+  the full canvas. A
   frameless loupe shows the source at 2×. Opening draws the floor and settles the art once.
 - **Feature notes:** up to two, with 112px and 64px windows of the drawing and scarlet elbow
   leaders starting on the ground. They state sourced capabilities only.
 - **Label:** permalink QR code (build-time SVG), “Awesome Open* · Field record” or
   “Archived on GitHub”, name, Registry ID · Folio, “Domain:” with every domain, permalink.
-  Use 65% width with a 320px minimum capped at 100% on narrow screens, white
+  Catalog labels use 100% width capped at 440px; static records use 65% with a
+  320px minimum capped at available width. Use white
   background, 1px `--rule` border, 2px radius and 0.8 opacity. Links have no underline;
   the QR has a 2px white border. Without art, retain a positive top margin inside
   the plate.
@@ -443,12 +442,11 @@ sources; omit display-name duplicates and empty blocks.
   1px `--rs-blueprint` border and 2px radius on an eight-column grid (four below
   1100px, one below 720px), 12px gaps. Rows: II / Repository record (stars, license,
   created, push, two columns each; full-width timeline), III / Observations & evidence
-  (GitHub star history and HN sparklines at 5:1 on a shared baseline, a reserved box, OpenSSF
+  (GitHub star history and HN sparklines at 5:1 on a shared baseline, collection replay, OpenSSF
   Scorecard), IV / Release record (two), Repository languages (three), V / Where it runs
   (three), VI / Reviewed alternatives in thirds, then “Explore”. Numbers are
   fixed. Every box keeps its place and size without evidence and reads “Unknown”;
-  only the alternatives row may be absent. Reserved boxes are solid
-  `--rs-verdigris-art`, `aria-hidden`, and hidden below 720px.
+  only the alternatives row may be absent. Collection replay stays visible on mobile.
 - **Grid content:** box titles in 12px Commit Mono, values in Półtawski 33px (Unknown
   28px, muted). The release version is centred. Sparklines sit on one unbreakable
   line for HN. GitHub history places the count above its unbroken month range
@@ -575,7 +573,7 @@ Body-led wall clipping is proposed in [B-PR143-01](../brand/decisions/B-PR143-01
 
 The [specimen cabinet](WEBMCP-CABINET.md) uses the existing Catalog frame, a mist
 disclosure heading with its purpose and count, then a search field, its results, the
-selected projects as outlined names with ×, a Compare button and a mist-headed evidence
+selected projects as outlined names with ×, Compare and Clear buttons and a mist-headed evidence
 table ([B-PR304-01](../brand/decisions/B-PR304-01.md), [B-PR335-01](../brand/decisions/B-PR335-01.md)).
 In the table each project name carries ×, which takes it out of the selection; its
 column then shows ↻, which compares again without it. On narrow screens the labeled
