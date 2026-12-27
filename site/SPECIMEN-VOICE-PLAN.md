@@ -1,16 +1,8 @@
 # Specimen voices: proposed feature and audition plan
 
-Status: **experiments failed; direction replaced**. On 2026-10-18 the owner
-listened to the test batches below and ended the attempt to steer TTS models
-toward interpretative, function-derived character voices. The work continues on
-a different path: a consented cloned voice reading the plain name, plus a quiet
-ambient "scene" beneath it (proposed in
-[B-PR121-01](../brand/decisions/B-PR121-01.md)). See
-[Outcome](#outcome-experiments-failed) and
-[Next path](#next-path-cloned-name-voice-and-ambient-scene). The sections below
-are kept as the record of what was tried. This document does not install a
-model, enable a service, authorize spending, change the site, or extend existing
-artwork approval to audio.
+Status: **archived, 2026-12-26**. Retain the failed auditions, licensing findings
+and unimplemented alternatives below as experiment history. Audio work is parked
+([decision index](../DECISIONS.md)).
 
 ## Direction
 

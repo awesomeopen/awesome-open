@@ -26,8 +26,8 @@ Both are a working definition confirmed by the owner on 2026-10-19
 
 Awesome Open* catalogs software whose names begin with Open, as a generated README
 and a static field-guide website built from one curated source
-(`README.source.md`). Inclusion is a naming rule only
-([scope](CONTRIBUTING.md#scope)).
+(`README.source.md`). Current [inclusion](CONTRIBUTING.md#scope) follows the name;
+the accepted [editorial ceiling and Field Notes](PRD/2026-12-05_Catalog-ceiling-and-field-notes.md) await rollout.
 
 Current success, set by the owner:
 
@@ -65,8 +65,8 @@ meaning. The strangeness lives in artwork and organization, never in the facts.
   that meaning directly.
 - Brand, artwork, icon and skill changes follow [AGENTS.md](AGENTS.md) and
   [brand/maintenance.md](brand/maintenance.md), with decision records per PR.
-- Open, not started: specimen audio, ex-Open* frozen page, illustrations
-  gallery, Open-prefix search exclusion ([TODO.md](TODO.md)).
+- Work is tracked in [Issues](https://github.com/awesomeopen/awesome-open/issues);
+  durable choices are indexed in [DECISIONS.md](DECISIONS.md).
 
 ## Brand Commitments
 
@@ -80,8 +80,7 @@ matter-of-fact ([voice](brand/foundation.md#voice)). Visual rules live in
 ## Evidence on Hand
 
 Cached GitHub metrics, HN evidence, star history, reviewed alternatives,
-function summaries, an eight-project deployment pilot and reviewed specimen
-artwork, each under its own contract in `data/` and `site/`. Coverage of
+function summaries, reviewed deployment evidence and specimen artwork, each under its own contract in `data/` and `site/`. Coverage of
 summaries, artwork and deployment evidence is partial. There are no
 testimonials, user counts, endorsements or audience research; do not invent them.
 

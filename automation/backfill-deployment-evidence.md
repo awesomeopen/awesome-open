@@ -940,11 +940,11 @@ current tools.
 
 | Candidate | Evidence of the gap | Use | Fit | Risk | Measure | Runnable | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Deployment evidence backfill (chosen)** | 8/552 records, unchanged since 2026-10-13; `TODO.md` "EXPANSION PLANNED"; no owning job | 5 | 5 | 4 | 5 | 5 | **24** |
+| **Deployment evidence backfill (chosen)** | 8/552 records, unchanged since 2026-10-13; [historical TODO](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md) "EXPANSION PLANNED"; no owning job | 5 | 5 | 4 | 5 | 5 | **24** |
 | Main-branch CI health sentinel (runner-up) | `check-updaters.yml` failed on 10 of the last 48 `main` pushes (since 2026-10-23); a stale footer assertion at `scripts/check_site_browser.cjs:310` broke `main` and PR #237 | 4 | 4 | 3 | 5 | 3 | 19 |
 | Live field-guide performance and accessibility log | `PRD/2026-10-22_Performance-tuning.md` in progress; on publish, `check_budget.py` only warns | 3 | 4 | 5 | 5 | 4 | 21, but overlaps work already in progress |
-| Short-description style lint | `CONTRIBUTING.md` rules; the `TODO.md` prose lint is deferred | 3 | 4 | 4 | 3 | 5 | 19 |
-| Downstream package counts | `TODO.md` "ACCEPTED IDEA", design pending | 4 | 3 | 2 | 3 | 3 | 15 |
+| Short-description style lint | `CONTRIBUTING.md` rules; the [historical TODO](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md) prose lint is deferred | 3 | 4 | 4 | 3 | 5 | 19 |
+| Downstream package counts | [historical TODO](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md) "ACCEPTED IDEA", design pending | 4 | 3 | 2 | 3 | 3 | 15 |
 | Actions runtime maintenance | Node 20 and `ubuntu-latest` notices | 2 | 3 | 3 | 3 | 3 | 14; overlaps PR #99 |
 
 Excluded for overlap: canonical URL health (`canonical-url-health.md`, PR #238),

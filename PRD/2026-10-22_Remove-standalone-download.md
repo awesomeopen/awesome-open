@@ -5,7 +5,7 @@
   size budget in [#186](https://github.com/awesomeopen/awesome-open/pull/186), deferred-only
   ledger in [#194](https://github.com/awesomeopen/awesome-open/pull/194)
 - **Owner:** Project owner
-- **Decision:** [TODO.md entry 261022](../TODO.md),
+- **Decision:** [TODO.md entry 261022](https://github.com/awesomeopen/awesome-open/blob/6e1eadf3ce1aa2e393334de9f0043d979e76dbb5/TODO.md),
   [B-PR176-01](../brand/decisions/B-PR176-01.md),
   [B-PR184-01](../brand/decisions/B-PR184-01.md) (Observatory report)
 - **Related:** [Performance tuning](2026-10-22_Performance-tuning.md), phase 2
