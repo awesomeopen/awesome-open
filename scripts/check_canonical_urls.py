@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Record only observed HTTP facts.
 
-Implements Phase 1 (offline implementation) of the Canonical URL health
-audit contract in ``automation/canonical-url-health.md``. Python standard
-library only. No network access in tests: the probe takes an injectable
-``fetch`` callable, and the test suite replays recorded redirect chains
-through it.
+Canonical URL health audit checker for the contract in
+``automation/canonical-url-health.md``. Python standard library only.
+The probe takes an injectable ``fetch`` callable, and the test suite
+replays recorded redirect chains through it.
 
 The checker never edits the catalog, a name, a URL, an alias, or a history
 record.
@@ -273,17 +272,9 @@ def probe_url(url, fetch, pacer, sleep=time.sleep):
             if getattr(error, "note", None):
                 notes.append(error.note)
             methods_seen.extend(m for m in hop_methods if m not in methods_seen)
-            note_parts = list(notes)
-            if len(methods_seen) > 1 or "GET" in methods_seen:
-                note_parts.append("Methods: %s." % ", ".join(methods_seen))
-            note_parts.append("Transport error recorded only after the GET fallback and retry.")
-            return Observation(
-                catalog_id="", project_url=url, canonical_url_checked=url,
-                checked_at="", status="transport-error", http_status=None,
-                final_url=None, redirect_chain=chain, error_kind=error.kind,
-                attempts=attempts + hop_attempts,
-                review_note=" ".join(p for p in note_parts if p),
-            )
+            return _observation(url, chain, None, None, "transport-error",
+                                error.kind, attempts + hop_attempts,
+                                methods_seen, notes)
         attempts += hop_attempts
         methods_seen.extend(m for m in methods if m not in methods_seen)
         if note:
