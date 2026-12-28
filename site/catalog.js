@@ -79,7 +79,6 @@
     return "";
   }
 
-  // The summary and filter share these predicates.
   function diagnosticCounts(projects, snapshot) {
     var counts = { recent: 0, older: 0, unknown: 0, "metrics-present": 0, "metrics-missing": 0 };
     projects.forEach(function (project) {
@@ -384,17 +383,6 @@
           return;
         }
         if (["src", "href", "xlink:href"].indexOf(name) === -1 || value.charAt(0) === "#") return;
-        // Generated history markers point within this plate. Static record pages
-        // need their own path because of <base>; adopted drawers need local fragments.
-        var anchor = node.getAttribute("data-record-anchor");
-        if (name === "href" && anchor) {
-          var anchorNode = record.getElementById(anchor);
-          if (!/^history-[a-z0-9-]+$/.test(anchor) || !anchorNode || !plate.contains(anchorNode)) {
-            throw new Error("Invalid history anchor");
-          }
-          node.setAttribute("href", "#" + anchor);
-          return;
-        }
         var resolved = new URL(value, assetBase);
         if (!/^https?:$/.test(resolved.protocol) ||
             (name === "src" && resolved.origin !== url.origin)) throw new Error("Invalid record resource URL");
@@ -402,16 +390,6 @@
       });
     });
     return document.importNode(plate, true);
-  }
-
-  function focusHistory(plate, document, window) {
-    var anchor = new URL(window.location.href).hash.slice(1);
-    if (!/^history-[a-f0-9]{64}-(?:event|repository)-[a-z0-9-]+$/.test(anchor)) return false;
-    var target = document.getElementById(anchor);
-    if (!target || !plate.contains(target)) return false;
-    target.focus({ preventScroll: true });
-    target.scrollIntoView({ block: "center" });
-    return true;
   }
 
   function enhancePlates(document, window) {
@@ -424,7 +402,6 @@
       void plate.offsetWidth;
       plate.classList.add("is-opening");
       if (plate.plateLayout) plate.plateLayout();
-      focusHistory(plate, document, window);
     }
 
     function open(drawer) {
