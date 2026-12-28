@@ -41,15 +41,15 @@ from category_art import (
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = "https://github.com/awesomeopen/awesome-open"
 FOOTER_PATTERN = "patterns/navypattern2.png"
-BRAND_ASSETS = {
-    "botanical-128.png": "image/png",
-    "search-loupe.png": "image/png",
-    "favicon.ico": "image/x-icon",
-    "fruit-16.png": "image/png",
-    "fruit-32.png": "image/png",
-    "fruit-96.png": "image/png",
-    "awesome-open-logo.png": "image/png",
-}
+BRAND_ASSETS = (
+    "botanical-128.png",
+    "search-loupe.png",
+    "favicon.ico",
+    "fruit-16.png",
+    "fruit-32.png",
+    "fruit-96.png",
+    "awesome-open-logo.png",
+)
 
 
 def escape(value):
@@ -650,6 +650,18 @@ def hn_period(attention):
     return 'past 2y'
 
 
+def hn_sparkline(project, css_class):
+    attention = project["hn"]
+    if not attention:
+        return ""
+    broad = "broad_total_stories" in attention
+    count = attention["broad_total_stories"] if broad else attention["total_stories"]
+    label = "possible matches" if broad else "matched stories"
+    period = hn_period(attention)
+    return (f'<img class="{css_class}" src="{escape(attention["chart_url"])}" width="80" height="16" '
+            f'alt="HN {label} / {period}" title="HN: {count} {label} / {period}" loading="lazy">')
+
+
 def hn_window(catalog, project):
     """Prefer the chart’s own retained period and scale over the current cohort."""
     if (project.get("hn") or {}).get("window"):
@@ -711,15 +723,7 @@ def project_html(project, categories, catalog, number=0, cutouts=None, position=
     pid = escape(project["id"])
     github = project["github"]
     license_text = (github["license"] if github else None) or ""
-    inline_chart = ""
-    if project["hn"]:
-        attention = project["hn"]
-        broad = "broad_total_stories" in attention
-        count = attention["broad_total_stories"] if broad else attention["total_stories"]
-        label = "possible matches" if broad else "matched stories"
-        period = hn_period(attention)
-        inline_chart = (f'<img class="name-sparkline" src="{escape(attention["chart_url"])}" width="80" height="16" '
-                        f'alt="HN {label} / {period}" title="HN: {count} {label} / {period}" loading="lazy">')
+    inline_chart = hn_sparkline(project, "name-sparkline")
     leader_categories = project.get("leader_categories", [])
     interior = plate_html(project, categories, catalog, number, cutouts, variants)
     return f'''<article class="project-card" data-leader="{"true" if leader_categories else "false"}" id="project-{pid}" data-project-id="{pid}">
@@ -796,15 +800,7 @@ def render_html(catalog, script_url="catalog.js", root=ROOT):
 
     def row(project, position):
         pid = escape(project["id"])
-        spark = ""
-        if project["hn"]:
-            attention = project["hn"]
-            broad = "broad_total_stories" in attention
-            total = attention["broad_total_stories"] if broad else attention["total_stories"]
-            label = "possible matches" if broad else "matched stories"
-            period = hn_period(attention)
-            spark = (f'<img class="row-spark" src="{escape(attention["chart_url"])}" width="80" height="16" '
-                     f'alt="HN {label} / {period}" title="HN: {total} {label} / {period}" loading="lazy">')
+        spark = hn_sparkline(project, "row-spark")
         leader = "true" if project.get("leader_categories") else "false"
         return (f'<li class="row" data-id="{pid}" data-leader="{leader}"><a href="records/{pid}.html">'
                 f'<span class="row-n" aria-hidden="true">{position:03d}</span>'
