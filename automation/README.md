@@ -229,8 +229,11 @@ change or an unchanged pending proposal requires no new PR or routine report.
 **Inputs and scope:** Fresh catalog identities, `data/specimen_art.json`, open art
 PRs, official project documentation and the [specimen/brand guides](../site/SPECIMEN-ART.md).
 Use actual image generation with Speculative FOSSoligy and Retro-Scraperism.
-Select at most **40 distinct canonical projects per batch**, in descending cached
-star order. Keep at most **one backfill batch in flight** through validation and publication. Skip artwork
+Pilot **12 distinct canonical project attempts per daily batch**, in descending
+cached star order, replacing the six-attempt operating cap. Keep at most **one
+backfill batch in flight** through validation and publication. Count generation
+attempts, including verified skips and quarantined holds, within the cap.
+The recovery protocol retains its 40-ID plan ceiling. Skip artwork
 of every existing review status, overlapping proposals and owner edits; never
 regenerate existing images without a separate request.
 
@@ -252,6 +255,14 @@ guide's new-artwork-only procedure to mark ready, merge the verified head and
 verify normal publication without waiting for owner aesthetic review. The guide's original-image fallback handles missing/stale derivatives
 at build time; it does not replace the requirement to include matching cut-outs
 and their manifest records in the backfill PR.
+
+**Pilot:** Align the hosted task's registered six-attempt cap with this merged
+contract before starting a 12-attempt batch. Retain all recovery and CI gates.
+Report attempted, restored and published counts, end-to-end duration, archive
+growth, and the slowest browser shard against its existing limit. Continue at
+12 after a fully validated and published pilot; pause expansion and reconcile
+the batch if capacity, recovery or validation fails. Resolve the in-flight
+batch before returning to six for a size-related failure.
 
 **Stop/pause:** Wait while a backfill draft is pending. Preserve useful work and
 report unavailable skills/tools or generation limits; do not buy credits or use
