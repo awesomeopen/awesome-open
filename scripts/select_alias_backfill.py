@@ -69,7 +69,7 @@ def plan_batch(catalog, aliases, *, day, slot, after=None, excluded=(), revisit=
     return {'kind': 'alias-plan', 'after': after, 'date': day, 'slot': slot,
             'offset': offset, 'catalog_count': len(ids), 'eligible_count': len(eligible),
             'existing_ids': sorted(existing), 'excluded_ids': sorted(excluded & set(ids)),
-            'entries': entries, 'cursor': after,
+            'entries': entries,
             'note': 'Planning does not establish consideration or sweep completion.'}
 
 
