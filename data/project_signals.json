@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-28T18:22:58Z",
+  "collected_at": "2026-12-28T19:32:12Z",
   "method_version": "1",
   "provider_retry_after": {
     "languages": null,
@@ -3594,29 +3594,29 @@
     "becoolme/openuptime": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"414e89d3f3704b1788f800589f1e456f2221609573e7dcfcb39f783ee3996e9f\"",
+        "etag": "\"c99031cbff345802ea6ce6e77c5b8282b6925e6aa949c691ae8e98b012a9afb9\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "Astro": 494030,
-            "CSS": 81458,
-            "Dockerfile": 1638,
-            "Go": 27241,
-            "HTML": 393775,
-            "JavaScript": 52170,
+            "Astro": 623530,
+            "CSS": 479516,
+            "Dockerfile": 2632,
+            "Go": 31798,
+            "HTML": 101598,
+            "JavaScript": 61019,
             "Shell": 7800,
-            "TypeScript": 2883891
+            "TypeScript": 5045139
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/becoolme/openuptime/languages",
         "status": "available",
@@ -3665,14 +3665,14 @@
     "bentoml/openllm": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"aaca5bb9b3e5a4cdd1608c3395825e9281ab0507e0e2a2616137f631102de407\"",
+        "etag": "\"e6fb7d588af21ee1ad6270828e9e4fcf616da9fda750e4f43f059be65982b8e9\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -3681,7 +3681,7 @@
             "Shell": 2809
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/bentoml/openllm/languages",
         "status": "available",
@@ -3730,30 +3730,30 @@
     "bks-lab/open-bridge": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"7b333c98b2ac725830115f00791879abb404d20e92c586ba9bbf81358cd3fde4\"",
+        "etag": "\"a1bf40de7e41e3cd97ab31089809f1f498b6b167c59b04ca5b766c2f874c8d5e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "Awk": 6392,
-            "CSS": 508644,
+            "CSS": 541719,
             "Go Template": 3761,
-            "HTML": 184801,
-            "JavaScript": 4802444,
-            "PowerShell": 22685,
-            "Python": 14836964,
-            "Shell": 711661,
-            "TypeScript": 57022
+            "HTML": 184981,
+            "JavaScript": 5272157,
+            "PowerShell": 23499,
+            "Python": 15747003,
+            "Shell": 718275,
+            "TypeScript": 57284
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/bks-lab/open-bridge/languages",
         "status": "available",
@@ -3869,14 +3869,14 @@
     "bpinheiroms/open-apuracao-brazil": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"26be40e5a7874cb083d196d38be0b72e37e8959606d99b470dfad1be709e070c\"",
+        "etag": "\"298b43ff0cc9067c8684481c7b0214a46d45ee98d003e1de6dcc2d8855d6c805\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -3886,7 +3886,7 @@
             "JavaScript": 103067
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/bpinheiroms/open-apuracao-brazil/languages",
         "status": "available",
@@ -3922,14 +3922,14 @@
     "brandononchain/openoil": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"f2eef2ba4944c613b3c076876aff7f747bedc3d02b0550b847fbe071bbdd27fe\"",
+        "etag": "\"6af35f927affbae61d4695e2ccbb3b9f0a26f234a84a8cc29eaf6f46eb11843d\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -3939,7 +3939,7 @@
             "Python": 119332
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/brandononchain/openoil/languages",
         "status": "available",
@@ -3975,14 +3975,14 @@
     "brunovncs/opencontroller": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"dcc313a1bcee8b15d5bf6cc79cbb6225788c308d0f758fa3b6cf0b9ca873c988\"",
+        "etag": "\"155e40941ead96539e8709a14712bf8044369a0feaedf6dc0bb3353fc0d0ad9e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -3995,7 +3995,7 @@
             "Shell": 19236
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/brunovncs/opencontroller/languages",
         "status": "available",
@@ -4044,14 +4044,14 @@
     "bsamud/openfoundry-agentic-framework": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"52245336d7196db167b83fc2232ca2bcd224843e6beb2f0a1498af5db5acfc17\"",
+        "etag": "\"099e10bb6c0ef20a395aee85b9e95fbf34857e1792c0f1f4fbcc42c21435f634\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4060,7 +4060,7 @@
             "Python": 184791
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/bsamud/openfoundry-agentic-framework/languages",
         "status": "available",
@@ -4096,7 +4096,7 @@
     "calesthio/openmontage": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -4137,14 +4137,14 @@
     "carlosz4un/opengtd": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"5c40563100e4f24a2d45029b73e00a135637abb1595abef41ef196dc4b23b860\"",
+        "etag": "\"0709d405833473930f0de8764f77399f860d47d2a5374cd4f6972d38a1658065\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4157,7 +4157,7 @@
             "Python": 4505
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/carlosz4un/opengtd/languages",
         "status": "available",
@@ -4193,32 +4193,32 @@
     "cdcseacave/openmvs": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"cb5e50869249429963a43154606c7c4e3797f08094ffe5db88b21f340a092a8f\"",
+        "etag": "\"d51209b27bb0c51de80341771977b3dcde815cb6e65f5b738e1a28f2ddb1f646\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "Batchfile": 1307,
-            "C": 120064,
-            "C++": 4010433,
-            "CMake": 107841,
-            "Cuda": 124215,
+            "C": 176794,
+            "C++": 4129644,
+            "CMake": 110852,
+            "Cuda": 124647,
             "Dockerfile": 1838,
-            "GLSL": 11434,
-            "Metal": 69372,
-            "Objective-C++": 37776,
+            "GLSL": 15209,
+            "Metal": 69958,
+            "Objective-C++": 37812,
             "Python": 176229,
             "Shell": 23981
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cdcseacave/openmvs/languages",
         "status": "available",
@@ -4337,14 +4337,14 @@
     "chaxiu/opencompare": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"67ce2d7c070ef27cdabe4dfd434f1ce825437d78fc6c550afe8e192bfe545977\"",
+        "etag": "\"15cc5b1347e8c0f671df33f5a11d38d6be2db5e857eb4cac35bdcae6ee908b87\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4356,7 +4356,7 @@
             "TypeScript": 3581771
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/chaxiu/opencompare/languages",
         "status": "available",
@@ -4405,14 +4405,14 @@
     "chrisglaske/opendeck": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"b66de2f7934bcf6d2aec608d61f3e6ee17923d9357f04df7c65b7fb9a076a7f3\"",
+        "etag": "\"016cc08fe61ffb58b76e2d82c9404ce8f64719250903b4a7cdff3a9f1abd18b8\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4423,7 +4423,7 @@
             "TypeScript": 1666471
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/chrisglaske/opendeck/languages",
         "status": "available",
@@ -4472,34 +4472,35 @@
     "cisco/openh264": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"2c89723ce24208e077868bcf630ef5bda0ee66bb76bcd3b628f7e847c881e49c\"",
+        "etag": "\"917f959e9a8555228a0b7cb078a8cd22533f88c41220306da6b5387c08d799a6\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "Assembly": 1407769,
+            "Assembly": 1401679,
             "Batchfile": 18936,
             "C": 1152092,
             "C#": 26488,
             "C++": 4402180,
             "Dockerfile": 1660,
+            "HLASM": 6090,
             "Java": 11295,
             "JavaScript": 603,
-            "Makefile": 63261,
-            "Meson": 21265,
+            "Makefile": 63370,
+            "Meson": 21560,
             "Objective-C": 42368,
             "Python": 15165,
             "Shell": 100352
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cisco/openh264/languages",
         "status": "available",
@@ -4631,14 +4632,14 @@
     "clawnify/openevents": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"5e9474066d562f474306966b454e2d850372cccaf07e001df575bfeee614febc\"",
+        "etag": "\"e91853e5a8fc671b79c4392bdbc57452fd0ef193b08ca9380e47bac8e326cfc6\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4649,7 +4650,7 @@
             "TypeScript": 177030
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/clawnify/openevents/languages",
         "status": "available",
@@ -4685,42 +4686,42 @@
     "cloudgeni-ai/opengeni": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"5ed45392383d93e265ffb4bd28663f45caa73cc4f15158c8a8c28d1b69ef8fbb\"",
+        "etag": "\"02f099cbfefcdc4fe538e2562f5a2cbe6393f12f39220a48bf134fc2f5cf94a5\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "C": 27004,
-            "CSS": 955339,
+            "CSS": 988936,
             "Cap'n Proto": 6412,
-            "Dockerfile": 181402,
-            "Go Template": 99709,
-            "HCL": 637777,
-            "HTML": 576515,
-            "JavaScript": 353060,
-            "Kotlin": 117964,
-            "MDX": 488551,
+            "Dockerfile": 195647,
+            "Go Template": 103172,
+            "HCL": 685814,
+            "HTML": 576943,
+            "JavaScript": 367175,
+            "Kotlin": 141928,
+            "MDX": 512778,
             "Makefile": 1213,
             "Objective-C": 974,
-            "PLpgSQL": 9129321,
-            "PowerShell": 41435,
+            "PLpgSQL": 10688688,
+            "PowerShell": 50513,
             "Python": 300919,
             "Ruby": 3145,
-            "Rust": 15191971,
-            "Shell": 715789,
-            "Swift": 102933,
-            "TypeScript": 176586594,
-            "jq": 3746
+            "Rust": 16409679,
+            "Shell": 730878,
+            "Swift": 123482,
+            "TypeScript": 198113916,
+            "jq": 3967
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cloudgeni-ai/opengeni/languages",
         "status": "available",
@@ -4769,14 +4770,14 @@
     "cmu-perceptual-computing-lab/openpose": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"2972b818d0d5e1971728bc5c5cb81984140067605971fa043c7cca862fd58bc3\"",
+        "etag": "\"c538ad482a1a2e3f5e1b27b44608be61f7b7dd877766d8eba8e7adef21eae16b\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4790,7 +4791,7 @@
             "Shell": 42126
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cmu-perceptual-computing-lab/openpose/languages",
         "status": "available",
@@ -4839,14 +4840,14 @@
     "cmusatyalab/openface": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"97e752bdee96f45fd979167e3923bd133c031db159638bc5f4fe8c3b4310139a\"",
+        "etag": "\"de00dcd5fb0899fe35665fa123b1d18c62c114c14c8c3606c263c038cfdd0a24\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -4859,7 +4860,7 @@
             "Shell": 7324
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cmusatyalab/openface/languages",
         "status": "available",
@@ -4991,14 +4992,14 @@
     "co-l/openfox": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"e54224c90b822a857719240184ebc634e348ef9e0da746826e73daf6c8720ada\"",
+        "etag": "\"7195cd9391cb4a47667a453127fde108c7b55574fc4dbc484f6203bdb05d9dab\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5015,7 +5016,7 @@
             "TypeScript": 9505219
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/co-l/openfox/languages",
         "status": "available",
@@ -5064,14 +5065,14 @@
     "coastalwebdesigns/opendocker": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"6b3bb626d2fc54168284770326326e44e3df130a3ec18beaf4cf2303d61d83db\"",
+        "etag": "\"92e830ac61e8013b3493e279236123d055c78ca64bfa25aaa59aa1f86e897e68\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5080,7 +5081,7 @@
             "TypeScript": 156213
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/coastalwebdesigns/opendocker/languages",
         "status": "available",
@@ -5129,14 +5130,14 @@
     "codexemmzy/openledger": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"379619d0a9d891c48372ec506b35372a38337e1b0ed1b3cb57dde0b8512553a3\"",
+        "etag": "\"4d0d85abb5f9adae309550c7162f381427ecc5f459acceb329c407f07d93b44b\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5148,7 +5149,7 @@
             "TypeScript": 134666
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/codexemmzy/openledger/languages",
         "status": "available",
@@ -5184,27 +5185,27 @@
     "codeyourweb/openlearn": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"301441f3064e3143e40200e3484dcd0b583078426d087f61ef4712e005510739\"",
+        "etag": "\"a31eb7fcc99701c5df5ffc16436e8d7b229a413a1058dd232f033b20ec4ffa36\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "CSS": 206244,
+            "CSS": 206667,
             "Dockerfile": 4071,
             "HTML": 7562,
-            "JavaScript": 2373002,
-            "Python": 1845075,
+            "JavaScript": 2377803,
+            "Python": 1865797,
             "Shell": 21511
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/codeyourweb/openlearn/languages",
         "status": "available",
@@ -5240,14 +5241,14 @@
     "codingmoh/open-codex": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"12fd0143e3a85b7225e779f7f0add6cff55a54f8404f37c165ea04aa07e900f3\"",
+        "etag": "\"8bbdb833f2d3078380e6b4c1665cad9a266e2ced62ef2a843bbbc41be02c7800\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5258,7 +5259,7 @@
             "Shell": 1734
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/codingmoh/open-codex/languages",
         "status": "available",
@@ -5307,28 +5308,28 @@
     "commaai/openpilot": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"4fbb2ae6aa776c150ec6fee621057b592fa7c5579cbdb84cae94b23b67f944f7\"",
+        "etag": "\"3f4d52eb12926235fa3af683a85c7576bb6e429cd8cfd7d020bf5fc31ad2ad21\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "C": 78313,
+            "C": 78315,
             "C++": 1647077,
             "Cap'n Proto": 87262,
             "HTML": 7140,
             "Jupyter Notebook": 53886,
-            "Python": 2867093,
-            "Shell": 57071
+            "Python": 2833297,
+            "Shell": 57325
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/commaai/openpilot/languages",
         "status": "available",
@@ -5460,14 +5461,14 @@
     "composio-community/open-dot": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"d938ea5ce73a5f0ce60f5d645d4114ad5481feaf642c8c92f46abd588887faea\"",
+        "etag": "\"8b8f0f3bf1551dfffa7748c1efa745cf2b2654d47ffc60ea2f6dd3d14643eaf8\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5477,7 +5478,7 @@
             "TypeScript": 449140
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/composio-community/open-dot/languages",
         "status": "available",
@@ -5589,14 +5590,14 @@
     "copilotkit/opendots": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"a1c292e4e38c6d36c717c3b3e106389b9f094f91623c61297b1dd70189c5b6b1\"",
+        "etag": "\"b7e04c3a8aa64b649c4230cabab954e9140a0c9d463e0931d2bcdd05ceccb613\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5605,10 +5606,10 @@
             "Dockerfile": 1345,
             "HTML": 592,
             "JavaScript": 3525,
-            "TypeScript": 743033
+            "TypeScript": 743237
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/copilotkit/opendots/languages",
         "status": "available",
@@ -5644,14 +5645,14 @@
     "copilotkit/openduet": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"80b7ff145a0f1076f2663c749b0737a7efcadd49ad391fa8d62196930f2f5ad7\"",
+        "etag": "\"c2393f564b1def76ea67151318f60814707c569f4704428d690671e8b06658c0\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5669,7 +5670,7 @@
             "TypeScript": 19341172
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/copilotkit/openduet/languages",
         "status": "available",
@@ -5705,7 +5706,7 @@
     "copilotkit/openmuse": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": "redirect_requires_review",
         "etag": null,
         "fetch_status": "error",
@@ -5746,25 +5747,25 @@
     "corentinravoux/opendeck": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"98b0b7b309c890b8782f188859893dea92d31ae72f0e4763578c6825d8d4ff8a\"",
+        "etag": "\"ea1540a55543acd9113f0ba846a6ed28fc8840d219c10f75a1b5938e1fc0f6fe\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
-            "CSS": 65853,
+            "CSS": 66077,
             "HTML": 635,
-            "Python": 304089,
-            "TypeScript": 390287
+            "Python": 307401,
+            "TypeScript": 391239
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/corentinravoux/opendeck/languages",
         "status": "available",
@@ -5865,14 +5866,14 @@
     "cpc/openasip": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"034108813c67ea3f7e8b645fc7d465776dbbd9f5fecc41e5dfce8043285e77f7\"",
+        "etag": "\"0cfd8e33b7b505b7e459a94f7b3ef470f5d864d06023fe9b5a46ce322f0cfe8c\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
@@ -5909,7 +5910,7 @@
             "Yacc": 8101
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cpc/openasip/languages",
         "status": "available",
@@ -5958,25 +5959,25 @@
     "cristianolivera1/openvid": {
       "languages": {
         "check_time_precision": "second",
-        "checked_at": "2026-12-16T09:53:38Z",
+        "checked_at": "2026-12-28T19:32:12Z",
         "error": null,
-        "etag": "\"b1894026fced800ab6177aad7f46c624c8488a2d0f2efc885eccd69e766c12be\"",
+        "etag": "\"1bff86714a84150651611dc7c1427fe4810ee2e894e280375cd936245818701e\"",
         "fetch_status": "ok",
         "http_status": 200,
         "last_good": {
-          "fetched_at": "2026-12-16T09:53:38Z",
-          "observed_at": "2026-12-16T09:53:38Z",
+          "fetched_at": "2026-12-28T19:32:12Z",
+          "observed_at": "2026-12-28T19:32:12Z",
           "source_commit": null,
           "tool_commit": null,
           "tool_version": null,
           "value": {
             "CSS": 13088,
-            "JavaScript": 5730,
+            "JavaScript": 6762,
             "Python": 6463,
-            "TypeScript": 2797903
+            "TypeScript": 2801733
           }
         },
-        "last_success_at": "2026-12-16T09:53:38Z",
+        "last_success_at": "2026-12-28T19:32:12Z",
         "retry_after": null,
         "source_url": "https://api.github.com/repos/cristianolivera1/openvid/languages",
         "status": "available",
@@ -47375,5 +47376,5 @@
     }
   },
   "schema_version": 1,
-  "source_sha": "420a313ac6fdb91c978abadf63c0f0d5bd0d9f36"
+  "source_sha": "5d450af0f1cc63ad99c9f5ba55f8d60c16de9ed9"
 }
