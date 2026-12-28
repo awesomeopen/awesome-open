@@ -8,7 +8,6 @@ COUNT_PATH = "assets/readme/specimen-count.svg"
 
 def specimen_count(source):
     # Import lazily: the catalog itself imports the README validation module.
-    # Reuse its URL rules rather than maintaining another identity definition.
     from build_catalog import canonical_url
     from render_readme import ENTRY, validate_source
 
