@@ -31,15 +31,6 @@ def comparison_stylesheet(html, css):
     return re.sub(r'href="' + JAR_STYLESHEET + '"', f'href="{href}"', html)
 
 
-def comparison_font_asset_url(path, root=None):
-    # The comparison keeps current shared typography. Pre-retirement renderers
-    # still ask for this script while assembling HTML; it is stripped below,
-    # never copied or executed, and no longer exists in the current checkout.
-    if path == 'serif-preview.js':
-        return path
-    return font_asset_url(path, root)
-
-
 def build(base, site):
     revision = subprocess.check_output(['git', 'rev-parse', '--verify', base + '^{commit}'], text=True).strip()
     site = Path(site)
@@ -53,7 +44,7 @@ def build(base, site):
         spec = importlib.util.spec_from_file_location('base_build_site', module_path)
         renderer = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(renderer)
-        renderer.font_asset_url = comparison_font_asset_url
+        renderer.font_asset_url = font_asset_url
         # Plate helpers render with the base renderer's own versions, so a PR
         # that changes or removes a helper still builds its before records.
         for name in ('star_history', 'deployment', 'history_view'):
@@ -79,7 +70,6 @@ def build(base, site):
             # revisions have no such argument. Never resolve assets in /tmp.
             options = {'root': root} if 'root' in inspect.signature(renderer.render_record).parameters else {}
             html = renderer.render_record(project, categories, catalog, number, cutouts, **options)
-            html = re.sub(r'<script\b[^>]*src=["\'][^"\']*serif-preview\.js(?:\?[^"\']*)?["\'][^>]*>\s*</script>', '', html)
             html = html.replace('href="styles.css?', 'href="bounds-before/styles.css?')
             html = html.replace('src="catalog.js"', 'src="bounds-before/catalog.js"')
             (output / f"{project['id']}.html").write_text(html)
