@@ -314,73 +314,23 @@ Only complete, validated history becomes a last-good result. Missing pages, cont
 
 ### Reviewed repository renames
 
-The aggregate-history collector has explicit, code-reviewed endpoint mappings:
-`openremote/openremote` → `openremote/core`. On 2026-10-16 the
-[old repository API path](https://api.github.com/repos/openremote/openremote)
-reported a move to GitHub repository ID `50994619`, and the
-[current repository API record](https://api.github.com/repos/openremote/core)
-reported that same ID.
+Use the code-reviewed `REVIEWED_REPOSITORY_RENAMES` mapping in
+[`scripts/update_star_history.py`](scripts/update_star_history.py#L47-L68),
+which records review dates and GitHub repository IDs. Before adding a mapping,
+independently verify that both repository paths identify the same repository ID
+and obtain code review. The [historical verification evidence](https://github.com/awesomeopen/awesome-open/blob/fb7fceef03c689c89c996819d6b0b283cae0d37c/CONTRIBUTING.md#reviewed-repository-renames)
+retains the original source links and observations.
 
-`openomsi-project/openomsi` → `openomsi-org/openomsi` was verified on 2026-10-17:
-the [old repository API path](https://api.github.com/repos/openomsi-project/openomsi)
-reported a move to repository ID `1391454845`, and the
-[current repository API record](https://api.github.com/repos/openOMSI-org/openOMSI)
-reports that same ID as `openOMSI-org/openOMSI`. The endpoint mapping uses the
-collector's normalized lowercase spelling.
+Mappings change only aggregate-history endpoints for ordinary collection and
+bounded backfill; they grant no additional requests or permissions. Preserve
+canonical catalog URLs and IDs, permalinks, cache keys, curated records and
+archived observations. Record actual mapped source URLs for new histories;
+retain original URLs and fetch dates for existing evidence, including after
+failed refreshes. Never mix old/new endpoints across pages of one history or
+borrow another repository's evidence. Both history transports refuse redirects.
 
-`gptchatly/openbrender` → `gptchatly/drawplotia` was verified on 2026-10-18:
-the [old repository API path](https://api.github.com/repos/gptchatly/openbrender)
-returned HTTP 301 pointing to repository ID `1409342562`, and the
-[current repository API record](https://api.github.com/repos/GPTchatly/DrawPlotia)
-reports that same ID as `GPTchatly/DrawPlotia`. Its
-[official README](https://github.com/GPTchatly/DrawPlotia/blob/main/README.md)
-still identifies “OpenBRender 0.1.0” and links the OpenBRender application at
-`openbrender.gptchatly.com`. Only the normalized history endpoint changes;
-the catalog display name remains OpenBRender.
-
-`sophontrace/opennex` → `sophontrace/openlnku` was verified on 2026-10-19:
-the [old history API path](https://api.github.com/repos/sophontrace/opennex/stargazers/history?per_page=30&page=1)
-returned HTTP 301 pointing to repository ID `1412123384`, and the
-[current repository API record](https://api.github.com/repos/SophonTrace/OpenLnku)
-reports that same ID as `SophonTrace/OpenLnku`. Only the normalized history
-endpoint changes; the existing OpenNex catalog name and URL remain unchanged.
-Any product-name update is a separate curated change.
-
-`hzdavy/openmijia` → `hzdavy/openmexia` was verified on 2026-10-19:
-the [old repository API path](https://api.github.com/repos/hzdavy/openmijia)
-returned HTTP 301 pointing to repository ID `1414588015`, and the
-[current repository API record](https://api.github.com/repos/HZDavy/OpenMexia)
-reports that same ID as `HZDavy/OpenMexia`. Only the normalized history
-endpoint changes; the existing OpenMijia catalog name and URL remain unchanged.
-Any product-name update is a separate curated change.
-
-`twilightduck/openwhisper` → `twilightduck/openquill` was verified on 2026-10-20:
-the [old repository API path](https://api.github.com/repos/TwilightDuck/OpenWhisper)
-reported a move to repository ID `1413392799`, and the
-[current repository API record](https://api.github.com/repos/TwilightDuck/OpenQuill)
-reports that same ID as `TwilightDuck/OpenQuill`. Only the normalized history
-endpoint changes; the existing Open Whisper catalog name and URL remain unchanged.
-Any product-name update is a separate curated change.
-
-`shoemoney/openskitch` → `shoemoney/opensnap` was verified on 2026-10-20:
-the [old repository API path](https://api.github.com/repos/shoemoney/OpenSkitch)
-reported a move to repository ID `1409520720`, and the
-[current repository API record](https://api.github.com/repos/shoemoney/OpenSnap)
-reports that same ID as `shoemoney/OpenSnap`. Only the normalized history
-endpoint changes; the existing OpenSkitch catalog name and URL remain unchanged.
-Any product-name update is a separate curated change.
-
-These mappings are in `REVIEWED_REPOSITORY_RENAMES` in
-`scripts/update_star_history.py`; they apply to ordinary history collection and
-the bounded backfill. They add no request or permission.
-
-The catalog URL, project permalink, cache key, curated records and archived
-observations remain under the existing identity. New histories record their
-actual mapped source URLs. Previously collected evidence remains
-valid with its original URLs and fetch dates; failed refreshes do not rewrite
-those sources. A single history cannot mix old/new endpoints across pages or
-borrow an unreviewed repository's evidence. Further renames require independent identity verification and review;
-both history transports still refuse redirects without following them.
+Curated aliases, software-name history and product-name changes require separate
+review; an endpoint mapping does not authorize them.
 
 ## Scoreboard
 
