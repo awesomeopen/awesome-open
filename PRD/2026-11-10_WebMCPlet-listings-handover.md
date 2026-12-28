@@ -3,8 +3,8 @@
 - **Date:** 2026-11-10
 - **Owner:** Project owner, GitHub [@snlr308](https://github.com/snlr308)
 - **Agent:** a personal-assistant agent, such as Muse, working on the owner's behalf
-- **Related:** [WebMCPlet PRD](2026-11-04_WebMCP-for-Awesome-lists.md),
-  [research notes](2026-11-06_WebMCPlet-research.md), [WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme),
+- **Related:** [WebMCPlet PRD](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-04_WebMCP-for-Awesome-lists.md),
+  [research notes](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-06_WebMCPlet-research.md), [WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme),
   [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/main/CHANGELOG.md), [standalone releases](https://github.com/JumperMCP/webmcplet/releases)
 
 Your job is to get WebMCPlet and the Awesome Open\* Catalog listed in the directories
@@ -22,7 +22,7 @@ tracking issue so the owner can read the state at any time.
 
 Take every claim from these sources, in this order: the [WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme),
 the [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/main/CHANGELOG.md), the [Cabinet contract](../site/WEBMCP-CABINET.md)
-and the [research notes](2026-11-06_WebMCPlet-research.md). Re-read them before each
+and the [research notes](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-06_WebMCPlet-research.md). Re-read them before each
 submission or update, because they change.
 
 For WebMCPlet, verify version-specific claims against the published standalone
@@ -30,7 +30,7 @@ release and its tagged README and CHANGELOG. For the Catalog, use the
 [vendored-package record](../webmcplet/README.md), the Cabinet contract and the
 live page to verify its runtime, tools, assistant and origin-trial state.
 
-The [research notes](2026-11-06_WebMCPlet-research.md) retain the Catalog's
+The [research notes](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-06_WebMCPlet-research.md) retain the Catalog's
 ChatGPT web UI tool checks from 2026-11-06 and 2026-11-10. Keep those dates with
 any claim based on that testing; verify other clients separately.
 
@@ -53,7 +53,7 @@ any claim based on that testing; verify other clients separately.
 ## Venues found so far
 
 Checked 2026-11-06; verify each before acting. Details are in the
-[research notes](2026-11-06_WebMCPlet-research.md#alternatives-and-adjacent-resources).
+[research notes](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-06_WebMCPlet-research.md#alternatives-and-adjacent-resources).
 
 | Venue | Subject | Route | Starting state |
 | --- | --- | --- | --- |

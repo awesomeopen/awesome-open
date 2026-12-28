@@ -132,7 +132,7 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 node --test tests/*.test.mjs
 ```
 
-The native test uses the repository's locked Playwright dependency, Chromium with WebMCP enabled and local test origins. From the repository root run `npm ci --ignore-scripts`, `npx --no-install playwright install chromium` and `node awesome-list-builder/tests/native.cjs`. The PR workflow runs this test for Builder changes only. Run the [comparative pilot](../PRD/2026-12-16_Awesome-List-Builder.md#11-can-the-builder-beat-a-direct-frontier-agent-prompt) before drawing conclusions about effort or enjoyment.
+The native test uses the repository's locked Playwright dependency, Chromium with WebMCP enabled and local test origins. From the repository root run `npm ci --ignore-scripts`, `npx --no-install playwright install chromium` and `node awesome-list-builder/tests/native.cjs`. The PR workflow runs this test for Builder changes only. Run the [comparative pilot](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-12-16_Awesome-List-Builder.md#11-can-the-builder-beat-a-direct-frontier-agent-prompt) before drawing conclusions about effort or enjoyment.
 
 ## Dependencies
 

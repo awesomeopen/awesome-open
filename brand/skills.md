@@ -28,7 +28,7 @@ See [B-PR198-01](decisions/B-PR198-01.md) for this proposed reconciliation.
 
 The bundled style guide retains the standalone-testing removal made in
 [0b64e01](https://github.com/awesomeopen/awesome-open/commit/0b64e0187249f8d043bcba8c5de3f35bccf5c3af).
-That edit follows the [implemented standalone removal](../PRD/2026-10-22_Remove-standalone-download.md).
+That edit follows the [implemented standalone removal](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-10-22_Remove-standalone-download.md).
 The lock retains the original Skills capture and records this repository commit,
 affected path and rationale under `repository_adjustments`. Its refreshed hash
 covers the adjusted file. The installed skill remains unchanged.

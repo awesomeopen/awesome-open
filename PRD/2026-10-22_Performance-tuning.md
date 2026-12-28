@@ -1,5 +1,6 @@
 # PRD: Performance tuning for the field guide
 
+Current work is tracked in [issue #545](https://github.com/awesomeopen/awesome-open/issues/545); retain this document for acceptance and historical evidence, not as a separate backlog.
 - **Date:** 2026-10-22
 - **Status:** In progress. Phase 1 merged in [#176](https://github.com/awesomeopen/awesome-open/pull/176)
   and [#177](https://github.com/awesomeopen/awesome-open/pull/177); phase 2 merged in
@@ -10,7 +11,7 @@
   [#197](https://github.com/awesomeopen/awesome-open/pull/197). The original/cut-out
   shipping review and W6 remain open.
 - **Owner:** Project owner
-- **Related:** [Remove the standalone download](2026-10-22_Remove-standalone-download.md)
+- **Related:** [Remove the standalone download](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-10-22_Remove-standalone-download.md)
   (separate PRD), TODO entry "Responsive hero images and compact catalog index"
 
 ## Editorial scope update — 2026-12-05
@@ -244,7 +245,7 @@ and cache behavior are documented in
 | Phase | Scope | Brand impact |
 | --- | --- | --- |
 | 1 | W1, W2, W3 | Implementation only |
-| 2 | Remove `standalone.html` ([PRD](2026-10-22_Remove-standalone-download.md)) and `observatory/report.html` | Decision records and guide updates |
+| 2 | Remove `standalone.html` ([PRD](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-10-22_Remove-standalone-download.md)) and `observatory/report.html` | Decision records and guide updates |
 | 3a | W4 data: compact site JSON, one owner for star history | None |
 | 3b | W4 images: responsive specimen variants, original/cutout review; own PR and review | Asset provenance for new variants |
 | 4 | W5 | None |

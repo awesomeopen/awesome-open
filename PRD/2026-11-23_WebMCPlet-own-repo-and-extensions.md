@@ -1,8 +1,9 @@
 # WebMCPlet standalone release, Catalog integration and Composio showcase
 
+Current work is tracked in [issue #570](https://github.com/awesomeopen/awesome-open/issues/570); retain this document for acceptance and historical evidence, not as a separate backlog.
 The destination for WebMCPlet is [JumperMCP/webmcplet](https://github.com/JumperMCP/webmcplet). Publish the reusable tool there. Awesome Open* will install its first standalone release using the public instructions and supply its own list data. A second installation will demonstrate the Markdown path on a pinned revision of Composio’s Awesome Claude Skills.
 
-**Status, November 29, 2026.** The repository choice is settled. The release, Catalog switch and public showcase are planned. [Original proposal](2026-11-04_WebMCP-for-Awesome-lists.md) · [Research](2026-11-06_WebMCPlet-research.md) · [Listings handover](2026-11-10_WebMCPlet-listings-handover.md)
+**Status, November 29, 2026.** The repository choice is settled. The release, Catalog switch and public showcase are planned. [Original proposal](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-04_WebMCP-for-Awesome-lists.md) · [Research](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-06_WebMCPlet-research.md) · [Listings handover](2026-11-10_WebMCPlet-listings-handover.md)
 
 ## 1. Release WebMCPlet from JumperMCP
 

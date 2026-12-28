@@ -40,7 +40,7 @@ repeat the handover's rules.
 Re-read before each submission or update, in this order, as the handover sets:
 [WebMCPlet README](https://github.com/JumperMCP/webmcplet#readme), [CHANGELOG](https://github.com/JumperMCP/webmcplet/blob/main/CHANGELOG.md),
 [Cabinet contract](../site/WEBMCP-CABINET.md),
-[research notes](../PRD/2026-11-06_WebMCPlet-research.md) and
+[research notes](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-06_WebMCPlet-research.md) and
 [LICENSE.md](../LICENSE.md). Facts that a listing states (release, tool names,
 tested client, licenses) come from the current sources. Check version-specific
 WebMCPlet claims against the [published release](https://github.com/JumperMCP/webmcplet/releases)
