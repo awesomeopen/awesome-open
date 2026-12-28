@@ -1,7 +1,7 @@
 """Small, deterministic observatory view of the already-validated catalog.
 
 No collectors, wall clock, inferred founding dates or synthetic history. The same
-thin projection drives server-rendered tables and progressive browser filtering.
+thin projection drives progressive browser filtering.
 """
 
 from collections import Counter
@@ -503,7 +503,6 @@ def aggregate(index, projects=None):
     licenses = Counter(p["license"] for p in projects if p["license"])
     license_rows = sorted(licenses.items(), key=lambda pair: (-pair[1], pair[0]))
     license_rows.append(("Unknown", sum(not p["license"] for p in projects)))
-    # Sorted by count; ties keep catalog order. Unknown stays last.
     categories = sorted(
         (
             [c["name"], sum(c["id"] in p["categories"] for p in projects)]
@@ -876,7 +875,7 @@ def render(index, counts, covered, category_art=None, root=None):
 <body class="observatory"><a class="skip-link" href="#observatory-main">Skip to observatory</a><div class="obs-shell"><header class="obs-header"><a class="obs-brand" href="../">Awesome Open<span aria-hidden="true">*</span></a><nav class="obs-nav" aria-label="Field guide"><a href="../#catalog">Catalog</a><a href="./" aria-current="page">Observatory</a><a href="../scoreboard/">Scoreboard</a><a href="../spotlight/">Spotlight</a></nav></header></div>
 <main id="observatory-main" tabindex="-1"><div class="obs-shell"><section class="obs-hero"><div class="obs-hero-copy"><h1>Observatory</h1></div></section>
 <form id="observatory-filters" class="obs-filters" hidden aria-label="Filter observatory"><div class="obs-filters-row"><select id="category-filter" name="category" aria-label="Category"><option value="">All categories</option>{options}</select><select id="license-filter" name="license" aria-label="Detected license"><option value="all">Any license</option><option value="known">License detected</option><option value="unknown">License unknown</option></select><button id="reset-filters" type="button">Reset filters</button><nav class="obs-jump" aria-label="Sections"><a href="#shared-names">Names</a><a href="#charts">Charts</a><a href="#coverage">Coverage</a><a href="#project-records">Data</a></nav></div></form>
-<noscript><p>Filters and filtered CSV export require JavaScript.</p></noscript>{metrics_html(counts)}{finding_html(aggregate(index))}{names}
+<noscript><p>Filters and filtered CSV export require JavaScript.</p></noscript>{metrics_html(counts)}{finding_html(counts)}{names}
 <section id="charts" class="obs-section" aria-labelledby="charts-heading"><h2 id="charts-heading">Charts</h2>{charts}</section></div>
 <section id="coverage" class="obs-coverage" aria-labelledby="coverage-heading"><div class="obs-shell"><h2 id="coverage-heading">Evidence coverage</h2><p><span class="obs-label">Whole collection</span></p><table class="obs-coverage-table"><caption class="visually-hidden">Evidence coverage</caption><thead><tr><th scope="col">Evidence</th><th scope="col">Projects</th><th scope="col">Scope</th></tr></thead><tbody>{coverage_rows}</tbody></table><div class="obs-coverage-notes"><p>Evidence collection: {esc(covered["signals_collected_at"] or "Not available")}. <br />HN checked: {esc(covered["hn_checked"] or "Not available")}; window {esc(covered["hn_window_start"])} to {esc(covered["hn_window_end_exclusive"])}.</p><p>{evidence_links}</p></div></div></section>
 <div class="obs-shell"><section id="project-records" class="obs-section obs-ledger" aria-labelledby="project-data-heading"><h2 id="project-data-heading">Project data</h2><p>Dates are UTC. Cached measurements may be stale. The CSV lists the observation dates for each project.</p><p class="obs-downloads"><a id="export-csv" href="projects.csv" download="awesome-open-observatory.csv">Download selection CSV</a><a href="snapshot.json" download>Download complete snapshot JSON</a></p></section></div>

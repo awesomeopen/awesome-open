@@ -203,7 +203,6 @@ def _github_metadata(url, snapshot):
         "last_success_at": record.get("last_success_at", snapshot["as_of"]),
         "last_attempt": record.get("last_attempt"),
     }
-    # Include archived when the snapshot recorded a value.
     if record.get("archived") is not None:
         metadata["archived"] = record["archived"]
     return metadata
