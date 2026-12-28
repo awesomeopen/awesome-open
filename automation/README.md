@@ -176,7 +176,9 @@ star order; recovered and fresh batches stay separate. The twelve-attempt pilot
 passed and published ten specimens in [#563](https://github.com/awesomeopen/awesome-open/pull/563).
 Keep one batch in flight through publication, the 40-ID recovery-plan ceiling,
 serial archive restores and every capacity, recovery and CI gate. A failure
-pauses dependent work; reconcile the batch before changing its size.
+pauses dependent work. For size-related failure, reconcile the in-flight batch
+before returning to six. Record attempts, restores, publications, end-to-end
+elapsed time, archive growth and the slowest browser shard against its limit.
 
 Never regenerate existing artwork without a separate request. Use actual image
 generation, individual pixel review and independent subjects, without exemplar
