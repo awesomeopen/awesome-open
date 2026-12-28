@@ -8,6 +8,7 @@
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
   "metric": "Stars created in each month that remained at the last successful fetch.",
   "refresh_policy": {
+    "forbidden_cooldown_days": 7,
     "max_repositories_per_run": 100,
     "month_rollover_refresh": true,
     "selection": "unseen-stars-desc-then-oldest-attempt-stars-desc",
@@ -621493,12 +621494,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 13,
-    "due_repositories": 22,
+    "attempted_repositories": 0,
+    "due_repositories": 14,
     "eligible_repositories": 585,
     "unattempted_repositories": 0
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "3bbb6ab99006e842dda944f8becc68332c828551",
-  "updated_at": "2026-12-28T04:00:45.662121+00:00"
+  "source_sha": "fb7fceef03c689c89c996819d6b0b283cae0d37c",
+  "updated_at": "2026-12-28T07:04:29.624645+00:00"
 }
