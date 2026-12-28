@@ -23,7 +23,8 @@ register a task or authorize deployment, outreach or changes beyond the request.
 4. Delete obsolete or duplicated instructions rather than add explanations.
    Link the source of truth. Preserve historical IDs, source dates, rights,
    evidence, recovery material and compatibility obligations with pinned links.
-   Check inbound anchors, callers, schemas and consumers before deletion.
+   Check inbound anchors, callers, schemas and external consumers, including hosted
+   prompts, before deletion.
    Prove code or machine-readable descriptors unused before proposing removal.
 5. Separate independently mergeable changes into focused draft PRs. Preserve
    concurrent edits and unpublished work. Do not change policy, schedules,
