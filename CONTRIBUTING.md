@@ -280,14 +280,14 @@ The scheduler interleaves three lanes and reserves capacity for each while it ha
 
 Successful collections become due after 30 days, a month-window change or an identity change. At the ideal maximum of 50 completed projects per day, 509 projects need at least 11 daily runs for a full pass; refresh reservations, pagination, failures and new entries can extend this. A reserved 25 refresh slots per day is above the approximately 17 needed to revisit a 509-project catalog over 30 days, assuming enough requests and runtime. Partial pages are checkpointed and replayed without another request; they are discarded if the identity or target window changes. Queries page fully and split time intervals before Algolia's 1,000-hit cap; incomplete counts are never published as complete.
 
-Only completed project collections replace last-good evidence. Ordinary upstream failures preserve that evidence and partial progress while healthy projects continue. Corrupt local queue data still fails visibly. Compatible last-good results remain available after a failed refresh, with retrieval and attempt status in the evidence. Identity or matching/query-rule changes withhold reuse. Checkpoints are atomically written after each attempted project; the existing publisher owns committing generated evidence. Run `python3 scripts/update_hn.py --refresh` to mark everything due, still within the same budgets, then `python3 scripts/render_readme.py` to render offline. Do not edit generated HN markers or SVGs manually.
+Only completed project collections replace last-good evidence. Ordinary upstream failures preserve that evidence and partial progress while healthy projects continue. Corrupt local queue data still fails visibly. Compatible last-good results remain available after a failed refresh, with retrieval and attempt status in the evidence. Additive broad-discovery aliases retain the published chart while the revised collection is pending; removed queries and changes in strict matching, identity or provenance withhold reuse. Checkpoints are atomically written after each attempted project; the existing publisher owns committing generated evidence. Run `python3 scripts/update_hn.py --refresh` to mark everything due, still within the same budgets, then `python3 scripts/render_readme.py` to render offline. Do not edit generated HN markers or SVGs manually.
 
 The publisher never force-pushes. If another contributor or automation updates main during collection, it regenerates against the new branch tip rather than overwriting concurrent edits. Completed observations carry forward in the archive; validated, dated HN results from the same invocation can rejoin fresh main’s cache when identity and window still match. Newer main records and quota charges are preserved. See the [retry handoff and partial-page limits](site/CHART-OBSERVATIONS.md#collection-and-publication).
 
-At HN month rollover, compatible prior published charts retain their actual range,
-counts, evidence links and scale with “refresh pending” until a complete
-replacement arrives. A complete result with no displayable stories retires the
-old chart. Current-window Scoreboard counts exclude retained-window counts.
+At HN month rollover or additive broad-query expansion, compatible prior published
+charts retain their actual range, counts, evidence links and scale with “refresh
+pending” until a complete replacement arrives. A complete result with no displayable stories retires the
+old chart. Scoreboard counts use complete collections under the current identity and window.
 See [continuity and offline recovery](site/CHART-OBSERVATIONS.md#hn-charts-during-window-rollover).
 
 ## Reviewed Function summaries

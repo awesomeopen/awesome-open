@@ -119,7 +119,7 @@ class DisplayTests(unittest.TestCase):
                 good = evidence['queue'][key]['last_good']
                 self.assertEqual(evidence['display_contexts'][key]['observation'], hn.observation_key(good))
                 self.assertEqual(context['months'], good['months'])
-                self.assertLess(context['months'][-1], evidence['months'][-1])
+                self.assertLessEqual(context['months'][-1], evidence['months'][-1])
                 self.assertEqual(context['monthly_maximum'], evidence['display_contexts'][key]['monthly_maximum'])
                 self.assertEqual(p['stories'], good['project']['stories'])
         self.assertEqual((evidence, archive), before)

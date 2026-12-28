@@ -176,6 +176,104 @@ class QueueTests(unittest.TestCase):
                 self.assertEqual(result['projects'], [])
                 self.assertEqual(next(iter(result['queue'].values()))['last_good'], good)
 
+    def test_catalog_alias_addition_preserves_published_chart_until_recollected(self):
+        import build_catalog
+        import chart_observations as observations
+        import render_readme
+        source = '| [OpenThing](https://github.com/org/openthing) | Tool. |'
+        original = hn.catalog_projects(source, [project()])[0]
+        key = hn.canonical_url(original['readme_url'])
+        aliases = {'schema_version': 1, 'projects': [{
+            'project_url': original['readme_url'],
+            'aliases': [{'name': 'OT', 'source_url': 'https://github.com/org/openthing', 'ambiguous': True}],
+            'checked_at': '2026-10-15', 'reviewed_by': 'Test reviewer'}]}
+        expanded = hn.catalog_projects(source, [project()], aliases)[0]
+        first = self.refresh(projects=[original])
+        good = copy.deepcopy(first['queue'][key]['last_good'])
+        archive = observations.add_hn(observations.empty(), first)
+        before_archive = copy.deepcopy(archive)
+        baseline = render_readme.display_hn_evidence(source, first, {key: original})
+        self.assertFalse(hn.identity_matches(good, expanded))
+        self.assertTrue(hn.display_identity_matches(good, expanded))
+        # A source-only alias PR retains exact HN payloads, rendered charts and links.
+        preview = render_readme.display_hn_evidence(source, first, {key: expanded})
+        self.assertEqual(preview, baseline)
+        self.assertEqual(build_catalog._hn_evidence(preview), build_catalog._hn_evidence(baseline))
+        self.assertEqual(hn.svg(preview['projects'][0], preview),
+                         hn.svg(baseline['projects'][0], baseline))
+        self.assertEqual(hn.evidence_html(preview['projects'][0], preview),
+                         hn.evidence_html(baseline['projects'][0], baseline))
+        self.assertIsNone(hn.identity_reason({'title': 'OT release'}, expanded))
+        # A new partial collection is due and uses the expanded fingerprint.
+        partial = self.refresh(projects=[expanded], existing=first,
+                               now=NOW + timedelta(days=1), request_budget=1)
+        self.assertEqual(partial['projects'], [])
+        self.assertEqual(partial['queue'][key]['pending_identity_key'], hn.identity_key(expanded))
+        self.assertEqual(partial['queue'][key]['last_good'], good)
+        self.assertTrue(hn.display_evidence(partial)['projects'][0]['display_window']['refresh_pending'])
+        # During the publisher's failed refresh, retain same-window display only.
+        def unavailable(_):
+            raise OSError('offline')
+        later = self.refresh(projects=[expanded], existing=first,
+                             now=NOW + timedelta(days=1), getter=unavailable)
+        self.assertEqual(later['selection_report']['due_projects'], 1)
+        self.assertEqual(later['projects'], [])
+        self.assertEqual(later['queue'][key]['last_good'], good)
+        self.assertEqual(later['display_contexts'], first['display_contexts'])
+        retained = hn.display_evidence(later, {key: expanded})
+        shown = retained['projects'][0]
+        self.assertTrue(shown['display_window']['refresh_pending'])
+        self.assertEqual(shown['display_window']['months'], first['months'])
+        self.assertEqual(shown['broad_stories'], good['project']['broad_stories'])
+        self.assertEqual(hn.svg(shown, retained), hn.svg(baseline['projects'][0], baseline))
+        self.assertIn('refresh pending', hn.evidence_html(shown, retained))
+        self.assertEqual(hn.display_evidence(later)['projects'], retained['projects'])
+        observations.add_hn(archive, later)
+        self.assertEqual(archive, before_archive)
+        # A complete replacement queries the new alias without granting attribution.
+        queries = []
+        def collect(url):
+            query = parse_qs(urlsplit(url).query)['query'][0]
+            queries.append(query)
+            response = page(url)
+            if query == 'OT':
+                response['hits'][0].update(objectID='456', title='OT release')
+            return response
+        completed = self.refresh(projects=[expanded], existing=later,
+                                 now=NOW + timedelta(days=2), getter=collect)
+        self.assertIn('OT', queries)
+        self.assertEqual(completed['projects'][0]['story_count'], 1)
+        self.assertEqual(completed['projects'][0]['broad_story_count'], 2)
+        self.assertFalse(hn.display_evidence(completed)['projects'][0]['display_window']['refresh_pending'])
+        self.assertEqual(completed['queue'][key]['last_good']['identity_key'], hn.identity_key(expanded))
+        zero = self.refresh(projects=[expanded], existing=later, now=NOW + timedelta(days=2),
+                            getter=lambda _: {'hits': [], 'nbPages': 0, 'nbHits': 0})
+        self.assertFalse(hn.chart_displayable(hn.display_evidence(zero)['projects'][0]))
+
+    def test_broad_alias_preservation_does_not_reuse_pending_pages_or_changed_rules(self):
+        original = dict(project(), broad_queries=['OpenThing', 'Existing alias'])
+        key = hn.canonical_url(original['readme_url'])
+        def consistent_page(url):
+            response = page(url)
+            response['hits'][0]['title'] = 'OpenThing'
+            return response
+        first = self.refresh(projects=[original], getter=consistent_page)
+        good = first['queue'][key]['last_good']
+        expanded = dict(original, broad_queries=original['broad_queries'] + ['New alias'])
+        for changed in (dict(expanded, title_aliases=['New alias']),
+                        dict(expanded, queries=['Different strict query']),
+                        dict(expanded, identity_sources=['https://example.org/review']),
+                        dict(expanded, broad_queries=['OpenThing', 'New alias'])):
+            self.assertFalse(hn.display_identity_matches(good, changed))
+            self.assertEqual(hn.display_evidence(first, {key: changed})['projects'], [])
+            later = self.refresh(projects=[changed], existing=first, request_budget=0)
+            self.assertEqual(hn.display_evidence(later)['projects'], [])
+        self.assertFalse(hn.pending_identity_matches(
+            {'last_good': good, 'pending_identity_key': good['identity_key']}, expanded))
+        corrupted = copy.deepcopy(good)
+        corrupted['identity_key'] = '0' * 64
+        self.assertFalse(hn.display_identity_matches(corrupted, expanded))
+
     def test_display_compatibility_preserves_json_revision_types(self):
         for revision in [1, {'nested':[1]}]:
             original = dict(project(), identity_revision=revision)

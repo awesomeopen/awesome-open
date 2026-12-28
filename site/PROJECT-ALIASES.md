@@ -81,12 +81,16 @@ the current identity. Current chart labels use the current catalog name. The
 original last-good payload, hash, retrieval time and archive remain intact.
 Pending pages survive a rename only when their original identity can be proved
 from the stored last-good observation; otherwise they restart conservatively.
-Any matching/query/provenance change still invalidates current-window reuse.
+A matching, strict-query or provenance change invalidates reuse.
 
-The existing offline preview contract remains: a source-only HN rule edit uses
-cached evidence until the publisher refreshes. During refresh, incompatible
-last-good evidence stays retained but is withheld from current charts until a
-new complete result exists. No old observation is relabeled as newly collected.
+An additive broad-discovery query (such as a new search alias) preserves the
+published chart, counts, evidence links and scale. The changed identity enters
+the refresh queue and starts a new partial-page checkpoint. Until collection
+completes, the publisher retains the exact earlier chart with “refresh pending”,
+including within the same 24-month window. Scoreboard inputs use complete current
+collections. A completed replacement, including zero stories, replaces the
+earlier chart. Removed queries or changed strict matching rules, URLs or
+provenance withhold incompatible evidence.
 
 ## First example: OBS Studio
 
