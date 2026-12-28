@@ -39046,6 +39046,1501 @@
           ]
         }
       ]
+    },
+    "ef1477c4c7d2d29ff4b765ea0a266b073bb5ca61defb5c3d6cb61324db600dee": {
+      "project_url": "https://github.com/andreknieriem/open-headunit",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Android receiver app. No run-mode value matches an Android app, so run modes are omitted.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/andreknieriem/open-headunit/blob/dd8e61c35234540858d68d0801ea8a129007ff7c/README.md",
+          "title": "Open Headunit README",
+          "kind": "upstream_repository",
+          "revision": "dd8e61c35234540858d68d0801ea8a129007ff7c"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Google Play and the Amazon Appstore are linked for the Android app.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "APKs are also available from the GitHub Releases page.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android 4.1 and newer",
+          "scope": "README: runs on Android 4.1 and newer; the Play Store build needs Android 5.0 and newer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Google Play",
+          "coordinate": "com.andrerinas.headunitrevived",
+          "channel": "Google Play",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The README links this Google Play application id.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Android 4.1 or newer; the Play Store build needs Android 5.0 or newer.",
+          "scope": "Stated in the README introduction for the Android app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "3663657a78f01a8acd6919cb343b12ce4b89b671a09dcd734abebd4c0e9a0d13": {
+      "project_url": "https://github.com/openlauncherteam/openlauncher",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README says the project is discontinued. The last release remains downloadable from F-Droid. No run-mode value matches an Android launcher.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenLauncherTeam/openlauncher/blob/d86d23e14f8a045efad41fa5dd1de3c6250b4541/README.md",
+          "title": "OpenLauncher README",
+          "kind": "upstream_repository",
+          "revision": "d86d23e14f8a045efad41fa5dd1de3c6250b4541"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The README links F-Droid and Google Play for the Android launcher.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android",
+          "scope": "Described as an open source launcher for Android devices.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "F-Droid",
+          "coordinate": "com.benny.openlauncher",
+          "channel": "F-Droid",
+          "status": "discontinued",
+          "upstream_relationship": "unknown",
+          "scope": "The README says the last release can be downloaded from this F-Droid application id.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "Google Play",
+          "coordinate": "com.benny.openlauncher",
+          "channel": "Google Play",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "The README links this Google Play application id.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "7237db5357ace3cdcfdb8eee59e26cd5fb00b97c11d2e12183e5e390cac2a53a": {
+      "project_url": "https://github.com/bonfiglioalessio/openlauncher",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Google Play is a closed beta, so it is not recorded as a package. No run-mode value matches an Android launcher.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/bonfiglioalessio/openLauncher/blob/f1c98f241bb65df297cd93d5e4e200045e62990b/README.md",
+          "title": "OpenLauncher README",
+          "kind": "upstream_repository",
+          "revision": "f1c98f241bb65df297cd93d5e4e200045e62990b"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "A signed APK and SHA-256 checksum are published on GitHub Releases.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Install through Obtainium or the project's F-Droid, Droid-ify or Neo Store repository.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Gradle release or debug APK build from a clone.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android 8.0+",
+          "scope": "The README badge states Android 8.0+; the source build sets minSdk 26.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Android 8.0 or later.",
+          "scope": "README badge Android 8.0+, matching minSdk 26 in the build notes.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Source builds require JDK 25 and the Android SDK.",
+          "scope": "Building and testing section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "29b372bafc15257ea564ff2636545654c3eab2575f502c9e025669d0af7bd21f": {
+      "project_url": "https://github.com/dw2lam/openlauncher",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The README tells testers to install the APK but does not name a store. Release v0.0.5 publishes openlauncher-0.0.5.apk. No run-mode value matches an Android launcher.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/dw2lam/openlauncher/blob/8ee7d3a0f351609ec42674b03fd292d7ccf671d5/README.md",
+          "title": "Open Launcher README",
+          "kind": "upstream_repository",
+          "revision": "8ee7d3a0f351609ec42674b03fd292d7ccf671d5"
+        },
+        "release": {
+          "url": "https://github.com/dw2lam/openlauncher/releases/expanded_assets/v0.0.5",
+          "title": "Open Launcher 0.0.5 release assets",
+          "kind": "upstream_repository"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "GitHub release v0.0.5 includes openlauncher-0.0.5.apk; the README says to install the APK on a head unit.",
+          "source_ids": [
+            "readme",
+            "release"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android car head units",
+          "scope": "README describes an Android launcher for aftermarket car head units.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "921c33e7b4e338f9a4e4c6c9dce3b5d91888d403bf81dbe5d8a6bde2a5092fd6": {
+      "project_url": "https://github.com/samyrrrrrr990/openleads",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. PyPI openleads 6.0.1 lists this GitHub repository as its homepage and repository.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Samyrrrrrr990/openleads/blob/f4292d0b56a353656557872cd8c80556f7d0fdbb/README.md",
+          "title": "OpenLeads README",
+          "kind": "upstream_repository",
+          "revision": "f4292d0b56a353656557872cd8c80556f7d0fdbb"
+        },
+        "pypi": {
+          "url": "https://pypi.org/project/openleads/",
+          "title": "openleads on PyPI",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Terminal commands look up companies and run setup, doctor and demo.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "A Python API is documented for use from Python.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "pipx install \"openleads[all]\" is recommended; pip install openleads is the minimal install; npx openleads sets up a private Python environment.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS, Linux or Windows",
+          "scope": "Install section: Python 3.8 or newer on macOS, Linux or Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "openleads",
+          "channel": "6.0.1",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "README install commands name openleads. PyPI 6.0.1 points at this GitHub repository.",
+          "source_ids": [
+            "readme",
+            "pypi"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.8 or newer.",
+          "scope": "Install section and the Python 3.8+ badge.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "a1d9fde9dd9fcd7c15216d40ad9be669aba29325736f2664463b54d19194bb0f": {
+      "project_url": "https://github.com/iamjsd/opencomputeruse",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Homebrew install uses the project's own tap. The cask is not listed on formulae.brew.sh.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/IAmJSD/OpenComputerUse/blob/c0133f943833cfcfe3d06aa6de694efd86d82800/README.md",
+          "title": "OpenComputerUse README",
+          "kind": "upstream_repository",
+          "revision": "c0133f943833cfcfe3d06aa6de694efd86d82800"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "MCP clients run the binary as opencomputeruse mcp; with no arguments it opens the settings window.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "The macOS cask puts OpenComputerUse.app in Applications; Linux and Windows open the same settings window.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "On macOS: brew tap IAmJSD/OpenComputerUse, brew trust, then brew install --cask opencomputeruse.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "macOS can use OpenComputerUse.dmg from the latest release. Linux and Windows releases are a single binary.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS, Linux and Windows",
+          "scope": "Install section covers the macOS cask and DMG, and single-binary Linux and Windows releases.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Homebrew cask",
+          "coordinate": "opencomputeruse",
+          "channel": "IAmJSD/OpenComputerUse tap",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "README documents brew install --cask opencomputeruse from the project's GitHub tap.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "57455bef2ab5b06abd079be9a9b3136ff8b81c5354fa4b674ad1857e0b99e908": {
+      "project_url": "https://github.com/koosoli/openposeidon",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Precompiled Windows builds are listed for GitHub Sponsors. The engine needs the user's own game data.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/koosoli/OpenPoseidon/blob/cde1bbadbe7d98efc7c8be0e5d61c6085f983566/README.md",
+          "title": "Open Poseidon Engine README",
+          "kind": "upstream_repository",
+          "revision": "cde1bbadbe7d98efc7c8be0e5d61c6085f983566"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "OpenPoseidon.exe is started from the game installation folder, including with the WGPU renderer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Precompiled Windows builds are published in OpenPoseidon-Builds releases for sponsors.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "CMake presets build the engine with Clang, CMake, Ninja and vcpkg.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "Precompiled builds and the Windows source instructions are for Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux and macOS source builds",
+          "scope": "README names linux-x64-clang-rwdi and macOS arm64 or x64 clang presets.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "A local installation of the original game data is required; the repository does not include it.",
+          "scope": "README says the engine requires the user's own game data.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Source builds need Clang, CMake, Ninja and vcpkg.",
+          "scope": "Quick start requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "e684a47f34d989f91e354ad8d88c06c841f2ffd6d8a29aafb318bdf42a3eecc9": {
+      "project_url": "https://github.com/vhdani04/openlayout",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Install instructions are written for Ubuntu 24.04.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/vhdani04/OpenLayout/blob/7b25375228a288b3d4e2cb0a7e4d19f82504c85e/README.md",
+          "title": "OpenLayout README",
+          "kind": "upstream_repository",
+          "revision": "7b25375228a288b3d4e2cb0a7e4d19f82504c85e"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The hub is opened with openlayout hub or OpenLayout in the app menu.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The hub CIW is a Python command line, and openlayout commands run tests.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone to ~/openlayout/flow and run setup/install.sh, which installs tools, the PDK, models and shell setup.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Ubuntu 24.04",
+          "scope": "The install heading is Install (Ubuntu 24.04).",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "fefdea8ccdb3829165e4d69fb7b73d0b50798022cb62b643b38487d1be31ce28": {
+      "project_url": "https://github.com/patlf/open-inspector",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Browser extension. No run-mode value matches a browser extension, so run modes are omitted.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/patlf/open-inspector/blob/353580c618ec10ff96f696fd33bfd30c4a2b11a9/README.md",
+          "title": "Open Inspector README",
+          "kind": "upstream_repository",
+          "revision": "353580c618ec10ff96f696fd33bfd30c4a2b11a9"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Add to Chrome links the Chrome Web Store listing.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "pnpm install and pnpm build produce a production build in .output/chrome-mv3 for manual loading.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Chrome",
+          "scope": "The README links the Chrome Web Store and builds a chrome-mv3 output.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "90386c1d50b798e0b8c0d3ae47dc4921fd659c64a22a1356c9e818d82a194c2a": {
+      "project_url": "https://github.com/ibmshaikh/openpilot",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Desktop Electron app. This is not the comma.ai driving project.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/ibmshaikh/OpenPilot/blob/dcedefeb213d2572a0312e7f15ad073ee57d018e/README.md",
+          "title": "OpenPilot README",
+          "kind": "upstream_repository",
+          "revision": "dcedefeb213d2572a0312e7f15ad073ee57d018e"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Chat-first Electron desktop app that runs locally.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows setup OpenPilot-Setup.exe, plus macOS DMGs.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows portable OpenPilot-Portable.exe.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone, npm install and npm start.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS Apple Silicon and Intel",
+          "scope": "Release artifacts OpenPilot-arm64.dmg and OpenPilot-x64.dmg.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Windows",
+          "scope": "Release artifacts OpenPilot-Setup.exe and OpenPilot-Portable.exe.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenAI-compatible model endpoint",
+          "requirement": "required",
+          "scope": "Bring your own LLM API key; any OpenAI-compatible endpoint works.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "TinyFish",
+          "requirement": "optional",
+          "scope": "Optional live web search and page fetch.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 20 or later to run from source.",
+          "scope": "Quick start from source lists Node.js 20+.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "b62d9e405295365f5c128ed34d31610733e682fd2aee234be780d4696d83babe": {
+      "project_url": "https://github.com/planck812/opentoolbox",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. macOS release builds are Apple Silicon only and unsigned.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Planck812/openToolBox/blob/ff24d9a91bb25a88e96b124c908c7c3c5e922f84/README.md",
+          "title": "Open-Toolbox README",
+          "kind": "upstream_repository",
+          "revision": "ff24d9a91bb25a88e96b124c908c7c3c5e922f84"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Desktop toolbox installed from Windows and macOS release downloads.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows installer from GitHub Releases.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "macOS .dmg from Releases, dragged into Applications.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Linux is built from source for now; source build uses npm and Tauri.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "Windows download and installer from Releases.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "macOS Apple Silicon",
+          "scope": "macOS builds are Apple Silicon only; Intel Macs need a source build.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux",
+          "scope": "Linux: build from source for now.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Source builds require Node.js 18 or later and Rust stable; Node.js 20 LTS is recommended.",
+          "scope": "Build from source section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "01342bab5a7fb399b4e0191f0756062bed83b3b201f3d059528d1560cc44604c": {
+      "project_url": "https://github.com/nabzx/openstream",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. An unsigned beta DMG exists; the README says building from source is the better route.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Nabzx/openstream/blob/fff124b3188b952f9d54216ed482ae6f395e4375/README.md",
+          "title": "OpenStream README",
+          "kind": "upstream_repository",
+          "revision": "fff124b3188b952f9d54216ed482ae6f395e4375"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Local voice dictation app for macOS.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "git clone, npm install and npm start.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Unsigned beta DMG on the releases page.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Apple Silicon, macOS 14 or newer",
+          "scope": "Install requirements: Apple Silicon and macOS 14 or newer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Apple Silicon, macOS 14 or newer, Node 22.12 or later, and the Xcode command line tools.",
+          "scope": "Install section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "834d66c1c1a15a62120c4c4cba77d67b2f6f0dfec306bfae1df622f11f74d264": {
+      "project_url": "https://github.com/manoswe/openvibecut",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Local editor opened at http://127.0.0.1:4500 when run from source.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/manoswe/OpenVibeCut/blob/702b7c919b28b06d3e15a4e05a640f28b283fe58/README.md",
+          "title": "OpenVibeCut README",
+          "kind": "upstream_repository",
+          "revision": "702b7c919b28b06d3e15a4e05a640f28b283fe58"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "npm run home starts the app, then open http://127.0.0.1:4500.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The installer adds the openvibecut command, and agents connect over MCP.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Install scripts: curl install.sh on macOS and Linux, and install.ps1 on Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone, npm install and npm run build.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10 or newer, macOS, or Linux with a desktop",
+          "scope": "Install requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node 22.18 or newer, Google Chrome, and a coding agent such as Claude Code or Codex.",
+          "scope": "Install section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "64214f5325c9e12c667abc6166665c4724cd354f1733baf187be12cc87d0a5e9": {
+      "project_url": "https://github.com/open-era/opengames",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Agent toolkit cloned from GitHub. Built games are offline HTML files.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/open-era/OpenGames/blob/02a4c44a75efe74956bc5faf50dae3543db90c2c/README.md",
+          "title": "OpenGames README",
+          "kind": "upstream_repository",
+          "revision": "02a4c44a75efe74956bc5faf50dae3543db90c2c"
+        },
+        "agents": {
+          "url": "https://github.com/open-era/OpenGames/blob/02a4c44a75efe74956bc5faf50dae3543db90c2c/AGENTS.md",
+          "title": "OpenGames agent guide",
+          "kind": "upstream_repository",
+          "revision": "02a4c44a75efe74956bc5faf50dae3543db90c2c"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Tools run with node, including playtest, Sculta batch and local preview.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "The repository is cloned and followed through AGENTS.md by a coding agent.",
+          "source_ids": [
+            "readme",
+            "agents"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository and run npm install.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Playtest needs npm install and Chrome or Edge.",
+          "scope": "AGENTS.md check section.",
+          "source_ids": [
+            "agents"
+          ]
+        }
+      ]
+    },
+    "8ecab15a91d73a351ea3d3023cf8e23cd6774c9073282ae372950418499dd4b8": {
+      "project_url": "https://github.com/ki-klub-werder-e-v/openverein",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. German README documents local Node and Docker setup, and ovctl for a server.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/KI-Klub-Werder-e-V/openverein/blob/907a6754bceb4320173c5bb40db2337443d50854/README.md",
+          "title": "OpenVerein README",
+          "kind": "upstream_repository",
+          "revision": "907a6754bceb4320173c5bb40db2337443d50854"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "npm run dev starts the API on localhost:3300 and the web app on localhost:5173.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "On a server, ./ovctl install sets up Caddy, the app and Postgres with Docker Compose.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "npm install and npm run dev; dev starts Postgres and Mailpit in Docker.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "docker compose --profile app up --build runs the whole app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Prerequisites: Node 24 and Docker.",
+          "scope": "Local start section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "2f08b72a3b7724256c4016f05058638ae12c6cf8fa16a0bf4704fa605c7f2297": {
+      "project_url": "https://github.com/open-flight/open-gps",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Handheld golf tracker firmware for ESP32-S3.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/open-flight/open-gps/blob/3a88ba36fb3d0f4b9181a5d36f0f5f9c211b2a71/README.md",
+          "title": "open-gps README",
+          "kind": "upstream_repository",
+          "revision": "3a88ba36fb3d0f4b9181a5d36f0f5f9c211b2a71"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "firmware",
+          "scope": "Arduino firmware for the SparkFun ESP32-S3 Thing Plus.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Install arduino-cli, build firmware/shot_tracker and flash it over USB.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "ESP32-S3",
+          "scope": "Firmware is Arduino for the SparkFun ESP32-S3 Thing Plus.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "macOS, Linux or Windows",
+          "scope": "Build requirements name macOS, Linux or Windows; WSL works for building.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "About 1.5 GB of disk space for the ESP32 toolchain, and a USB-C data cable.",
+          "scope": "Quick start requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "59e108cd977c6ec3985ac038e72fde72a1fbbcc14e96a1006560d3986f666959": {
+      "project_url": "https://github.com/thesevenpens/opentabletartist",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Setup is documented on the official docs site linked from the README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/TheSevenPens/OpenTabletArtist/blob/d06c3306719e4b92fb8a7c5871d0a186dc8375b6/README.md",
+          "title": "OpenTabletArtist README",
+          "kind": "upstream_repository",
+          "revision": "d06c3306719e4b92fb8a7c5871d0a186dc8375b6"
+        },
+        "install": {
+          "url": "https://docs.sevenpens.com/opentabletartist/get-started/install.md",
+          "title": "Install OpenTabletArtist on Windows",
+          "kind": "upstream_docs"
+        },
+        "about": {
+          "url": "https://docs.sevenpens.com/opentabletartist/readme.md",
+          "title": "About OpenTabletArtist",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Windows desktop interface that talks to the OpenTabletDriver daemon.",
+          "source_ids": [
+            "about"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the latest release and run OpenTabletArtist.exe. Do not run it as Administrator.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 11, 64-bit (x64)",
+          "scope": "Install docs: Windows 7, 32-bit Windows, and Windows on ARM are not supported.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": ".NET 10 runtime must be installed before running OTA; .NET 8 or 9 is not enough.",
+          "scope": "Install step 1.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "80b20a2b048ace1fdb14c5367cb796b0d45cac097b92cc7153328653158c7df0": {
+      "project_url": "https://github.com/bks-lab/open-bridge",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Setup is a git clone followed by SETUP.md, usually carried out by a coding agent.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/bks-lab/open-bridge/blob/bd5b3b9fe0b943dfd2954f65cd99328a19585c7d/README.md",
+          "title": "BKS open-bridge README",
+          "kind": "upstream_repository",
+          "revision": "bd5b3b9fe0b943dfd2954f65cd99328a19585c7d"
+        },
+        "setup": {
+          "url": "https://github.com/bks-lab/open-bridge/blob/bd5b3b9fe0b943dfd2954f65cd99328a19585c7d/SETUP.md",
+          "title": "BKS open-bridge setup guide",
+          "kind": "upstream_repository",
+          "revision": "bd5b3b9fe0b943dfd2954f65cd99328a19585c7d"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "Plain markdown and YAML in a git repository that a coding agent reads.",
+          "source_ids": [
+            "setup"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository and follow SETUP.md.",
+          "source_ids": [
+            "readme",
+            "setup"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "git, and Python 3 with PyYAML.",
+          "scope": "README and SETUP.md before-you-change checks.",
+          "source_ids": [
+            "readme",
+            "setup"
+          ]
+        }
+      ]
+    },
+    "7aa8a3bc33f4d062367edd8114df46abe919452c80fe6f9db6253bd6ca025dcb": {
+      "project_url": "https://github.com/reubencfernandes/open-video-craft",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Windows 1.0.2 installers were unsigned; later notes say v1.0.4 Windows artifacts are unsigned.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Reubencfernandes/Open-Video-Craft/blob/344a6efcbc6e6bd90525b89a55c5e39f5b89ef2b/README.md",
+          "title": "Open Video Craft README",
+          "kind": "upstream_repository",
+          "revision": "344a6efcbc6e6bd90525b89a55c5e39f5b89ef2b"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Local screen recorder and timeline video editor for macOS and Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "macOS .dmg, and Windows x64 Setup .exe, from GitHub Releases.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows portable .exe builds.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Development uses npm install and npm run dev.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS Apple Silicon and Intel",
+          "scope": "macOS .dmg for Apple Silicon and Intel, signed and notarized.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Windows x64",
+          "scope": "Windows x64 Setup and Portable .exe builds.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ba1dbb3dfb06a67475f3250a0514a843112ee6fd9cc017b14a539569b9b432e8": {
+      "project_url": "https://github.com/hyunwoo137/openattention",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Research code. Python 3.11, CUDA 13 and an H100 are the tested setup, not stated minima.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/hyunwoo137/OpenAttention/blob/4cb6d45ef14234af11edc2ac8216ffc5fe577b5d/README.md",
+          "title": "OpenAttention README",
+          "kind": "upstream_repository",
+          "revision": "4cb6d45ef14234af11edc2ac8216ffc5fe577b5d"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "Accuracy path is the estimator in plain PyTorch inside the evaluation framework.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "Quick start runs evaluation commands from the repository.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone, install a PyTorch build matching the CUDA driver, then pip install -r requirements.txt.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Hugging Face Hub",
+          "requirement": "required",
+          "scope": "meta-llama/Llama-3.1-8B-Instruct is gated; accept its license and authenticate.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Tested with Python 3.11, CUDA 13 and one NVIDIA H100 NVL (94 GB).",
+          "scope": "Installation section describes the tested environment.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "310e3f5791dddad90a4cdf026ebe32660d96dbba66446a081e661f05c91f449f": {
+      "project_url": "https://github.com/chrisglaske/opendeck",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The hosted site opendeck.work serves the same build. Local run is documented.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/chrisglaske/opendeck/blob/4f19d9fa2440086d8c3a2e23960d682512840163/README.md",
+          "title": "OpenDeck README",
+          "kind": "upstream_repository",
+          "revision": "4f19d9fa2440086d8c3a2e23960d682512840163"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "Runs entirely in the browser. Locally, npm run dev serves the Vite app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "In app/, npm ci and npm run dev, or npm run build:site for the production build.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22.12 or newer to run it locally.",
+          "scope": "Run it locally section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "bdb914f4925efc114d998ffc99d55647a9d5e0f84dff38c69770e3a55a9d7131": {
+      "project_url": "https://github.com/nannndev/opennotchi",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The DMG is not notarized. Build requirements include Xcode and Rust.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/nannndev/OpenNotchi/blob/f940fc120db969e0c4d5d55f42ab0830f073a777/README.md",
+          "title": "OpenNotchi README",
+          "kind": "upstream_repository",
+          "revision": "f940fc120db969e0c4d5d55f42ab0830f073a777"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "macOS dynamic notch app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the latest .dmg, open it and drag OpenNotchi into Applications.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "make run, make app or make install from the repository root.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 14 Sonoma or later",
+          "scope": "Requirements section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "macOS 14 Sonoma or later.",
+          "scope": "Requirements section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "7f8ebc118eee7a79a6b4b4bdb0efbf9180bd42ee9085d544b3d29516c8a97474": {
+      "project_url": "https://github.com/orlyjamie/openxor",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. There is no release yet. The go install command is documented for after the first release, so it is not recorded as a current install.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/orlyjamie/openxor/blob/19dd8aa523373435e4d5738819189e6d8e578d12/README.md",
+          "title": "openxor README",
+          "kind": "upstream_repository",
+          "revision": "19dd8aa523373435e4d5738819189e6d8e578d12"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Command-line toolkit; commands include scramble, unscramble and selftest.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "Go packages mac, message, shard and vault for use in other programs.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository and rebuild with scripts/release.sh; no release is published yet.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS, Windows and Linux",
+          "scope": "README: one program for macOS, Windows and Linux.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ba0ccd862e62710a47ed2bf4337582f74cf5691e2bcdaf69a07cecadce33806d": {
+      "project_url": "https://github.com/l-at-nnes/openscissors",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Portable zips. Scoop and winget manifests are described as ready, not as published packages.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/L-at-nnes/OpenScissors/blob/dfeeccc125416020643fd72737311bd5d1b58e36/README.md",
+          "title": "OpenScissors README",
+          "kind": "upstream_repository",
+          "revision": "dfeeccc125416020643fd72737311bd5d1b58e36"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Desktop background remover run from the portable folder.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "openscissors-cli is the same engine in a terminal.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the portable zip for the system and unzip it anywhere.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "cargo run -p openscissors --release.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10/11 64-bit, Linux x64, and macOS on Apple Silicon",
+          "scope": "Each has a build on the Releases page.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "48f2963d9fe66181432bc7f0633e7986b2e6376c661227d219df4ca9272e67f8": {
+      "project_url": "https://github.com/sophontrace/opennex",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The catalog URL https://github.com/sophontrace/opennex redirects to SophonTrace/OpenLnku. The English README says existing OpenNex account details and settings migrate automatically.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/SophonTrace/OpenLnku/blob/c971094031228addb3097540788a55e5ff75a143/README.en.md",
+          "title": "OpenLnku English README",
+          "kind": "upstream_repository",
+          "revision": "c971094031228addb3097540788a55e5ff75a143"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Windows campus-network authentication client.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Download the installer from Releases.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Or download the portable ZIP and extract it completely.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "64-bit Windows 10 and 11",
+          "scope": "Download and connect section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
     }
   }
 }
