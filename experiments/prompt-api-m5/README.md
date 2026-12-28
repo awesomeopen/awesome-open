@@ -1,6 +1,6 @@
 # Prompt API model test on the M5
 
-PR 3 of the [WebMCPlet PRD](../../PRD/2026-11-04_WebMCP-for-Awesome-lists.md#delivery):
+PR 3 of the [WebMCPlet PRD](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-04_WebMCP-for-Awesome-lists.md#delivery):
 a throwaway test of Chrome's on-device model driving the page tools through the PRD's
 three journeys. This directory is the test's record; the site build and CI do not use it.
 

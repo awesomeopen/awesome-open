@@ -1,7 +1,7 @@
 # Launch videos
 
 Production pipeline for the WebMCPlet launch videos planned in
-[the launch video PRD](../PRD/2026-11-15_WebMCPlet-launch-videos.md). Each video is
+[the launch video PRD](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-15_WebMCPlet-launch-videos.md). Each video is
 made in numbered stages. A stage reads the files of earlier stages and writes its
 own, so any stage can be re-run alone and its output compared. Nothing a stage
 generates is edited by hand.
@@ -89,6 +89,6 @@ git-ignored.
 Remotion is free for individuals and companies of up to three people
 ([licence](https://www.remotion.dev/license)).
 
-The [LinkedIn launch film](../PRD/2026-11-30_WebMCPlet-LinkedIn-launch.md) has a
+The [LinkedIn launch film](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/PRD/2026-11-30_WebMCPlet-LinkedIn-launch.md) has a
 56-second Composio cut, two standalone graphics, and a separate Remotion entry
 point at `linkedin/index.jsx`.
