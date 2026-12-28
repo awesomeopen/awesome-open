@@ -16,11 +16,16 @@ Check actual registration and the current repository contract before a run.
 | [Backfill Function summaries](backfill-function-summaries.md) | ChatGPT-hosted assistant | Daily, nominal 08:00, 15:00 and 19:00 `America/New_York`, flexible | Enabled, recurring |
 | [Backfill feature notes](backfill-feature-notes.md) | ChatGPT-hosted assistant | Daily, nominal 08:00, 15:00 and 19:00 `America/New_York`, flexible | Enabled, recurring |
 | [Reconcile documentation](reconcile-documentation.md) | ChatGPT-hosted assistant | Daily, 04:00 `America/New_York`, exact | Enabled, recurring |
-| [Nightly code-quality audit](nightly-code-quality-audit.md) | Grok Bot-hosted assistant | Daily, nominal 02:00 `America/New_York`, flexible | Enabled, recurring |
-| [Backfill deployment evidence](backfill-deployment-evidence.md) | Grok Bot ("Kanzler") scheduled routines, write through a Cursor cloud agent | Weekdays, nominal 11:00 and 17:00 `America/New_York` (maintenance: 11:00 only), flexible ±15 minutes | Enabled, backfill. Registration check 2026-11-09. First run 2026-11-09 slot A: no PR |
+| [Nightly code-quality audit](nightly-code-quality-audit.md) | Grok Bot-hosted assistant | Daily, nominal 02:00 `America/New_York`, flexible | Recorded enabled; external registration unverified |
+| [Backfill deployment evidence](backfill-deployment-evidence.md) | Grok Bot ("Kanzler") scheduled routines, write through a Cursor cloud agent | Weekdays, nominal 11:00 and 17:00 `America/New_York` (maintenance: 11:00 only), flexible ±15 minutes | Backfill recorded 2026-11-09; current external registration unverified |
 | [Canonical URL health audit](canonical-url-health.md) | Hosted assistant; registration requires verification | Weekly, nominal Tuesday 10:00 `America/New_York`, flexible | Phase 1 checker/tests merged; live rollout follows the contract gates |
-| [WebMCPlet listings](webmcplet-listings.md) | Grok Bot assistant ("WebMCPlet Brücke"); writes issue #316 through the GitHub API, external pull requests from the owner's account | Weekly reviewer follow-up and published standalone-release check; monthly drift check and new-venue search | Assigned 2026-11-10; tracking issue #316 open; weekly assistant routine, Mondays around 9:00 America/New_York |
+| [WebMCPlet listings](webmcplet-listings.md) | Grok Bot assistant ("WebMCPlet Brücke"); writes issue #316 through the GitHub API, external pull requests from the owner's account | Weekly reviewer follow-up and published standalone-release check; monthly drift check and new-venue search | Assigned 2026-11-10; #316 open; external registration unverified |
 | [Backfill GitHub star history](#backfill-github-star-history) | Retired ChatGPT-hosted coordinator; manual collection capability remains in GitHub Actions | Formerly hourly; scheduler timezone `America/Los_Angeles` | Disabled 2026-10-21; initial backfill complete with one documented unavailable repository |
+
+The local alias, summary, feature and artwork registrations were verified enabled
+on 2026-12-28, including the twelve-attempt artwork cap. Other-agent registration
+claims retain their recorded dates; verify inaccessible runtime state before use.
+No schedule is changed by this index.
 
 Flexible times are nominal. New York schedules follow local time, including
 daylight saving changes. The retired
@@ -82,45 +87,18 @@ rollout of implementation, contributor guidance and affected hosted prompts. The
 current scopes below remain in force; this planning change does not register or
 update tasks, authorize membership moves, or start Field Notes enrichment.
 
-**Inputs and scope:** Read `README.source.md`, published `README.md` and the
-contribution policy. Search for missing Open-named software, including older
-omissions, proprietary/hosted products, small projects and archived projects.
-There is no popularity, maturity, license or recency threshold. Verify the name
-and function from an official source; deduplicate canonical URLs, redirects,
-aliases, cross-category entries and open proposals.
+Discovery owns missing Open-named catalog entries and their post-acceptance
+summaries; the dedicated summary job owns the existing-project backlog.
+Follow [contribution policy](../CONTRIBUTING.md#scope), the
+[listing workflow](../WORKFLOW.md) and [new-project summary handoff](../site/FUNCTION-SUMMARIES.md#instruction-for-junge).
+Search includes older omissions, proprietary/hosted, small and archived software;
+no popularity, maturity, license or recency threshold applies. Verify official
+name/function evidence and deduplicate identities, aliases and open proposals.
 
-**Catalog output:** Add concise, alphabetical rows to `README.source.md` only.
-Re-fetch its current SHA immediately before writing. Submit verified additions
-in a source-only draft PR for owner review. Do not write directly to main, merge,
-mark ready or enable auto-merge. Leave generated README, metrics, charts and
-previews to the publisher. After the owner merges the PR, verify a successful
-publisher run including the source commit and inspect its output before claiming
-publication.
-
-**Separate enrichment:** After acceptance on main, attempt nonblocking new-project
-artwork under [the specimen contract](../site/SPECIMEN-ART.md) and summaries under
-[the Function contract](../site/FUNCTION-SUMMARIES.md). Artwork uses its own scoped
-draft PR; summaries capture supported feature notes in the same source review
-and use a summary-data-only draft PR. Keep both separate from the catalog PR;
-unavailable enrichment does not block discovery.
-
-**Artwork file scope:** Discovery artwork PRs include new originals at
-`site/specimens/<project-id>.webp`, matching new cut-outs at
-`site/specimens/cutouts/<project-id>.webp`, `data/specimen_art.json` metadata,
-corresponding incremental `site/specimens/cutouts.json` records and incremental
-`brand/assets.lock.json` checksum entries. Generate and validate the derivatives
-under the merged specimen contract and keep all five parts together in the same
-separate scoped draft PR. Preserve unrelated assets and records. Catalog acceptance and technical review remain required; validated new-artwork-only PRs follow the specimen guide's standing publication authorization.
-
-The dedicated [summary job](backfill-function-summaries.md) owns missing
-existing-project summaries. Discovery's conditional hosted instruction delegates
-that backlog when the approved job specification is present on main; discovery
-retains new-project summaries and artwork. Check both jobs' open proposals by
-canonical ID.
-
-**Stop/pause:** This discovery task recurs until changed or canceled. No qualified
-candidate means no catalog write. Missing sources or unavailable art/summary
-tools defer only that enrichment; validation/publication failures are reported.
+Catalog additions change only `README.source.md` in an owner-reviewed draft.
+Enrichment follows acceptance and stays in separate scoped PRs; unavailable
+enrichment does not block discovery. Verify normal publication before claiming
+an entry live. No qualified candidate means no write; discovery remains recurring.
 
 ## Enrichment jobs
 
@@ -148,47 +126,12 @@ selected-record additions, preserving other proposals and owner edits.
 
 ## Backfill deployment evidence
 
-**Status:** Contract version 3. Enabled, backfill. Registration check
-2026-11-09. The helper (`scripts/select_deployment_backfill.py`, with tests)
-is on `main`. The supervised pilot merged as PR #245 (25 records, 2026-11-01).
-[PR #255](https://github.com/awesomeopen/awesome-open/pull/255) merged
-2026-11-03 04:39 UTC. Kanzler's Grok Bot routines registered both routines on
-2026-11-07: weekdays at 11:00 and 17:00 `America/New_York`
-(`CRON_TZ=America/New_York`, `0 11 * * 1-5` and `0 17 * * 1-5`, flexible
-±15 minutes), 25 projects per run. The first fired run, 2026-11-09 slot A,
-wrote nothing, so there is no first-run PR link. Editing this inventory does
-not register the task.
-
-**Inputs and scope:** Catalog projects without a record in
-`data/deployment_evidence.json`, official installation and run documentation,
-package registries and the [deployment contract](../site/DEPLOYMENT-EVIDENCE.md).
-Backfill mode: at most **25 projects per run**, two weekday slots (11:00 and
-17:00 `America/New_York`); approved-artwork projects first, with 8 slots
-reserved for the rest of the catalog. Existing records are not rewritten.
-Maintenance mode, after full coverage: one weekday run at 11:00 covers new
-catalog rows and re-verifies the 3 oldest records (about a six-month cycle),
-changing a record only when its official sources changed.
-
-**Output and review:** A draft PR only when records are added or updated (or
-the mode switches), changing `data/deployment_evidence.json` and the job
-ledger `automation/state/deployment-evidence-backfill.json`. At most one open
-draft; a run exits quietly while one is open. Owner merge review applies; the
-agent never merges or marks ready.
-
-**State:** The ledger in Git records every considered project, outcome, reason,
-recheck date, run and mode. Runs without a PR commit the ledger to the
-long-lived branch `state/deployment-backfill-carry`, which rides along with the
-next PR; a ledger-only draft opens after 7 days without a PR (monthly in
-maintenance). A new agent resumes from `main` plus the carry branch, not from
-chat history.
-
-**Stop/pause:** Recurring until changed or canceled. The owner disables both
-routines by asking Kanzler to pause or delete them, or by pausing them in the
-Routines list of Kanzler's info pane in Grok Bot. The switch from backfill
-to maintenance follows the contract's exact condition; slot B disables itself
-at the switch. More than 75 uncovered projects switch back to backfill.
-Adding records pauses while `catalog.json` has under 100 KiB of budget
-headroom.
+Follow the [version-3 job contract](backfill-deployment-evidence.md) and
+[deployment schema](../site/DEPLOYMENT-EVIDENCE.md). Kanzler owns this backlog;
+its dated registration is recorded in the contract and is not independently
+verified here. The helper and ledger establish repository state, not live scheduling.
+Backfill/maintenance switching, carry recovery, 25-project bounds, the 100 KiB
+stop and owner merge gate remain in that contract.
 
 ## Find project alternatives
 
@@ -226,110 +169,40 @@ change or an unchanged pending proposal requires no new PR or routine report.
 
 ## Backfill specimen artwork
 
-**Inputs and scope:** Fresh catalog identities, `data/specimen_art.json`, open art
-PRs, official project documentation and the [specimen/brand guides](../site/SPECIMEN-ART.md).
-Use actual image generation with Speculative FOSSoligy and Retro-Scraperism.
-Pilot **12 distinct canonical project attempts per daily batch**, in descending
-cached star order, replacing the six-attempt operating cap. Keep at most **one
-backfill batch in flight** through validation and publication. Count generation
-attempts, including verified skips and quarantined holds, within the cap.
-The recovery protocol retains its 40-ID plan ceiling. Skip artwork
-of every existing review status, overlapping proposals and owner edits; never
-regenerate existing images without a separate request.
+Follow the [specimen contract](../site/SPECIMEN-ART.md) and
+[verified recovery procedure](artwork-recovery.md). The registered cap is twelve
+attempts, including verified skips and quarantined holds, in descending cached
+star order; recovered and fresh batches stay separate. The twelve-attempt pilot
+passed and published ten specimens in [#563](https://github.com/awesomeopen/awesome-open/pull/563).
+Keep one batch in flight through publication, the 40-ID recovery-plan ceiling,
+serial archive restores and every capacity, recovery and CI gate. A failure
+pauses dependent work. For size-related failure, reconcile the in-flight batch
+before returning to six. Record attempts, restores, publications, end-to-end
+elapsed time, archive growth and the slowest browser shard against its limit.
 
-**Recovery:** Follow the [storage preflight and per-image checkpoints](artwork-recovery.md)
-before generation. An unavailable verified recovery destination pauses generation.
-
-**Output and review:** The backfill task delegates to the merged specimen
-contract and current approved art scope. Submit new originals under
-`site/specimens/`, matching cut-outs under `site/specimens/cutouts/`, corresponding
-records in both `data/specimen_art.json` and `site/specimens/cutouts.json`, and
-incremental `brand/assets.lock.json` checksum entries together in one separate
-scoped draft PR. Preserve unrelated images and records.
-Use full catalog IDs, actual pixel review and truthful generation/source/reviewer
-provenance. Independently derive subjects from each tool's function; do not use
-exemplar images, style anchors or contact sheets as generation references.
-New images are display-approved after required technical, provenance and safety
-checks; stylistic reservations remain nonblocking notes. Follow the specimen
-guide's new-artwork-only procedure to mark ready, merge the verified head and
-verify normal publication without waiting for owner aesthetic review. The guide's original-image fallback handles missing/stale derivatives
-at build time; it does not replace the requirement to include matching cut-outs
-and their manifest records in the backfill PR.
-
-**Pilot:** Align the hosted task's registered six-attempt cap with this merged
-contract before starting a 12-attempt batch. Retain all recovery and CI gates.
-Report attempted, restored and published counts, end-to-end duration, archive
-growth, and the slowest browser shard against its existing limit. Continue at
-12 after a fully validated and published pilot; pause expansion and reconcile
-the batch if capacity, recovery or validation fails. Resolve the in-flight
-batch before returning to six for a size-related failure.
-
-**Stop/pause:** Wait while a backfill draft is pending. Preserve useful work and
-report unavailable skills/tools or generation limits; do not buy credits or use
-a paid API fallback. When no eligible missing projects remain, report completion
-and disable only this backfill task. Discovery and other recurring jobs continue.
+Never regenerate existing artwork without a separate request. Use actual image
+generation, individual pixel review and independent subjects, without exemplar
+or contact-sheet references. Scope, derivatives, provenance and the new-art-only
+publication exception belong to the specimen contract. Disable only this finite
+backfill when eligible missing projects are exhausted; discovery continues.
 
 ## Backfill GitHub star history
 
 ### Completion and retirement
 
-The one-time coordinator is **retired and disabled as of 2026-10-21**. The final
-[publisher run](https://github.com/awesomeopen/awesome-open/actions/runs/39526563425)
-verified **475 of 476 eligible GitHub repositories** with valid 24-month windows
-for **October 2024–September 2026**, and deployed
-[revision `9a237d9`](https://github.com/awesomeopen/awesome-open/commit/9a237d9472faf8dbc6e073a10aebd6fd0edd3f71).
-The [history cache at that revision](https://github.com/awesomeopen/awesome-open/blob/9a237d9472faf8dbc6e073a10aebd6fd0edd3f71/data/star_history.json)
-retains the evidence. The remaining old `Script-k1tty/OpenDisplay` endpoint was
-individually documented unavailable (HTTP 404), not counted as a successful history.
-This met the finite task's stopping condition without claiming full coverage.
-
-The **476 denominator and month window are historical**, tied to that published
-revision; they are not a permanent current-catalog coverage claim. New entries,
-removals, month rollover and later refreshes change eligibility and current coverage.
-The distinct `OpenDisplay/Firmware` project proposed in
-[PR #155](https://github.com/awesomeopen/awesome-open/pull/155) is not a rename or
-recovery of that old endpoint; no history transfers between those identities.
+The coordinator was disabled on 2026-10-21 after
+[the final publisher run](https://github.com/awesomeopen/awesome-open/actions/runs/39526563425):
+475 of 476 eligible repositories had valid October 2024–September 2026 windows.
+The old Script-k1tty/OpenDisplay endpoint was unavailable, not successful;
+OpenDisplay/Firmware is a separate identity. These are historical counts.
+[Completion evidence](https://github.com/awesomeopen/awesome-open/blob/9a237d9472faf8dbc6e073a10aebd6fd0edd3f71/data/star_history.json).
 
 ### Retained manual capability
 
-The `history_backfill=true` workflow input and `scripts/backfill_star_history.py`
-remain available for a deliberate, separately authorized large import or repair
-of missing current-window histories. They skip already valid current windows;
-this is not a general force-refresh command. Reassess the current catalog, cache,
-implementation and quota before using it. Do not automatically resume the retired
-hourly coordinator or add a recurring fast sweep.
-
-Normal daily publication and its bounded incremental history collection continue
-unchanged, including newly eligible repositories and due refreshes. Ordinary
-catalog growth alone does not require restarting the completed one-time task.
-
-**Inputs and scope for authorized manual use:** Verify reviewed implementation on main, its checks,
-`README.source.md`, `data/github_metrics.json`, `data/star_history_projects.json`,
-`data/star_history.json`, durable checkpoints and current Actions runs. Invoke the
-publisher on **main** with `history_backfill=true` only for the authorized scope;
-never run unmerged workflow code or start duplicate/concurrent chunks. Prioritize missing histories
-by cached star count and use only the existing Actions token and aggregate-history
-endpoint.
-
-**Output and limits:** The existing publisher owns `data/star_history.json`,
-`data/chart_observations.json`, generated publication and Pages output. Per-repository
-checkpoints live under `tmp/history-backfill/` and in the run's recovery artifact.
-Each chunk has a **15-minute collection deadline**, **900-request ceiling** and
-live quota reserve for normal publishing; validated batches contain at most
-**20 successful repositories**. The full job is bounded to **45 minutes**.
-Observe remaining/reset/Retry-After and `resume_after` before another chunk.
-Normal recurring history collection follows the separate
-[collection limits](../CONTRIBUTING.md#cached-github-star-history). The reserve formula and recovery rules
-are in [the one-time backfill contract](../CONTRIBUTING.md#one-time-fast-star-history-backfill).
-
-**Stop/pause for authorized manual use:** Verify each run's terminal result,
-durable checkpoints and published data. Continue only the agreed finite scope,
-respecting quota resets, until it is covered or remaining repositories are
-individually documented unavailable. Stop dependent work for substantive
-authentication, validation or implementation failures rather than blindly retrying.
-Do not redispatch solely to repeat a reviewed unavailable result. Report actual
-coverage/failures and stop; the retired coordinator stays disabled. Leave normal
-publisher and discovery schedules unchanged.
+Use the [separately authorized manual backfill contract](../CONTRIBUTING.md#one-time-fast-star-history-backfill)
+for deliberate imports or repairs. Its quota, deadlines, checkpoints, recovery
+retention and publication checks govern each run. Do not restart the retired
+hourly coordinator for ordinary growth; normal incremental publication continues.
 
 ## Reconcile documentation
 
@@ -396,3 +269,5 @@ For a clone, choose an operator/runner, review permissions, and explicitly regis
 the desired tasks. Current account-specific authorization is not inherited.
 Portable adapters, machine-readable schedule examples and run-report schemas
 remain [future work](../CLONE.md#put-assistant-assisted-workflows-in-the-repository).
+
+[Prior inventory and registration history](https://github.com/awesomeopen/awesome-open/blob/9856cc9160ea84067e46a0a3b1885598c329da63/automation/README.md).
