@@ -40541,6 +40541,1426 @@
           ]
         }
       ]
+    },
+    "cc642612204143db7165f05045b0900f4daa9f677951b475b451daf0e1b0b1c4": {
+      "project_url": "https://github.com/iursevla/open-receipt-ocr",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README setup and Docker deployment sections.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/iursevla/open-receipt-ocr/blob/419d137dda511652864af779279fe419ebb2cb8c/README.md",
+          "title": "Open Receipt OCR README",
+          "kind": "upstream_repository",
+          "revision": "419d137dda511652864af779279fe419ebb2cb8c"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Docker Compose runs the client, server, worker and Redis; the app is served at http://localhost:9999.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "docker-compose up -d --build builds and starts the full stack from the repository.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone the repository, configure server/.env and run npm run dev to start client and server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Cloud OCR providers such as Mistral",
+          "requirement": "configuration-dependent",
+          "scope": "Cloud providers need API keys; the README also lists local providers that need no API keys.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "09716987532046aef8869b7e10b2b7253ac42f4c02a450fb0029a1cf56f2df2b": {
+      "project_url": "https://github.com/programagrueso/opencineagent",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README Quickstart. Video and image models run through a separately installed ComfyUI.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/ProgramaGrueso/OpenCineAgent/blob/5d7514e4059d1f6fdb2a437b98720f4d4ea3a604/README.md",
+          "title": "OpenCineAgent README",
+          "kind": "upstream_repository",
+          "revision": "5d7514e4059d1f6fdb2a437b98720f4d4ea3a604"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "python main.py commands such as doctor and models drive the film pipeline.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository and run pip install -e '.[qc]' in a Python virtual environment.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "ComfyUI with MiniMax H3 and Krea 2 models",
+          "requirement": "required",
+          "scope": "Video and images are generated through ComfyUI on the user's own GPU.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Ollama",
+          "requirement": "optional",
+          "scope": "Ollama is optional for the local LLM that can write the plan.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.10+, FFmpeg and an NVIDIA GPU.",
+          "scope": "Quickstart requirements; developed on a 16 GB GPU, and the H3 text encoder alone is about 15 GB on disk.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ac11118c6f50533436e16ec11521629eca5ac850a6b878fe6e3db03735be807c": {
+      "project_url": "https://github.com/openstrand-mod/openstrand",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Co-op mod for a Windows PC game. Setup, launcher and mod are not code-signed yet, per the README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/openstrand-mod/openstrand/blob/0a38972ed59cd63e4ad2cf7ee086cb41fbdb2483/README.md",
+          "title": "OpenStrand README",
+          "kind": "upstream_repository",
+          "revision": "0a38972ed59cd63e4ad2cf7ee086cb41fbdb2483"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The OpenStrand launcher hosts or joins a shared game and starts DEATH STRANDING DIRECTOR'S CUT.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "openstrand-server serves shared-world data over HTTP and a UDP relay on one port, 49100 by default.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "OpenStrand-Setup.exe from the GitHub Releases page installs, updates, repairs or uninstalls.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "make all cross-compiles the Windows binaries with g++, MinGW-w64 and Python 3.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10 or 11, 64-bit",
+          "scope": "Quick start: the game, launcher and mod need a 64-bit Windows 10 or 11 PC.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Linux",
+          "scope": "The README links a guide for running the server on a rented Linux server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Each player needs their own copy of DEATH STRANDING DIRECTOR'S CUT.",
+          "scope": "Steam version supported; Epic Games Store and Xbox app PC Game Pass versions are experimental.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "192a0cf06e090beb3eecd0df4b1893431e39648e36df0d63b2add900b9cc3413": {
+      "project_url": "https://github.com/habzg/opencomputers-modernized",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Port of OpenComputers for modern Minecraft. No run-mode value names a game mod, so the mod itself has no run mode; the published API is recorded as a library.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/habzg/OpenComputers-Modernized/blob/1bb4805322eca8da780be5d5620c05a4fec85df9/README.md",
+          "title": "OpenComputers: Modernized README",
+          "kind": "upstream_repository",
+          "revision": "1bb4805322eca8da780be5d5620c05a4fec85df9"
+        },
+        "modrinth": {
+          "url": "https://modrinth.com/mod/opencomputers-modernized",
+          "title": "OpenComputers: Modernized on Modrinth",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "library",
+          "scope": "An API for addon developers is published as Maven artifacts such as li.cil.oc:opencomputers-api.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "The Modrinth project page offers downloads of this Minecraft mod for Fabric and NeoForge.",
+          "source_ids": [
+            "modrinth"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Minecraft 1.21.1 with NeoForge or Fabric",
+          "scope": "README: available for 1.21.1 on NeoForge and Fabric; 1.20.1 and 26.x versions are in the works.",
+          "source_ids": [
+            "readme",
+            "modrinth"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Modrinth",
+          "coordinate": "opencomputers-modernized",
+          "channel": "fabric, neoforge",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Modrinth lists source https://github.com/habzg/OpenComputers-Modernized, and the README links this Modrinth project.",
+          "source_ids": [
+            "modrinth",
+            "readme"
+          ]
+        },
+        {
+          "ecosystem": "Maven",
+          "coordinate": "li.cil.oc:opencomputers-api",
+          "channel": "https://habzg.github.io/OpenComputers-Modernized/",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The README documents this API artifact in the project's own Maven repository on habzg.github.io.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "c39fcf3e9a59bb9f9a50d4ae9f6465ed4b3efa8f4f2b446552f49df745515f62": {
+      "project_url": "https://github.com/error-path/opendrs",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README install table and quick start, and the npm registry entry fetched the same day. The GitHub Action and agent-skill paths are described in scope.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/error-path/opendrs/blob/53f73d44556b4a6f3f429078c2147517b8ac35d1/README.md",
+          "title": "opendrs README",
+          "kind": "upstream_repository",
+          "revision": "53f73d44556b4a6f3f429078c2147517b8ac35d1"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/@error-path/opendrs",
+          "title": "npm @error-path/opendrs package",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "npx @error-path/opendrs score scores the current branch against the default branch.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "npx -y @error-path/opendrs mcp runs an MCP server for agents; a Docker image runs it over stdio.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "The CLI and MCP server run from the npm package @error-path/opendrs via npx; it also runs as a GitHub Action.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "docker build -t opendrs . builds an image that runs the MCP server with the repository mounted at /repo.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "@error-path/opendrs",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Version 0.8.2 on the latest tag; the registry metadata names repository github.com/error-path/opendrs.",
+          "source_ids": [
+            "npm",
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22 or newer.",
+          "scope": "engines field of the npm package version 0.8.2.",
+          "source_ids": [
+            "npm"
+          ]
+        }
+      ]
+    },
+    "552113b0e0ceeefcc8a9842e4c9c6b82c0ebca8f18642102deb7476f318ba5f5": {
+      "project_url": "https://github.com/hypersniper05/open-omnivoice-tts",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README requirements and quick start. The first start builds a Docker image locally and downloads the model.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/hypersniper05/open-omnivoice-tts/blob/e8ce09b6850f507d66ee7245f2762fd854ee1bc4/README.md",
+          "title": "OPEN-OMNIVOICE-TTS README",
+          "kind": "upstream_repository",
+          "revision": "e8ce09b6850f507d66ee7245f2762fd854ee1bc4"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "An OpenAI-compatible speech API serves at http://localhost:8008/v1 once the start script finishes.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "git clone --recursive, then ./start.sh (Linux) or start.cmd (Windows) builds the Docker image for the detected GPU.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux and Windows with Docker",
+          "scope": "Docker Desktop on Windows, or Docker Engine with Compose and the NVIDIA Container Toolkit on Linux; AMD ROCm is Linux only.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "recommended",
+          "note": "NVIDIA GPU with at least 6 GB VRAM and driver 580+, or AMD with at least 8 GB VRAM on ROCm 7.x.",
+          "scope": "GPU rows of the README Requirements table.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "minimum",
+          "note": "16 GB RAM and about 40 GB free disk for the first start, about 50 GB for ROCm.",
+          "scope": "RAM and Disk rows of the README Requirements table; the table does not label them as minimums or recommendations.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "6f1fcab93be547e4aafea19d5ce59b96d970b2ccecafe6defa0d33409c23a8eb": {
+      "project_url": "https://github.com/codeyourweb/openlearn",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README quick start and configuration table.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/codeyourweb/openlearn/blob/0db47814863ad266b0da85f825ba6d7398115e4c/README.md",
+          "title": "OpenLearn README",
+          "kind": "upstream_repository",
+          "revision": "0db47814863ad266b0da85f825ba6d7398115e4c"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "A FastAPI web app answers on port 8000 for browsers, with SQLite storage by default.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Docker is recommended: copy .env.example to .env and run docker compose up -d.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "./run.sh creates a virtual environment, installs backend/requirements.txt and serves on 0.0.0.0:8000.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL or MariaDB/MySQL",
+          "requirement": "optional",
+          "scope": "OL_DATABASE_URL accepts SQLite, PostgreSQL or MySQL URLs; Compose overlays add a database server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "74e02423eec3a5293e429ce0782557aaf42f8e7dce7ed4bbb7b1a89655ed3f7f": {
+      "project_url": "https://github.com/markusbegerow/opensidian",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README installation and troubleshooting sections. The README notes the Windows installer is not code-signed and the macOS app is not notarized.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/markusbegerow/opensidian/blob/77f0c0b48e16a6fbfb242b36c3a0f811a7e0aef3/README.md",
+          "title": "Opensidian README",
+          "kind": "upstream_repository",
+          "revision": "77f0c0b48e16a6fbfb242b36c3a0f811a7e0aef3"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A Tauri 2 desktop app opens a folder of Markdown notes as a vault.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Troubleshooting covers the Windows installer, the macOS app and Linux packages including an AppImage.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "npm install, then npx tauri build builds the production app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows, macOS and Linux",
+          "scope": "Troubleshooting sections address installing the app on each of these three systems.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "LLM API such as Ollama or LM Studio",
+          "requirement": "optional",
+          "scope": "The AI chat panel calls the API URL, model and token the user configures.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 18+, Rust 1.70+ with cargo, and npm.",
+          "scope": "Prerequisites for building from source.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "d4ee9bd9921bbd32263fe7ae9e7d06ef7d83ed77268cb3da1d74a8c36160632c": {
+      "project_url": "https://github.com/hkumarsaikia/opendictate",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README v2.0.3 installation section and supported distributions.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/hkumarsaikia/OpenDictate/blob/06a4da3b9f3f16e24c138d9d9a2f8f71377bf424/README.md",
+          "title": "OpenDictate README",
+          "kind": "upstream_repository",
+          "revision": "06a4da3b9f3f16e24c138d9d9a2f8f71377bf424"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A GTK4/Libadwaita settings window and a floating MiniBar overlay; opendictate --toggle toggles recording.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "GitHub Releases v2.0.3 provides an x86_64 AppImage, .deb and .rpm packages, a Flatpak bundle and a snap file.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "cargo build --release after installing GTK4, Libadwaita, ALSA and build dependencies.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux x86_64",
+          "scope": "The v2.0.3 AppImage is x86_64 and the snap is amd64; the README lists Ubuntu, Debian, Fedora, Arch and other distributions.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "f1582d69d66c7dae873e13702a25221b92d76660b64cab0ed33bf83f0756228d": {
+      "project_url": "https://github.com/yuno3311/openeditor",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README getting started and AI sections. The README documents building from source only; no prebuilt download is described there.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/yuno3311/OpenEditor/blob/b2dcc5fd64575015b30670c2661d56f18b280602/README.md",
+          "title": "Open Editor README",
+          "kind": "upstream_repository",
+          "revision": "b2dcc5fd64575015b30670c2661d56f18b280602"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A Qt 6 Widgets non-linear video editor; an optional MCP server on 127.0.0.1 port 8765 lets AI clients drive it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "build.sh or build.cmd builds with a Qt 6 MinGW kit, CMake and Ninja; Qt Creator can open CMakeLists.txt.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "Build scripts look for Qt MinGW kits in C:/Qt or D:/Qt and produce OpenEditor.exe.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Claude Messages API",
+          "requirement": "optional",
+          "scope": "The AI Assistant panel uses the user's own API key and sends project details, transcripts and frames to the API.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Qt 6.10+, CMake 3.21+, a C++17 compiler, and FFmpeg 8+ with the whisper filter at runtime.",
+          "scope": "README Requirements table; ffmpeg and ffprobe must be on PATH or beside OpenEditor.exe.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "2bbd4bea47ab39266f679ea1afcedc6988307eab0abc22225ebeabc262752960": {
+      "project_url": "https://github.com/natephotos/opencull",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README download and build-from-source sections. The README states installers are not signed with a paid developer certificate.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/NatePhotos/OpenCull/blob/93df41ec316e16f1c1776f3314456c726853d2bd/README.md",
+          "title": "OpenCull README",
+          "kind": "upstream_repository",
+          "revision": "93df41ec316e16f1c1776f3314456c726853d2bd"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A desktop photo-culling app that opens a folder or ingests a memory card, driven from the keyboard.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The releases page has a .dmg for macOS, -setup.exe for Windows and .AppImage, .deb or .rpm for Linux.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "npm install, then npm run desktop or npm run build:desktop builds the Tauri app and installer packages.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS Apple silicon; Windows 10 and 11; Linux",
+          "scope": "Release files: macOS on M1 and later, Windows 10 and 11, Linux on Ubuntu 22.04, Fedora 36, Debian 12 or newer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Rust, Node.js 22.12+ and npm 11, plus a JPEG library toolchain and Tauri system packages.",
+          "scope": "Prerequisites for building from source; CUDA can be requested on Linux x86_64.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "e327ee839b7721e3609dc866efc647c840f27623e4f9bdf678c4c079858b20a7": {
+      "project_url": "https://github.com/ysetbon/openstrandstudio",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README Install section for version 2.1.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/ysetbon/OpenStrandStudio/blob/fe3de54868c58b1f805aa91e6ec6eb7e47e41386/README.md",
+          "title": "OpenStrand Studio README",
+          "kind": "upstream_repository",
+          "revision": "fe3de54868c58b1f805aa91e6ec6eb7e47e41386"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A PyQt5 diagramming app for strand and knot tutorials, saving .oss project files.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "The latest release provides a Windows setup .exe and a macOS .pkg or .dmg installer.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Clone the repository, pip install -r requirements.txt and run python src/main.py.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows and macOS",
+          "scope": "Installers are listed for these two systems; running from source is described as working on any platform.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Python 3.9 to 3.13; not 3.14, where PyQt5 crashes.",
+          "scope": "Applies to running from source; the installers need no Python.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "1b33eefbc1792a551350acc3e7b347c8bbc9a9da3741da43d95d0fafc250715f": {
+      "project_url": "https://github.com/openaec-foundation/open-heatloss-studio",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README status, install and build sections, written in Dutch. The README marks the project as public testing (alpha), latest release v0.1.0-alpha.1; the Windows installer is not code-signed.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenAEC-Foundation/open-heatloss-studio/blob/6f838a354ce4b13e618a169fe4b44d4150f47142/README.md",
+          "title": "Open Heatloss Studio README",
+          "kind": "upstream_repository",
+          "revision": "6f838a354ce4b13e618a169fe4b44d4150f47142"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A Tauri desktop app for ISSO 51:2023 heat-loss calculations with a native PDF report generator.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Windows: Open Heatloss Studio_<version>_x64-setup.exe from the Releases page, installed per user.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Linux: an amd64 AppImage from the Build Linux AppImage GitHub Actions workflow.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "cargo tauri build builds an NSIS installer on Windows or an AppImage on Linux; macOS and web need a source build.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows x64 and Linux amd64",
+          "scope": "Prebuilt files cover these two; the README says macOS is source-only and a .dmg comes in a later release.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22+ and Rust stable 1.78 or newer, plus Tauri 2 platform prerequisites.",
+          "scope": "Build-from-source prerequisites in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "56e90df294ee754d433a909fef2752dd690eefa56f648d0863c6320981edaeab": {
+      "project_url": "https://github.com/theopen-institute/opendesk",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README description and installation section.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/theopen-institute/opendesk/blob/a05c62040da4edfb4f8cf790f75a558a0bd9c817/README.md",
+          "title": "Open Desk README",
+          "kind": "upstream_repository",
+          "revision": "a05c62040da4edfb4f8cf790f75a558a0bd9c817"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "A Frappe app that changes Desk navigation on a Frappe site; each part has its own switch in Open Desk Settings.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "From a bench: bench get-app with the repository URL on branch main, then bench install-app opendesk.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Frappe 16.50 or later.",
+          "scope": "The README describes Desk navigation for Frappe 16.50 and later.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "97dfc17ce86d1fc66d4b289f85846a6c54a2c0040d420393c9429542cb658c08": {
+      "project_url": "https://github.com/kali-prem/openfilmora",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README installation and quick start section.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Kali-Prem/OpenFilmora/blob/194a7235fe4c2546c62513b97b3986e69ee16685/README.md",
+          "title": "OpenFilmora README",
+          "kind": "upstream_repository",
+          "revision": "194a7235fe4c2546c62513b97b3986e69ee16685"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A desktop non-linear video editor with a multi-track timeline, built for Linux and Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "A standalone OpenFilmora.exe from the latest GitHub release needs no Python installation.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "pip install -r requirements.txt, then openfilmora.sh on Linux or openfilmora.bat on Windows.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows; Linux (Debian, Ubuntu, Kali)",
+          "scope": "The .exe is for Windows; the Linux steps target Debian, Ubuntu and Kali with apt.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "ffmpeg, ffprobe and ffplay, plus Python 3 and pip.",
+          "scope": "Linux run-from-source steps install these with apt.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ffb0236dcd1c80fc6bda005b07664596c0cae7fcf7b15ca1baa230bb97aa3380": {
+      "project_url": "https://github.com/m-dohmen/opentoolbox",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README quick start. openToolbox is a template whose build output is one self-contained HTML file.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/m-dohmen/openToolbox/blob/cb792e70e1294fa3a5bc35d650796767661107b4/README.md",
+          "title": "openToolbox README",
+          "kind": "upstream_repository",
+          "revision": "cb792e70e1294fa3a5bc35d650796767661107b4"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "npm run build writes dist/index.html, which opens in a browser with no server or network.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository, npm install and npm run build; tools are customized in src/domain.js.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "2c9eb4694c3d879ec54dde7adb4807b0e6f599c2fd7a57e9c00ff70f6ea16b6c": {
+      "project_url": "https://github.com/minimaluminiumalism/open-cot",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README quick start. The repository holds research reproduction scripts; the README documents no dependency installation, so install methods are omitted.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/minimAluminiumalism/open-CoT/blob/d12d62cf1fecc6b23018d9af2096b63b192f5728/README.md",
+          "title": "open-cot README",
+          "kind": "upstream_repository",
+          "revision": "d12d62cf1fecc6b23018d9af2096b63b192f5728"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Python scripts under papers/arxiv-2609.26637/scripts run a single session, a benchmark matrix or an effort ladder.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenAI API or an OpenAI-compatible endpoint",
+          "requirement": "required",
+          "scope": "OPENAI_API_KEY is required; OPENAI_BASE_URL optionally points at an OpenAI-compatible endpoint.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "61f13804c8e960c4ad269d8a8f811fc20343231370d98961fa0fba05e0f9b2dc": {
+      "project_url": "https://github.com/lvanbei/openspell",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README install, requirements and getting started sections. The README states releases are signed with a Developer ID and notarized.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/lvanbei/openSpell/blob/c2e5e3aa27f04e01f488157746013a4406a56499/README.md",
+          "title": "OpenSpell README",
+          "kind": "upstream_repository",
+          "revision": "c2e5e3aa27f04e01f488157746013a4406a56499"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "A macOS menu bar app that corrects selected text in any app on ⇧⌘Space or a firm trackpad press.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Download OpenSpell-<version>.dmg from the latest release and drag OpenSpell to Applications.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "./scripts/build.sh --install builds the Release configuration with xcodebuild and installs it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "macOS 15 or later on Apple silicon",
+          "scope": "The build targets arm64; Apple Intelligence corrections need macOS 26.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Gemini or OpenRouter API",
+          "requirement": "optional",
+          "scope": "Setup offers Apple Intelligence, a downloaded on-device model, or a pasted Gemini or OpenRouter API key.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "macOS 15 or later on an Apple silicon Mac.",
+          "scope": "README Requirements; building also needs Xcode with Swift 6.3 or later.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "0603910e9a49df9ef3dcf6bd5210a57a506c1ccc9e0a6f4fa893a62ca2405cdb": {
+      "project_url": "https://github.com/widingmarcus-cyber/opengym",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README quickstart and CLI reference, and the PyPI entry fetched the same day.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/widingmarcus-cyber/opengym/blob/a5c52360303812f9e680851c2feb7f80b553ed68/README.md",
+          "title": "OpenGym README",
+          "kind": "upstream_repository",
+          "revision": "a5c52360303812f9e680851c2feb7f80b553ed68"
+        },
+        "pypi": {
+          "url": "https://pypi.org/project/opengym-ai/",
+          "title": "PyPI opengym-ai",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "The opengym command fetches, runs and scores 250 agent challenges, with JSON and CSV output.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository and run pip install -e . before using the opengym command.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "PyPI publishes opengym-ai 0.2.0, and the README PyPI badge links this project.",
+          "source_ids": [
+            "pypi"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "PyPI",
+          "coordinate": "opengym-ai",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Version 0.2.0; PyPI project URLs point to github.com/widingmarcus-cyber/opengym.",
+          "source_ids": [
+            "pypi",
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Python 3.10 or newer.",
+          "scope": "PyPI requires_python >=3.10 for 0.2.0; the README badge also shows Python 3.10+.",
+          "source_ids": [
+            "pypi",
+            "readme"
+          ]
+        }
+      ]
+    },
+    "1fd2d7b795711d13fce8618ba10990dcc846576b572f3afadd7537abb8c4118d": {
+      "project_url": "https://github.com/david-cabeza/opencovers",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README quick start, deploy and status sections, and the npm MCP package entry. The README calls the project pre-alpha.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/David-Cabeza/OpenCovers/blob/995525cea89c642ed54fde0c0242d58156abe666/README.md",
+          "title": "OpenCovers README",
+          "kind": "upstream_repository",
+          "revision": "995525cea89c642ed54fde0c0242d58156abe666"
+        },
+        "npm": {
+          "url": "https://registry.npmjs.org/@opencovers/mcp",
+          "title": "npm @opencovers/mcp package",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "An HTTP API on :3000 with a staff web app on :5173; deployment needs PostgreSQL and a Node.js process.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "npx -y @opencovers/mcp runs the MCP server, using an agent key from the staff app.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone, docker compose up -d for PostgreSQL, then pnpm install, pnpm db:migrate and pnpm dev.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "The API ships as a Docker image, and the status table lists a production Docker Compose stack.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "The MCP server is published on npm as @opencovers/mcp.",
+          "source_ids": [
+            "readme",
+            "npm"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "OpenCovers needs PostgreSQL; the quick start runs it with Docker Compose.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "npm",
+          "coordinate": "@opencovers/mcp",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "Version 0.8.0; registry metadata names repository David-Cabeza/OpenCovers, directory apps/mcp.",
+          "source_ids": [
+            "npm",
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22.9 or newer, pnpm and Docker.",
+          "scope": "Quick start prerequisites for running locally.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "5590e70b852313ba9e2ee8a4a64fa853f966cf9aba8ba61fa2cf94d027bbc8e8": {
+      "project_url": "https://github.com/nullmagic2/open-volar-s",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README supported hardware, getting started and build sections. Hardware support is limited to one receiver revision, per the README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/NullMagic2/Open-Volar-S/blob/876d218de4d7f63792373beb47799bf49e98629d/README.md",
+          "title": "Open Volar S README",
+          "kind": "upstream_repository",
+          "revision": "876d218de4d7f63792373beb47799bf49e98629d"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "The Live TV! application tunes, plays and records ISDB-T broadcasts from the AVerTV Volar S receiver.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "On Windows, cargo build -p a865r-tv --release --locked builds live-tv.exe; on Linux, bash build.sh.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "The README refers to supplied Linux binaries and to a matching binary release when available.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10 or 11 64-bit; Linux x86_64",
+          "scope": "README Supported hardware table; the supplied Linux binaries require glibc 2.43.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Original AVerTV Volar S A865R, USB ID 07CA:B865, IT9175 revision 1, tuner ID 0x70.",
+          "scope": "Other receiver revisions are not claimed to be supported; reception needs 6 MHz ISDB-T UHF coverage.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Native Linux playback requires Vulkan Video H.264 support.",
+          "scope": "Graphics row of the README Supported hardware table; Windows also offers a Microsoft decoder.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "5cbcd13c33198ef1500465aa7bef02705621f21ab70976e6998865a55c73608c": {
+      "project_url": "https://github.com/mcgeaverbeaver/opendvr",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README quick starts and configuration table. Without AUTH_ISSUER the server has no login, per the README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/McGeaverBeaver/OpenDVR/blob/3777cdcdbec621b439a73f8b8e351d288e693d44/README.md",
+          "title": "OpenDVR README",
+          "kind": "upstream_repository",
+          "revision": "3777cdcdbec621b439a73f8b8e351d288e693d44"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "A self-hosted live TV and DVR server for HDHomeRun tuners with a web UI on port 8089.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Unraid template unraid/opendvr.xml or the GHCR image; docker compose up -d --build also builds and starts it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Unraid with Intel Quick Sync",
+          "scope": "Built to run as an Unraid container; /dev/dri is passed through for Quick Sync hardware encoding.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "HDHomeRun tuner",
+          "requirement": "required",
+          "scope": "HDHR_HOSTS names tuner IPs; UDP discovery works only on the local subnet.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "SiliconDust guide API",
+          "requirement": "configuration-dependent",
+          "scope": "Programme listings are fetched from the SiliconDust guide API unless GUIDE_URL overrides it.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "OCI / GitHub Container Registry",
+          "coordinate": "ghcr.io/mcgeaverbeaver/opendvr:latest",
+          "channel": "latest",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "The README names this GHCR image in the project owner's namespace for the Unraid install.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "7bd8532c1d73b07e7f8d3131037e366f7a450c449ce82de1283dfcd9442086a0": {
+      "project_url": "https://github.com/attilatorda/open-codenames",
+      "review_status": "approved",
+      "checked_at": "2026-12-28",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Covers the README introduction, build from source and developer guide. The developer guide says the release build ships on itch.io; no download link is given in the README, so no binary method is recorded.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/attilatorda/open-codenames/blob/616234c95b9dc238d4f2c736b2072219f6f69cdb/README.md",
+          "title": "Open Codenames README",
+          "kind": "upstream_repository",
+          "revision": "616234c95b9dc238d4f2c736b2072219f6f69cdb"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "An Electron desktop game for Windows; npm run dev starts it with hot reload.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "npm run dev:web runs the same UI as a browser version with settings and keys in local storage.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "npm install, then npm run dev for the desktop game or npm run dev:web for the browser version.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "The README lists a desktop version for Windows and a browser version.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "LLM provider such as Anthropic, OpenAI, Google, OpenRouter, xAI or Mistral",
+          "requirement": "configuration-dependent",
+          "scope": "Players bring their own key; the desktop version can also use a local model.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22 or newer.",
+          "scope": "Stated in the README build-from-source section.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
     }
   }
 }
