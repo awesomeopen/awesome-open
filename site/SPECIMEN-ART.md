@@ -143,7 +143,7 @@ specific owner request. A change in star ranking does not delete artwork.
 Only approved records with existing files render. Missing files warn and are omitted; pending/rejected records are omitted. Missing entries leave no image or empty image box. An invalid approved identity, path, alt text or image format fails the build rather than publishing a mismatched asset. The builder copies active assets into `specimens/`. Builds never call image generation or fetch remote artwork.
 
 The initial pilot covered OpenTofu, OpenRefine and OpenSCAD. The current daily
-backfill follows the [12-attempt pilot](../automation/README.md#backfill-specimen-artwork),
+backfill follows the [12-attempt cap](../automation/README.md#backfill-specimen-artwork),
 selecting distinct canonical projects with missing artwork in descending cached
 star order, with at most one batch in flight through validation and publication. It
 skips existing records of every review status, overlapping PRs and owner edits.
