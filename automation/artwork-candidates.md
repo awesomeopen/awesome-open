@@ -1,44 +1,28 @@
 # Preserve originals once, verify final files by batch
 
-Merged in [PR #332](https://github.com/awesomeopen/awesome-open/pull/332) on
-2026-11-15 at `18a6328515751ebee15914ea8404f41b2ca921e9`.
-The [private Git archive contract](artwork-git-archive.md), merged in
-[PR #339](https://github.com/awesomeopen/awesome-open/pull/339), requires verified
-private destination access and independent restores before use.
+The [#332 procedure](https://github.com/awesomeopen/awesome-open/pull/332)
+replaces legacy finalization/publication archives and subset-plan re-packaging.
+Preserve historical archives. The [private archive](artwork-git-archive.md) and
+[recovery contract](artwork-recovery.md) retain their probe, serial reservation,
+original restore, failure/skip/quarantine, durable-index and access gates.
 
-Save each irreplaceable original, exact prompt, source captures and generation
-provenance in one durable generation archive. Keep its verified restore receipt
-in the durable index. Produce final WebP files, cut-outs and metadata locally;
-preserve their exact committed bytes through an independently retrieved Git
-candidate. Metadata corrections repeat local validation and Git verification.
-
-This procedure replaces the finalization/publication archive requirements and
-subset-plan re-packaging in [artwork recovery](artwork-recovery.md). All other
-requirements there remain: storage probe, serial generation reservations,
-immediate original restore, failure evidence, skips, quarantine, durable indices
-and stop-on-access-failure rules. Existing generation and failure checkpoints
-retain their original plan identity. Keep historical finalization archives too.
+Archive each original, prompt, source and provenance once with its restore
+receipt. Validate final assets/metadata locally and through an independently
+retrieved exact Git candidate; corrections repeat validation and Git verification.
 
 ## Select a publication batch
 
-Keep the original generation plan unchanged. The offline `artwork_candidate.py
-select` command records an ordered subset, the remaining IDs as **deferred**, a
-scope-change reason and the SHA-256 of the complete preceding durable index.
-Retain that index and every linked archive, receipt and reservation. Deferred is
-a publication disposition: existing generated, skipped, quarantined and pending
-states remain in the original history. It grants no generation or retry permission.
+Keep the generation plan unchanged. `artwork_candidate.py select` records an
+ordered subset, deferred IDs, scope-change reason and predecessor index hash.
+Retain the full index chain, archives, receipts and reservations. Deferred IDs
+keep their original pending/generated/skipped/quarantined state; deferral grants
+no generation or retry permission.
 
-A one-image pilot from a 40-ID plan therefore selects one ID and defers 39. Do
-not classify unprocessed projects as skipped or start a second generation batch.
-Keep all reservations in the active-work handoff until explicitly reconciled.
-A selected ID requires a valid generation receipt and matching restored archive;
-a skip or quarantine receipt cannot qualify. Conflicting evidence requires review.
-
-Store the selection and selected generation receipts in the private durable index
-once per selected batch, before uploading candidate assets. Restore that index
-and compare its bytes. Record its exact storage identity/version and hash in the
-handoff. Reusing original archives avoids re-packaging after subset changes.
-New generation still uses the existing serial gate under its original plan.
+Select only IDs with matching generation receipts and restored archives; skips
+and quarantines cannot qualify. Retain deferred reservations and unresolved
+history. Independently restore the selected batch's private index before asset
+upload, recording its identity/version/hash. Subsets reuse original archives;
+new generation retains the serial gate and original plan.
 
 ## Validate and retain the candidate
 
@@ -46,11 +30,9 @@ New generation still uses the existing serial gate under its original plan.
    archive member with the legacy helper. Compare prompts and source provenance;
    inspect actual pixels and record truthful source, rights, safety and technical
    review under the [specimen contract](../site/SPECIMEN-ART.md).
-2. Produce final WebP and cut-out files deterministically with recorded versions
-   and options. Preserve all existing images and manifest entries. Re-run local
-   finalization when output is missing; never regenerate the original. Reuse
-   matching outputs. For mixed tool versions preserve existing manifest headers;
-   record this batch's processing recipe in the private index.
+2. Produce WebP/cut-outs deterministically, recording versions/options in the
+   private index. Preserve existing assets, records and mixed-version headers.
+   Reuse matching outputs; reproduce missing outputs without regenerating originals.
 3. Commit only the selected two assets per project, their additions in the two
    manifests and incremental asset-lock entries. Run the full offline suite,
    builds, preview/browser and brand checks. Use `candidate` below on the clean
@@ -63,24 +45,19 @@ New generation still uses the existing serial gate under its original plan.
    byte-for-byte. Preserve the remote repository, branch, PR, full commit and
    candidate report in the durable batch index. Restore the index after this
    batch checkpoint. A local commit or successful push response alone is insufficient.
-5. After a metadata correction, repeat affected local checks, commit/push and
-   remote verification. The full exact-head CI/publication gate still applies.
-   The durable index's stable branch/PR locator allows recovery of later heads;
-   a fresh external archive/index update is unnecessary for every correction.
-   Verify the fetched head and checks anew on resume; never reuse an older report
-   as evidence for a later head. Retain the branch until merge and the merged Git
-   history thereafter. Do not delete the sole remote candidate before replacement
-   durability is verified.
+5. Corrections require affected local checks, ordinary commit/push, independent
+   fetch and exact-head validation. The durable branch/PR locator recovers later
+   heads without re-archiving every correction. Never reuse older reports; retain
+   the remote branch until merge and merged history thereafter. Verify replacement
+   durability before removing the sole remote candidate.
 6. Follow all current main/overlap checks, exact-head CI, PR protection and Pages
    verification requirements. Only valid new-artwork-only PRs have standing
    publication authorization. Policy/code PRs remain subject to owner review.
 
-If interrupted before step 4 completes, restore the originals and reproduce the
-unretained outputs. If remote verification fails, hold publication and preserve
-local output. Shared storage/access failures and uncertain previous operations
-keep their existing stop/reconciliation rules; this procedure grants no route
-around a denial. The offline helper records byte/identity evidence; the operator
-performs real external reads and checks truthful reviews and conflicting history.
+Before remote verification completes, recover originals and reproduce missing
+outputs; failed remote verification holds publication and preserves local output.
+External reads and truthful reviews remain operator responsibilities. Access
+failures and uncertain outcomes retain the recovery contract's stop rules.
 
 ```sh
 python3 scripts/artwork_candidate.py select --plan tmp/art/plan.json \
@@ -100,14 +77,43 @@ report. Both commands are network-free and make no generation calls. Plan,
 receipts, private source captures and recovery references stay outside the public
 catalog Git repository. Private archive access and transfers follow the archive contract.
 
-## Transfer cost
+## Bounded generation queue — pending activation
 
-For N new originals, both procedures require N generation uploads and N independent
-restores, plus their durable receipt/index updates and renewed storage probes.
-The legacy procedure additionally needs N finalization upload/restore pairs and
-one publication pair; every corrected project repeats its finalization pair.
-This procedure needs two small index upload/restore pairs per publication batch
-(selection and initial remote-candidate checkpoint), plus one batch Git push and
-independent fetch. Each correction needs a Git push/fetch and validation. With
-40-image batches, 900 images need 23 publication batches rather than 900 separate
-PRs. These are operation counts, not measured throughput or service guarantees.
+The current serial procedure stays active until a reviewed helper change, runner
+feasibility checks and a measured pilot pass. This policy alone changes no hosted
+prompt or schedule. Successful-QA cleanup follows the independently effective
+[retention rule](artwork-git-archive.md#successful-qa-retention-and-cleanup).
+
+Proposed operation: reserve at most **40 distinct canonical attempts** in one
+queue, with no duplicate generation or replacement of accepted artwork. Drain or
+reconcile that queue before another campaign. Select roughly **20–40 recovered,
+validated originals** for publication, allowing smaller tails, skips and holds;
+keep one publication batch in flight. Generate and independently preserve originals
+before heavyweight batch checks; all per-image identity, source, pixel, technical,
+provenance, rights and safety reviews and full publication checks still apply.
+
+Use up to four actual built-in generation workers only after verifying tool,
+quota and parallel capacity. Give each disjoint reservations and at most one
+outstanding generated image until its original is independently durable. One
+coordinator serializes private writes and index updates. Keep fresh probes,
+exact remote restores and receipt hashes; workers do not each clone the repo.
+Denial, moderation/quarantine and uncertain outcomes retain their stop/reconciliation
+rules, with no automatic retry or paid fallback.
+
+Implementation prerequisite: `artwork_checkpoint.py next_project/begin` currently
+reject outstanding markers and gaps in plan order; `artwork_candidate.py select`
+preserves plan order. A separate backwards-compatible helper draft must add
+bounded atomic worker reservations and per-worker receipt completion, serialize
+index updates, and retain legacy plan/receipt validation and ordered publication
+selection. Test concurrent duplicate claims, crash/resume, stale probes, mismatched
+restores, skip/quarantine conflicts and global access stops through the actual CLI.
+Do not bypass current markers or simulate concurrency with independent plans.
+
+After helper review and real runner verification, pilot four workers (or fewer
+actually available), then about 20 originals, then 40 only after successful
+validated publication at each stage. Verify the normal publisher and live bytes.
+For capacity/recovery failure, pause expansion, reconcile in-flight work and return
+to six. Record attempts/restores/publications, elapsed time, archive growth and
+slowest browser shard against its limit. No parallel-speed or 50-minute guarantee.
+Update the hosted prompt only after merged contracts, verified helpers and owner
+authority; repository edits do not register tasks.
