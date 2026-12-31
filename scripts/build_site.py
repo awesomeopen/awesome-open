@@ -841,7 +841,7 @@ def render_html(catalog, script_url="catalog.js", root=ROOT):
     art = (f'<img class="about-art" data-footer-background data-background-sizes="{escape(json.dumps(sizes))}" data-backgrounds="{escape(json.dumps(backgrounds))}" '
            f'src="{escape(backgrounds[0])}" width="{size[0]}" height="{size[1]}" alt="" loading="lazy" decoding="async">') if backgrounds else ""
     about = f'''<div class="about">
- <section class="about-intro"><h2 class="about-title">About</h2>
+ <section class="about-intro"><h2 class="about-title">About</h2><p><a href="automation/">Automation / How it works</a></p>
   <ul class="about-points">{"".join(f"<li>{escape(p)}</li>" for p in points)}</ul>
   <p class="about-actions"><a class="about-primary" href="{escape(source_url(catalog, "CONTRIBUTING.md"))}">Submit a project</a><a href="{REPOSITORY}">GitHub repository</a><a href="https://buymeacoffee.com/jumpermcp.dev">Support the list with a coffee</a></p></section>
  <section class="about-data" id="method" aria-labelledby="method-heading"><h3 class="about-kicker" id="method-heading">About the data</h3><div class="about-colophon"><div><h4>Collection</h4><ul><li>Registry IDs come from canonical URLs</li><li>List numbers show position in current results</li><li>Folio numbers show alphabetical position</li><li>Search results list the strongest matching field first, then by name</li><li>Bold: Top-3 per category (GitHub stars)</li><li>Specimen illustrations are original artwork</li></ul></div><div><h4>Evidence</h4><ul><li>Licenses: GitHub license metadata.</li><li>Repository dates refer to GitHub activity</li><li>HN charts: possible title/URL matches; red foreground: matched stories. Cube-root scale / 2 years; shared maximum from projects with matched stories. Above-range zero-match charts label a separate scale</li>{star_note}<li>GitHub release: follows publisher</li><li>Scorecard: reports automated security-practice checks (combining aggregate, scored/returned coverage, scan date and reasons)</li><li>Stale: Old scan/cache or a retained result after an unsuccessful check</li></ul>{coverage}<p><a id="hn-evidence" href="data/hn_evidence.json">HN evidence</a> / <a href="data/alternatives.json">Comparison evidence</a> / <a href="data/deployment_evidence.json">Where it runs (data)</a> / <a href="catalog.json">Catalog JSON</a></p></div></div></section>
@@ -941,6 +941,13 @@ def render_record(project, categories, catalog, number, cutouts=None, script_url
 {card}
 <div class="obs-closing-mark" aria-hidden="true"><img class="obs-logo" src="brand/fruit-96.png" width="96" height="96" alt=""></div></main>
 <footer class="obs-footer"><div class="obs-shell"><p>Awesome Open* / Project record</p><ul class="obs-footer-links"><li><a href="./">Return to project ledger</a></li><li><a href="{REPOSITORY}">GitHub</a></li><li>Source revision: {revision}</li></ul></div></footer></body></html>'''
+
+
+def build_automation_page(output, root=ROOT, source_sha=None):
+    target = Path(output) / "automation"
+    target.mkdir(parents=True, exist_ok=True)
+    content = (Path(root) / "site/automation.html").read_text(encoding="utf-8")
+    (target / "index.html").write_text(content.replace("__SOURCE_SHA__", escape(source_sha or "Local preview")), encoding="utf-8")
 
 
 def build(output, source_sha=None, root=ROOT, qr_cache=None, scoreboard_preview=False):
@@ -1052,6 +1059,7 @@ def build(output, source_sha=None, root=ROOT, qr_cache=None, scoreboard_preview=
     output.mkdir(parents=True, exist_ok=True)
     shutil.copytree(root / "site/vendor/serif-preview", output / "vendor/serif-preview", dirs_exist_ok=True)
     (output / "index.html").write_text(ledger, encoding="utf-8")
+    build_automation_page(output, root, source_sha)
     records = output / "records"
     shutil.rmtree(records, ignore_errors=True)
     records.mkdir()
