@@ -181,6 +181,10 @@ pauses dependent work. For size-related failure, reconcile the in-flight batch
 before returning to six. Record attempts, restores, publications, end-to-end
 elapsed time, archive growth and the slowest browser shard against its limit.
 
+[Parallel queue activation](artwork-candidates.md#bounded-generation-queue--pending-activation)
+remains pending. [QA cleanup](artwork-git-archive.md#successful-qa-retention-and-cleanup)
+applies on policy merge.
+
 Never regenerate existing artwork without a separate request. Use actual image
 generation, individual pixel review and independent subjects, without exemplar
 or contact-sheet references. Scope, derivatives, provenance and the new-art-only
