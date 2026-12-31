@@ -42,6 +42,48 @@ class CoordinatorTests(unittest.TestCase):
         storage.write_bytes(cp.encode(f.storage))
         return ['--index', str(original), '--restored-index', str(restored), '--storage', str(storage)]
 
+    def test_candidate_receipt_bound_to_completed_snapshot(self):
+        f = self.fixture
+        pid = self.call('claim', '--worker', 'a')['project_id']
+        receipt = f.receipt('generation', pid)
+        self.call('complete', '--worker', 'a', '--project-id', pid, *self.index_args())
+        history = (f.state / 'coordinator.json').read_bytes()
+        selection = candidate.reconcile(f.plan, [pid], history, 'fixture')
+        archives = f.root / 'archives'; archives.mkdir()
+        original = next(p for p in f.root.glob('archive-*.zip') if cp.digest(p.read_bytes()) == receipt['archive_sha256'])
+        (archives / (receipt['archive_sha256'] + '.zip')).write_bytes(original.read_bytes())
+        candidate.originals(selection, history, {pid: receipt}, archives)
+        other, _, _ = f.bundle('generation', pid)
+        restored = archives / (cp.digest(other.read_bytes()) + '.zip')
+        restored.write_bytes(other.read_bytes())
+        alternate = cp.verify_restore(other, restored, f.storage, datetime.now(timezone.utc))
+        self.assertNotEqual(alternate['archive_sha256'], receipt['archive_sha256'])
+        with self.assertRaisesRegex(ValueError, 'differ from coordinator'):
+            candidate.originals(selection, history, {pid: alternate}, archives)
+        data = cp.decode_json(history)
+        for change in ({'index_sha256': 'bad'}, {'storage': {}},
+                       {'storage': {**f.storage, 'destination': 'other'}}):
+            broken = cp.decode_json(history)
+            broken['claims'][pid]['completed'].update(change)
+            with self.assertRaises(ValueError):
+                candidate.reconcile(f.plan, [pid], cp.encode(broken), 'fixture')
+        for broken in ({**data, 'mode': 'wrong'}, {**data, 'mode': None},
+                       {k: v for k, v in data.items() if k != 'mode'},
+                       {'mode': 'coordinator-v1'}):
+            with self.assertRaises(ValueError):
+                candidate.reconcile(f.plan, [pid], cp.encode(broken), 'fixture')
+        with self.assertRaises(ValueError):
+            candidate.reconcile(f.plan, [pid], b'{"mode":"coordinator-v1",', 'fixture')
+
+    def test_opaque_legacy_history_including_mode_remains_valid(self):
+        f = self.fixture
+        pid = f.plan['project_ids'][0]
+        histories = [b'opaque historical index', b'{"mode":"legacy","version":1}',
+                     cp.encode(f.recovery_index())]
+        for history in histories:
+            selection = candidate.reconcile(f.plan, [pid], history, 'legacy fixture')
+            self.assertEqual(candidate.validate_selection(selection, history), cp.validate_plan(f.plan))
+
     def test_stale_probe_unknown_mode_and_worker_limit(self):
         f = self.fixture
         path = f.state / 'coordinator.json'
@@ -105,11 +147,15 @@ class CoordinatorTests(unittest.TestCase):
         self.call('claim', '--worker', 'a')
         self.call('stop', '--reason', 'quota outcome unresolved')
         self.call('claim', '--worker', 'b', ok=False)
+        self.call('resume', '--reason', 'unchanged probe cannot resume', *self.index_args(), ok=False)
+        f.receipt(now=datetime.now(timezone.utc))
         self.call('resume', '--reason', 'operator verified access and retained outstanding claim', *self.index_args())
         self.call('claim', '--worker', 'a', ok=False)
         f.receipt(now=datetime.now(timezone.utc))
         self.call('claim', '--worker', 'b', ok=False)
         self.call('stop', '--reason', 'renew probe')
+        self.call('resume', '--reason', 'probe predates stop', *self.index_args(), ok=False)
+        f.receipt(now=datetime.now(timezone.utc))
         self.call('resume', '--reason', 'same destination verified', *self.index_args())
         self.call('claim', '--worker', 'b')
         self.assertEqual(len(self.call('status')['outstanding']), 2)

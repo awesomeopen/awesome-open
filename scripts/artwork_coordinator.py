@@ -118,8 +118,13 @@ def validate(plan, state, data, now):
             if claim['worker'] in active:
                 raise ValueError('More than one outstanding image per worker')
             active.add(claim['worker'])
-    if data['stop'] is not None and (not isinstance(data['stop'], str) or not data['stop'].strip()):
-        raise ValueError('Invalid stop reason')
+    stop = data['stop']
+    if stop is not None:
+        if (not isinstance(stop, dict) or set(stop) != {'reason', 'stopped_at', 'probe_sha256'} or
+                not isinstance(stop['reason'], str) or not stop['reason'].strip() or
+                stop['probe_sha256'] != cp.digest(cp.encode(data['probe'])) or
+                cp.timestamp(stop['stopped_at']) > now):
+            raise ValueError('Invalid stop evidence')
     if not isinstance(data['resolutions'], list):
         raise ValueError('Invalid reconciliation history')
     return receipts
@@ -160,9 +165,11 @@ def run(args):
         if args.command == 'stop':
             if not args.reason.strip():
                 raise ValueError('Record the exact global failure')
-            if data['stop'] is not None and data['stop'] != args.reason:
+            if data['stop'] is not None and data['stop']['reason'] != args.reason:
                 raise ValueError('Preserve existing stop; reconcile it explicitly')
-            data['stop'] = args.reason
+            if data['stop'] is None:
+                data['stop'] = {'reason': args.reason, 'stopped_at': now.isoformat(),
+                                'probe_sha256': cp.digest(cp.encode(data['probe']))}
             save(state, data)
             return {'status': 'stopped'}
         if args.command == 'resume':
@@ -171,6 +178,9 @@ def run(args):
             h, locator = restored_index(plan, data, receipts, args.index, args.restored_index, args.storage)
             # No receipt/marker is cleared or reassigned by resume.
             fresh = probe(ph, state, now)
+            if (cp.timestamp(fresh['verified_at']) <= cp.timestamp(data['stop']['stopped_at']) or
+                    cp.digest(cp.encode(fresh)) == data['stop']['probe_sha256']):
+                raise ValueError('Newly verified probe after the global stop required')
             if storage_identity(fresh) != storage_identity(data['probe']):
                 raise ValueError('Probe destination changed; new authorization required')
             data['resolutions'].append({'reason': args.reason, 'index_sha256': h, 'storage': locator,
@@ -179,7 +189,7 @@ def run(args):
             save(state, data)
             return {'status': 'reconciled', 'generation_permission': False}
         if data['stop'] is not None:
-            raise ValueError('Global stop: ' + data['stop'])
+            raise ValueError('Global stop: ' + data['stop']['reason'])
         if probe(ph, state, now) != data['probe']:
             raise ValueError('Probe changed; stop and explicitly reconcile')
         if args.command == 'status':

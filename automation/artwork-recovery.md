@@ -312,7 +312,8 @@ fields. Only completion frees that worker. Private uploads/index updates remain
 serialized; actual remote independence is the operator's responsibility.
 
 A global stop requires `resume --reason` with those same index arguments and a
-fresh same-destination probe. This retains claims, stop evidence and earlier probe
+same-destination probe verified after the recorded stop. An unchanged or pre-stop
+probe cannot resume the run. This retains claims, stop evidence and earlier probe
 identity; it grants no generation or retry permission. A changed probe also needs
 explicit stop/reconciliation. Corrupt state, missing markers or a surviving
 `coordinator.pending` transaction block all operations for evidence-based recovery;

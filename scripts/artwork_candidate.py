@@ -6,6 +6,7 @@ Legacy checkpoints are read without rewriting their plans or receipts.
 from pathlib import Path
 import argparse
 import json
+import re
 import subprocess
 import sys
 import zipfile
@@ -14,6 +15,54 @@ import artwork_checkpoint as cp
 
 MANIFESTS = {'data/specimen_art.json': 'artworks',
              'site/specimens/cutouts.json': 'cutouts', 'brand/assets.lock.json': 'files'}
+
+
+def coordinator_snapshot(history, plan):
+    """Recognize the opt-in envelope without reinterpreting opaque legacy history."""
+    try:
+        value = cp.decode_json(history)
+    except ValueError:
+        if (re.search(rb'"mode"\s*:\s*"coordinator', history) or
+                all(re.search(rb'"' + key + rb'"\s*:', history) for key in
+                    (b'workers', b'probe', b'claims', b'resolutions'))):
+            raise ValueError('Malformed coordinator history')
+        return None
+    signature = {'workers', 'probe', 'claims', 'resolutions'}
+    if not isinstance(value, dict) or not (
+            str(value.get('mode', '')).startswith('coordinator') or signature <= set(value)):
+        return None
+    if (set(value) != signature | {'mode', 'plan_sha256', 'stop'} or
+            value['mode'] != 'coordinator-v1' or value['plan_sha256'] != cp.validate_plan(plan) or
+            value['stop'] is not None or not isinstance(value['resolutions'], list)):
+        raise ValueError('Invalid or stopped coordinator history')
+    workers = value['workers']
+    if (not isinstance(workers, list) or not 1 <= len(workers) <= 4 or
+            any(not isinstance(w, str) or not re.fullmatch(r'[a-zA-Z0-9_-]{1,40}', w) for w in workers) or
+            len(set(workers)) != len(workers) or not isinstance(value['claims'], dict) or
+            not set(value['claims']) <= set(plan['project_ids'])):
+        raise ValueError('Invalid coordinator workers or claims')
+    cp.validate_receipt(value['probe'], value['plan_sha256'], 'probe', None)
+    return value
+
+
+def completed_receipt(snapshot, pid):
+    claim = snapshot['claims'].get(pid)
+    if (not isinstance(claim, dict) or set(claim) != {'worker', 'probe_sha256', 'completed'} or
+            claim['worker'] not in snapshot['workers'] or not isinstance(claim['probe_sha256'], str) or
+            not cp.HEX64.fullmatch(claim['probe_sha256'])):
+        raise ValueError('Invalid coordinator claim')
+    done = claim['completed']
+    if (not isinstance(done, dict) or set(done) != {'receipt', 'index_sha256', 'storage'} or
+            not isinstance(done['index_sha256'], str) or not cp.HEX64.fullmatch(done['index_sha256'])):
+        raise ValueError('Coordinator project is not durably completed')
+    receipt = done['receipt']
+    ph = snapshot['plan_sha256']
+    cp.validate_receipt(receipt, ph, 'generation', pid)
+    cp.validate_receipt({**receipt, 'storage': done['storage']}, ph, 'generation', pid)
+    for key in ('provider', 'destination'):
+        if not receipt['storage'][key] == done['storage'][key] == snapshot['probe']['storage'][key]:
+            raise ValueError('Coordinator completion destination differs')
+    return receipt
 
 
 def reconcile(plan, selected, history, reason):
@@ -28,19 +77,10 @@ def reconcile(plan, selected, history, reason):
         raise ValueError('Record the scope-change reason')
     if not isinstance(history, bytes) or not history:
         raise ValueError('Preserve the prior durable index bytes')
-    # Opt-in coordinator snapshots are durable history; legacy indices stay valid.
-    try:
-        parsed = cp.decode_json(history)
-    except ValueError:
-        parsed = None  # Legacy history was opaque bytes.
-    if isinstance(parsed, dict) and 'mode' in parsed:
-        if parsed['mode'] != 'coordinator-v1' or parsed.get('plan_sha256') != cp.validate_plan(plan) or parsed.get('stop') is not None:
-            raise ValueError('Invalid or stopped coordinator history')
+    snapshot = coordinator_snapshot(history, plan)
+    if snapshot is not None:
         for pid in selected:
-            done = parsed.get('claims', {}).get(pid, {}).get('completed')
-            if not isinstance(done, dict):
-                raise ValueError('Coordinator project is not durably completed')
-            cp.validate_receipt(done['receipt'], parsed['plan_sha256'], 'generation', pid)
+            completed_receipt(snapshot, pid)
     return {'schema_version': 2, 'generation_plan': plan,
             'selected_ids': selected,
             'deferred_ids': [pid for pid in plan['project_ids'] if pid not in selected],
@@ -59,6 +99,10 @@ def originals(selection, history, receipts, archives):
     plan_hash = validate_selection(selection, history)
     if not isinstance(receipts, dict) or set(receipts) != set(selection['selected_ids']):
         raise ValueError('One generation receipt per selected ID is required')
+    snapshot = coordinator_snapshot(history, selection['generation_plan'])
+    if snapshot is not None and receipts != {
+            pid: completed_receipt(snapshot, pid) for pid in selection['selected_ids']}:
+        raise ValueError('Selected receipts differ from coordinator completion')
     result = {}
     for pid in selection['selected_ids']:
         receipt = receipts[pid]
