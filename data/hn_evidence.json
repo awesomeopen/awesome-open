@@ -57796,16 +57796,6 @@
           "reason": "Excluded: no exact official host/repository or permitted title alias/context"
         },
         {
-          "id": "50545917",
-          "title": "Show HN: BoxRouter – OpenRouter for Sandboxes",
-          "url": "https://boxrouter.ai/",
-          "created_at": "2026-11-18T13:13:59+00:00",
-          "month": "2026-11",
-          "hn_url": "https://news.ycombinator.com/item?id=50545917",
-          "source_url": "https://hn.algolia.com/api/v1/items/50545917",
-          "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-        },
-        {
           "id": "50562541",
           "title": "Show HN: Maglev – OpenRouter for Agent Tools",
           "url": "https://maglev.sh/",
@@ -60755,16 +60745,6 @@
           "reason": "Candidate: exact-word title/URL search"
         },
         {
-          "id": "50545917",
-          "title": "Show HN: BoxRouter – OpenRouter for Sandboxes",
-          "url": "https://boxrouter.ai/",
-          "created_at": "2026-11-18T13:13:59+00:00",
-          "month": "2026-11",
-          "hn_url": "https://news.ycombinator.com/item?id=50545917",
-          "source_url": "https://hn.algolia.com/api/v1/items/50545917",
-          "reason": "Candidate: exact-word title/URL search"
-        },
-        {
           "id": "50562541",
           "title": "Show HN: Maglev – OpenRouter for Agent Tools",
           "url": "https://maglev.sh/",
@@ -60875,7 +60855,7 @@
           "reason": "Candidate: exact-word title/URL search"
         }
       ],
-      "broad_story_count": 295,
+      "broad_story_count": 294,
       "broad_monthly_counts": [
         1,
         1,
@@ -60900,7 +60880,7 @@
         50,
         38,
         17,
-        26
+        25
       ],
       "broad_query_sources": [
         "https://hn.algolia.com/api/v1/search_by_date?query=OpenRouter&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
@@ -620652,7 +620632,7 @@
     },
     "https://github.com/obsproject/obs-studio": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -621487,7 +621467,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OBS+Studio&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "e58a1fc1ce1cbe21d22aa03f46a4cd280e355c56947f9c511aa8bc09e23a0f6c",
@@ -726543,7 +726523,7 @@
         "2026-10",
         "2026-11"
       ],
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -726712,7 +726692,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open-RMF&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "status": "ok"
     },
@@ -741228,7 +741208,7 @@
     },
     "https://github.com/bsamud/openfoundry-agentic-framework": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -741371,7 +741351,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenFoundry&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "2b8dad98b75915508068ba528189e88eba9359556589ed4474375753d2895a1d",
@@ -755219,7 +755199,7 @@
     },
     "https://github.com/dexterlabs1/openpatch": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -755340,7 +755320,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenPatch&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "ffff5ca56f93624d28f033aa364be7fab5c0fc5441604fea0163ed65906139ac",
@@ -755804,7 +755784,7 @@
     },
     "https://github.com/hkumarsaikia/opendictate": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -755925,7 +755905,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenDictate&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "9cf7a326b847277761141bc32e6d9135cd26735d2ea6700b9e379c1ff611bb5b",
@@ -755958,7 +755938,7 @@
     },
     "https://github.com/hypersniper05/open-omnivoice-tts": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -756079,7 +756059,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OPEN-OMNIVOICE-TTS&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "70cb482316a0d888e51082016f20ec1234f80b8babec949143e0f8b1d8c7d48f",
@@ -756112,7 +756092,7 @@
     },
     "https://github.com/hyunwoo137/openattention": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -756233,7 +756213,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenAttention&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "cc27a40bda938e7ab7da1aa74d921b0d288abf3900312855a84294c5c503d083",
@@ -756266,7 +756246,7 @@
     },
     "https://github.com/iursevla/open-receipt-ocr": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -756387,7 +756367,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Receipt+OCR&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "9b299802e0ad0f847a4c39cd0c37a9f46fb28feaeac0d2e74ae5f56f026e1e02",
@@ -756420,7 +756400,7 @@
     },
     "https://github.com/kalmuraee/openmagic": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -756541,7 +756521,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenMagic&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "d996c2fd9b82dccd7a80e450d4e9787f47b3dcce6281fd02f3dbea19f7034167",
@@ -756574,7 +756554,7 @@
     },
     "https://github.com/l-at-nnes/openscissors": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -756695,7 +756675,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenScissors&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "7dffe5f7cd31df0194f3327fb3c8b75c076a5146f877dca8b1f7d675cb89b400",
@@ -756728,7 +756708,7 @@
     },
     "https://github.com/lawlaw09/opendam": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -756849,7 +756829,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenDAM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "728574653d0ac39e6f8927e83570bca8c52e01e1819e5861336a2845d267f7a5",
@@ -756882,7 +756862,7 @@
     },
     "https://github.com/lguerberg/open-sequence": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757003,7 +756983,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenSequence&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "bbf609aea4971eacf1a119c26466fb4fea552334aa4ef5dfb7b416229e43ffff",
@@ -757036,7 +757016,7 @@
     },
     "https://github.com/lvanbei/openspell": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757157,7 +757137,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenSpell&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "d9ecca645b5aa8e9f7fd23f8514973416a090a311df7ed3a1cd48f93a9c9ea19",
@@ -757190,7 +757170,7 @@
     },
     "https://github.com/markusbegerow/opensidian": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757353,7 +757333,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Opensidian&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "b6bb17f7e68addd5692db4f8bc0363b9ccdd0c7ec47fcf8940d5eee6af5a25db",
@@ -757386,7 +757366,7 @@
     },
     "https://github.com/multi-applications/opentunes": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757507,7 +757487,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenTunes&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "45e99c076dda4846236c6f65d71d1267defc13be2f2b2354977c2afe0627852c",
@@ -757540,7 +757520,7 @@
     },
     "https://github.com/mymemoai/openmymemo": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757661,7 +757641,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenMyMemo&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "893ab9c011ef5b3393522f9e8e230ec905a44777c993fa795e057d6140e021da",
@@ -757694,7 +757674,7 @@
     },
     "https://github.com/natephotos/opencull": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757815,7 +757795,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenCull&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "f4c2e9a45f735fe8d669f2c76d0677be2122dc4b56ca215aa244ca7f503146e1",
@@ -757848,7 +757828,7 @@
     },
     "https://github.com/nullmagic2/open-volar-s": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -757969,7 +757949,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Volar+S&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "f71ac7a92a3b7fcd054b43dd582fc2dcab4dc3b374d1d961625d4606614f13cf",
@@ -758002,7 +757982,7 @@
     },
     "https://github.com/open-flight/open-gps": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -758123,7 +758103,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=open-gps&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "0b020dca701bee4aabce1d25d3cd728f597fc84bb52a86f03e8712ade102f1e5",
@@ -759919,7 +759899,7 @@
     },
     "https://github.com/programagrueso/opencineagent": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -760040,7 +760020,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenCineAgent&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "58109eded1fb3cd285aa69b00f356d4f47ab0320038c704c9482c87d4f7da464",
@@ -760230,7 +760210,7 @@
     },
     "https://github.com/theopen-institute/opendesk": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -760553,7 +760533,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Desk&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "9587c40b8668dbefa3eb88f158ef60c9ff51bba70bd867904170b9b0355e7928",
@@ -760586,7 +760566,7 @@
     },
     "https://github.com/xlennart/openofficetab": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -760707,7 +760687,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=openOfficetab&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "a1ae3a5df3b7565615bf6d87e9d6c5ff852664c2210ae3d62b1422f29709cf91",
@@ -768503,7 +768483,7 @@
     },
     "https://openaudible.org": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -768624,7 +768604,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenAudible&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "42744ebe0d37addcf42ad3059b1be4cde309108ebf24741d523b94532f02a4c9",
@@ -768657,7 +768637,7 @@
     },
     "https://opencagedata.com": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -768820,7 +768800,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenCage+Geocoding+API&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "c90f2e4325f83dbf0a97e16d9f77f1e4766cf085c4496df7f5361e9e1897ad8a",
@@ -768853,7 +768833,7 @@
     },
     "https://opencal.link": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -769017,7 +768997,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenCal&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "cc5b7955c397462732247c948890dac76cff75bcd6316ca072c53286bf05fba0",
@@ -769050,7 +769030,7 @@
     },
     "https://opencamera.org.uk": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -769754,7 +769734,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Camera&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "a9d379eb5336e466b213b41e35fc65247840f8bbab070ea51eb1c92b501e0930",
@@ -769787,7 +769767,7 @@
     },
     "https://opencrm.co.uk": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -769908,7 +769888,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenCRM&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "29dbc2b490667dba20b7e9214593d5537c079ec30ec34d3d66d058ee6d86edb4",
@@ -770463,7 +770443,7 @@
     },
     "https://openeng.app": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -770584,7 +770564,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenEng&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "c15d416f023be1779dc4544300bb24feb11d99225fd5b4d5bceb830f5fe0ea13",
@@ -770774,7 +770754,7 @@
     },
     "https://openloc.com": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -770937,7 +770917,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenLoc&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "6a3044b36111ce9e4c82ce8406ec331d6914737ff9c42bdc06d7a74aa17e84c7",
@@ -770970,7 +770950,7 @@
     },
     "https://openlp.org": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -771091,7 +771071,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenLP&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "424aff76cd3a9b2fa475a44bcf699a554ef811be364fef1ca13e840a437b46d0",
@@ -771124,7 +771104,7 @@
     },
     "https://openmeetings.apache.org": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -771248,7 +771228,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenMeetings&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "0f78449a82d5c28459e68d4431b15b99c4408acace929ee614f5ff30a410c997",
@@ -771281,7 +771261,7 @@
     },
     "https://openmpt.org": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -771405,7 +771385,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenMPT&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "c094d9d22811c728ef1132d45f176ad15285c728181f4368a7d137eab165e0b4",
@@ -771438,7 +771418,7 @@
     },
     "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -771621,7 +771601,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenRadioss&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "f1eed6aea2ee2edcc88312a0b804b474b83ede92a0978df743758d0434e18321",
@@ -771654,7 +771634,7 @@
     },
     "https://openrgb.org": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -771818,7 +771798,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenRGB&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "fdfba830e0889965afa2fa9a1409bda34a38cddad7bbd20fab4cb60fc63153ee",
@@ -771851,7 +771831,7 @@
     },
     "https://openrouter.ai/docs/quickstart": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -774761,16 +774741,6 @@
               "month": "2026-11",
               "hn_url": "https://news.ycombinator.com/item?id=50541404",
               "source_url": "https://hn.algolia.com/api/v1/items/50541404",
-              "reason": "Excluded: no exact official host/repository or permitted title alias/context"
-            },
-            {
-              "id": "50545917",
-              "title": "Show HN: BoxRouter – OpenRouter for Sandboxes",
-              "url": "https://boxrouter.ai/",
-              "created_at": "2026-11-18T13:13:59+00:00",
-              "month": "2026-11",
-              "hn_url": "https://news.ycombinator.com/item?id=50545917",
-              "source_url": "https://hn.algolia.com/api/v1/items/50545917",
               "reason": "Excluded: no exact official host/repository or permitted title alias/context"
             },
             {
@@ -777723,16 +777693,6 @@
               "reason": "Candidate: exact-word title/URL search"
             },
             {
-              "id": "50545917",
-              "title": "Show HN: BoxRouter – OpenRouter for Sandboxes",
-              "url": "https://boxrouter.ai/",
-              "created_at": "2026-11-18T13:13:59+00:00",
-              "month": "2026-11",
-              "hn_url": "https://news.ycombinator.com/item?id=50545917",
-              "source_url": "https://hn.algolia.com/api/v1/items/50545917",
-              "reason": "Candidate: exact-word title/URL search"
-            },
-            {
               "id": "50562541",
               "title": "Show HN: Maglev – OpenRouter for Agent Tools",
               "url": "https://maglev.sh/",
@@ -777843,7 +777803,7 @@
               "reason": "Candidate: exact-word title/URL search"
             }
           ],
-          "broad_story_count": 295,
+          "broad_story_count": 294,
           "broad_monthly_counts": [
             1,
             1,
@@ -777868,7 +777828,7 @@
             50,
             38,
             17,
-            26
+            25
           ],
           "broad_query_sources": [
             "https://hn.algolia.com/api/v1/search_by_date?query=OpenRouter&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone",
@@ -777878,7 +777838,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenRouter&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "4975efaa2c29e1035a2a4a60397eb71691e0ff1bc6de8318f3c2b20876adba25",
@@ -777911,7 +777871,7 @@
     },
     "https://opensong.org": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -778032,7 +777992,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenSong&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "e6ec27a3293dbf89af75aa1c057d6930f2c5811917a7eae03793f85abae565fc",
@@ -778065,7 +778025,7 @@
     },
     "https://openspades.yvt.jp": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -778186,7 +778146,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenSpades&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "e13d8fe6fce278931cf324c474d8d2f0d14bbad9621c4a91cfff473898f3d3e4",
@@ -778219,7 +778179,7 @@
     },
     "https://openstagecontrol.ammd.net": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -778340,7 +778300,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+Stage+Control&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "10d9c3595e601efabe6c6de69f6f614a595fc51baadf8470146b0914fe4d0ad1",
@@ -778373,7 +778333,7 @@
     },
     "https://opentalk.eu/en": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -778557,7 +778517,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenTalk&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "5995d7fdf8965a4a844252c6def5c81d6819ed4a594cc5abd2c670d9d80f05c0",
@@ -778590,7 +778550,7 @@
     },
     "https://opentaxsolver.sourceforge.net": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -778820,7 +778780,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenTaxSolver&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "0e02efc4b952c86c031702e8b98104545da36b80b1fab0cf956768ac840b1dff",
@@ -778853,7 +778813,7 @@
     },
     "https://opentodolist.rpdev.net": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -778974,7 +778934,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenTodoList&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "5298e7176b0a1ab8f8b452a26ccc04c2f038b52562f11fd044e9e3e43bd77538",
@@ -779006,8 +778966,8 @@
       ]
     },
     "https://openwants.com": {
-      "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "status": "deferred",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -779152,7 +779112,20 @@
         },
         "collected_at": "2026-12-01T06:23:34.187909+00:00"
       },
-      "pending": {},
+      "pending": {
+        "https://hn.algolia.com/api/v1/search_by_date?query=openwants.com%2F&tags=story&restrictSearchableAttributes=title%2Curl&typoTolerance=false&numericFilters=created_at_i%3E%3D1733011200%2Ccreated_at_i%3C1796083200&hitsPerPage=100&page=0&queryType=prefixNone": {
+          "hits": [
+            {
+              "objectID": "50032374",
+              "created_at_i": 1791636145,
+              "title": "Show HN: OpenWants – A Simulated City Where AI Agents Handle Residents Needs",
+              "url": "https://maplehill.openwants.com/"
+            }
+          ],
+          "nbPages": 1,
+          "nbHits": 1
+        }
+      },
       "pending_identity_key": "51b1e6c6149ee1c79569ecd4934a7d59c24f1ab4ec3c0da8637964e7e02d1b81",
       "pending_months": [
         "2024-12",
@@ -779179,7 +779152,8 @@
         "2026-09",
         "2026-10",
         "2026-11"
-      ]
+      ],
+      "error": "Incomplete collection; resume saved pages on a later run"
     },
     "https://osdoc.cogsci.nl": {
       "status": "ok",
@@ -785966,7 +785940,7 @@
     },
     "https://github.com/hakanseven12/opencadstudio": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -786109,7 +786083,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=Open+CAD+Studio&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "072284153a440e9a0820dc9e5bbb3537b88e57007074e9e8eabc404d37e48e29",
@@ -786142,7 +786116,7 @@
     },
     "https://github.com/akariasai/openscholar": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T22:18:23.550798+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -786263,7 +786237,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenScholar&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T22:18:23.550798+00:00"
       },
       "pending": {},
       "pending_identity_key": "214a5fc9dd05740880a65da768e0219e953ddc94ff64793c22ad8033cfcc61fd",
@@ -1169096,27 +1169070,72 @@
   },
   "budget": {
     "utc_date": "2026-12-31",
-    "requests_used": 0,
+    "requests_used": 98,
     "limit": 160,
     "paused": false,
-    "projects_used": 0,
+    "projects_used": 44,
     "project_limit": 50,
-    "attempted_urls": [],
+    "attempted_urls": [
+      "https://github.com/obsproject/obs-studio",
+      "https://github.com/hakanseven12/opencadstudio",
+      "https://github.com/akariasai/openscholar",
+      "https://github.com/open-rmf/rmf",
+      "https://github.com/xlennart/openofficetab",
+      "https://github.com/mymemoai/openmymemo",
+      "https://github.com/bsamud/openfoundry-agentic-framework",
+      "https://github.com/kalmuraee/openmagic",
+      "https://github.com/open-flight/open-gps",
+      "https://github.com/hyunwoo137/openattention",
+      "https://github.com/l-at-nnes/openscissors",
+      "https://github.com/iursevla/open-receipt-ocr",
+      "https://github.com/programagrueso/opencineagent",
+      "https://github.com/hkumarsaikia/opendictate",
+      "https://github.com/hypersniper05/open-omnivoice-tts",
+      "https://github.com/markusbegerow/opensidian",
+      "https://github.com/lawlaw09/opendam",
+      "https://github.com/natephotos/opencull",
+      "https://github.com/theopen-institute/opendesk",
+      "https://github.com/lguerberg/open-sequence",
+      "https://github.com/dexterlabs1/openpatch",
+      "https://github.com/lvanbei/openspell",
+      "https://github.com/multi-applications/opentunes",
+      "https://github.com/nullmagic2/open-volar-s",
+      "https://openaudible.org",
+      "https://opencagedata.com",
+      "https://opencal.link",
+      "https://opencamera.org.uk",
+      "https://opencrm.co.uk",
+      "https://openeng.app",
+      "https://openloc.com",
+      "https://openlp.org",
+      "https://openmeetings.apache.org",
+      "https://openmpt.org",
+      "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906",
+      "https://openrgb.org",
+      "https://openrouter.ai/docs/quickstart",
+      "https://opensong.org",
+      "https://openspades.yvt.jp",
+      "https://openstagecontrol.ammd.net",
+      "https://opentalk.eu/en",
+      "https://opentaxsolver.sourceforge.net",
+      "https://opentodolist.rpdev.net",
+      "https://openwants.com"
+    ],
     "lane_projects": {
       "new": 0,
-      "refresh": 0,
+      "refresh": 44,
       "continuation": 0
     },
     "lane_requests": {
       "new": 0,
-      "refresh": 0,
+      "refresh": 98,
       "continuation": 0
     }
   },
   "selection_report": {
     "catalog_projects": 641,
-    "due_projects": 0,
-    "attempted_projects": 0,
+    "due_projects": 47,
+    "attempted_projects": 44,
     "current_window_projects": 641,
     "never_attempted_projects": 0
   },
@@ -1169160,10 +1169179,6 @@
       "observation": "a1e3bed1546dd8a353131aa8e0f8b78c37e73b2f73339e938b99fc8b716d4398",
       "monthly_maximum": 608
     },
-    "https://github.com/bsamud/openfoundry-agentic-framework": {
-      "observation": "c3f3d7514bfec9021e243d975e5133e9247759e068f7b315d542752f0038062e",
-      "monthly_maximum": 608
-    },
     "https://github.com/openhands/openhands": {
       "observation": "76df6843ff9f6ad671e2de12f455a7705c5dfb82fdd042b07297f03ff3fdbecd",
       "monthly_maximum": 608
@@ -1169186,10 +1169201,6 @@
     },
     "https://github.com/mvschwarz/openrig": {
       "observation": "01b825820795f4d17375705b3d30ef2ea28f1102e0df95d70b28b662fa08d889",
-      "monthly_maximum": 608
-    },
-    "https://openrouter.ai/docs/quickstart": {
-      "observation": "e2f6779fba5ae613bd8127a2b5e80db46509478da54969ae7f9ab17b1cd47b79",
       "monthly_maximum": 608
     },
     "https://openwants.com": {
@@ -1169228,10 +1169239,6 @@
       "observation": "fa08a3709775d1654f88815c842f41ec76db4d331105087284e0603d1c311d7f",
       "monthly_maximum": 608
     },
-    "https://opencal.link": {
-      "observation": "8594ff57d32578659546ba21f8a7cc0e46343aca0a94c30769bdbb5e40c52e50",
-      "monthly_maximum": 608
-    },
     "https://github.com/openaec-foundation/open-pdf-studio": {
       "observation": "034ea24b57adb472047408b1fd3ff94b17be03ce1f8b58895d4876c25c2d5e2d",
       "monthly_maximum": 608
@@ -1169240,36 +1169247,12 @@
       "observation": "2dbd0607dbe05dd0b0f1e4fbe5b5a1939bbc9d823028cf57fae97ed4315c01b9",
       "monthly_maximum": 608
     },
-    "https://github.com/theopen-institute/opendesk": {
-      "observation": "e844aa52f21fd886ca5994164b98a2a7668be379d98c3737698e2bc0829ba0d3",
-      "monthly_maximum": 608
-    },
-    "https://openloc.com": {
-      "observation": "5df1bce142a219115646732d5353dec36db317ae57aa9a63d35acef7705c7075",
-      "monthly_maximum": 608
-    },
-    "https://github.com/markusbegerow/opensidian": {
-      "observation": "7b04a177317fddf753990374bda360a45184926043123bdbe968c66c79c453fd",
-      "monthly_maximum": 608
-    },
     "https://developers.reddit.com/apps/open-mod": {
       "observation": "2ec595c6208aaf9cf389c43fe4d5a3ba2dc3747a3e856179d4235eb188eefaa7",
       "monthly_maximum": 608
     },
-    "https://opentalk.eu/en": {
-      "observation": "2f4163cc3c17f61431573460f5b6723d8a85e2aace5effd2179004383f37659b",
-      "monthly_maximum": 608
-    },
-    "https://github.com/obsproject/obs-studio": {
-      "observation": "61a0d5f26d117d85b439edf77ce4631811605e89a7d97cb05aea65edf667f79d",
-      "monthly_maximum": 608
-    },
     "https://openart.ai": {
       "observation": "038ef937b32333e6ba44a629cc05b2be36319dfe3ffb1b3b1b9c345cccbb7f41",
-      "monthly_maximum": 608
-    },
-    "https://opencamera.org.uk": {
-      "observation": "d2a14ef8e7bf0daccfffd5df0db5bc8e5080fbea0daf5ce7944536860a7000fc",
       "monthly_maximum": 608
     },
     "https://github.com/opencut-app/opencut": {
@@ -1169292,26 +1169275,6 @@
       "observation": "6d569c6b77c0079424fdc11899f4a835bbd6ad913bcb8242fca70ff3696b9b17",
       "monthly_maximum": 608
     },
-    "https://openrgb.org": {
-      "observation": "e97d8769be9fdc3d3a33353afd4058e2a82d8cad1ec96c27dc891a89fb69833b",
-      "monthly_maximum": 608
-    },
-    "https://github.com/open-rmf/rmf": {
-      "observation": "551c7ddc5fda78e9c76acbf2ffc932b832d8fdfe4fffd9308f7c1822c6544532",
-      "monthly_maximum": 608
-    },
-    "https://github.com/hakanseven12/opencadstudio": {
-      "observation": "2336c095d7890c04a2790325c626bb21ffc47d0dc0e8f9b9983bd2b50e653083",
-      "monthly_maximum": 608
-    },
-    "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906": {
-      "observation": "27402ddf2714bf6cba7258203bd5cfe2489fac0061572ebafc560a436341945f",
-      "monthly_maximum": 608
-    },
-    "https://opencagedata.com": {
-      "observation": "5af817e7d69efadd41a89b0f7a316ab67cec7eaca45c6ae4b7608be8d88d4c5b",
-      "monthly_maximum": 608
-    },
     "https://github.com/thu-maic/openmaic": {
       "observation": "a5d89796b7102f5be07aa6fd919256018fadef2d23c2cebf428caa827ddfe113",
       "monthly_maximum": 608
@@ -1169326,10 +1169289,6 @@
     },
     "https://github.com/openbq-org/openbb": {
       "observation": "d77b3e064ed792a9db32c018df2e9ac8c10ae7fe39b2993b9ae0c94593420482",
-      "monthly_maximum": 608
-    },
-    "https://opentaxsolver.sourceforge.net": {
-      "observation": "1dbc19e4f2a8e2d6a4bff3d62a21495171ad67fa11415f7bcbb3e7764ec16f52",
       "monthly_maximum": 608
     },
     "https://www.openstack.org/software": {
@@ -1170418,6 +1170377,66 @@
     },
     "https://github.com/dw2lam/openlauncher": {
       "observation": "d1b35bde60059355d4696f18a5b73f06a7529622a46653ba5c01ec04b73315f1",
+      "monthly_maximum": 608
+    },
+    "https://github.com/bsamud/openfoundry-agentic-framework": {
+      "observation": "fc4608230f7c0e3a7706b533549552219e65bf07ab5778dc764f14586b007f0e",
+      "monthly_maximum": 608
+    },
+    "https://openrouter.ai/docs/quickstart": {
+      "observation": "f47923f3ba3168fdfd5d62ad381f005b56728eca58a6fa72f1578050688c2efc",
+      "monthly_maximum": 608
+    },
+    "https://opencal.link": {
+      "observation": "e62e3471f87ee7c3a3e2d238fdd0646fd6a25347956e66b660ff241e87353458",
+      "monthly_maximum": 608
+    },
+    "https://github.com/theopen-institute/opendesk": {
+      "observation": "e3a63c7f0e5758554e85f218f3904e31ad016d961bb808a2490e465388715674",
+      "monthly_maximum": 608
+    },
+    "https://openloc.com": {
+      "observation": "9a6a74091e53be548dc99f131af6a3d80eb3d415a257504409a65d71ec49d90e",
+      "monthly_maximum": 608
+    },
+    "https://github.com/markusbegerow/opensidian": {
+      "observation": "8d1b47d1ba97fa0750b697fa777b35d8143b550ae76c9c5ba7c3dc20bc6c94d8",
+      "monthly_maximum": 608
+    },
+    "https://opentalk.eu/en": {
+      "observation": "dca405bfc107837a6b9fe3911bb5a876dec0d4f320f1b52519fb54e044308e91",
+      "monthly_maximum": 608
+    },
+    "https://github.com/obsproject/obs-studio": {
+      "observation": "e97aef3335242e026b204ae98c79846b331edb109415faf524181ccb4a8c6810",
+      "monthly_maximum": 608
+    },
+    "https://opencamera.org.uk": {
+      "observation": "bb180fe38106bc182c3062c2bb5f712151cf65e4ed81cd7b7b5ef41e6258ce02",
+      "monthly_maximum": 608
+    },
+    "https://openrgb.org": {
+      "observation": "473ec426a48909246e878316db7bc6d16df99d067ca8aac13c3be37b99c125d4",
+      "monthly_maximum": 608
+    },
+    "https://github.com/open-rmf/rmf": {
+      "observation": "df8a7a9f4ec514c4e621f1596a0f4499212e23e8e1ac4166045c03f0c8fa8607",
+      "monthly_maximum": 608
+    },
+    "https://github.com/hakanseven12/opencadstudio": {
+      "observation": "a950720e722849993b3250135f6f7d29bd5af1cb85ef327891f1b79e375ca5b6",
+      "monthly_maximum": 608
+    },
+    "https://openradioss.atlassian.net/wiki/spaces/OPENRADIOSS/pages/4816906": {
+      "observation": "d54bea86ab88e713be306cef0736ad803378f68b0cbeb878a06777e5ceb10a33",
+      "monthly_maximum": 608
+    },
+    "https://opencagedata.com": {
+      "observation": "16342a553c4326a4e60d4f154e1d047998c37570687edb7186985047d8e55912",
+      "monthly_maximum": 608
+    },
+    "https://opentaxsolver.sourceforge.net": {
+      "observation": "0dd49d5e832fe5b91b27d1ffb2c1c0264e1ea2a5dff3a5e306d4d03dd202369d",
       "monthly_maximum": 608
     }
   }
