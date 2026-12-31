@@ -703,6 +703,7 @@
 | [OpenScholar](https://github.com/AkariAsai/OpenScholar) | Retrieval-augmented language-model pipeline that searches scientific papers and synthesizes source-grounded answers. |
 | [OpenSesame](https://osdoc.cogsci.nl) | Build psychology, neuroscience, and experimental-economics experiments with a graphical interface and Python or JavaScript scripting. |
 | [openSIS](https://github.com/OS4ED/openSIS-Classic) | Student information and school administration system. |
+| [OpenStudy](https://github.com/dylanduong-work/OpenStudy) | Local study app that turns lectures into source-linked flashcards for spaced repetition and Anki export. |
 
 ## Health
 
