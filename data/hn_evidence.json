@@ -779157,7 +779157,7 @@
     },
     "https://osdoc.cogsci.nl": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T23:08:05.863908+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -779340,7 +779340,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenSesame&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T23:08:05.863908+00:00"
       },
       "pending": {},
       "pending_identity_key": "4e1abc9f465eefb0c6bb7b205a757d5911f002b5a70e04d8bcd5873e8e2cd136",
@@ -779373,7 +779373,7 @@
     },
     "https://www.bentley.com/products/openroads-designer/": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T23:08:05.863908+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -779494,7 +779494,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenRoads+Designer&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T23:08:05.863908+00:00"
       },
       "pending": {},
       "pending_identity_key": "d4c525bbe11474cacce1244b480f45ce8e423b306d060b095da7c98d0b2c0737",
@@ -779527,7 +779527,7 @@
     },
     "https://www.graphics.rwth-aachen.de/software/openmesh/": {
       "status": "ok",
-      "checked_at": "2026-12-01T06:23:34.187909+00:00",
+      "checked_at": "2026-12-31T23:08:05.863908+00:00",
       "last_good": {
         "months": [
           "2024-12",
@@ -779648,7 +779648,7 @@
           ],
           "broad_search_url": "https://hn.algolia.com/?query=OpenMesh&type=story&prefix=false&dateRange=custom&dateStart=1733011200&dateEnd=1796083199&sort=byDate"
         },
-        "collected_at": "2026-12-01T06:23:34.187909+00:00"
+        "collected_at": "2026-12-31T23:08:05.863908+00:00"
       },
       "pending": {},
       "pending_identity_key": "39e6b04b9f1ab05cfe38895e4fdf7265911a132d36ce778f913304fa96020fab",
@@ -1169070,36 +1169070,36 @@
   },
   "budget": {
     "utc_date": "2026-12-31",
-    "requests_used": 98,
+    "requests_used": 104,
     "limit": 160,
     "paused": false,
-    "projects_used": 44,
+    "projects_used": 47,
     "project_limit": 50,
     "attempted_urls": [
-      "https://github.com/obsproject/obs-studio",
-      "https://github.com/hakanseven12/opencadstudio",
       "https://github.com/akariasai/openscholar",
-      "https://github.com/open-rmf/rmf",
-      "https://github.com/xlennart/openofficetab",
-      "https://github.com/mymemoai/openmymemo",
       "https://github.com/bsamud/openfoundry-agentic-framework",
-      "https://github.com/kalmuraee/openmagic",
-      "https://github.com/open-flight/open-gps",
-      "https://github.com/hyunwoo137/openattention",
-      "https://github.com/l-at-nnes/openscissors",
-      "https://github.com/iursevla/open-receipt-ocr",
-      "https://github.com/programagrueso/opencineagent",
+      "https://github.com/dexterlabs1/openpatch",
+      "https://github.com/hakanseven12/opencadstudio",
       "https://github.com/hkumarsaikia/opendictate",
       "https://github.com/hypersniper05/open-omnivoice-tts",
-      "https://github.com/markusbegerow/opensidian",
+      "https://github.com/hyunwoo137/openattention",
+      "https://github.com/iursevla/open-receipt-ocr",
+      "https://github.com/kalmuraee/openmagic",
+      "https://github.com/l-at-nnes/openscissors",
       "https://github.com/lawlaw09/opendam",
-      "https://github.com/natephotos/opencull",
-      "https://github.com/theopen-institute/opendesk",
       "https://github.com/lguerberg/open-sequence",
-      "https://github.com/dexterlabs1/openpatch",
       "https://github.com/lvanbei/openspell",
+      "https://github.com/markusbegerow/opensidian",
       "https://github.com/multi-applications/opentunes",
+      "https://github.com/mymemoai/openmymemo",
+      "https://github.com/natephotos/opencull",
       "https://github.com/nullmagic2/open-volar-s",
+      "https://github.com/obsproject/obs-studio",
+      "https://github.com/open-flight/open-gps",
+      "https://github.com/open-rmf/rmf",
+      "https://github.com/programagrueso/opencineagent",
+      "https://github.com/theopen-institute/opendesk",
+      "https://github.com/xlennart/openofficetab",
       "https://openaudible.org",
       "https://opencagedata.com",
       "https://opencal.link",
@@ -1169119,23 +1169119,26 @@
       "https://opentalk.eu/en",
       "https://opentaxsolver.sourceforge.net",
       "https://opentodolist.rpdev.net",
-      "https://openwants.com"
+      "https://openwants.com",
+      "https://osdoc.cogsci.nl",
+      "https://www.bentley.com/products/openroads-designer/",
+      "https://www.graphics.rwth-aachen.de/software/openmesh/"
     ],
     "lane_projects": {
       "new": 0,
-      "refresh": 44,
+      "refresh": 47,
       "continuation": 0
     },
     "lane_requests": {
       "new": 0,
-      "refresh": 98,
+      "refresh": 104,
       "continuation": 0
     }
   },
   "selection_report": {
     "catalog_projects": 641,
-    "due_projects": 47,
-    "attempted_projects": 44,
+    "due_projects": 4,
+    "attempted_projects": 3,
     "current_window_projects": 641,
     "never_attempted_projects": 0
   },
@@ -1169277,10 +1169280,6 @@
     },
     "https://github.com/thu-maic/openmaic": {
       "observation": "a5d89796b7102f5be07aa6fd919256018fadef2d23c2cebf428caa827ddfe113",
-      "monthly_maximum": 608
-    },
-    "https://osdoc.cogsci.nl": {
-      "observation": "cd056c232e1a473367b3cb2fe4f4751ae3766050ec5de2faf9f670378b0a8eeb",
       "monthly_maximum": 608
     },
     "https://www.openeuler.org/en": {
@@ -1170437,6 +1170436,10 @@
     },
     "https://opentaxsolver.sourceforge.net": {
       "observation": "0dd49d5e832fe5b91b27d1ffb2c1c0264e1ea2a5dff3a5e306d4d03dd202369d",
+      "monthly_maximum": 608
+    },
+    "https://osdoc.cogsci.nl": {
+      "observation": "f8d5a2139eb4126c316dd633b53340f034bb55088798ed0e09e8186e4342dc29",
       "monthly_maximum": 608
     }
   }
