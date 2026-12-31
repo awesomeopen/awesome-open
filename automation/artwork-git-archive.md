@@ -100,8 +100,7 @@ GitHub recommends repositories [ideally below 1 GB and strongly below 5 GB](http
 Its [repository limits](https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits)
 recommend 10 GB compressed on-disk storage and list enforced 100 MB objects and
 2 GB pushes; large-file guidance expresses the file bound as 100 MiB. Our limits
-remain lower. These provider limits are distinct from this policy review gate
-and do not guarantee account storage or transfer performance (checked 2026-12-31).
+remain lower. Provider limits do not guarantee account capacity or performance (checked 2026-12-31).
 
 ## Successful QA retention and cleanup
 
