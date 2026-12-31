@@ -287,3 +287,40 @@ sole copy. Revalidate the candidate's actual files, source provenance, unchanged
 records and current-main eligibility through the existing offline/build/browser
 and exact-head CI gates before publication. Keep policy/code changes in their
 own reviewed PR.
+
+## Coordinator CLI — inactive until reviewed pilot
+
+The opt-in `scripts/artwork_coordinator.py` supports one immutable plan and one
+shared coordinator state/private writer on a local filesystem with POSIX locks.
+Serial `next`/`begin` remain the default. Do not activate workers until the parallel
+policy, helper review, actual tool/quota feasibility and measured pilot gates pass;
+this helper neither generates images nor changes hosted jobs.
+
+Use `--plan PLAN --state STATE` before the subcommand. After a restored probe,
+`init --workers a b c d` fixes one to four worker names. `claim --worker a`
+returns a new claim once; a repeated unresolved claim fails, never authorizing
+regeneration. Keep the legacy reservation marker for skip/quarantine archives.
+Workers report failures to the single coordinator, which records `stop --reason`
+before any further dependent claims on global access/quota/uncertain failures.
+
+After ordinary archive verification writes the receipt, `status` reports it as
+ready, not completed. `complete --worker a --project-id ID --index LOCAL
+--restored-index RETRIEVED --storage LOCATOR` requires identical separately
+retrieved index bytes containing exactly `plan_sha256` and `receipts` (all currently
+available project receipts keyed by ID). LOCATOR uses the existing four storage
+fields. Only completion frees that worker. Private uploads/index updates remain
+serialized; actual remote independence is the operator's responsibility.
+
+A global stop requires `resume --reason` with those same index arguments and a
+same-destination probe verified after the recorded stop. An unchanged or pre-stop
+probe cannot resume the run. This retains claims, stop evidence and earlier probe
+identity; it grants no generation or retry permission. A changed probe also needs
+explicit stop/reconciliation. Corrupt state, missing markers or a surviving
+`coordinator.pending` transaction block all operations for evidence-based recovery;
+never clear them to reassign a possibly generated image.
+
+Retain and independently restore the completed `coordinator.json` snapshot as the
+candidate helper's prior history. Ordered selection rejects its unfinished, skipped
+and quarantined IDs; originals and all normal candidate/publication checks remain
+required. Preserve this snapshot and the ordinary durable index chain. Existing
+serial plans, markers, archives, receipts and legacy candidate histories remain valid.

@@ -7,6 +7,8 @@ bytes and recorded identity; it cannot authenticate a remote storage service.
 from __future__ import annotations
 
 import argparse
+from contextlib import contextmanager
+import fcntl
 from datetime import datetime, timedelta, timezone
 import hashlib
 import io
@@ -401,9 +403,11 @@ def verify_restore(original, restored, storage, now=None):
     return receipt
 
 
-def next_project(plan, state, now=None):
+def _next_project(plan, state, now=None):
     plan_hash = validate_plan(plan)
     state = Path(state)
+    if (state / "coordinator.json").exists() or (state / "coordinator.pending").exists():
+        raise ValueError("Coordinator state cannot use serial next/begin")
     now = now or datetime.now(timezone.utc)
     probes = [read_json(p) for p in (state / "receipts/probes").glob("*.json")]
     if not probes:
@@ -480,12 +484,27 @@ def write_new(path, value):
     write_new_bytes(path, encode(value))
 
 
+@contextmanager
+def state_lock(state):
+    state = Path(state)
+    state.mkdir(parents=True, exist_ok=True)
+    with (state / ".coordinator.lock").open("a+b") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def next_project(plan, state, now=None):
+    with state_lock(state):
+        return _next_project(plan, state, now)
+
+
 def begin(plan, state, now=None):
-    pid = next_project(plan, state, now)
-    if pid is not None:
-        write_new(Path(state) / "started" / f"{pid}.json",
-                  {"plan_sha256": validate_plan(plan), "project_id": pid})
-    return pid
+    with state_lock(state):
+        pid = _next_project(plan, state, now)
+        if pid is not None:
+            write_new(Path(state) / "started" / f"{pid}.json",
+                      {"plan_sha256": validate_plan(plan), "project_id": pid})
+        return pid
 
 
 def main(argv=None):
