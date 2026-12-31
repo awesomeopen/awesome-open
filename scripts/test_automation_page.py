@@ -32,5 +32,5 @@ class AutomationPageTests(unittest.TestCase):
             self.assertIn('@media(max-width:640px)',text)
             self.assertIn('tabindex="-1"',text)
     def test_about_entry_in_renderer(self):
-        source=Path(build_site.__file__).read_text()
-        self.assertIn('href="automation/">Automation / How it works',source)
+        page = build_site.render_html({'projects': [], 'categories': [], 'metrics_as_of': '2026-12-31'})
+        self.assertIn('href="automation/">Automation / How it works', page)
