@@ -23,6 +23,10 @@ module.exports = async ({browser, page, capture}) => {
       await map.keyboard.press('Enter');
       assert.equal(await map.locator('details').getAttribute('open'), '');
       assert.ok(await map.locator('details').textContent().then(t => t.includes('new-artwork-only')));
+      assert.equal(await map.locator('.ownership > div').count(), 3);
+      assert.ok(await map.getByRole('complementary', {name: 'Oversight and external listings'}).textContent().then(t => t.includes('outside this publication path')));
+      const keyColumns = await map.locator('.ownership > div').first().evaluate(n => getComputedStyle(n).gridTemplateColumns.split(' ').length);
+      assert.equal(keyColumns, width < 640 ? 1 : 2);
       const columns = await map.locator('.branches').evaluate(n => getComputedStyle(n).gridTemplateColumns.split(' ').length);
       assert.equal(columns, width < 640 ? 1 : 3);
       await map.evaluate(() => scrollTo(0, 0));

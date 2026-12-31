@@ -26,7 +26,9 @@ class AutomationPageTests(unittest.TestCase):
                 if link.startswith('#'): self.assertIn(link[1:],p.ids)
             self.assertIn('../#about',p.links)
             for label in ('Contributor','Owner review','Discovery task','Function &amp; features',
-                          'Aliases &amp; evidence','Recoverable artwork','WebMCP','new-artwork-only'):
+                          'Aliases &amp; evidence','Recoverable artwork','WebMCP','new-artwork-only',
+                          'Junge','Kanzler','Cursor write handoff','GitHub Actions',
+                          'Nightly Audit Engineer','WebMCPlet Brücke','currently unverified'):
                 self.assertIn(label,text)
             self.assertIn('<ol class="flow">',text)
             self.assertIn('@media(max-width:640px)',text)
