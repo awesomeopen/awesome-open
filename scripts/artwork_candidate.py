@@ -28,6 +28,19 @@ def reconcile(plan, selected, history, reason):
         raise ValueError('Record the scope-change reason')
     if not isinstance(history, bytes) or not history:
         raise ValueError('Preserve the prior durable index bytes')
+    # Opt-in coordinator snapshots are durable history; legacy indices stay valid.
+    try:
+        parsed = cp.decode_json(history)
+    except ValueError:
+        parsed = None  # Legacy history was opaque bytes.
+    if isinstance(parsed, dict) and 'mode' in parsed:
+        if parsed['mode'] != 'coordinator-v1' or parsed.get('plan_sha256') != cp.validate_plan(plan) or parsed.get('stop') is not None:
+            raise ValueError('Invalid or stopped coordinator history')
+        for pid in selected:
+            done = parsed.get('claims', {}).get(pid, {}).get('completed')
+            if not isinstance(done, dict):
+                raise ValueError('Coordinator project is not durably completed')
+            cp.validate_receipt(done['receipt'], parsed['plan_sha256'], 'generation', pid)
     return {'schema_version': 2, 'generation_plan': plan,
             'selected_ids': selected,
             'deferred_ids': [pid for pid in plan['project_ids'] if pid not in selected],
