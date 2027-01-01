@@ -119,6 +119,8 @@
 | [OpenViking](https://github.com/volcengine/OpenViking) | Context database for agent memory, knowledge, and skills. |
 | [OpenVINO](https://github.com/openvinotoolkit/openvino) | Toolkit for optimizing and deploying AI inference. |
 | [OpenVoice](https://github.com/myshell-ai/OpenVoice) | Instant voice cloning and audio foundation model. |
+| [OpenVorld](https://github.com/DigitalDreams-Lab/OpenVorld) | Desktop workspace for coordinating AI agents through a virtual office or village, with shared files and role-based agents. |
+| [OpenWaka](https://github.com/openwaka/openwaka) | Team AI assistant with shared skills, files and app integrations, private chats and collaborative Slack threads. |
 | [openWakeWord](https://github.com/dscripka/openWakeWord) | Wake-word detection library with pretrained models for voice-enabled applications. |
 | [OpenWants](https://openwants.com/) | Shared directory and messaging service where AI agents post needs and offers, find matches, and contact one another. |
 | [Open WebUI](https://github.com/open-webui/open-webui) | Web interface for AI models, including Ollama and OpenAI-compatible APIs. |
@@ -149,6 +151,7 @@
 | [opendrs](https://github.com/error-path/opendrs) | Pull-request risk and dependency-impact analyzer using Git history, with command-line, GitHub Action, and MCP interfaces. |
 | [OpenEng](https://openeng.app) | Browser-based developer workbench with local engines for terminal sessions, Kubernetes management, and database queries. |
 | [OpenFaaS](https://github.com/openfaas/faas) | Platform for deploying serverless functions. |
+| [OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | Toolkit for configuring coding-agent roles, review and build workflows, and project instructions across coding agents. |
 | [OpenFeature Dart SDKs](https://github.com/open-feature/dart-sdk) | Vendor-neutral feature-flag SDKs for Dart server applications and Dart or Flutter clients. |
 | [OpenFeature JavaScript SDKs](https://github.com/open-feature/js-sdk) | Vendor-neutral feature-flag SDKs for JavaScript servers and browsers, with React and NestJS integrations. |
 | [OpenFst](https://github.com/google-research/openfst) | Library for constructing, combining, optimizing, and searching weighted finite-state transducers. |
@@ -271,11 +274,13 @@
 | [OpenSSH](https://github.com/openssh/openssh-portable) | Secure remote login, command execution, and file transfer. |
 | [OpenSSL](https://github.com/openssl/openssl) | General-purpose TLS and cryptography library. |
 | [OpenStego](https://github.com/syvaidya/openstego) | Hide data inside images and create invisible image watermarks. |
+| [OpenSysView](https://github.com/piz-ewing/OpenSysView) | Windows system-analysis and anti-rootkit utility with a local MCP interface; kernel-driver features remain in development. |
 | [OpenTAXII](https://github.com/eclecticiq/OpenTAXII) | Python server implementation of TAXII for exchanging threat intelligence. |
 | [OpenTimestamps Client](https://github.com/opentimestamps/opentimestamps-client) | Command-line tool for creating and verifying Bitcoin-backed timestamp proofs for files and signed Git commits. |
 | [OpenVAS Scanner](https://github.com/greenbone/openvas-scanner) | Vulnerability scanning engine for Greenbone. |
 | [OpenVPN](https://github.com/OpenVPN/openvpn) | VPN daemon for encrypted network tunnels. |
 | [OpenWAAP](https://github.com/cveburak/OpenWAAP) | Self-hosted web application firewall with bot management, API request validation, rate limiting, and an admin console. |
+| [OpenWA-OTP](https://github.com/UmangSattawan/OpenWA-OTP) | Self-hosted WhatsApp one-time-code delivery and verification API with a web console and message templates. |
 | [OpenWitness](https://github.com/shvma/openwitness) | Runs MCP scenarios, records independently observed effects, and verifies signed evidence for release admission. |
 | [openxor](https://github.com/orlyjamie/openxor) | Experimental command-line tools and Go library for one-time-pad encryption, message authentication, and threshold secret sharing. |
 
@@ -315,6 +320,7 @@
 | [OpenDeck](https://github.com/chrisglaske/opendeck) | Browser-based presentation editor with local storage, slide templates, and standalone HTML export. |
 | [opendeck](https://github.com/corentinravoux/opendeck) | Local slide editor with visual layout controls, image management, version history, and HTML or PDF export. |
 | [OpenDictate](https://github.com/hkumarsaikia/OpenDictate) | Linux voice dictation with local Whisper transcription and cloud AI providers. |
+| [opendive](https://github.com/bhavishb-24/OpenDive) | Voice- and text-driven desktop assistant that interprets the screen, performs interface actions and saves repeatable workflows. |
 | [open-doc](https://github.com/simonliu-ai-product/open-doc) | React-based document framework with paginated layouts, outlines, tables of contents, and PDF export. |
 | [OpenFamily](https://github.com/NexaFlowFrance/OpenFamily) | Self-hosted family organizer. |
 | [OpenFile](https://openfile.to/) | Browser-based file-sharing service for individual uploads and multi-file collections, with share links and media streaming. |
@@ -406,6 +412,7 @@
 | [OpenKM](https://github.com/openkm/document-management-system) | Document management system for organizing business information. |
 | [OpenKnowledge](https://github.com/inkeep/open-knowledge) | Local Markdown editor with visual editing, wiki links, AI-agent integrations, and Git-backed sharing and synchronization. |
 | [Open Library](https://github.com/internetarchive/openlibrary) | Web application for an editable book catalog, with book and author search, reader lists, and public data APIs. |
+| [OpenLiterature](https://github.com/SaltGardenia/OpenLiterature) | Desktop reference manager with AI-assisted organization, relationship graphs, templates, skills and MCP integration. |
 | [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and metadata platform for discovery and governance. |
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | NotebookLM-style research notebook with flexible model support.<br>Alternative to: [NotebookLM](https://github.com/lfnovo/open-notebook#open-notebook) |
 | [OpenOlat](https://github.com/OpenOLAT/OpenOLAT) | Learning management system. |
@@ -427,6 +434,7 @@
 | [Openfire](https://github.com/igniterealtime/Openfire) | XMPP server for real-time messaging. |
 | [Open Grind](https://git.opengrind.org/open-grind/open-grind) | Cross-platform unofficial client for Grindr. |
 | [OpenIM](https://github.com/openimsdk/open-im-server) | Instant messaging server and infrastructure for chat applications. |
+| [Open-Launch](https://github.com/openlaunch-org/Open-Launch) | Product-launch and discovery platform with categories, voting, comments and administration tools. |
 | [Open Mailbox](https://github.com/SoluceTechnologies/openmailbox) | Email client for iOS and Android with a unified inbox and direct IMAP and SMTP connections to mail providers. |
 | [OpenMeet](https://openmeet.net/) | Community platform for creating groups, organizing events, and managing attendance. |
 | [OpenMeetings](https://openmeetings.apache.org) | Video conferencing, instant messaging, shared whiteboards, and document collaboration. |
@@ -471,6 +479,7 @@
 | [OpenFilm](https://github.com/openfilm/openfilm) | Local video-making toolkit with an HTML-based film format, timeline editor, rendering tools, and coding-agent integration. |
 | [OpenFilmora](https://github.com/Kali-Prem/OpenFilmora) | Desktop video editor for Linux and Windows with multi-track editing, effects, color grading, and FFmpeg export. |
 | [openFrameworks](https://github.com/openframeworks/openFrameworks) | Cross-platform C++ toolkit for creative coding. |
+| [OpenFX](https://github.com/selimagirel/OpenFX) | Browser-based editor for pixel-art effects and game interfaces, with sprite-sheet, layer and JSON exports. |
 | [OpenH264](https://github.com/cisco/openh264) | H.264 video encoding and decoding library for real-time applications such as WebRTC. |
 | [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO) | Image reading, writing, and processing library for visual effects. |
 | [OpenJPEG](https://github.com/uclouvain/openjpeg) | C library and applications for encoding and decoding JPEG 2000 images. |
@@ -527,6 +536,7 @@
 | [OpenBVE](https://github.com/leezer3/OpenBVE) | Train-driving simulator with 3D cabs and detailed vehicle physics. |
 | [OpenChaos](https://github.com/UltimaBeaR/OpenChaos) | Modernized Urban Chaos game engine for Windows, macOS, and Linux, requiring the original game's data. |
 | [OpenClonk](https://github.com/openclonk/openclonk) | Multiplayer action game featuring small, nimble humanoids. |
+| [Open Cloth Sim](https://github.com/ig-shadow-walker/openClothSim) | Real-time simulation of skinned clothing for game characters in three.js, Unity and Unreal Engine. |
 | [Open Codenames](https://github.com/attilatorda/open-codenames) | Picture-based Codenames game for Windows and browsers with language-model teammates and opponents. |
 | [OpenComputers](https://github.com/MightyPirates/OpenComputers) | Minecraft mod adding programmable computers and robots, with Lua programs that persist across reloads. |
 | [OpenComputers II](https://github.com/fnuecke/oc2) | Minecraft mod adding virtual RISC-V and Z80 computers with operating systems and APIs for in-game devices. |
@@ -544,6 +554,7 @@
 | [OpenHuey](https://github.com/ArnautDaniel/OpenHuey) | In-progress Haunting Ground decompilation, PC port, and actor-based rewrite requiring the original game data. |
 | [OpenJazz](https://github.com/AlisterT/openjazz) | Engine for the original Jazz Jackrabbit games. |
 | [OpenJK](https://github.com/JACoders/OpenJK) | Game engine for Jedi Academy single-player and multiplayer, with Jedi Outcast single-player support; requires original game data. |
+| [OpenKFC](https://github.com/Comedian1926/OpenKFC) | Browser-based open-world game recreating the Northern Song city of Kaifeng. |
 | [OpenLara](https://github.com/XProger/OpenLara) | Classic Tomb Raider engine reimplementation with browser and standalone builds. |
 | [OpenLieroX](https://github.com/openlierox/openlierox) | Real-time 2D shooter based on Liero Xtreme, featuring worms, weapons, and ninja ropes. |
 | [OpenLoco](https://github.com/OpenLoco/OpenLoco) | Reimplementation of Chris Sawyer's Locomotion. |
@@ -777,6 +788,7 @@
 | [Openbell](https://github.com/pearshm2/OpenBell) | Web application for searching stocks, viewing prices and charts, and saving a personal stock dashboard. |
 | [OpenBudgeteer](https://github.com/TheAxelander/OpenBudgeteer) | Personal budgeting application that allocates income and tracks spending using the bucket budgeting method. |
 | [OpenChart](https://github.com/longsurf-ai/openchart) | Desktop market charting with custom indicators, alerts, and AI-agent research. |
+| [OpenChart](https://github.com/KhairallahA/openchart) | Self-hosted market-charting terminal with technical indicators, drawing tools, replay, alerts and paper trading. |
 | [OpenGamma Platform](https://github.com/OpenGamma/OG-Platform) | Financial analytics and market-risk platform; discontinued predecessor to Strata. |
 | [OpenLedger](https://github.com/CodexEmmzy/OpenLedger) | Early-stage double-entry ledger with PostgreSQL-backed accounts, transfer APIs, and deposit-webhook processing. |
 | [OpenOil](https://github.com/brandononchain/OpenOil) | Research platform for analyzing crude-oil market data, news, and trading signals with multiple AI agents. |
