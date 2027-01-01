@@ -43607,6 +43607,1576 @@
           ]
         }
       ]
+    },
+    "7e97f47fa5156e16b3b2ff1883c923d3f6ba15ed33ed5427054858790f4b0618": {
+      "project_url": "https://github.com/janri3d/opendashboard",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Pinned README is the install doc: APK from GitHub releases, plus a Gradle source build. Version 2 notes emulator and one parked-car trial.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/JanRi3D/OpenDashboard/blob/641954c64bb79da44313601ed225e63116a7aff9/README.md",
+          "title": "OpenDashboard README",
+          "kind": "upstream_repository",
+          "revision": "641954c64bb79da44313601ed225e63116a7aff9"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Android home screen and launcher for car radios and tablets.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download the APK from GitHub releases and install it on the radio while parked.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Gradle debug build, then adb install of app-debug.apk.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android 4.1 or newer",
+          "scope": "Documented for car radios and tablets running Android 4.1 or newer.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Open-Meteo",
+          "requirement": "optional",
+          "scope": "Weather lookup after a place is searched or chosen, about twice an hour.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Android 4.1 or newer.",
+          "scope": "Stated for the OpenDashboard home screen on car radios and tablets.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Source builds use JDK 21 and Android SDK 36.1.",
+          "scope": "Building section of the pinned README.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "9431ce1b4248acb5a600d9a2e484e64bbb9610798df5b33d2864c0fd15525701": {
+      "project_url": "https://github.com/rossecho/openreception",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. README Compose setup. CPU/RAM figures are approximate.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/RossEcho/OpenReception/blob/45453cd946598001d975ad313727cd7e17322d03/README.md",
+          "title": "OpenReception README",
+          "kind": "upstream_repository",
+          "revision": "45453cd946598001d975ad313727cd7e17322d03"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Go webhook service at http://127.0.0.1:3000/webhook/whatsapp.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "Control panel at /admin on the same host or HTTPS tunnel.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "Copy .env.example to .env, then docker compose --profile tunnel up --build -d.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Local development without Docker uses Go 1.26 or the version declared in go.mod.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / macOS / Linux",
+          "scope": "Hosts capable of running Docker, as listed in Requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "WhatsApp Cloud API",
+          "requirement": "required",
+          "scope": "Meta WhatsApp Cloud API credentials listed in Requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "OpenRouter",
+          "requirement": "required",
+          "scope": "An OpenRouter account and API key are listed in Requirements.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Cloudflare Tunnel",
+          "requirement": "configuration-dependent",
+          "scope": "Quick Tunnel for testing; named tunnel or stable HTTPS for production.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "recommended",
+          "note": "Approximately 1 CPU core, 512 MB RAM, and persistent storage for a small deployment.",
+          "scope": "Listed under Requirements with the word approximately.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Docker Desktop or Docker Engine with Docker Compose v2.",
+          "scope": "Required for the documented Compose installation path.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "94fe624d29162c319dda2ea470e16bc8842ba040d2ee802a0219ef02fc7763b0": {
+      "project_url": "https://github.com/codexemmzy/openledger",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Documented setup is local/test only; production deployment is unproven. Host OS is not named in the README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/CodexEmmzy/OpenLedger/blob/8f10dea85f6ee5813b7ac2f3a19bdf13a16abc75/README.md",
+          "title": "OpenLedger README",
+          "kind": "upstream_repository",
+          "revision": "8f10dea85f6ee5813b7ac2f3a19bdf13a16abc75"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Local Fastify API at http://localhost:3000, with a worker process against Postgres.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "From the repository root, docker compose up --build starts the local stack.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "npm ci, then host processes such as npm run dev:api with DATABASE_URL set.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "Postgres is the system of record for the local stack.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Paystack",
+          "requirement": "configuration-dependent",
+          "scope": "Deposit and webhook routes need Paystack provider configuration.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 22 or newer and npm for running checks or services directly on the host.",
+          "scope": "Host-run path in the Requirements section.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Docker with the Compose v2 plugin for the complete local stack.",
+          "scope": "Documented Compose path for local startup.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "aafae964605dfc539b51e5a7a206611eef7edc5e8fc5804c4d81b6db9c7311ad": {
+      "project_url": "https://github.com/ofgrenudo/opennac",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Documented setup is the Compose development stack. AD integration notes that PEAP wrapping, the registered_devices VLAN lookup, and EAP-TLS are still open. Compose platform linux/amd64 is omitted because it does not establish host support.",
+      "sources": {
+        "ad": {
+          "url": "https://github.com/ofgrenudo/openNAC/blob/4ff4c2d73d4cea953ef46919ea5105186e0de2a8/docs/ad-integration.md",
+          "title": "openNAC AD integration",
+          "kind": "upstream_repository",
+          "revision": "4ff4c2d73d4cea953ef46919ea5105186e0de2a8"
+        },
+        "compose": {
+          "url": "https://github.com/ofgrenudo/openNAC/blob/4ff4c2d73d4cea953ef46919ea5105186e0de2a8/docker-compose.yml",
+          "title": "openNAC docker-compose.yml",
+          "kind": "upstream_repository",
+          "revision": "4ff4c2d73d4cea953ef46919ea5105186e0de2a8"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Compose runs FreeRADIUS with PostgreSQL and a Samba AD stand-in for 802.1X.",
+          "source_ids": [
+            "ad",
+            "compose"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "container",
+          "scope": "AD integration sets AD_DOMAIN and AD_ADMIN_PASSWORD in .env, then runs docker compose up -d.",
+          "source_ids": [
+            "ad"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Active Directory",
+          "requirement": "configuration-dependent",
+          "scope": "Dev Compose runs a throwaway Samba DC; production stops dc and joins a workplace AD domain.",
+          "source_ids": [
+            "ad"
+          ]
+        },
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "Compose starts the postgres:16 db service used by FreeRADIUS.",
+          "source_ids": [
+            "compose"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "DB_PASSWORD and AD_ADMIN_PASSWORD must be set in .env before Compose starts.",
+          "scope": "docker-compose.yml requires those variables; AD_DOMAIN defaults to DEV.OPENNAC.LOCAL.",
+          "source_ids": [
+            "compose",
+            "ad"
+          ]
+        }
+      ]
+    },
+    "d031438bafbfe8436770f078b292ea0270445763792947af23d49047640702c1": {
+      "project_url": "https://github.com/valioff8/openfit",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. OpenFit is documented as an Android app. Browser viewports and Vite are described for screenshots, tests, and interactive development. No store listing or release APK is documented in the pinned README.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/ValiOff8/OpenFit/blob/b50a9feec526e26637b281017d70fb265b5360a7/README.md",
+          "title": "OpenFit README",
+          "kind": "upstream_repository",
+          "revision": "b50a9feec526e26637b281017d70fb265b5360a7"
+        },
+        "ops": {
+          "url": "https://github.com/ValiOff8/OpenFit/blob/b50a9feec526e26637b281017d70fb265b5360a7/docs/operations.md",
+          "title": "OpenFit build and test guide",
+          "kind": "upstream_repository",
+          "revision": "b50a9feec526e26637b281017d70fb265b5360a7"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Android application for tracking strength training, body weight and calories.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "README builds the offline debug APK with npm and dotnet, then installs it with adb.",
+          "source_ids": [
+            "readme",
+            "ops"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Android",
+          "scope": "README installs the debug APK on a connected Android device or emulator.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Node.js 24, .NET 10 with the MAUI Android workload, Android SDK 36, and JDK 21.",
+          "scope": "docs/operations.md lists these tools for the local Android build.",
+          "source_ids": [
+            "ops"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "A test device with USB debugging, or an Android emulator with a current WebView.",
+          "scope": "docs/operations.md requires one of those targets to install the app.",
+          "source_ids": [
+            "ops"
+          ]
+        }
+      ]
+    },
+    "ddb225dc690c393e017d61f716513c0abef789ccd0d62a9aa3160ddf9158586e": {
+      "project_url": "https://github.com/techjiang/openblog",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The pinned README is the install document. Local demo uses SQLite and the PHP built-in server; production uses MySQL with Nginx or Apache.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/techjiang/OpenBlog/blob/c38220841cf6571efd93caf48c61edb3d9331ab4/README.md",
+          "title": "OpenBlog README",
+          "kind": "upstream_repository",
+          "revision": "c38220841cf6571efd93caf48c61edb3d9331ab4"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "Local demo starts the PHP built-in server on localhost:8000 and opens the blog in a browser.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "Production deployment configures Nginx or Apache with the document root at public/ and rewrites requests to index.php.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "The README runs the PHP tree with php tools/seed_sqlite.php and php -S, or by editing app/config.php for production.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "Windows PowerShell run.ps1 locates PHP, seeds SQLite demo data, starts php -S, and opens a browser.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Any platform with PHP",
+          "scope": "Manual run documents php seed and php -S commands for any platform.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "MySQL",
+          "requirement": "configuration-dependent",
+          "scope": "Production deployment uses a MySQL database; the local demo uses SQLite instead.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "PHP 8.1+",
+          "scope": "README environment requirements list PHP 8.1 or later.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "e1b4c6be54d577f211908caccad6e686cacc3fbab01a1b789b6a15d066c5c036": {
+      "project_url": "https://github.com/openmodelica/openmodelicaup",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The GitHub pin is 64 hex characters, so the pinned blob URL is cited without a revision field. README also documents FreeBSD, which the catalog description omits.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/OpenModelica/openmodelicaup/blob/2d9a3467e21aa4a56628999d1a27f92b2e3eedd386d06624a4f579628cdc0ccb/README.md",
+          "title": "openmodelicaup README",
+          "kind": "upstream_repository"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "cli",
+          "scope": "Documented commands include channels, update, list, default, remove, settings, and self install.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "desktop",
+          "scope": "openmodelicaup gui opens a native window using Win32, AppKit, or GTK 3.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "README installs or updates the program with the latest-release install.sh or Windows install.ps1 script.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Building from source uses cargo build --release, with cargo zigbuild targets for Linux, FreeBSD, and macOS.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows / Linux / macOS / FreeBSD",
+          "scope": "README keeps OpenModelica installs in sync with nightly builds on Windows, Linux, macOS and FreeBSD.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "OpenModelica nightly builds",
+          "requirement": "required",
+          "scope": "The client reads the channel index at build.openmodelica.org and downloads nightly build zips from that server.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "default",
+          "note": "update keeps 3 newest versions of a channel",
+          "scope": "Without a keep setting, update keeps the 3 newest versions of the channel and the current one.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Linux and FreeBSD GUI uses GTK 3",
+          "scope": "The window uses GTK 3 on Linux and FreeBSD; commands run where GTK is not installed.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "e3740d53ae3bd4e80d50bc5fdcf339dbe225ce594215b9a9e7be738d058ee5d7": {
+      "project_url": "https://github.com/coskunozel/openstream",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Identity is the Flutter playlist player at coskunozel/openstream, kept separate from Nabzx/openstream. Android and iOS are documented platforms; the schema run modes cover the Windows desktop target. The README states the code was not compiled in the author's environment because Flutter SDK was absent.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/coskunozel/openstream/blob/2c241854b1198bf9bb3319c0b803c30a53c0ebf0/README.md",
+          "title": "OpenStream README",
+          "kind": "upstream_repository",
+          "revision": "2c241854b1198bf9bb3319c0b803c30a53c0ebf0"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Windows is a documented Flutter run and release-build target for the playlist player.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Setup installs Flutter SDK stable, runs python3 setup.py, then flutter run or flutter build for the documented targets.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows",
+          "scope": "Documented run and release build target; Windows plugins need Developer Mode enabled.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "Android",
+          "scope": "Documented flutter run -d android and flutter build apk --release target.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "iOS",
+          "scope": "Documented iOS run and release build; macOS with Xcode and an Apple developer signature are required.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Flutter SDK (stable)",
+          "scope": "Installation step 1 is to install the Flutter SDK on the stable channel.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "iOS builds need macOS, Xcode, and an Apple developer signature",
+          "scope": "README requires macOS plus Xcode to run iOS, and an Apple developer signature for flutter build ios --release.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Windows Developer Mode for plugins",
+          "scope": "On Windows, Settings > Developer Mode must be on for plugins.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "e64d82a39c201e1933ab8cb7d4ab2a646c0002c831bea4b9f042db02c65526ca": {
+      "project_url": "https://github.com/cveburak/openwaap",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The pinned README states it contains the full install documentation. Production install paths are Linux/VDS; the FAQ says the binary can be compiled on any Go-supported platform.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/cveburak/OpenWAAP/blob/05af9992c1ce8e7fffd12838d224cf23206fbe83/README.md",
+          "title": "OpenWAAP README",
+          "kind": "upstream_repository",
+          "revision": "05af9992c1ce8e7fffd12838d224cf23206fbe83"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "OpenWAAP runs as a self-hosted reverse-proxy edge in front of the origin web server.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "The admin console and five-step setup wizard are served by the same binary at /-/ and /-/setup.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "The binary documents -validate, -backup, and -version CLI commands.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Install step 0 clones the repository and builds a static Linux binary with CGO_ENABLED=0 go build.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux / VDS",
+          "scope": "The production install guide is Linux and VDS focused, with cPanel and SSH plus systemd paths.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Redis",
+          "requirement": "optional",
+          "scope": "Redis is optional for distributed rate-limit counters across multiple edges.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "MaxMind GeoLite2",
+          "requirement": "optional",
+          "scope": "A MaxMind GeoLite2 .mmdb file is optional for GeoIP and ASN enrichment.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Go 1.22+",
+          "scope": "Compile requirement listed in the README is Go 1.22 or later.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Server or VDS with a public IP and domain name",
+          "scope": "Documented requirements include a server or VDS with a public IP and a domain name.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "ec3e191d6c3b8df0c9cffd22ff488f61bfd54ff1971d2ea06dc724f64ffa29c3": {
+      "project_url": "https://github.com/pearshm2/openbell",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The pinned README is the quick-start document. Docker Compose is documented for local Postgres, not as the application install method. Host OS is not named.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/pearshm2/OpenBell/blob/19f63d92b09262bf841b6ec257e20fcec7313e6e/README.md",
+          "title": "Openbell README",
+          "kind": "upstream_repository",
+          "revision": "19f63d92b09262bf841b6ec257e20fcec7313e6e"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "local_web",
+          "scope": "Quick start runs npm run dev and opens the app at http://localhost:3000.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "README documents npm run build and npm start for a production build and serve.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Quick start uses npm install, copies .env.example, then npm run setup and npm run dev.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "PostgreSQL",
+          "requirement": "required",
+          "scope": "The app needs one Postgres database, either local Docker Postgres or a Neon Postgres database.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Finnhub",
+          "requirement": "optional",
+          "scope": "FINNHUB_API_KEY enables live search, quotes, company info, and 52-week range; without keys the app uses sample prices.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "name": "Twelve Data",
+          "requirement": "optional",
+          "scope": "TWELVE_DATA_API_KEY enables price chart history and dashboard sparklines.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Node.js 20.19+",
+          "scope": "Quick start requires Node.js 20.19 or later.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Docker Desktop or a Neon Postgres database",
+          "scope": "You need Docker Desktop for a local Postgres or a Neon Postgres database.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "f0f7d510308f2d623c523cb8e632ab49d579e179e6099d574add51299505e5e7": {
+      "project_url": "https://github.com/joseph-b22/openport",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The pinned README is the install document. Developer preview in a browser is omitted as a run mode.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/Joseph-B22/OpenPort/blob/69543fcc6ca81cf32fde5291400aa7fc26d05913/README.md",
+          "title": "OpenPort README",
+          "kind": "upstream_repository",
+          "revision": "69543fcc6ca81cf32fde5291400aa7fc26d05913"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Windows PC application with a local chat interface; start with npm start or Launch OpenPort.bat.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Clone the repository, run npm install, then fetch llama.cpp engines and models with the documented PowerShell scripts.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10/11",
+          "scope": "Getting-started requirements name Windows 10/11.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "external_services": [
+        {
+          "name": "Hugging Face",
+          "requirement": "optional",
+          "scope": "Models dialog can search Hugging Face; a .gguf file can also be imported from disk.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Windows 10/11, Node.js 20+, and about 20 GB free disk space.",
+          "scope": "Getting-started requirements in the README.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "A GPU with 16 GB of VRAM runs the default model fast.",
+          "scope": "Default Gemma 4 path; without a GPU the CPU engine is documented for 32 GB RAM.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "f6a8b1172f7cd59b1bec6ec1af7efb99122edb63ebd2b4ead16876c85440195c": {
+      "project_url": "https://github.com/abdulwasaywk/opennollie",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. The pinned README is the install document. Other Linux distros are described as untested; install steps are for Arch.",
+      "sources": {
+        "readme": {
+          "url": "https://github.com/AbdulWasayWk/OpenNollie/blob/d5cd5bbd6ba0643bf79dbb9bd9db07e69dbf42e4/README.md",
+          "title": "OpenNollie README",
+          "kind": "upstream_repository",
+          "revision": "d5cd5bbd6ba0643bf79dbb9bd9db07e69dbf42e4"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Qt desktop app with live case preview and a tray icon.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "opennollie command-line tool; README points to opennollie --help.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Arch/CachyOS: clone the repo and run makepkg -si, or clone and run tools/install-user.sh.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Linux (Arch/CachyOS install steps)",
+          "scope": "Developed and tested on CachyOS/Arch; other distros should work but are untested.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Linux with Python 3.11 or newer, plus python-hidapi and pyside6.",
+          "scope": "README requirements; Arch package names are given.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Nollie 16CH on firmware 2.3.0 (USB ID 16d5:2a16).",
+          "scope": "Older firmware shows as 3061:4716 and needs a one-time update with the official NollieRGB 2.3.0 app.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ]
+    },
+    "051fcbac2f4f696dfec6685113a4bb14d251b654dd5b41198a1a59934f703352": {
+      "project_url": "https://www.openeuler.org/en",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts follow 24.03 LTS SP5 server install docs linked from the docs center. Download center currently lists 26.09 and 24.03 LTS SP4. RISC-V firmware pages in the guide nav were not used. No schema run mode is recorded for the operating system itself.",
+      "sources": {
+        "download": {
+          "url": "https://www.openeuler.org/en/download/",
+          "title": "openEuler download center",
+          "kind": "upstream_docs"
+        },
+        "prep": {
+          "url": "https://docs.openeuler.org/en/docs/24.03_LTS_SP5/server/installation_upgrade/installation/installation_preparations.md",
+          "title": "openEuler 24.03 LTS SP5 installation preparations",
+          "kind": "upstream_docs"
+        },
+        "modes": {
+          "url": "https://docs.openeuler.org/en/docs/24.03_LTS_SP5/server/installation_upgrade/installation/installation_modes.md",
+          "title": "openEuler 24.03 LTS SP5 installation modes",
+          "kind": "upstream_docs"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Offline Standard, Offline Everything, and Network Install ISO release packages.",
+          "source_ids": [
+            "prep"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "DVD-ROM or USB boot starts a graphical installation wizard; PXE uses Anaconda.",
+          "source_ids": [
+            "modes"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "Download center documents official container images on Docker Hub and Quay.io.",
+          "source_ids": [
+            "download"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "AArch64 / x86_64",
+          "scope": "24.03 LTS SP5 server ISO packages and minimum hardware table.",
+          "source_ids": [
+            "prep"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "Two CPUs, at least 4 GB memory, and at least 32 GB hard disk.",
+          "scope": "24.03 LTS SP5 PM and VM minimum tables.",
+          "source_ids": [
+            "prep"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "8 GB or higher memory and 120 GB or higher hard disk for better user experience.",
+          "scope": "Same 24.03 LTS SP5 minimum tables; recommended figures, not minima.",
+          "source_ids": [
+            "prep"
+          ]
+        }
+      ]
+    },
+    "0551c3511fc6b038029706abc42b312cfaec6c2a10e92add9d9a5b801ece73a9": {
+      "project_url": "https://www.openmandriva.org",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Wiki requirements page was last updated 2022-03-24. No schema run mode is recorded for the Linux distribution itself.",
+      "sources": {
+        "downloads": {
+          "url": "https://www.openmandriva.org/downloads/",
+          "title": "OpenMandriva downloads",
+          "kind": "upstream_docs"
+        },
+        "install": {
+          "url": "https://wiki.openmandriva.org/en/distribution/install",
+          "title": "Install OpenMandriva Lx",
+          "kind": "upstream_docs"
+        },
+        "rock": {
+          "url": "https://www.openmandriva.org/info-rock/",
+          "title": "OpenMandriva Rock downloads",
+          "kind": "upstream_docs"
+        },
+        "reqs": {
+          "url": "https://wiki.openmandriva.org/en/distribution/install/requirements",
+          "title": "OpenMandriva Lx requirements",
+          "kind": "upstream_docs"
+        }
+      },
+      "install_methods": [
+        {
+          "value": "binary",
+          "scope": "Download ISO images from SourceForge or OpenMandriva mirrors, then write to USB.",
+          "source_ids": [
+            "downloads"
+          ]
+        },
+        {
+          "value": "installer",
+          "scope": "Live USB starts live mode; Calamares installs from the live desktop.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "x86_64 / znver1",
+          "scope": "Current Rock Plasma ISO listings; znver1 is the AMD build for CPUs newer than 2017.",
+          "source_ids": [
+            "rock"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "minimum",
+          "note": "64-bit x86_64 processor, at least 2 GB memory for Plasma, and 125 GB disk space.",
+          "scope": "Wiki requirements page for a regular PC install.",
+          "source_ids": [
+            "reqs"
+          ]
+        },
+        {
+          "kind": "recommended",
+          "note": "At least 8 GB of RAM, stated as comfortable in the second half of 2021.",
+          "scope": "Wiki recommended configuration; dated guidance, not a new measurement.",
+          "source_ids": [
+            "reqs"
+          ]
+        }
+      ]
+    },
+    "0d67a1ccd6b1930005c9295d21493d4c0020a343398ed5dbc6da46d4d6287c94": {
+      "project_url": "https://www.openldap.org/software",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Official releases are source only. Third-party packages are named in the FAQ without coordinates, so packages are omitted.",
+      "sources": {
+        "download": {
+          "url": "https://www.openldap.org/software/download/",
+          "title": "OpenLDAP download",
+          "kind": "upstream_docs"
+        },
+        "install": {
+          "url": "https://www.openldap.org/software/release/install.html",
+          "title": "OpenLDAP 2.7.2 Feature Release INSTALL",
+          "kind": "upstream_docs"
+        },
+        "admininstall": {
+          "url": "https://www.openldap.org/doc/admin27/install.html",
+          "title": "Building and Installing OpenLDAP Software",
+          "kind": "upstream_docs"
+        },
+        "quickstart": {
+          "url": "https://www.openldap.org/doc/admin27/quickstart.html",
+          "title": "OpenLDAP 2.7 Quick-Start Guide",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Standalone LDAP daemon slapd(8).",
+          "source_ids": [
+            "quickstart",
+            "admininstall"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "Command-line clients such as ldapsearch(1) and ldapadd(1).",
+          "source_ids": [
+            "quickstart"
+          ]
+        },
+        {
+          "value": "library",
+          "scope": "Build produces the LDAP libraries with the clients and slapd.",
+          "source_ids": [
+            "admininstall"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "source",
+          "scope": "Project distributes source tarballs; unpack, configure, make, and make install.",
+          "source_ids": [
+            "download",
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "UNIX and UNIX-like systems",
+          "scope": "2.7.2 INSTALL instructions.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "A usable TLS library is needed for full LDAPv3 compliance; OpenSSL or GnuTLS.",
+          "scope": "Administrator guide prerequisite for clients and servers.",
+          "source_ids": [
+            "admininstall"
+          ]
+        }
+      ]
+    },
+    "171a8a0520cba0dcd5b1a61596e8506be873aa5d13b50369d38df4e8141709bb": {
+      "project_url": "https://opensong.org",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Current facts are from the official downloads and installation pages; older Linux wiki notes were not used.",
+      "sources": {
+        "downloads": {
+          "url": "https://opensong.org/downloads/",
+          "title": "OpenSong downloads",
+          "kind": "upstream_docs"
+        },
+        "install": {
+          "url": "https://opensong.org/documentation/installation/",
+          "title": "OpenSong installation",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Desktop application with installers for Windows, Mac, and Linux.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Official downloads page links current Windows, Mac, and Linux installers hosted on SourceForge.",
+          "source_ids": [
+            "downloads",
+            "install"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Linux builds include a .deb installer for Intel/AMD 64-bit and Raspberry Pi.",
+          "source_ids": [
+            "downloads"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Source is hosted on SourceForge; building requires a licensed Xojo compiler.",
+          "source_ids": [
+            "downloads",
+            "install"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 7+ (32-bit app on x86 and x64)",
+          "scope": "Official downloads page Windows support.",
+          "source_ids": [
+            "downloads"
+          ]
+        },
+        {
+          "value": "macOS 10.13+ including Apple M1",
+          "scope": "Official downloads page macOS support.",
+          "source_ids": [
+            "downloads"
+          ]
+        },
+        {
+          "value": "Linux Intel/AMD 64-bit and Raspberry Pi 3B+",
+          "scope": "Official downloads page Linux support.",
+          "source_ids": [
+            "downloads"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "recommended",
+          "note": "Raspberry Pi 4B: 4 GB memory recommended.",
+          "scope": "Downloads-page recommendation for the Pi Linux build.",
+          "source_ids": [
+            "downloads"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Source builds need a purchased Xojo license.",
+          "scope": "Installation-page constraint for compiling OpenSong.",
+          "source_ids": [
+            "install"
+          ]
+        }
+      ]
+    },
+    "1b60fc9ebe21bffaf374af656fe840de40c1cbff38c738d3331ba859059b6a3b": {
+      "project_url": "https://openrgb.org",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts cover OpenRGB 1.1 downloads, the GitLab README, and Flathub.",
+      "sources": {
+        "releases": {
+          "url": "https://openrgb.org/releases.html",
+          "title": "OpenRGB releases",
+          "kind": "upstream_docs"
+        },
+        "readme": {
+          "url": "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/master/README.md",
+          "title": "OpenRGB README",
+          "kind": "upstream_repository"
+        },
+        "flathub": {
+          "url": "https://flathub.org/en/apps/org.openrgb.OpenRGB",
+          "title": "Flathub OpenRGB",
+          "kind": "registry"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "GUI app for RGB control on Windows, Linux, and MacOS.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "README lists a command line interface.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "value": "server",
+          "scope": "README: standalone or client/headless server configuration.",
+          "source_ids": [
+            "readme"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "Release 1.1 Windows 64-bit MSI installer.",
+          "source_ids": [
+            "releases"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Release 1.1 Windows ZIP, Linux AppImage, and macOS ZIP.",
+          "source_ids": [
+            "releases",
+            "readme"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Release 1.1 Debian .deb, Fedora .rpm, and Flatpak packages.",
+          "source_ids": [
+            "releases",
+            "readme"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows, Linux, and MacOS",
+          "scope": "README and 1.1 releases: Windows x86/x64, Linux x86_64/arm64/i386/armhf, macOS Intel and Apple Silicon.",
+          "source_ids": [
+            "readme",
+            "releases"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Flathub",
+          "coordinate": "org.openrgb.OpenRGB",
+          "channel": "stable",
+          "status": "documented",
+          "upstream_relationship": "upstream",
+          "scope": "README: official Flatpak on Flathub; listing is verified version 1.1.",
+          "source_ids": [
+            "readme",
+            "flathub"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "constraint",
+          "note": "Windows: Microsoft Visual 2019 C++ runtime required.",
+          "scope": "README requirement for pre-built Windows binaries.",
+          "source_ids": [
+            "readme"
+          ]
+        },
+        {
+          "kind": "constraint",
+          "note": "Debian/Fedora 1.1 packages need matching hidapi-hotplug packages.",
+          "scope": "Official 1.1 releases-page note.",
+          "source_ids": [
+            "releases"
+          ]
+        }
+      ]
+    },
+    "2127fb25a9b8e533c1cf30640061b7c4b52ba804d6b09ea2aa6041bbafe00bef": {
+      "project_url": "https://www.openstack.org/software",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. This record is OpenStack as a whole, not a single service. Facts come from the official software overview, getting-started page, 2026.2 docs landing page, and install-guide preface. The install guide is marked work-in-progress and still lists some older Ubuntu Cloud Archive pockets.",
+      "sources": {
+        "software": {
+          "url": "https://www.openstack.org/software",
+          "title": "OpenStack software overview",
+          "kind": "upstream_docs"
+        },
+        "start": {
+          "url": "https://www.openstack.org/software/start/",
+          "title": "How To Get Started With OpenStack",
+          "kind": "upstream_docs"
+        },
+        "preface": {
+          "url": "https://docs.openstack.org/install-guide/preface.html",
+          "title": "OpenStack Installation Guide preface",
+          "kind": "upstream_docs"
+        },
+        "deploy": {
+          "url": "https://docs.openstack.org/2026.2/deploy/",
+          "title": "OpenStack 2026.2 Deployment Guides",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "server",
+          "scope": "Cloud OS controlling datacenter compute, storage, and networking.",
+          "source_ids": [
+            "software"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "Dashboards provide a web interface to provision resources.",
+          "source_ids": [
+            "software"
+          ]
+        },
+        {
+          "value": "cli",
+          "scope": "Official overview documents OpenStack CLI tools and SDKs.",
+          "source_ids": [
+            "software"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "package_manager",
+          "scope": "Install guide: RDO packages and Ubuntu Cloud Archive packages.",
+          "source_ids": [
+            "preface"
+          ]
+        },
+        {
+          "value": "source",
+          "scope": "Getting-started page: component source code can be downloaded.",
+          "source_ids": [
+            "start"
+          ]
+        },
+        {
+          "value": "container",
+          "scope": "2026.2 deploy guides include Kolla Ansible in Docker containers.",
+          "source_ids": [
+            "deploy"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "RHEL 9, CentOS Stream 9, and derivatives",
+          "scope": "Install-guide preface via the RDO repository.",
+          "source_ids": [
+            "preface"
+          ]
+        },
+        {
+          "value": "Ubuntu 22.04+ LTS",
+          "scope": "Install-guide preface via Ubuntu Cloud Archive.",
+          "source_ids": [
+            "preface"
+          ]
+        }
+      ]
+    },
+    "2a300b578c3f45a56d20d1fe66c9e7a25d384a5ce08504e8e8112abc57c3d3bf": {
+      "project_url": "https://openlp.org",
+      "review_status": "approved",
+      "checked_at": "2026-12-30",
+      "reviewed_by": "Kanzler (AI)",
+      "review_note": "Kanzler (AI) source review. Approval means evidence eligibility. No software was installed or executed. Facts are scoped to OpenLP 3.1.7 on openlp.org. The 3.0 manual lists older macOS 10.8 and Fedora yum values, which were not recorded.",
+      "sources": {
+        "home": {
+          "url": "https://openlp.org",
+          "title": "OpenLP official homepage and downloads",
+          "kind": "upstream_docs"
+        }
+      },
+      "run_modes": [
+        {
+          "value": "desktop",
+          "scope": "Desktop worship presentation app for Windows, Linux, and Mac.",
+          "source_ids": [
+            "home"
+          ]
+        },
+        {
+          "value": "local_web",
+          "scope": "Built-in web app for browser remote control on the local network.",
+          "source_ids": [
+            "home"
+          ]
+        }
+      ],
+      "install_methods": [
+        {
+          "value": "installer",
+          "scope": "OpenLP 3.1.7 Windows 64-bit MSI installer.",
+          "source_ids": [
+            "home"
+          ]
+        },
+        {
+          "value": "binary",
+          "scope": "Windows portable 64-bit build and macOS Intel/Apple Silicon disk images.",
+          "source_ids": [
+            "home"
+          ]
+        },
+        {
+          "value": "package_manager",
+          "scope": "Linux notes document apt, dnf, and Arch AUR installs.",
+          "source_ids": [
+            "home"
+          ]
+        }
+      ],
+      "platforms": [
+        {
+          "value": "Windows 10 and higher",
+          "scope": "Official 3.1.7 Windows download heading.",
+          "source_ids": [
+            "home"
+          ]
+        },
+        {
+          "value": "Mac OS X 10.15+, Intel and Apple Silicon",
+          "scope": "Official 3.1.7 macOS downloads.",
+          "source_ids": [
+            "home"
+          ]
+        },
+        {
+          "value": "Linux: Ubuntu, Fedora, Debian, Arch",
+          "scope": "Official Linux download chooser; Fedora supports only the most recent release, and Debian notes Debian unstable.",
+          "source_ids": [
+            "home"
+          ]
+        }
+      ],
+      "packages": [
+        {
+          "ecosystem": "Ubuntu/Debian apt",
+          "coordinate": "openlp",
+          "channel": "distribution",
+          "status": "documented",
+          "upstream_relationship": "distribution",
+          "scope": "apt install openlp; Ubuntu package is not maintained by OpenLP developers.",
+          "source_ids": [
+            "home"
+          ]
+        },
+        {
+          "ecosystem": "Fedora dnf",
+          "coordinate": "OpenLP",
+          "channel": "distribution",
+          "status": "documented",
+          "upstream_relationship": "unknown",
+          "scope": "dnf install OpenLP; latest Fedora release only.",
+          "source_ids": [
+            "home"
+          ]
+        }
+      ]
     }
   }
 }
