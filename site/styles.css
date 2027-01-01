@@ -362,6 +362,7 @@ h1 {font-size:clamp(30px,3vw,42px);line-height:1.15;}
 .timeline-mark.is-release {border-color:var(--rs-scarlet);background:var(--rs-scarlet);}
 .timeline-label {position:absolute;font:11px/1.35 var(--mono);white-space:nowrap;color:var(--rs-ink);}
 .timeline-label.up {bottom:58px;}
+.timeline-label.is-release {left:var(--at);transform:translateX(calc(-1 * var(--at)));max-width:100%;white-space:normal;overflow-wrap:anywhere;}
 .timeline-label.down {top:70px;}
 
 /* Evidence grid (B-PR158-01): fixed boxes on a mist panel. Every box keeps its

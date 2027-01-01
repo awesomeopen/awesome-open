@@ -194,6 +194,41 @@ async function checkEndpointLabels(page) {
   return { initial, additionalFontSizes: [10.5, 12, 13] };
 }
 
+// Release text must fit at real dates and through narrow New Year layouts.
+async function checkReleaseLabels(page, stress = false) {
+  const labels = page.locator('.timeline-label.is-release');
+  const check = async () => {
+    const samples = await labels.evaluateAll(nodes => nodes.map(n => {
+      const r = n.getBoundingClientRect(), axis = n.closest('.timeline').getBoundingClientRect();
+      return { left: r.left, right: r.right, axisLeft: axis.left, axisRight: axis.right,
+        scrollWidth: document.documentElement.scrollWidth, viewport: innerWidth };
+    }));
+    for (const m of samples) {
+      assert.ok(m.left >= m.axisLeft - 1.1 && m.right <= m.axisRight + 1.1,
+        'Release label stays within timeline');
+      assert.ok(m.scrollWidth <= m.viewport, 'Release label fits viewport');
+    }
+  };
+  await check();
+  if (!stress || !(await labels.count())) return;
+  const prior = await labels.evaluateAll(nodes => nodes.map(n => ({ style: n.getAttribute('style'), html: n.innerHTML })));
+  try {
+    for (const position of [0, 50, 55, 100]) {
+      for (const tag of ['v0.1.2027.1.1', 'release-' + 'x'.repeat(80)]) {
+        await labels.evaluateAll((nodes, { position, tag }) => nodes.forEach(n => {
+          n.style.setProperty('--at', position + '%');
+          n.innerHTML = 'GitHub release<br><span class="metric-value">2027-01-01</span> · ' + tag;
+        }), { position, tag });
+        await check();
+      }
+    }
+  } finally {
+    await labels.evaluateAll((nodes, prior) => nodes.forEach((n, i) => {
+      n.setAttribute('style', prior[i].style); n.innerHTML = prior[i].html;
+    }), prior);
+  }
+}
+
 async function captureSpecimen(page, filename) {
   // The field deliberately reaches into the column gutters. Capture its union
   // with the label, not the narrower parent, so evidence never clips the art.
@@ -241,6 +276,7 @@ module.exports = async function checkSpecimenBounds({ browser, context, url, dat
         await waitForSpecimenLayout(page);
         const m = await measure(page);
         assertGeometry(m, `${project.name} at ${width}px`);
+        await checkReleaseLabels(page, project.name === 'OpenSRE' && [0, 7].includes(step));
         const endpointCheck = await checkEndpointLabels(page);
         if (endpointCheck) endpointLabels.push({ name: project.name, step, viewport: width, ...endpointCheck });
         // srcset sizes "(max-width: 660px) 100vw, 627px" must not undercount the drawing.
