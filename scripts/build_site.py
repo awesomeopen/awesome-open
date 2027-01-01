@@ -452,13 +452,15 @@ def timeline(created, release, pushed, events=()):
         elif close_endpoints and label == "Repository push":
             anchor = f"left:{endpoint_anchor};margin-left:8px;text-align:left"
         if tag:
-            anchor += f";bottom:{58 + 34 * upper_row(left)}px"
+            # Place the label proportionally within the available axis width.
+            # The timestamp marker keeps its literal date position.
+            anchor = f"--at:{left}%;bottom:{58 + 34 * upper_row(left)}px"
         extra = f" · {escape(tag)}" if tag else ""
         marks.append(
             f'<span class="timeline-mark{" is-release" if tag else ""}" style="left:{left}%"></span>'
         )
         labels.append(
-            f'<span class="timeline-label {side}{"" if tag else " repeats-vitals"}" style="{anchor}">{escape(label)}<br><span class="metric-value">{day.isoformat()}</span>{extra}</span>'
+            f'<span class="timeline-label {side}{" is-release" if tag else " repeats-vitals"}" style="{anchor}">{escape(label)}<br><span class="metric-value">{day.isoformat()}</span>{extra}</span>'
         )
     for day, title, details in events:
         left = pct(day)
