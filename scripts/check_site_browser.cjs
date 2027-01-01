@@ -326,6 +326,7 @@ const path = require('node:path');
     assert.deepEqual(await page.locator('.about-actions a').allTextContents(), ['Submit a project', 'GitHub repository', 'Support the list with a coffee']);
     assert.ok((await page.locator('.about-baseline').textContent()).includes(data.projects.length + ' Projects'));
     await capture('about-desktop.png');
+    await require('./check_automation_browser.cjs')({browser, page, capture});
     for (const [sheet, heading] of [['observatory', 'Observatory'], ['scoreboard', 'Scoreboard'], ['spotlight', 'Spotlight']]) {
       await page.locator(`.riders a[data-sheet="${sheet}"]`).click();
       const frame = page.frameLocator('#pane-frame');
