@@ -159,6 +159,17 @@ class PlateTests(unittest.TestCase):
         self.assertIn('aria-label="Repository created 2012-01-01; GitHub release 2026-03-04 (3.10.1); Repository push 2026-10-11"', line)
         self.assertEqual(timeline('unknown', None, None), '')
 
+    def test_release_label_bounds_preserve_new_year_timestamp_and_long_tags(self):
+        for day, tag in [('2027-01-01', 'v0.1.2027.1.1'),
+                         ('2026-12-31', 'release-' + 'x' * 80)]:
+            with self.subTest(day=day, tag=tag):
+                line = timeline('2026-01-13', (day, tag), '2027-01-01')
+                release_mark = re.search(r'class="timeline-mark is-release" style="left:([0-9.]+)%"', line)
+                self.assertIsNotNone(release_mark)
+                self.assertIn(f'class="timeline-label up is-release" style="--at:{release_mark[1]}%;', line)
+                self.assertIn(f'GitHub release<br><span class="metric-value">{day}</span> · {tag}', line)
+                self.assertIn(f'GitHub release {day} ({tag})', line)
+
     def test_close_timeline_endpoints_have_opposing_labels(self):
         line = timeline('2026-10-01', None, '2026-10-02')
         self.assertIn('style="right:calc(100% - clamp(calc(18ch + 8px), 74.93%, calc(100% - 15ch - 8px)));margin-right:8px;text-align:right">Repository created', line)
