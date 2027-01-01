@@ -624384,11 +624384,11 @@
   "schema_version": 1,
   "selection_report": {
     "attempted_repositories": 0,
-    "due_repositories": 454,
-    "eligible_repositories": 585,
-    "unattempted_repositories": 0
+    "due_repositories": 466,
+    "eligible_repositories": 597,
+    "unattempted_repositories": 12
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "fd33f04b5e84bdd90052ea36e7a0fc20fb01c5e8",
-  "updated_at": "2027-01-01T21:50:09.830058+00:00"
+  "source_sha": "476b85cd1f605f2d65d5f869547a65723c4b8f73",
+  "updated_at": "2027-01-01T22:34:40.040154+00:00"
 }
