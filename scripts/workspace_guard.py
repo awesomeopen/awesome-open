@@ -158,15 +158,36 @@ def save(path, data):
 
 def active(d):
     pointer = Path(d['control']) / 'active.json'
-    if not pointer.exists():
-        return None
     require(not pointer.is_symlink(), 'Linked state refused')
+    if not pointer.exists():
+        reports = Path(d['control']) / 'reports'
+        require(not reports.exists() or not any(reports.iterdir()), 'Missing active registration; preserve orphan reports')
+        return None
     name = json.loads(pointer.read_text())['report']
     require(isinstance(name, str) and len(name) == 37 and name.endswith('.json')
             and all(c in '0123456789abcdef' for c in name[:-5]), 'Invalid active report')
     path = Path(d['control']) / 'reports' / name
     require(path.resolve() == path and path.is_file(), 'Missing active report')
     report = json.loads(path.read_text())
+    require(isinstance(report, dict) and {'state', 'config_sha256', 'command', 'capacity',
+            'measured_peak_bytes', 'lane', 'job', 'phase'} <= set(report), 'Incomplete active report')
+    require(report['state'] in ('running', 'completed', 'interrupted', 'reconciled'), 'Unknown phase state')
+    require(isinstance(report['config_sha256'], str) and len(report['config_sha256']) == 64
+            and all(c in '0123456789abcdef' for c in report['config_sha256']), 'Invalid configuration fingerprint')
+    require(isinstance(report['command'], list) and report['command'] and
+            all(isinstance(c, str) for c in report['command']), 'Invalid command receipt')
+    require(isinstance(report['capacity'], dict) and report['capacity'].get('reserve_bytes') == RESERVE
+            and report['capacity'].get('reserve_inodes') == INODE_RESERVE, 'Invalid capacity receipt')
+    integer(report['measured_peak_bytes'])
+    if report['state'] == 'completed':
+        require(type(report.get('child_returncode')) is int and report['child_returncode'] == 0
+                and isinstance(report.get('inventory'), dict), 'Incomplete success receipt')
+    if report['state'] == 'reconciled':
+        proof = report.get('reconciliation', {})
+        require(proof.get('report_sha256') == report.get('previous_report_sha256')
+                and proof.get('report_sha256') and proof.get('processes_stopped') is True
+                and proof.get('operator') and proof.get('resolution') and isinstance(proof.get('inventory'), dict),
+                'Incomplete reconciliation receipt')
     require(report['state'] in ('completed', 'reconciled') or report['config_sha256'] == fingerprint(d),
             'Changed unresolved configuration')
     return path, report

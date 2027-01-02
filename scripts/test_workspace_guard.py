@@ -96,9 +96,9 @@ class GuardTests(unittest.TestCase):
         receipt=self.receipt();self.assertEqual(self.cli('reconcile','--receipt',str(receipt)).returncode,0)
         self.assertEqual(path.read_bytes(),old);self.assertEqual(self.cli('run',code='pass').returncode,0)
 
-    def start_waiter(self):
+    def start_waiter(self, ignore_term=False):
         ready=self.root/'ready';pidfile=self.root/'pid'
-        code=f'import os,time,pathlib;pathlib.Path({str(pidfile)!r}).write_text(str(os.getpid()));pathlib.Path({str(ready)!r}).touch();time.sleep(30)'
+        code=f'import os,time,pathlib,signal;signal.signal(signal.SIGTERM,signal.SIG_IGN) if {ignore_term!r} else None;pathlib.Path({str(pidfile)!r}).write_text(str(os.getpid()));pathlib.Path({str(ready)!r}).touch();time.sleep(30)'
         p=subprocess.Popen(self.cmd('run')+['--',sys.executable,'-c',code],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
         self.processes.append(p);deadline=time.monotonic()+5
         while not ready.exists():
@@ -118,7 +118,9 @@ class GuardTests(unittest.TestCase):
         self.assertEqual(self.cli('run',code='pass').returncode,2)
 
     def test_parent_sigkill_keeps_supervisor_and_fail_closed_recovery(self):
-        p,pid=self.start_waiter();p.kill();p.wait(timeout=5);self.wait_interrupted()
+        p,pid=self.start_waiter(ignore_term=True);p.kill();p.wait(timeout=5)
+        blocked=self.cli();self.assertEqual(blocked.returncode,2);self.assertIn('temporarily unavailable',blocked.stderr)
+        self.wait_interrupted()
         with self.assertRaises(ProcessLookupError):os.kill(pid,0)
         self.assertEqual(self.cli('run',code='pass').returncode,2)
         receipt=self.receipt();self.assertEqual(self.cli('reconcile','--receipt',str(receipt)).returncode,0)
@@ -151,6 +153,19 @@ class GuardTests(unittest.TestCase):
     def test_occupied_scratch_and_corrupt_state_refuse(self):
         f=self.scratch/'unique';f.write_text('keep');self.assertEqual(self.cli('run',code='pass').returncode,2);self.assertEqual(f.read_text(),'keep')
         (self.control/'active.json').write_text('{');self.assertEqual(self.cli('run',code='pass').returncode,2)
+
+    def test_missing_pointer_or_incomplete_success_report_refuses(self):
+        self.assertEqual(self.cli('run',code='pass').returncode,0)
+        path,report=self.current();path.write_text(json.dumps({'state':'completed'}))
+        self.assertEqual(self.cli('run',code='pass').returncode,2)
+        (self.control/'active.json').unlink()  # Synthetic corruption, never production cleanup.
+        self.assertEqual(self.cli('run',code='pass').returncode,2)
+        self.assertTrue(path.exists())
+
+    def test_broken_state_link_refuses_without_launch(self):
+        (self.control/'active.json').symlink_to(self.root/'missing')
+        self.assertEqual(self.cli('run',code='pass').returncode,2)
+        self.assertFalse((self.control/'reports').exists())
 
     def manifest(self):
         target=self.scratch/'output';target.mkdir();(target/'generated').write_text('output')
