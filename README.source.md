@@ -76,6 +76,7 @@
 | [OpenGuardrail](https://github.com/alibaba/open-guardrail) | Service that validates submitted agent-action evidence against policies and records assessment decisions for execution tools. |
 | [OpenGym](https://github.com/widingmarcus-cyber/opengym) | Benchmark for evaluating AI-agent coding, memory, tool use, planning, resilience, safety, and coordination. |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | AI agents for software development. |
+| [OpenHawk](https://github.com/ojuschugh1/OpenHawk) | Local-first Rust agent process supervisor with per-agent permissions, filesystem snapshots, inter-agent messaging and a terminal dashboard. |
 | [OpenHuman](https://github.com/tinyhumansai/openhuman) | AI agent harness with local-first memory, agent orchestration, and workflows.<br>Alternative to: [Vellum](https://www.vellum.ai/blog/best-openhuman-alternatives), [Hermes Agent](https://github.com/tinyhumansai/openhuman#how-it-compares), [OpenClaw](https://github.com/tinyhumansai/openhuman#how-it-compares) |
 | [Open Instinct](https://github.com/mariagorskikh/open-instinct) | Personal AI agent with its own computer, messaging integrations, and coordination with trusted contacts' agents. |
 | [Open Intelligent UI](https://github.com/thesysdev/open-intelligent-ui) | Demo application that turns AI chat requests into interactive maps, photos, and editable travel itineraries. |
@@ -378,6 +379,7 @@
 | [OpenEMM](https://github.com/agnitas-org/openemm) | Email marketing and automation software for newsletters, campaigns, and transactional messages. |
 | [OpenEvents](https://github.com/clawnify/OpenEvents) | Event-networking app template for agent-assisted attendee research, approved outreach, reply tracking, and meeting records. |
 | [OpenExplee](https://github.com/vikasvardhanv/openexplee) | Self-hosted sales outreach application with lead discovery, mailbox verification, AI-assisted message drafting, and multi-inbox email campaigns. |
+| [OpenHawk](https://github.com/every-app/openhawk) | Self-hosted product analytics, session replay, error tracking and SQL dashboards in your own Cloudflare account. |
 | [openheard](https://github.com/Heilonng23/openheard) | Customer feedback boards with voting, roadmaps, and changelog publishing.<br>Alternative to: [Canny](https://github.com/Heilonng23/openheard), [Featurebase](https://github.com/Heilonng23/openheard) |
 | [OpenImport](https://github.com/iranimij/openimport) | Magento 2 extension for scheduled imports and exports with field mapping, transformations, previews, and run history. |
 | [OpenInvento](https://github.com/openinvento/openinvento) | Self-hosted inventory manager with shared inventories, custom fields, item images and attachments, and QR and barcode support. |
@@ -409,6 +411,7 @@
 | [OpenDocMan](https://github.com/opendocman/opendocman) | Web document management system written in PHP. |
 | [Open edX](https://github.com/openedx/openedx-platform) | Learning management system and course authoring platform. |
 | [Open Glean](https://github.com/hydra-db/open-glean) | AI workspace over Hydra DB for searching memories, files, and connected apps with source citations. |
+| [OpenHawk](https://github.com/sunhj050623/OpenHawk) | Collects and deduplicates AI research, model releases, market and policy news, and open-source updates, with summaries, subscriptions, MCP and CLI. |
 | [OpenKM](https://github.com/openkm/document-management-system) | Document management system for organizing business information. |
 | [OpenKnowledge](https://github.com/inkeep/open-knowledge) | Local Markdown editor with visual editing, wiki links, AI-agent integrations, and Git-backed sharing and synchronization. |
 | [Open Library](https://github.com/internetarchive/openlibrary) | Web application for an editable book catalog, with book and author search, reader lists, and public data APIs. |
