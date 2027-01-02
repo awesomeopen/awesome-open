@@ -8,6 +8,18 @@ The inventory also distinguishes those tasks from the repository-owned publisher
 
 Start with [the brand reference](brand/README.md), [agent instructions](AGENTS.md), and [maintenance procedure](brand/maintenance.md). Update affected rules, decisions and asset/skill provenance in the same PR; explain when a fix has no brand impact. Run `python3 scripts/check_brand.py` alongside the checks relevant to the change. Routine catalog/evidence refreshes keep their existing workflow.
 
+## Action-pin maintenance
+
+Resolve official release refs to commits, dereferencing annotated tags; retain
+release comments and inspect diffs, runtimes and nested actions. For pin-only
+updates, compare parsed workflow structure excluding `uses` values and text
+outside those lines. Preserve grants, triggers, checks and `npm ci --ignore-scripts`.
+Review privileged scripts, lockfiles and large/binary changes against source and
+exact-head checks. Until [pin upkeep](https://github.com/awesomeopen/awesome-open/issues/593)
+is assigned, the owner coordinates maintenance and security-notice reviews.
+Keep logs on failure and propose a reviewed correction or revert; never weaken
+checks, permissions or protections, or force-push generated history.
+
 ## Reviewed deployment and installation
 
 The website's setup evidence uses optional, source-reviewed `data/deployment_evidence.json`. Follow [the deployment evidence contract](site/DEPLOYMENT-EVIDENCE.md) for canonical identities, multi-valued run/install facts, qualified platforms/services/packages/requirements, provenance and review status. Missing facts remain unknown. Contributions stay review-only and must pass offline and browser checks; no new collection schedule or package execution is introduced.
