@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           persist-credentials: false
       - run: node --test awesome-list-builder/tests/*.test.mjs
@@ -27,7 +27,7 @@ jobs:
         run: node awesome-list-builder/tests/record.cjs
       - name: Save the two browser recordings and timed tool trace
         if: always() && contains(github.event.pull_request.body, '- [x] Record the robotics walkthrough')
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: robotics-take
           path: robotics-take/
