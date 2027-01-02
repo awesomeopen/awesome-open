@@ -1,8 +1,9 @@
 # Portable workspace guard
 
-`scripts/workspace_guard.py` is an opt-in POSIX interface for
+`scripts/workspace_guard.py` is an opt-in interface for
 [#594](https://github.com/awesomeopen/awesome-open/issues/594). It checks admission,
-supervises a cooperating command and reports registered output integrity. Existing
+supervises a cooperating command and reports registered output integrity. Execution
+requires Linux task visibility; admission/inventory use POSIX locks. Existing
 installed guards, cleanup procedures and hosted jobs remain authoritative until
 an owner-reviewed runner handoff. This helper has no deletion operation.
 
@@ -46,8 +47,12 @@ overshoot; unrelated writers remain outside this cooperative guard. Commands mus
 keep descendants in their process group and write generated output only in scratch.
 
 A supervisor inherits the lock and watches the controller pipe. Controller death
-terminates the child group before releasing the lock. Command failure, reserve
-failure or interruption retains output and blocks another run. Reports and logs
+terminates the child group before releasing the lock. Execution requires Linux
+`/proc` task visibility and `waitid(WNOWAIT)`: the unreaped leader pins the group
+identity until signaling and quiescence checks finish. Only then does the guard
+reap the leader, recheck output/reserves and hash the final inventory. Unverified
+quiescence fails closed; zombie tasks count as stopped, not live writers. Command
+failure, reserve failure or interruption retains output and blocks another run. Reports and logs
 remain under `control/reports/`; `active.json` identifies the current report.
 Malformed/missing active state fails closed. Successful output also remains until
 an existing approved handoff/release procedure empties scratch.

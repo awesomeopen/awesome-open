@@ -16,7 +16,7 @@ import workspace_guard as g
 original_capacity = g.capacity
 
 
-@unittest.skipUnless(hasattr(os, 'fork'), 'POSIX process guard')
+@unittest.skipUnless(hasattr(os, 'WNOWAIT') and Path('/proc/self/task').is_dir(), 'Linux process guard')
 class GuardTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(); self.root = Path(self.tmp.name)
@@ -166,6 +166,78 @@ class GuardTests(unittest.TestCase):
         (self.control/'active.json').symlink_to(self.root/'missing')
         self.assertEqual(self.cli('run',code='pass').returncode,2)
         self.assertFalse((self.control/'reports').exists())
+
+    def descendant_writer(self, overflow=False):
+        return f"""import os,signal,time
+from pathlib import Path
+root=Path({str(self.scratch)!r})
+(root/'output').write_text('initial')
+reader,writer=os.pipe()
+if os.fork()==0:
+    os.close(reader)
+    def finish(sig,frame):
+        (root/'output').write_text('after termination')
+        if {overflow!r}:
+            (root/'one').write_bytes(b'x'*700000)
+            (root/'two').write_bytes(b'x'*700000)
+        time.sleep(.05)
+        os._exit(0)
+    signal.signal(signal.SIGTERM,finish)
+    os.write(writer,b'ready');os.close(writer)
+    while True:signal.pause()
+os.close(writer);os.read(reader,5);os.close(reader)
+os._exit(0)
+"""
+
+    def test_descendant_termination_precedes_success_inventory(self):
+        q=self.cli('run',code=self.descendant_writer())
+        self.assertEqual(q.returncode,0,q.stderr)
+        self.assertEqual((self.scratch/'output').read_text(),'after termination')
+        report=self.current()[1]
+        self.assertEqual(report['inventory'],g.files(self.scratch))
+        self.assertEqual(report['child_returncode'],0)
+        self.assertTrue(report['group_quiescent'])
+
+    def test_termination_writes_are_checked_against_budget(self):
+        q=self.cli('run',code=self.descendant_writer(overflow=True))
+        self.assertEqual(q.returncode,3,q.stderr)
+        report=self.current()[1]
+        self.assertEqual(report['child_returncode'],0)
+        self.assertTrue(report['group_quiescent'])
+        self.assertIn('Output/reserve exceeded',report['error'])
+        self.assertNotIn('inventory',report)
+
+    def test_failed_supervisor_keeps_lock_or_unresolved_state(self):
+        controller,pid=self.start_waiter()
+        supervisor=self.current()[1]['supervisor_pid']
+        try:
+            os.kill(supervisor,signal.SIGKILL);controller.wait(timeout=5)
+            self.assertEqual(controller.returncode,3)
+            self.assertEqual(self.cli().returncode,2)  # Child still owns inherited flock.
+            self.assertEqual(self.current()[1]['state'],'running')
+        finally:
+            # Only this freshly started, still-live synthetic group is signaled.
+            self.assertEqual(os.getpgid(pid),pid)
+            os.killpg(pid,signal.SIGKILL)
+            deadline=time.monotonic()+5
+            while g.live_group(pid):
+                self.assertLess(time.monotonic(),deadline);time.sleep(.02)
+        self.assertEqual(self.cli('run',code='pass').returncode,2)
+
+    def test_reaped_or_unknown_leader_is_never_signaled(self):
+        with patch.object(g.os,'killpg') as signals:
+            with self.assertRaises(ValueError):g.stop(SimpleNamespace(pid=123,returncode=0))
+            with patch.object(g.os,'waitid',side_effect=ChildProcessError('already reaped')):
+                with self.assertRaises(ChildProcessError):g.stop(SimpleNamespace(pid=123,returncode=None))
+            signals.assert_not_called()
+
+    def test_unverifiable_quiescence_cannot_record_success(self):
+        with open(self.d['lock'],'a+') as lock, patch.object(g,'live_group',side_effect=PermissionError('fixture proc unreadable')):
+            self.assertEqual(g.run(self.d,[sys.executable,'-c','pass'],lock.fileno()),3)
+        report=self.current()[1]
+        self.assertEqual(report['state'],'interrupted');self.assertFalse(report['group_quiescent'])
+        self.assertNotIn('inventory',report)
+        self.assertIn('fixture proc unreadable',report['error'])
 
     def manifest(self):
         target=self.scratch/'output';target.mkdir();(target/'generated').write_text('output')

@@ -181,6 +181,7 @@ def active(d):
     integer(report['measured_peak_bytes'])
     if report['state'] == 'completed':
         require(type(report.get('child_returncode')) is int and report['child_returncode'] == 0
+                and report.get('group_quiescent') is True
                 and isinstance(report.get('inventory'), dict), 'Incomplete success receipt')
     if report['state'] == 'reconciled':
         proof = report.get('reconciliation', {})
@@ -193,29 +194,80 @@ def active(d):
     return path, report
 
 
+def leader_status(child):
+    # WNOWAIT keeps our child PID/PGID reserved until all signaling is finished.
+    require(child.returncode is None, 'Leader already reaped; refuse group signaling')
+    result = os.waitid(os.P_PID, child.pid, os.WEXITED | os.WNOHANG | os.WNOWAIT)
+    if result is None:
+        return None
+    return result.si_status if result.si_code == os.CLD_EXITED else -result.si_status
+
+
+def proc_fields(path):
+    try:
+        return path.read_text().rsplit(')', 1)[1].split()
+    except (FileNotFoundError, ProcessLookupError):
+        return None
+
+
+def live_group(pgid):
+    """Linux task states: zombies cannot write; inspect threads as well as leaders."""
+    alive = []
+    for process in Path('/proc').iterdir():
+        if not process.name.isdecimal():
+            continue
+        fields = proc_fields(process / 'stat')
+        if fields is None or int(fields[2]) != pgid:
+            continue
+        try:
+            tasks = list((process / 'task').iterdir())
+        except (FileNotFoundError, ProcessLookupError):
+            continue
+        for task in tasks:
+            fields = proc_fields(task / 'stat')
+            if fields is not None and fields[0] not in ('Z', 'X'):
+                alive.append(int(task.name))
+    return alive
+
+
 def stop(child):
-    # Commands must keep descendants in this process group; this is not a sandbox.
+    leader_status(child)  # Never signal a potentially recycled/reaped PID.
+    quiet = False
     try:
         os.killpg(child.pid, signal.SIGTERM)
-    except ProcessLookupError:
-        pass
-    try:
-        child.wait(timeout=2)
-    except subprocess.TimeoutExpired:
-        pass
-    try:
-        os.killpg(child.pid, signal.SIGKILL)
-    except ProcessLookupError:
-        pass
-    child.wait()
+        deadline = time.monotonic() + 2
+        killed = False; clear_samples = 0
+        while clear_samples < 2:
+            clear_samples = 0 if live_group(child.pid) else clear_samples + 1
+            if time.monotonic() >= deadline:
+                require(not killed, 'Group quiescence unverified; reconciliation required')
+                os.killpg(child.pid, signal.SIGKILL); killed = True
+                deadline = time.monotonic() + 2
+            time.sleep(.02)
+        quiet = True
+        child.wait(timeout=1)  # Reap only after the final group signal/proof.
+    finally:
+        if not quiet:
+            # Our unreaped leader still pins this group; do not claim completion.
+            try:
+                os.killpg(child.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
 
 
 def supervise(d, command, report, path, parent_pipe, lock_fd):
-    child = None
+    child = None; failure = None
     def interrupted(signum, frame):
         raise RuntimeError('Supervisor interrupted')
+    def monitor():
+        fs = os.statvfs(d['workspace']); inventory = files(Path(d['scratch']), hashes=False)
+        size = sum(v['bytes'] for v in inventory.values()) + path.with_suffix('.log').stat().st_size
+        report['measured_peak_bytes'] = max(report['measured_peak_bytes'], size)
+        require(size <= report['capacity']['peak_bytes'] and fs.f_bavail * fs.f_frsize >= RESERVE
+                and fs.f_favail >= INODE_RESERVE, 'Output/reserve exceeded; output retained')
     for sig in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
         signal.signal(sig, interrupted)
+    report['supervisor_pid'] = os.getpid(); report['group_quiescent'] = False
     try:
         with path.with_suffix('.log').open('x') as log:
             def bounded():
@@ -227,27 +279,36 @@ def supervise(d, command, report, path, parent_pipe, lock_fd):
             while True:
                 if select.select([parent_pipe], [], [], 0)[0] and not os.read(parent_pipe, 1):
                     raise RuntimeError('Controller lost; reconcile retained output')
-                fs = os.statvfs(d['workspace']); inventory = files(Path(d['scratch']), hashes=False)
-                size = sum(v['bytes'] for v in inventory.values()) + path.with_suffix('.log').stat().st_size
-                report['measured_peak_bytes'] = max(report['measured_peak_bytes'], size)
-                require(size <= report['capacity']['peak_bytes'] and fs.f_bavail * fs.f_frsize >= RESERVE
-                        and fs.f_favail >= INODE_RESERVE, 'Output/reserve exceeded; output retained')
-                if child.poll() is not None:
+                monitor()
+                if leader_status(child) is not None:
                     break
                 time.sleep(.1)
-            require(child.returncode == 0, 'Child failed; reconcile retained output')
-            report['state'] = 'completed'; report['inventory'] = files(Path(d['scratch']))
     except BaseException as error:
-        report['state'] = 'interrupted'; report['error'] = str(error)
+        failure = str(error)
     finally:
         if child:
-            stop(child); report['child_returncode'] = child.returncode
+            try:
+                report['leader_returncode'] = leader_status(child)
+                stop(child); report['group_quiescent'] = True
+                monitor()  # Includes writes made by descendants during termination.
+                if failure is None:
+                    require(child.returncode == 0, 'Child failed; reconcile retained output')
+                    inventory = files(Path(d['scratch'])); monitor()
+                    report['inventory'] = inventory; report['state'] = 'completed'
+            except BaseException as error:
+                failure = '; '.join(filter(None, (failure, str(error))))
+            report['child_returncode'] = child.returncode
+        if failure is not None:
+            report['state'] = 'interrupted'; report['error'] = failure
+            report.pop('inventory', None)
         save(path, report)
         os.close(parent_pipe)
     return 0 if report['state'] == 'completed' else 3
 
 
 def run(d, command, lock_fd):
+    require(hasattr(os, 'WNOWAIT') and Path('/proc/self/task').is_dir(),
+            'Execution requires waitid/WNOWAIT and readable Linux proc task states')
     previous = active(d)
     require(not previous or previous[1]['state'] in ('completed', 'reconciled'), 'Unresolved phase; explicit reconciliation required')
     require(not any(Path(d['scratch']).iterdir()), 'Scratch occupied; preserve and hand off before next run')
