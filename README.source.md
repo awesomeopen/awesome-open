@@ -231,6 +231,7 @@
 | [OpenTaco](https://github.com/diggerhq/digger) | Terraform and OpenTofu orchestration with pull-request automation, CI integration, locking, and drift detection. |
 | [OpenTelemetry](https://github.com/open-telemetry/opentelemetry-collector) | Collect, process, and export telemetry data. |
 | [OpenTofu](https://github.com/opentofu/opentofu) | Declarative infrastructure-as-code tooling.<br>Alternative to: [Terraform](https://opentofu.org/docs/intro/migration/migration-guide/) |
+| [OpenUEM](https://openuem.eu/) | Self-hosted endpoint management with agent-based inventory, software deployment and remote assistance. |
 | [OpenUptime](https://github.com/becoolme/openuptime) | Uptime monitoring, incident alerts, and public status pages for self-hosted or managed deployments. |
 | [Open vSwitch](https://github.com/openvswitch/ovs) | Multilayer virtual network switch. |
 | [OpenWorkers](https://github.com/openworkers/openworkers-runner) | Self-hosted runtime for JavaScript workers with HTTP endpoints and scheduled tasks. |
@@ -398,6 +399,7 @@
 | [OpenSequence](https://github.com/lguerberg/open-sequence) | Self-hosted engine for scheduling sales outreach sequences, tracking replies, and connecting CRM workflows through APIs and webhooks. |
 | [OpenSign](https://github.com/OpenSignLabs/OpenSign) | Document signing and electronic signature workflows.<br>Alternative to: [DocuSign](https://github.com/OpenSignLabs/OpenSign#readme), [PandaDoc](https://github.com/OpenSignLabs/OpenSign#readme), [SignNow](https://github.com/OpenSignLabs/OpenSign#readme) |
 | [OpenVerein](https://github.com/KI-Klub-Werder-e-V/openverein) | Self-hosted management for German registered associations, with membership, dues, accounting, events, and a member portal. |
+| [OpenXE](https://github.com/OpenXE-org/OpenXE) | Web-based ERP for quotations, orders, invoicing, purchasing, inventory, customer communication and time tracking. |
 
 ## Knowledge
 
