@@ -109,6 +109,8 @@ Review captures default to full coverage. With a verified Git base, changes conf
 
 Both PRs and main pushes retain the `test` job. A verified change confined to `AGENTS.md`, `CONTRIBUTING.md`, or Markdown under `automation/`, `brand/decisions/` and `brand/studies/` skips browser installation and execution; offline tests and preview builds still run. Missing Git comparisons fall back to full browser coverage. Other Markdown, including `README.source.md` and site documentation, runs browser checks. The workflow caches locked npm/Chromium dependencies and permalink QR SVGs. It uses a loopback preview, read-only repository access and no deployment credentials.
 
+For alias and Function-summary backfills, a local jars timeout may proceed to a draft for exact-head hosted validation only when the same unmodified suite and 90-second limit also time out on comparable unchanged current main in the same environment, evidence identifies local overhead rather than an assertion or candidate-only failure, and every other required local check passes. Retain both results and disclose the local timeout; all required exact-head hosted checks must pass before merge. Re-establish comparability after relevant base changes with a bounded control, without blind retries. This exception does not cover artwork publication, code changes, hosted failures, storage, quota or access gates; keep assertions and limits unchanged. Scheduled jobs require this policy to be merged before adopting it.
+
 For the same browser check locally, install those dependencies and build the production site and design previews used by CI:
 
 ```sh
