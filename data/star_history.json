@@ -2,7 +2,7 @@
   "budget": {
     "limit": 400,
     "paused_reason": null,
-    "requests_used": 395,
+    "requests_used": 400,
     "utc_date": "2027-01-02"
   },
   "documentation_url": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
@@ -167379,18 +167379,17 @@
       "status": "ok"
     },
     "m-dohmen/opentoolbox": {
-      "checked_at": "2026-12-24T02:15:33.698813+00:00",
+      "checked_at": "2027-01-02T14:05:34.296337+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1797724800,
+          "newest_week": 1798329600,
           "oldest_week": 1786233600,
           "repository_created_at": "2026-08-12T09:07:40+00:00",
           "terminal_page": 1
         },
-        "fetched_at": "2026-12-24T02:15:33.698813+00:00",
+        "fetched_at": "2027-01-02T14:05:34.296337+00:00",
         "monthly_counts": [
-          0,
           0,
           0,
           0,
@@ -167413,10 +167412,10 @@
           3,
           1,
           0,
+          0,
           0
         ],
         "months": [
-          "2024-12",
           "2025-01",
           "2025-02",
           "2025-03",
@@ -167439,14 +167438,28 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+        "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
         "source_urls": [
           "https://api.github.com/repos/m-dohmen/opentoolbox/stargazers/history?per_page=30&page=1"
         ],
         "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1798329600
+          },
           {
             "days": [
               0,
@@ -167708,13 +167721,13 @@
             "week": 1786233600
           }
         ],
-        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
-        "window_start": "2024-12-01T00:00:00+00:00"
+        "window_end_exclusive": "2027-01-01T00:00:00+00:00",
+        "window_start": "2025-01-01T00:00:00+00:00"
       },
       "name": "openToolbox",
       "readme_url": "https://github.com/m-dohmen/opentoolbox",
       "repo": "m-dohmen/opentoolbox",
-      "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+      "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
       "source_url": "https://api.github.com/repos/m-dohmen/opentoolbox/stargazers/history",
       "status": "ok"
     },
@@ -327812,18 +327825,17 @@
       "status": "ok"
     },
     "openinvento/openinvento": {
-      "checked_at": "2026-12-24T02:15:33.698813+00:00",
+      "checked_at": "2027-01-02T14:05:34.296337+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1797724800,
+          "newest_week": 1798329600,
           "oldest_week": 1788048000,
           "repository_created_at": "2026-09-03T16:47:13+00:00",
           "terminal_page": 1
         },
-        "fetched_at": "2026-12-24T02:15:33.698813+00:00",
+        "fetched_at": "2027-01-02T14:05:34.296337+00:00",
         "monthly_counts": [
-          0,
           0,
           0,
           0,
@@ -327846,10 +327858,10 @@
           0,
           1,
           54,
-          17
+          17,
+          73
         ],
         "months": [
-          "2024-12",
           "2025-01",
           "2025-02",
           "2025-03",
@@ -327872,25 +327884,39 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+        "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
         "source_urls": [
           "https://api.github.com/repos/openinvento/openinvento/stargazers/history?per_page=30&page=1"
         ],
         "weeks": [
           {
             "days": [
+              0,
+              1,
+              6,
+              3,
+              3,
+              0,
+              1
+            ],
+            "total": 14,
+            "week": 1798329600
+          },
+          {
+            "days": [
               5,
               3,
               0,
               0,
-              0,
-              0,
+              1,
+              1,
               0
             ],
-            "total": 8,
+            "total": 10,
             "week": 1797724800
           },
           {
@@ -327927,9 +327953,9 @@
               0,
               0,
               9,
-              17
+              16
             ],
-            "total": 27,
+            "total": 26,
             "week": 1795910400
           },
           {
@@ -328102,13 +328128,13 @@
             "week": 1788048000
           }
         ],
-        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
-        "window_start": "2024-12-01T00:00:00+00:00"
+        "window_end_exclusive": "2027-01-01T00:00:00+00:00",
+        "window_start": "2025-01-01T00:00:00+00:00"
       },
       "name": "OpenInvento",
       "readme_url": "https://github.com/openinvento/openinvento",
       "repo": "openinvento/openinvento",
-      "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+      "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
       "source_url": "https://api.github.com/repos/openinvento/openinvento/stargazers/history",
       "status": "ok"
     },
@@ -331399,18 +331425,17 @@
       "status": "ok"
     },
     "openivm/openivm": {
-      "checked_at": "2026-12-24T02:15:33.698813+00:00",
+      "checked_at": "2027-01-02T14:05:34.296337+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1797724800,
+          "newest_week": 1798329600,
           "oldest_week": 1772323200,
           "repository_created_at": "2026-03-05T08:31:13+00:00",
           "terminal_page": 2
         },
-        "fetched_at": "2026-12-24T02:15:33.698813+00:00",
+        "fetched_at": "2027-01-02T14:05:34.296337+00:00",
         "monthly_counts": [
-          0,
           0,
           0,
           0,
@@ -331433,10 +331458,10 @@
           9,
           12,
           14,
-          9
+          9,
+          83
         ],
         "months": [
-          "2024-12",
           "2025-01",
           "2025-02",
           "2025-03",
@@ -331459,15 +331484,29 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+        "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
         "source_urls": [
           "https://api.github.com/repos/openivm/openivm/stargazers/history?per_page=30&page=1",
           "https://api.github.com/repos/openivm/openivm/stargazers/history?per_page=30&page=2"
         ],
         "weeks": [
+          {
+            "days": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "total": 3,
+            "week": 1798329600
+          },
           {
             "days": [
               0,
@@ -332028,13 +332067,13 @@
             "week": 1772323200
           }
         ],
-        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
-        "window_start": "2024-12-01T00:00:00+00:00"
+        "window_end_exclusive": "2027-01-01T00:00:00+00:00",
+        "window_start": "2025-01-01T00:00:00+00:00"
       },
       "name": "OpenIVM",
       "readme_url": "https://github.com/openivm/openivm",
       "repo": "openivm/openivm",
-      "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+      "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
       "source_url": "https://api.github.com/repos/openivm/openivm/stargazers/history",
       "status": "ok"
     },
@@ -554695,18 +554734,17 @@
       "status": "ok"
     },
     "planck812/opentoolbox": {
-      "checked_at": "2026-12-24T02:15:33.698813+00:00",
+      "checked_at": "2027-01-02T14:05:34.296337+00:00",
       "last_good": {
         "coverage": {
           "creation_week_reached": true,
-          "newest_week": 1797724800,
+          "newest_week": 1798329600,
           "oldest_week": 1788048000,
           "repository_created_at": "2026-09-04T08:47:01+00:00",
           "terminal_page": 1
         },
-        "fetched_at": "2026-12-24T02:15:33.698813+00:00",
+        "fetched_at": "2027-01-02T14:05:34.296337+00:00",
         "monthly_counts": [
-          0,
           0,
           0,
           0,
@@ -554729,10 +554767,10 @@
           0,
           22,
           0,
+          0,
           0
         ],
         "months": [
-          "2024-12",
           "2025-01",
           "2025-02",
           "2025-03",
@@ -554755,14 +554793,28 @@
           "2026-08",
           "2026-09",
           "2026-10",
-          "2026-11"
+          "2026-11",
+          "2026-12"
         ],
         "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-        "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+        "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
         "source_urls": [
           "https://api.github.com/repos/planck812/opentoolbox/stargazers/history?per_page=30&page=1"
         ],
         "weeks": [
+          {
+            "days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "total": 0,
+            "week": 1798329600
+          },
           {
             "days": [
               0,
@@ -554985,13 +555037,13 @@
             "week": 1788048000
           }
         ],
-        "window_end_exclusive": "2026-12-01T00:00:00+00:00",
-        "window_start": "2024-12-01T00:00:00+00:00"
+        "window_end_exclusive": "2027-01-01T00:00:00+00:00",
+        "window_start": "2025-01-01T00:00:00+00:00"
       },
       "name": "Open-Toolbox",
       "readme_url": "https://github.com/planck812/opentoolbox",
       "repo": "planck812/opentoolbox",
-      "source_sha": "1bbae9c60ea23502cfd2648325cd3c2be5d32829",
+      "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
       "source_url": "https://api.github.com/repos/planck812/opentoolbox/stargazers/history",
       "status": "ok"
     },
@@ -631565,12 +631617,12 @@
   },
   "schema_version": 1,
   "selection_report": {
-    "attempted_repositories": 100,
-    "due_repositories": 370,
+    "attempted_repositories": 4,
+    "due_repositories": 270,
     "eligible_repositories": 601,
     "unattempted_repositories": 0
   },
   "source_boundary_note": "Monthly buckets assign each source daily bin by its week timestamp plus day offset; GitHub week/day boundaries may differ from UTC, so month-boundary attribution is approximate.",
-  "source_sha": "e7d2cd753156760e57633a6a63007fb9d8907faf",
-  "updated_at": "2027-01-02T04:15:07.854792+00:00"
+  "source_sha": "718d3a1d0e30df1092ef04357bf15c70678eb5e1",
+  "updated_at": "2027-01-02T14:05:34.296337+00:00"
 }
