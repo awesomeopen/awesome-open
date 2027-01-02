@@ -48,6 +48,8 @@ class MembershipTests(unittest.TestCase):
         current=state(667);key=record(0)['id']
         current['entries'][key]['record']['categories']=['creative','gaming']
         self.assertEqual(m.count(current),667)
+        partial=deepcopy(current);partial['entries'][key]['record']['categories']=['creative']
+        self.assertEqual(m.count(partial),667)  # Removing one cross-list row frees no slot.
         outgoing=change(0,'formerly_listed');outgoing['record']['categories']=['creative']
         with self.assertRaisesRegex(ValueError,'Record/evidence mutation'):
             m.transition(current,proposal(current,outgoing,change(667,replaces=key)))
@@ -62,6 +64,8 @@ class MembershipTests(unittest.TestCase):
         current=state(666);a=proposal(current,change(666));b=proposal(current,change(667))
         self.assertEqual(m.count(m.transition(current,b)),667)
         accepted=m.transition(current,a)
+        self.assertEqual(m.count(accepted),667)
+        self.assertEqual(m.count(accepted)+1,668)  # Recomputed second admission overflows.
         with self.assertRaisesRegex(ValueError,'Stale base'):m.transition(accepted,b)
         with self.assertRaisesRegex(ValueError,'replacement'):
             m.transition(accepted,proposal(accepted,change(667)))
@@ -138,6 +142,7 @@ class MembershipTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'cannot claim publication'):m.validate(result)
         result['events'][0]['effective_publication_revision']=None
         result['events'][0]['to']='catalog'
+        result['events'][0]['note']=None
         with self.assertRaisesRegex(ValueError,'destination mismatch'):m.validate(result)
 
     def test_schema_identity_and_activation_fail_closed(self):

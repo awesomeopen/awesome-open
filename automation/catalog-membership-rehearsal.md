@@ -53,7 +53,9 @@ The stale-digest check is **not a merge lock**. Before activation, implement and
 verify a supported serialized fresh-head check-and-merge path; an old green PR
 reserves no slot. Two independently checked plans can both pass against the old
 base. The tests reject the second against the updated state, but no GitHub
-protection, publisher or admission gateway is installed by this phase.
+protection, publisher or admission gateway is installed by this phase. Current
+checks have no `merge_group` trigger, and browser-base resolution assumes PR/push
+payloads; merge-queue support would need separately reviewed integration.
 
 Remaining consumers must be integrated before any real move:
 
